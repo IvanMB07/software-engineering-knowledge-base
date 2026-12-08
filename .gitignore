@@ -1,13 +1,7 @@
 # Obsidian local configuration
 .obsidian/
-
-# Obsidian trash
 .trash/
-
-# Operating system files
 .DS_Store
 Thumbs.db
-
-# Temporary and backup files
 *.tmp
 *.bak
