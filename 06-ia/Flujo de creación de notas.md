@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [metodologias, gestion]
+estado: draft
+---
+
 # Flujo de creación de notas
 
 ## Entrada autorizada
@@ -6,7 +12,7 @@ La entrada suele ser un tema, una lista de temas o un lote autorizado por el usu
 
 ## Proceso
 
-1. Leer las instrucciones, MOC y notas relacionadas.
+1. Leer las instrucciones vigentes, el MOC y notas relacionadas.
 2. Buscar duplicados, sinónimos y oportunidades de consolidación.
 3. Delimitar cada nota y asignar tipo y ámbitos.
 4. Investigar con evidencia proporcional y vigente.

@@ -1,10 +1,4 @@
----
-tipo: standard
-ambitos: []
-estado: draft
----
-
-# {{title}}
+﻿---\r\ntipo: standard\r\nambitos: []  # ej: [calidad, seguridad, apis, datos]\r\nestado: draft\r\nfuentes: []\r\n---\r\n# {{title}}
 
 Alcance
 
@@ -17,3 +11,11 @@ Aplicación
 ## Enlaces
 
 - 
+
+
+
+
+
+
+
+

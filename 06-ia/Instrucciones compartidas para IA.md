@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [metodologias, ia]
+estado: draft
+---
+
 # Instrucciones compartidas para IA
 
 Estas instrucciones son el contrato operativo común para ChatGPT y OpenCode. El usuario normalmente autoriza el tema o lote y espera que la IA redacte las notas completas.
@@ -10,7 +16,7 @@ Cuando el usuario autorice un tema, una lista de temas o un lote de notas, esa a
 - elegir la clasificación más adecuada según estas reglas;
 - crear notas Markdown completas usando las plantillas;
 - añadir metadatos, enlaces y fuentes;
-- actualizar los MOC afectados;
+- **actualizar los MOC afectados** (añade enlace en la sección adecuada del MOC temático);
 - preparar los cambios en una rama y abrir una Pull Request.
 
 No hace falta pedir aprobación nota por nota para decisiones rutinarias que estas instrucciones resuelven. Pregunta solo si hay una ambigüedad que cambie materialmente el alcance, implique una decisión personal del usuario, requiera sobrescribir o retirar contenido existente, o no pueda resolverse con evidencia fiable. Si la duda no bloquea el trabajo, registra el punto como pendiente y continúa con el resto autorizado.
@@ -24,11 +30,11 @@ La autorización para redactar y preparar una PR no autoriza a fusionarla. Nunca
 3. Determina si corresponde crear, ampliar, dividir, enlazar o no cambiar.
 4. Si el usuario autorizó el lote, ejecuta las tareas rutinarias del lote completo.
 5. Define una idea central por nota y elige un único tipo.
-6. Selecciona de uno a cuatro ámbitos controlados.
+6. Selecciona de uno a cuatro ámbitos controlados (usa los sugeridos en la plantilla como guía).
 7. Investiga y verifica afirmaciones según el tipo y su volatilidad.
 8. Redacta la nota completa con profundidad proporcional: suficiente para comprender y aplicar, sin quedarse superficial ni crecer por relleno. No hay una duración ni cantidad de palabras fija.
-9. Completa solo las propiedades aplicables y usa la plantilla correspondiente.
-10. Añade enlaces internos, fuentes y el MOC pertinente.
+9. Completa solo las propiedades aplicables y usa la plantilla correspondiente (incluye `fuentes` obligatorio para tipos versionables).
+10. Añade enlaces internos, fuentes y **actualiza el MOC padre correspondiente** (añade enlace en la sección adecuada del MOC temático).
 11. Añade diagramas, tablas o imágenes cuando mejoren la comprensión; no son obligatorios por nota.
 12. Aplica la lista de calidad y registra limitaciones.
 13. Presenta los cambios en una rama y PR con resumen verificable.

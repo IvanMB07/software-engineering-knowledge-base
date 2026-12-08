@@ -1,3 +1,9 @@
+﻿---
+tipo: map
+ambitos: [fundamentos, arquitectura]
+estado: draft
+---
+
 # MOC - Ingeniería del Software
 
 Entrada principal para consultar la biblioteca.

@@ -1,10 +1,4 @@
----
-tipo: map
-ambitos: []
-estado: draft
----
-
-# {{title}}
+﻿---\r\ntipo: map\r\nambitos: []  # ej: [fundamentos, arquitectura, testing, devops]\r\nestado: draft\r\n---\r\n# {{title}}
 
 Propósito
 
@@ -17,3 +11,11 @@ Rutas de navegación
 ## Enlaces
 
 - 
+
+
+
+
+
+
+
+

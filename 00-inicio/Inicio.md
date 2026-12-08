@@ -1,3 +1,9 @@
+﻿---
+tipo: map
+ambitos: [fundamentos, arquitectura]
+estado: draft
+---
+
 # Biblioteca de Ingeniería del Software
 
 - [[01-mapas/MOC - Ingeniería del Software]]

@@ -1,10 +1,4 @@
----
-tipo: architecture
-ambitos: []
-estado: draft
----
-
-# {{title}}
+﻿---\r\ntipo: architecture\r\nambitos: []  # ej: [arquitectura, distribuidos, cloud, seguridad]\r\nestado: draft\r\nfuentes: []\r\n---\r\n# {{title}}
 
 Contexto
 
@@ -17,3 +11,11 @@ Decisiones y restricciones
 ## Enlaces
 
 - 
+
+
+
+
+
+
+
+

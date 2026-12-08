@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [calidad, gestion]
+estado: draft
+---
+
 # Criterios de validación
 
 Validar no significa que una nota sea universal o definitiva. Significa que su contenido está suficientemente revisado para formar parte de la biblioteca.

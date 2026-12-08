@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [fundamentos, arquitectura]
+estado: draft
+---
+
 # Modelo de metadatos
 
 El frontmatter identifica, clasifica y mantiene una nota. Usa YAML válido, nombres exactos y solo datos que correspondan.
@@ -9,7 +15,7 @@ El frontmatter identifica, clasifica y mantiene una nota. Usa YAML válido, nomb
 | tipo | Obligatoria; exactamente uno de los 15 tipos. |
 | ambitos | Obligatoria; lista de 1–4 valores del vocabulario controlado. |
 | estado | Obligatoria; inbox, draft, validated o deprecated. |
-| fuentes | Lista de enlaces a notas source si se necesitan para sustentar o localizar evidencia; puede omitirse si no corresponde. |
+| fuentes | **Obligatoria** para tipos versionables (technology, tool, standard, configuration, procedure, pattern, architecture, case-study, decision); lista de enlaces a notas source. Opcional para concept, principle, practice, methodology, map, source. |
 | revisado | Fecha ISO YYYY-MM-DD de revisión sustantiva; obligatoria al pasar a validated. |
 
 version y propiedades específicas son condicionales. No rellenes propiedades vacías. No uses relacionado_con; usa enlaces Markdown normales.

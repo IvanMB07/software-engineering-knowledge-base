@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [fundamentos, documentacion]
+estado: draft
+---
+
 # Guía de redacción
 
 ## Propósito y profundidad
@@ -35,6 +41,17 @@ Usa un recurso visual cuando explique una estructura, flujo, comparación, relac
 ## Títulos y terminología
 
 Usa un título específico y fácil de buscar. Incluye siglas o sinónimos en el texto cuando ayuden a encontrar la nota. Explica términos especializados en su primera aparición o enlázalos.
+
+## Convención de nombres de archivo
+
+Para mantener el grafo de Obsidian limpio y predecible:
+
+- **Notas de contenido**: `kebab-case` descriptivo → `software-ingenieria-software.md`, `patron-retry.md`, `config-eslint-node.md`
+- **MOCs**: `MOC-<ambito>.md` → `MOC-arquitectura.md`, `MOC-testing.md`
+- **Plantillas**: `plantilla-<tipo>.md` → `plantilla-concept.md` (en `04-plantillas/`)
+- **Fuentes**: `source-<autor>-<año>-<tema>.md` → `source-ieee-1990-glosario.md`
+
+Evita espacios, acentos, mayúsculas y caracteres especiales en nombres de archivo. El título legible va en el frontmatter y encabezado H1.
 
 ## Ejemplos y código
 

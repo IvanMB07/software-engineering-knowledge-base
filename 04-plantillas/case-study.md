@@ -1,10 +1,4 @@
----
-tipo: case-study
-ambitos: []
-estado: draft
----
-
-# {{title}}
+﻿---\r\ntipo: case-study\r\nambitos: []  # ej: [arquitectura, seguridad, rendimiento, evolucion, gestion]\r\nestado: draft\r\nfuentes: []\r\n---\r\n# {{title}}
 
 Contexto
 
@@ -21,3 +15,11 @@ Lecciones
 ## Enlaces
 
 - 
+
+
+
+
+
+
+
+

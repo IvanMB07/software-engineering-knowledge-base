@@ -1,15 +1,4 @@
----
-tipo: concept
-ambitos:
-  - fundamentos
-  - mantenimiento
-estado: draft
-fuentes:
-  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
----
-
-# Software e Ingeniería del Software
+﻿\r\n# Software e Ingeniería del Software
 
 El **software** es el conjunto de programas y elementos relacionados que permiten que un sistema realice funciones útiles y pueda construirse, ejecutarse, utilizarse y mantenerse. La **Ingeniería del Software** es la disciplina que aplica conocimientos, métodos y prácticas de forma sistemática para desarrollar, operar y evolucionar ese software.
 
@@ -17,7 +6,7 @@ La idea central es que construir software no consiste únicamente en escribir c�
 
 ## Qué entendemos por software
 
-En el uso cotidiano, “software” suele referirse a una aplicación o programa. En un producto real, el término abarca más elementos:
+En el uso cotidiano, "software" suele referirse a una aplicación o programa. En un producto real, el término abarca más elementos:
 
 - código fuente y bibliotecas;
 - datos y estructuras que el programa utiliza;
@@ -32,7 +21,7 @@ Por ejemplo, una aplicación web puede incluir el frontend, servicios backend, u
 
 ## Qué aporta la Ingeniería del Software
 
-IEEE describe clásicamente la Ingeniería del Software como la aplicación de un enfoque sistemático, disciplinado y cuantificable al desarrollo, operación y mantenimiento del software. “Sistemático” no significa seguir una receta idéntica en todos los proyectos. Significa que el trabajo tiene un propósito y un método comprensible, con decisiones y resultados que se pueden examinar.
+IEEE describe clásicamente la Ingeniería del Software como la aplicación de un enfoque sistemático, disciplinado y cuantificable al desarrollo, operación y mantenimiento del software. "Sistemático" no significa seguir una receta idéntica en todos los proyectos. Significa que el trabajo tiene un propósito y un método comprensible, con decisiones y resultados que se pueden examinar.
 
 Una forma útil de ver el trabajo es como un ciclo conectado:
 
@@ -61,7 +50,7 @@ Estas actividades no siempre se realizan en fases separadas. Un equipo puede pla
 
 ## Ejemplo: añadir pagos a una aplicación
 
-Imagina una tienda que quiere permitir pagos con tarjeta. Una solución limitada a “añadir un botón y llamar a una API” deja muchas preguntas abiertas:
+Imagina una tienda que quiere permitir pagos con tarjeta. Una solución limitada a "añadir un botón y llamar a una API" deja muchas preguntas abiertas:
 
 1. ¿Qué métodos de pago se aceptan y en qué países?
 2. ¿Cómo se evita cobrar dos veces si el usuario reintenta?
@@ -100,3 +89,10 @@ La Ingeniería del Software conecta la necesidad de las personas con un producto
 - [[Atributos de calidad y restricciones]]
 - [[Calidad del software]]
 - [[Evolución y mantenimiento del software]]
+
+
+
+
+
+
+

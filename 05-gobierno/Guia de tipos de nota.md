@@ -1,3 +1,9 @@
+﻿---
+tipo: concept
+ambitos: [fundamentos, arquitectura]
+estado: draft
+---
+
 # Guía de tipos de nota
 
 ## Elegir un tipo principal
