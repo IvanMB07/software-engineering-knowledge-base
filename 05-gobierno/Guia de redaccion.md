@@ -1,25 +1,31 @@
 # Guía de redacción
 
-## Tamaño
+## Objetivo y extensión
 
-Una nota normal debe poder leerse en tres a cinco minutos. Si necesita mucho más, divide el tema en una nota principal y notas especializadas.
+Cada nota debe resolver una duda o apoyar una acción concreta. Como referencia, una nota normal requiere tres a cinco minutos de lectura. Para temas grandes, crea una nota principal breve y notas especializadas enlazadas.
 
-## Estructura recomendada
+## Orden recomendado
 
-1. Resumen inicial.
-2. Explicación principal.
-3. Ejemplo o aplicación.
-4. Límites, errores o trade-offs.
-5. Enlaces hacia notas relacionadas.
+1. Resumen inicial con definición o propósito.
+2. Explicación necesaria para comprenderlo.
+3. Ejemplo, aplicación o pasos.
+4. Límites, errores, consecuencias o trade-offs pertinentes.
+5. Enlaces útiles para continuar.
 
-## Títulos
+No conviertas el orden en una plantilla obligatoria. Omite secciones que no aporten.
 
-Usa títulos que una persona escribiría en el buscador. Evita títulos genéricos como “Introducción” o “Notas varias”.
+## Títulos y terminología
 
-## Enlaces
+Usa un título específico y fácil de buscar. Incluye siglas o sinónimos en el texto cuando ayuden a encontrar la nota. Explica términos especializados en su primera aparición o enlázalos.
 
-Enlaza conceptos ascendentes, especializaciones, procedimientos, configuraciones y fuentes. No enlaces por cantidad: cada enlace debe ayudar a continuar la lectura.
+## Ejemplos y código
 
-## Código
+Incluye ejemplos mínimos pero suficientes. El código debe indicar lenguaje y supuestos; señala versión si el comportamiento depende de ella. No inventes ejecución ni presentes pseudocódigo como probado.
 
-El código debe ser corto, ejecutable o claramente ilustrativo. Indica lenguaje y supuestos. No presentes pseudocódigo como si fuera producción.
+## Enlaces y fuentes
+
+Enlaza notas existentes con sintaxis Markdown compatible con Obsidian. Prefiere relaciones explicativas a listas arbitrarias. Registra fuentes rastreables y coloca la cita cerca de la afirmación que respalda.
+
+## Notas generadas con IA
+
+La IA entrega la nota completa en estado adecuado, con clasificación, frontmatter, evidencia y enlaces. El usuario no debería tener que completar manualmente la estructura o corregir metadatos previsibles. La incertidumbre factual sí debe quedar visible y mantener la nota en draft.
