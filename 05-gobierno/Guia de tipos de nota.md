@@ -1,31 +1,33 @@
 # Guía de tipos de nota
 
-## Cómo elegir el tipo
+## Elegir un tipo principal
 
-Pregunta cuál es la responsabilidad principal del texto:
+Clasifica por la responsabilidad central de la nota, no por todas las perspectivas que mencione.
 
-- concept: explica qué es algo.
-- principle: formula una regla general.
-- pattern: describe una solución recurrente.
-- practice: recomienda una forma de trabajar.
-- methodology: organiza un sistema completo de trabajo.
-- architecture: define la estructura de un sistema.
-- technology: presenta una tecnología o plataforma.
-- tool: explica una herramienta concreta.
-- standard: describe una norma, protocolo o especificación.
-- procedure: indica pasos para realizar una operación.
-- configuration: documenta una configuración técnica concreta.
-- case-study: analiza una experiencia situada.
-- decision: registra una elección y sus consecuencias.
-- map: organiza navegación.
-- source: conserva una referencia externa.
+| Tipo | Úsalo para | No confundir con |
+|---|---|---|
+| concept | Explicar qué es algo y cómo entenderlo. | principle: una regla que guía decisiones. |
+| principle | Expresar una regla general y su razón. | practice: actividad concreta de aplicación. |
+| pattern | Documentar una solución recurrente a un problema. | architecture: estructura global o significativa del sistema. |
+| practice | Explicar una actividad recomendada de trabajo. | procedure: pasos operativos repetibles. |
+| methodology | Describir un sistema coordinado de procesos, roles y etapas. | practice aislada. |
+| architecture | Explicar organización de componentes y decisiones estructurales. | pattern de alcance local. |
+| technology | Explicar una tecnología, plataforma o lenguaje. | tool: instrumento usado por una persona o equipo. |
+| tool | Documentar uso, capacidades y límites de una herramienta concreta. | technology subyacente. |
+| standard | Explicar norma, protocolo o especificación formal. Incluye protocolos. | tecnología que implementa el estándar. |
+| procedure | Indicar cómo completar una operación mediante pasos verificables. | configuration: valores y archivos concretos. |
+| configuration | Registrar configuración técnica aplicada a un entorno o versión. | guía general de uso o procedure. |
+| case-study | Analizar un caso real o explícitamente hipotético con contexto y resultados. | explicación conceptual genérica. |
+| decision | Registrar una decisión concreta, su contexto, alternativas y consecuencias. | comparación sin decisión tomada. |
+| map | Orientar navegación entre notas. | nota de conocimiento. |
+| source | Registrar una fuente externa reutilizable. | contenido derivado de esa fuente. |
 
-## Distinciones críticas
+## Distinciones importantes
 
-Un procedure explica cómo ejecutar una operación; una configuration registra los valores o archivos concretos usados.
-
-Un principle dice qué regla conviene seguir; una practice explica cómo se aplica en el trabajo.
-
-Una technology es el objeto técnico; un tool es el instrumento usado para trabajar con él.
-
-Una decision registra una elección real, no una comparación genérica.
+- procedure = cómo ejecutar; configuration = configuración concreta.
+- principle = regla general; practice = actividad para aplicarla.
+- methodology = conjunto coordinado; practice = actividad individual.
+- architecture = estructura de alto nivel; pattern = solución recurrente acotada.
+- standard incluye protocol; no se crea un tipo protocol separado.
+- source reemplaza reference; no se crea un tipo reference separado.
+- Una nota menciona conceptos de otros tipos sin cambiar su tipo principal. Divide solo si cada parte tiene valor autónomo.
