@@ -15,7 +15,7 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Sistemas, componentes e interfaces]] ✅
 - [[Abstracción, modularidad y separación de responsabilidades]] ✅
 - [[Cohesión y acoplamiento]] ✅
-- [[Complejidad y gestión de la complejidad]] ⬜
+- [[Complejidad y gestión de la complejidad]] ✅
 - [[Deuda técnica]] ⬜
 - [[Evolución y mantenimiento del software]] ⬜
 
