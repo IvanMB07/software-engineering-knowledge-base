@@ -10,20 +10,23 @@ Entrada principal para consultar la biblioteca.
 
 ## Cómo navegar
 
-- Empieza por un área temática.
+- Empieza por un bloque temático (1-10).
 - Desde una nota general, sigue hacia patrones, prácticas y procedimientos.
 - Desde una tecnología, consulta sus configuraciones y decisiones.
 - Desde una nota validada, revisa sus fuentes y fecha de revisión.
 
-## Áreas
+## Bloques (10)
 
-- [[MOC - Desarrollo de Software]]
-- [[MOC - Arquitectura]]
-- [[MOC - Calidad y Testing]]
-- [[MOC - Gestión y Procesos]]
-- [[MOC - Operaciones y DevOps]]
-- [[MOC - Seguridad]]
-- [[MOC - Herramientas y Tecnologías]]
+1. [[MOC - Fundamentos]]
+2. [[MOC - Requisitos]]
+3. [[MOC - Diseño y Construcción]]
+4. [[MOC - Arquitectura]]
+5. [[MOC - Datos y Persistencia]]
+6. [[MOC - Calidad y Testing]]
+7. [[MOC - Seguridad]]
+8. [[MOC - Operaciones y DevOps]]
+9. [[MOC - Gestión y Procesos]]
+10. [[MOC - Herramientas y Tecnologías]]
 
 ## Rutas de aprendizaje
 
