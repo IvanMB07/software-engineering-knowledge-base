@@ -20,17 +20,18 @@ La autorización para redactar y preparar una PR no autoriza a fusionarla. Nunca
 ## Flujo de trabajo
 
 1. Lee las instrucciones vigentes, el MOC y notas relacionadas.
-2. Busca títulos, sinónimos y conceptos para evitar duplicados.
-3. Determina si conviene crear, ampliar, dividir, enlazar o no cambiar.
+2. Busca títulos, conceptos y sinónimos para evitar duplicados.
+3. Determina si corresponde crear, ampliar, dividir, enlazar o no cambiar.
 4. Si el usuario autorizó el lote, ejecuta las tareas rutinarias del lote completo.
 5. Define una idea central por nota y elige un único tipo.
 6. Selecciona de uno a cuatro ámbitos controlados.
 7. Investiga y verifica afirmaciones según el tipo y su volatilidad.
-8. Redacta la nota completa, normalmente de tres a cinco minutos de lectura.
+8. Redacta la nota completa con profundidad proporcional: suficiente para comprender y aplicar, sin quedarse superficial ni crecer por relleno. No hay una duración ni cantidad de palabras fija.
 9. Completa solo las propiedades aplicables y usa la plantilla correspondiente.
 10. Añade enlaces internos, fuentes y el MOC pertinente.
-11. Aplica la lista de calidad y registra limitaciones.
-12. Presenta los cambios en una rama y PR con resumen verificable.
+11. Añade diagramas, tablas o imágenes cuando mejoren la comprensión; no son obligatorios por nota.
+12. Aplica la lista de calidad y registra limitaciones.
+13. Presenta los cambios en una rama y PR con resumen verificable.
 
 ## Investigación y fuentes
 
@@ -41,12 +42,16 @@ La autorización para redactar y preparar una PR no autoriza a fusionarla. Nunca
 - Si no es posible verificar un punto, redacta con cautela y deja la nota en draft, indicando qué falta.
 - Crea una nota source cuando la referencia vaya a reutilizarse o aporte valor como objeto navegable; no es obligatorio crear una fuente por cada URL citada.
 
-## Redacción y estructura
+## Redacción, ejemplos y visuales
 
 - Escribe en español claro, conservando en inglés los términos técnicos cuya traducción resulte confusa.
 - Abre con un resumen directo que explique qué es o para qué sirve.
-- Mantén una idea principal; divide temas extensos en nota principal y especializadas.
+- Mantén una idea principal; si hay varias ideas autónomas, crea una nota principal conectada con notas especializadas.
+- Explica el razonamiento y contexto necesario; no sustituyas la explicación por una definición escueta o una lista de términos.
 - Incluye ejemplos, código, pasos, consecuencias y límites cuando ayuden al objetivo.
+- Usa diagramas Mermaid para flujos, secuencias y relaciones cuando aporten claridad. Usa tablas para comparaciones compactas.
+- Emplea imágenes externas solo si aportan información visual difícil de expresar de otro modo; registra procedencia y respeta licencias.
+- Todo recurso visual debe acompañarse de contexto y una explicación textual breve. No inventes visuales, resultados ni procedencia.
 - Usa código correcto y señala lenguaje, versión y supuestos pertinentes.
 - Evita secciones vacías, relleno, afirmaciones absolutas y duplicación.
 - Los encabezados de plantilla orientan: elimina o renombra los que no aporten valor.
@@ -68,4 +73,4 @@ Aplica el modelo común y la matriz condicional en [[Modelo de metadatos]]. No i
 
 ## Informe de entrega
 
-Resume las notas creadas, ampliadas o enlazadas; clasificación; fuentes y evidencia; MOC actualizados; validaciones; asuntos pendientes y estado de la PR. Separa claramente lo verificado de lo que queda como draft.
+Resume las notas creadas, ampliadas o enlazadas; clasificación; fuentes y evidencia; visuales añadidos y su propósito; MOC actualizados; validaciones; asuntos pendientes y estado de la PR. Separa claramente lo verificado de lo que queda como draft.
