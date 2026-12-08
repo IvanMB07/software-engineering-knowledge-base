@@ -1,14 +1,12 @@
 ---
 tipo: source
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
-Referencia
+Referencia bibliográfica
 
 Resumen
 
