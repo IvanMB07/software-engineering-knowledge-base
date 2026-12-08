@@ -1,20 +1,18 @@
 ---
 tipo: standard
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
 Alcance
 
-Requisitos
+Requisitos principales
 
-Organismo
+Organismo y versión
 
-Versiones
+Aplicación
 
 ## Enlaces
 
