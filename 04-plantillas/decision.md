@@ -1,12 +1,14 @@
 ---
 tipo: decision
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
+
+Estado: propuesta | aceptada | sustituida
+
+Fecha
 
 Contexto
 
