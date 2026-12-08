@@ -1,20 +1,18 @@
 ---
 tipo: practice
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
 Objetivo
 
-Cuándo usarla
+Cuándo aplicarla
 
 Cómo aplicarla
 
-Indicadores
+Señales de que funciona
 
 ## Enlaces
 

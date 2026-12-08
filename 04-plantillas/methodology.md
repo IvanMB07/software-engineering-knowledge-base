@@ -1,9 +1,7 @@
 ---
 tipo: methodology
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
@@ -17,6 +15,8 @@ Roles
 Etapas
 
 Artefactos
+
+Limitaciones
 
 ## Enlaces
 

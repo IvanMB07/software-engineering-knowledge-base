@@ -1,14 +1,12 @@
 ---
 tipo: configuration
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
-Contexto
+Contexto y entorno
 
 Tecnología y versión
 

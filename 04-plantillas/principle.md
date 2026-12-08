@@ -1,20 +1,16 @@
 ---
 tipo: principle
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
 Enunciado
 
-Por qué importa
+Razón
 
-Aplicabilidad
-
-Trade-offs
+Aplicabilidad y límites
 
 ## Enlaces
 
