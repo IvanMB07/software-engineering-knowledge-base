@@ -17,7 +17,7 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Cohesión y acoplamiento]] ✅
 - [[Complejidad y gestión de la complejidad]] ✅
 - [[Deuda técnica]] ✅
-- [[Evolución y mantenimiento del software]] ⬜
+- [[Evolución y mantenimiento del software]] ✅
 
 ## Véase también
 
