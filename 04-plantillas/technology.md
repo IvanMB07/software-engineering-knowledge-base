@@ -1,18 +1,18 @@
 ---
 tipo: technology
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
 
 Qué es
 
-Casos de uso
+Usos
 
-Versiones
+Versiones relevantes
+
+Integración
 
 Alternativas
 

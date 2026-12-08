@@ -1,9 +1,7 @@
 ---
 tipo: procedure
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}

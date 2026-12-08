@@ -1,9 +1,7 @@
 ---
 tipo: pattern
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
@@ -18,7 +16,7 @@ Estructura
 
 Consecuencias
 
-Implementación
+Ejemplo de implementación
 
 ## Enlaces
 

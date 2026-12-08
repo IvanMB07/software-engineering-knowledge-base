@@ -1,9 +1,7 @@
 ---
 tipo: case-study
 ambitos: []
-estado: inbox
-fuentes: []
-revisado: 2026-12-08
+estado: draft
 ---
 
 # {{title}}
@@ -12,9 +10,11 @@ Contexto
 
 Problema
 
+Alternativas
+
 Solución
 
-Resultado
+Resultado y evidencia
 
 Lecciones
 
