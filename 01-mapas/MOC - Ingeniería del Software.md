@@ -34,3 +34,8 @@ concept → practice → procedure → configuration
 case-study → decision → consequences and links
 
 Los MOC orientan la navegación, pero no sustituyen los enlaces entre notas.
+
+## Mapa de cobertura
+
+- [[Mapa de cobertura de Ingeniería del Software]]
+- [[Software e Ingeniería del Software]]
