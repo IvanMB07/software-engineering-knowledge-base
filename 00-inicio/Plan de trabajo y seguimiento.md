@@ -27,6 +27,8 @@ fuentes: []
 | **9** | Procesos, Equipo y Gestión | ⬜ Pendiente | 0/8 | ⬜ | ⬜ | — |
 | **10** | Tecnologías y Herramientas | ⬜ Pendiente | 0/6 | ⬜ | ⬜ | — |
 
+**Área transversal (fuera de la secuencia de bloques):** IA aplicada a la Ingeniería del Software — MOC creado y enlazado; 0 notas de conocimiento creadas. Desarrollo de contenidos pendiente.
+
 **Leyenda**: ✅ = Hecho y auditado | 🔄 = En progreso | ⬜ = Pendiente | ⚠️ = Con incidencias
 
 ---
