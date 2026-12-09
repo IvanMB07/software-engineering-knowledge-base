@@ -29,3 +29,4 @@ Incluye verificación y validación, niveles y tipos de pruebas, dobles de prueb
 - [[01-mapas/MOC - Diseño y Construcción]]
 - [[01-mapas/MOC - Seguridad]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
