@@ -82,7 +82,7 @@ flowchart TD
 | **Modificabilidad** | Facilidad para cambiar sin romper | Lead time cambio, % archivos tocados por cambio | Lead time < 1 día, < 5 archivos/cambio |
 | **Testabilidad** | Facilidad para probar | Cobertura, mutación score, test determinista | Cobertura > 80%, mutation score > 70% |
 
-> **Trade-off clave**: Mantenibilidad vs Rendimiento (abstracciones, indireccion), Mantenibilidad vs Time-to-market (refactoring, tests, docs), Mantenibilidad vs Funcionalidad (simplicidad vs features).
+> **Trade-off clave**: Mantenibilidad vs Rendimiento (abstracciones, **indirección**), Mantenibilidad vs Time-to-market (refactoring, tests, docs), Mantenibilidad vs Funcionalidad (simplicidad vs features).
 
 ### 5. Usabilidad (Usability)
 
@@ -165,7 +165,7 @@ flowchart LR
 |--------|------------------|------------|
 | Rendimiento ↔ Seguridad | Cifrado, WAF, rate limiting añaden latencia | Offload TLS, caching inteligente, async auth |
 | Rendimiento ↔ Fiabilidad | Réplicas, quorum, consensus añaden latencia | Read replicas async, eventual consistency donde posible |
-| Mantenibilidad ↔ Rendimiento | Abstracciones, capas, DI añaden indireccion | Profile-guided optimization, zero-cost abstractions |
+| Mantenibilidad ↔ Rendimiento | Abstracciones, capas, DI añaden **indirección** | Profile-guided optimization, zero-cost abstractions |
 | Seguridad ↔ Usabilidad | MFA, CAPTCHA, timeouts, expiración sesión | Passkeys, WebAuthn, risk-based auth, UX fluido |
 | Portabilidad ↔ Rendimiento | Abstracción cloud/BD, contenedores overhead | Benchmarks específicos, escape hatches nativos |
 

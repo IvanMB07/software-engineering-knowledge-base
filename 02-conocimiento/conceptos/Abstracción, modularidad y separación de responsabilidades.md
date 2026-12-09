@@ -52,7 +52,7 @@ La complejidad del software no es accidental, es **inherente** (Brooks, 1986). U
 |-----------|-------|
 | **Prototipos / *spikes* / *throwaway code*** | Velocidad > mantenibilidad; abstracción prematura = residuo |
 | **Rendimiento crítico (hot path)** | *Inlining*, *data-oriented design*, *zero-cost abstractions*; medir antes de abstraer |
-| **Sistemas *embedded* ultra-restringidos** | *Overhead* de indireccion inaceptable; *data-oriented*, *flat* structures |
+| **Sistemas *embedded* ultra-restringidos** | *Overhead* de **indirección** inaceptable; *data-oriented*, *flat* structures |
 | **Scripts *one-off* / *ad-hoc*** | *YAGNI*; costo de abstracción > beneficio |
 | **Dominio trivial / *CRUD* simple** | *Active Record*, *anemic domain* aceptable; complejidad accidental > esencial |
 
@@ -209,7 +209,7 @@ flowchart TB
 | **Abstracción = herencia / clases abstractas** | Abstracción = *ocultar detalles detrás de un contrato*. Puede ser interfaz, *type class*, *protocol*, función de orden superior, *module signature*. |
 | **Modularidad = microservicios** | Modularidad = *descomposición en módulos con interfaces*. Microservicios = *estilo de despliegue* de módulos. |
 | **Separación de responsabilidades = capas** | SoC = *cada responsabilidad en su módulo*. Capas = *una forma* de organizar responsabilidades. También existen *bounded contexts*, *features*, *plugins*, *vertical slices*. |
-| **Abstracción = rendimiento peor** | Buenas abstracciones *cero-costo* (Rust traits, C++ templates, Java `final`/`private` + JIT inlining). La indireccion mal diseñada sí cuesta. |
+| **Abstracción = rendimiento peor** | Buenas abstracciones *cero-costo* (Rust traits, C++ templates, Java `final`/`private` + JIT inlining). La **indirección** mal diseñada sí cuesta. |
 | **SRP = una clase por archivo** | SRP = *una razón para cambiar*. Una clase puede tener múltiples métodos si todos sirven la misma responsabilidad. |
 
 ## Ejemplo: refactor hacia abstracción y SoC
