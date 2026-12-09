@@ -177,6 +177,18 @@ cd "C:\Users\Lenovo\Documents\Ivan\Software Engineering Knowledge Base"
 powershell -ExecutionPolicy Bypass -File .\07-auditoria\audit.ps1
 ```
 
+
+## 💡 Idea futura — SEKB Web
+
+Explorar, cuando la biblioteca esté consolidada, una versión web de consulta que permita recorrer el conocimiento mediante un grafo interactivo, mapas temáticos y búsqueda. La biblioteca Markdown seguirá siendo la fuente de información y Obsidian continuará como entorno de edición; la web sería una forma adicional de visualizar y consultar el mismo contenido.
+
+Es una idea por evaluar, no un compromiso ni una prioridad del desarrollo actual. Antes de plantearla, revisar herramientas existentes y comprobar qué valor diferencial tendría para esta biblioteca.
+
+Referencias iniciales:
+- [Quartz](https://quartz.jzhao.xyz/) — publicación web de notas Markdown con enlaces, búsqueda y grafo.
+- [Nodum](https://nodum.md/) — base de conocimiento web con Markdown, backlinks y grafo interactivo.
+- [WebObsidian](https://github.com/xnohat/webobsidian) — alternativa web autoalojada compatible con bóvedas de Obsidian.
+
 ---
 
 ## 📝 Historial de actualizaciones
