@@ -1,4 +1,10 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: practice
+ambitos: []  # ej: [metodologias, calidad, testing, gestion]
+estado: draft
+---
+
+# {{title}}
 
 Objetivo
 
@@ -11,11 +17,3 @@ Señales de que funciona
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-

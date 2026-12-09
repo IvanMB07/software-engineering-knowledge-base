@@ -1,4 +1,14 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: configuration
+ambitos: []  # ej: [herramientas, calidad, devops, cloud]
+estado: draft
+tecnologia: ""
+version: ""
+entorno: ""
+fuentes: []
+---
+
+# {{title}}
 
 Contexto y entorno
 
@@ -13,12 +23,3 @@ Validación
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-

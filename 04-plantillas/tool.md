@@ -1,4 +1,12 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: tool
+ambitos: []  # ej: [herramientas, devops, testing, calidad]
+estado: draft
+version: ""
+fuentes: []
+---
+
+# {{title}}
 
 Propósito
 
@@ -13,12 +21,3 @@ Alternativas
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-

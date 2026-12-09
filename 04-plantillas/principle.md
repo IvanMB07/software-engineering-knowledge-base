@@ -1,4 +1,10 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: principle
+ambitos: []  # ej: [arquitectura, calidad, seguridad, rendimiento]
+estado: draft
+---
+
+# {{title}}
 
 Enunciado
 
@@ -9,11 +15,3 @@ Aplicabilidad y límites
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-

@@ -1,4 +1,11 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: pattern
+ambitos: []  # ej: [patrones, arquitectura, diseno, programacion]
+estado: draft
+fuentes: []
+---
+
+# {{title}}
 
 Problema
 
@@ -15,12 +22,3 @@ Ejemplo de implementación
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-

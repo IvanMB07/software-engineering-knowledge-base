@@ -1,4 +1,12 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: procedure
+ambitos: []  # ej: [operaciones, devops, testing, seguridad]
+estado: draft
+version: ""
+fuentes: []
+---
+
+# {{title}}
 
 Objetivo
 
@@ -13,12 +21,3 @@ Recuperación ante errores
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-

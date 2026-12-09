@@ -1,4 +1,10 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: source
+ambitos: []  # ej: [fundamentos, arquitectura, testing, metodologias]
+estado: draft
+---
+
+# {{title}}
 
 Referencia bibliográfica
 
@@ -11,12 +17,3 @@ Notas derivadas
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-

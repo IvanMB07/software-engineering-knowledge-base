@@ -1,4 +1,10 @@
-﻿\r\n# {{title}}
+﻿---
+tipo: concept
+ambitos: []  # ej: [fundamentos, arquitectura, patrones]
+estado: draft
+---
+
+# {{title}}
 
 > Explicación breve de qué es y por qué importa.
 
@@ -25,12 +31,3 @@ Opcional: añade un diagrama, tabla o imagen si aclara estructura, flujo o relac
 ## Enlaces
 
 - 
-
-
-
-
-
-
-
-
-
