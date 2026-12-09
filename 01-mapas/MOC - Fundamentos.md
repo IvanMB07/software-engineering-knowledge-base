@@ -24,3 +24,4 @@ Incluye la naturaleza de los sistemas software, los procesos de ciclo de vida, l
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#1. Fundamentos de Ingeniería del Software]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
