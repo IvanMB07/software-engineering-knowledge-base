@@ -1,0 +1,76 @@
+# SEKB Multi-Agent Orchestrator - Configuration
+# All settings can be overridden via environment variables or CLI args
+
+system:
+  name: "SEKB Multi-Agent Orchestrator"
+  version: "1.0.0"
+  model_env_var: "SEKB_MODEL"
+  default_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+
+execution:
+  max_concurrent_tasks: 3
+  max_concepts_per_run: 15
+  task_timeout_minutes: 30
+  max_correction_cycles: 3
+
+quality:
+  review_threshold: 85
+  review_weights:
+    technical_correctness: 25
+    evidence_sources: 20
+    completeness: 15
+    clarity: 15
+    practical_examples: 10
+    sekb_coherence: 10
+    documentation_quality: 5
+  critical_defects_auto_reject: true
+
+rate_limit:
+  provider: "nvidia"
+  requests_per_minute: 40
+  reserve_for_orchestrator: 0.20
+  retry_attempts: 3
+  backoff_base_seconds: 1
+  backoff_max_seconds: 30
+  reduce_concurrency_on_429: true
+  min_concurrency: 1
+
+paths:
+  staging: ".sekb-work/staging"
+  runs: ".sekb-work/runs"
+  templates: "04-plantillas"
+  knowledge_base: "02-conocimiento"
+  maps: "01-mapas"
+  audit_script: "07-auditoria/audit.psi"
+  sources: "03-fuentes"
+
+integration:
+  auto_update_mocs: true
+  require_all_checks_pass: true
+  create_git_branch: true
+  branch_prefix: "sekb/"
+
+agents:
+  orchestrator:
+    config_file: ".opencode/agents/sekb-orchestrator.json"
+    inherits_model: true
+    
+  researcher:
+    config_file: ".opencode/agents/sekb-researcher.json"
+    inherits_model: true
+    max_steps: 15
+    
+  writer:
+    config_file: ".opencode/agents/sekb-writer.json"
+    inherits_model: true
+    max_steps: 20
+    
+  reviewer:
+    config_file: ".opencode/agents/sekb-reviewer.json"
+    inherits_model: true
+    max_steps: 15
+    
+  auditor:
+    config_file: ".opencode/agents/sekb-auditor.json"
+    inherits_model: true
+    max_steps: 10
