@@ -28,3 +28,4 @@ Incluye control de versiones, branching, integración y despliegue continuos, co
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Calidad y Testing]]
 - [[01-mapas/MOC - Herramientas y Tecnologías]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
