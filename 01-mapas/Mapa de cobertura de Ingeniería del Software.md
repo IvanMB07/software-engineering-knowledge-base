@@ -20,6 +20,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 8. [[#8. Entrega, operación y evolución]] — Entrega, operación y evolución
 9. [[#9. Procesos, equipo y gestión]] — Procesos, equipo y gestión
 10. [[#10. Tecnologías y herramientas]] — Tecnologías y herramientas
+11. [[#11. IA aplicada a la Ingeniería del Software]] — IA aplicada a la Ingeniería del Software (área transversal)
 
 ---
 
@@ -199,6 +200,24 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ---
 
+## 11. IA aplicada a la Ingeniería del Software
+
+Este bloque transversal organiza las aplicaciones de IA en las actividades y disciplinas de ingeniería. No describe los fundamentos de la IA ni constituye una fase independiente del ciclo de vida; conecta prácticas y casos de uso con las áreas en las que pueden aportar valor.
+
+| Ámbito de aplicación | Tipo sugerido | Estado | Nota |
+|---------|---------------|--------|------|
+| Descubrimiento y análisis de requisitos | practice | ⬜ | |
+| Diseño, modelado y arquitectura asistidos por IA | practice | ⬜ | |
+| Desarrollo, comprensión y refactorización de código | practice | ⬜ | |
+| Testing, verificación y aseguramiento de calidad | practice | ⬜ | |
+| Seguridad y análisis de vulnerabilidades | practice | ⬜ | |
+| Datos, documentación y gestión del conocimiento técnico | practice | ⬜ | |
+| DevOps, observabilidad y operaciones | practice | ⬜ | |
+| Gestión de proyectos, planificación y colaboración | practice | ⬜ | |
+| Mantenimiento, modernización y evolución del software | practice | ⬜ | |
+
+**MOC relacionado:** [[01-mapas/MOC - IA aplicada a la Ingeniería del Software]]
+
 ## Leyenda
 
 - ✅ = Nota existente y enlazada
@@ -217,3 +236,4 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 - [[01-mapas/MOC - Operaciones y DevOps]]
 - [[01-mapas/MOC - Gestión y Procesos]]
 - [[01-mapas/MOC - Herramientas y Tecnologías]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software]]
