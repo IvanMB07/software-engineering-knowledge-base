@@ -62,13 +62,13 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Modelado y diseño de software | concept | ⬜ | |
+| Modelado y diseño de software | concept | ✅ | [[Modelado y diseño de software]] |
 | Diseño orientado a objetos y otros paradigmas | concept | ⬜ | |
 | API y contratos | concept | ⬜ | |
-| Manejo de errores | practice | ⬜ | |
+| Manejo de errores | practice | ✅ | [[Manejo de errores]] |
 | Estado y concurrencia | concept | ⬜ | |
 | Inmutabilidad | principle | ⬜ | |
-| Patrones de diseño | pattern | ⬜ | |
+| Patrones de diseño | pattern | ✅ | [[Patrones de diseño]] |
 | Principios de diseño | principle | ⬜ | |
 | Legibilidad y mantenibilidad del código | practice | ⬜ | |
 | Refactorización | practice | ⬜ | |

@@ -20,6 +20,7 @@ Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
 - [[Pruebas de rendimiento y seguridad]] ⬜
 - [[Revisión de código]] ⬜
 - [[Integración continua y calidad automatizada]] ⬜
+- [[Manejo de errores]] ✅
 
 ## Véase también
 
