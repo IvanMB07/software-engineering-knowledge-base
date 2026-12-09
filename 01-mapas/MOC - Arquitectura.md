@@ -6,7 +6,9 @@ estado: draft
 
 # MOC - Arquitectura
 
-Mapa temático para notas enlazadas de Arquitectura de Software.
+Este bloque trata la estructura global de un sistema software y las decisiones que condicionan su evolución. La arquitectura organiza componentes, límites y dependencias para satisfacer atributos de calidad bajo restricciones y trade-offs explícitos.
+
+Reúne estilos arquitectónicos, modularidad a escala de sistema, sistemas distribuidos, comunicación, eventos, resiliencia y registro de decisiones arquitectónicas. Es especialmente útil cuando hay que comparar alternativas estructurales y comprender sus consecuencias a largo plazo.
 
 ## Subtemas
 
@@ -23,4 +25,7 @@ Mapa temático para notas enlazadas de Arquitectura de Software.
 
 ## Véase también
 
-- [[Mapa de cobertura de Ingeniería del Software#4-arquitectura-de-software]]
+- [[01-mapas/Mapa de cobertura de Ingeniería del Software#4. Arquitectura de software]]
+- [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - Datos y Persistencia]]
+- [[01-mapas/MOC - Operaciones y DevOps]]
