@@ -26,3 +26,4 @@ Incluye modelos de ciclo de vida, enfoques ágiles, estimación, priorización, 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#9. Procesos, equipo y gestión]]
 - [[01-mapas/MOC - Requisitos]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
