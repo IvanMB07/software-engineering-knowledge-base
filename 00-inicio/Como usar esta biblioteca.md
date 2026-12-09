@@ -17,7 +17,7 @@ estado: draft
 
 ## Encontrar conocimiento
 
-- **Por tema:** utiliza los MOC y el mapa de cobertura.
+- **Por tema:** utiliza los MOC y el mapa de cobertura. El MOC de IA aplicada organiza casos de uso transversales; consulta también el MOC especializado del área de ingeniería correspondiente.
 - **Por tipo:** consulta la carpeta correspondiente dentro de 02-conocimiento/.
 - **Por evidencia:** sigue los enlaces a notas de 03-fuentes/.
 - **Por proceso:** consulta los procedimientos y las guías de 05-gobierno/.
