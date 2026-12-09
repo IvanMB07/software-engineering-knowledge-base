@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [fundamentos, arquitectura]
 estado: draft
