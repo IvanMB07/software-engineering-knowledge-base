@@ -29,3 +29,4 @@ Incluye modelado, paradigmas, contratos de API, gestión de errores y concurrenc
 - [[01-mapas/MOC - Requisitos]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Calidad y Testing]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
