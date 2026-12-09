@@ -50,7 +50,7 @@ Notes also use controlled knowledge domains and one lifecycle state: inbox, draf
 
 ## Knowledge areas and progress
 
-The coverage map organizes the planned library into ten broad blocks:
+The coverage map organizes the planned library into ten core Software Engineering areas and one cross-cutting area for applying AI across the engineering lifecycle:
 
 1. Software Engineering foundations
 2. Problems, requirements and product
@@ -62,6 +62,9 @@ The coverage map organizes the planned library into ten broad blocks:
 8. Delivery, operation and evolution
 9. Processes, teams and management
 10. Technologies and tools
+11. AI applied to Software Engineering (cross-cutting)
+
+The AI map focuses on practical applications across requirements, design, architecture, development, testing, security, data, operations, management and maintenance. It does not duplicate AI fundamentals or replace the specialist maps; it connects use cases and practices to the engineering areas where they apply.
 
 The project work plan records the first two blocks as complete. Consult the [coverage map](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) and [work plan](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) for current detail.
 
