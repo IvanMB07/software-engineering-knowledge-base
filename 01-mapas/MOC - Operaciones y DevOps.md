@@ -6,7 +6,9 @@ estado: draft
 
 # MOC - Operaciones y DevOps
 
-Mapa temático para notas enlazadas de Entrega, Operación y Evolución.
+Este bloque cubre el paso del software desde el repositorio hasta su ejecución y evolución en entornos reales. Se centra en automatizar la entrega, gestionar la infraestructura y operar sistemas con criterios de fiabilidad y observabilidad.
+
+Incluye control de versiones, branching, integración y despliegue continuos, configuración de entornos, contenedores, infraestructura como código, observabilidad, recuperación, releases e incidentes. Conecta la construcción del software con su mantenimiento y operación cotidiana.
 
 ## Subtemas
 
@@ -22,4 +24,7 @@ Mapa temático para notas enlazadas de Entrega, Operación y Evolución.
 
 ## Véase también
 
-- [[Mapa de cobertura de Ingeniería del Software#8-entrega-operación-y-evolución]]
+- [[01-mapas/Mapa de cobertura de Ingeniería del Software#8. Entrega, operación y evolución]]
+- [[01-mapas/MOC - Arquitectura]]
+- [[01-mapas/MOC - Calidad y Testing]]
+- [[01-mapas/MOC - Herramientas y Tecnologías]]
