@@ -313,6 +313,7 @@ Usar Event Sourcing + CQRS para módulo de conciliación.
 - [[Stakeholders y usuarios]]
 - [[Requisitos funcionales y no funcionales]]
 - [[Atributos de calidad y restricciones]]
+- [[Priorización y trazabilidad]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[ISO/IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]

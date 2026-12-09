@@ -1,4 +1,4 @@
-﻿---\r\ntipo: practice\r\nambitos: []  # ej: [metodologias, calidad, testing, gestion]\r\nestado: draft\r\n---\r\n# {{title}}
+﻿\r\n# {{title}}
 
 Objetivo
 
@@ -11,6 +11,7 @@ Señales de que funciona
 ## Enlaces
 
 - 
+
 
 
 

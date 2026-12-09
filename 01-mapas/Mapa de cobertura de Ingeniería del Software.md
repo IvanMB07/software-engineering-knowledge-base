@@ -44,15 +44,15 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Problema, necesidad y oportunidad | concept | ⬜ | |
-| Stakeholders y usuarios | concept | ⬜ | |
-| Requisitos funcionales y no funcionales | concept | ⬜ | |
-| Atributos de calidad y restricciones | concept | ⬜ | |
-| Descubrimiento, análisis y especificación de requisitos | practice | ⬜ | |
-| Priorización y trazabilidad | practice | ⬜ | |
-| Historias de usuario y casos de uso | practice | ⬜ | |
-| Validación de requisitos | procedure | ⬜ | |
-| Producto, alcance y valor | concept | ⬜ | |
+| Problema, necesidad y oportunidad | concept | ✅ | [[Problema, necesidad y oportunidad]] |
+| Stakeholders y usuarios | concept | ✅ | [[Stakeholders y usuarios]] |
+| Requisitos funcionales y no funcionales | concept | ✅ | [[Requisitos funcionales y no funcionales]] |
+| Atributos de calidad y restricciones | concept | ✅ | [[Atributos de calidad y restricciones]] |
+| Descubrimiento, análisis y especificación de requisitos | practice | ✅ | [[Descubrimiento, análisis y especificación de requisitos]] |
+| Priorización y trazabilidad | practice | ✅ | [[Priorización y trazabilidad]] |
+| Historias de usuario y casos de uso | practice | ✅ | [[Historias de usuario y casos de uso]] |
+| Validación de requisitos | procedure | ✅ | [[Validación de requisitos]] |
+| Producto, alcance y valor | concept | ✅ | [[Producto, alcance y valor]] |
 
 **MOC relacionado:** [[MOC - Requisitos]]
 

@@ -1,4 +1,4 @@
-﻿---\r\ntipo: methodology\r\nambitos: []  # ej: [metodologias, gestion, producto]\r\nestado: draft\r\n---\r\n# {{title}}
+﻿\r\n# {{title}}
 
 Propósito
 
@@ -15,6 +15,7 @@ Limitaciones
 ## Enlaces
 
 - 
+
 
 
 

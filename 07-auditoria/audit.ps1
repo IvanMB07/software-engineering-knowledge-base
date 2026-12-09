@@ -25,8 +25,9 @@ $versionableTypes = @('technology','tool','standard','configuration','procedure'
 
 function Get-Value {
     param([string]$Content, [string]$Key)
-    # Simple pattern for key: value (handles \r\n)
-    if($Content -match "{0}:\s*([\w-]+)" -f [regex]::Escape($Key)){
+    # Simple pattern for key: value (handles \r\n, brackets, arrays)
+    # Use [^\r\n]+ to match value until end of line (handles \r\n line endings)
+    if($Content -match "{0}:\s*(\[.*?\]|[^\r\n]+)" -f [regex]::Escape($Key)){
         return $matches[1]
     }
     return $null

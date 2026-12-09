@@ -1,4 +1,4 @@
-﻿---\r\ntipo: technology\r\nambitos: []  # ej: [tecnologias, lenguajes, web, movil, cloud, ia]\r\nestado: draft\r\nfuentes: []\r\n---\r\n# {{title}}
+﻿\r\n# {{title}}
 
 Qué es
 
@@ -13,6 +13,7 @@ Alternativas
 ## Enlaces
 
 - 
+
 
 
 

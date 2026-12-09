@@ -181,6 +181,7 @@ flowchart LR
 - [[Stakeholders y usuarios]]
 - [[Requisitos funcionales y no funcionales]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
+- [[Priorización y trazabilidad]]
 - [[ISO/IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
