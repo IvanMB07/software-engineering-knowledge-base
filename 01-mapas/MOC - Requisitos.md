@@ -27,3 +27,4 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#2. Problemas, requisitos y producto]]
 - [[01-mapas/MOC - Fundamentos]]
 - [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
