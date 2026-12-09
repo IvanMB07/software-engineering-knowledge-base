@@ -50,7 +50,7 @@ Las notas utilizan ámbitos controlados y uno de estos estados: inbox, draft, va
 
 ## Áreas de conocimiento y progreso
 
-El mapa de cobertura organiza la biblioteca prevista en diez bloques:
+El mapa de cobertura organiza la biblioteca prevista en diez áreas centrales de Ingeniería del Software y un área transversal dedicada a aplicar la IA a lo largo del ciclo de vida:
 
 1. Fundamentos de Ingeniería del Software
 2. Problemas, requisitos y producto
@@ -62,6 +62,9 @@ El mapa de cobertura organiza la biblioteca prevista en diez bloques:
 8. Entrega, operación y evolución
 9. Procesos, equipos y gestión
 10. Tecnologías y herramientas
+11. IA aplicada a la Ingeniería del Software (área transversal)
+
+El MOC de IA recoge aplicaciones prácticas en requisitos, diseño, arquitectura, desarrollo, pruebas, seguridad, datos, operaciones, gestión y mantenimiento. No duplica los fundamentos de la IA ni sustituye los mapas especializados: conecta casos de uso y prácticas con las áreas de ingeniería en las que se aplican.
 
 El plan de trabajo registra los dos primeros bloques como completados. Consulta el [mapa de cobertura](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) y el [plan de trabajo](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) para conocer el detalle.
 
