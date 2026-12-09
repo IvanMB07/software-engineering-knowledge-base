@@ -26,3 +26,4 @@ Incluye bases de datos relacionales y no relacionales, transacciones, índices, 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#5. Datos y persistencia]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Seguridad]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
