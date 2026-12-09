@@ -5,8 +5,8 @@ ambitos:
   - arquitectura
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
@@ -14,1204 +14,693 @@ fuentes:
 
 # API y contratos
 
-Una **API** (Application Programming Interface) es el conjunto de definiciones, protocolos y herramientas que permite la comunicación entre componentes de software, estableciendo *qué* operaciones están disponibles, *cómo* invocarlas y *qué* respuestas esperar. Un **contrato** es la especificación formal, máquina-leíble y versionada de esa interfaz: define la estructura de datos, reglas de validación, códigos de error, semántica de versión y políticas de compatibilidad. Juntos, API y contrato son la **frontera explícita** entre componentes, servicios o sistemas.
+Una **API (Application Programming Interface)** es el contrato técnico que define cómo dos componentes de software interactúan: operaciones disponibles, formatos de datos, protocolos de comunicación, semántica de errores y políticas de evolución. Un **contrato** materializa esa API en artefactos verificables (OpenAPI, Protobuf, AsyncAPI, JSON Schema) que permiten validación automática, testing de consumidores (Consumer-Driven Contracts), gobernanza de versiones y seguridad. Este concepto es transversal a **diseño** (interfaces limpias, acoplamiento bajo) y **arquitectura** (límites de bounded contexts, estilos de comunicación, resiliencia, observabilidad).
 
-La idea central es que **el contrato es la única fuente de verdad de la interfaz**. No el código, no la documentación prose, no las pruebas: el contrato (OpenAPI, AsyncAPI, Protobuf, Pact) define lo que el proveedor garantiza y lo que el consumidor puede esperar. Esto permite evolución independiente, validación automática (contract testing), generación de código/clients/stubs, y gobernanza de compatibilidad sin acoplamiento temporal ni organizativo.
+La idea central es que **la interfaz es el punto de contacto** entre un componente y su entorno (Parnas 1972). Una API bien diseñada expone *qué* hace el componente, no *cómo* lo hace, y un contrato verificable transforma esa interfaz en un artefacto gobernable que herramientas pueden consumir para validación, testing, documentación y gobernanza.
 
 ## Qué es una API y un contrato
 
-**Definición canónica (SWEBOK v4.0 KA "Software Architecture"):**
-> "An interface defines the interaction between components. It specifies the services provided by a component and the requirements for using those services. Interfaces are the primary mechanism for achieving loose coupling between components."
+**API (Application Programming Interface)**: Conjunto de definiciones y protocolos que permite la comunicación entre dos componentes de software. Una API especifica **qué** operaciones están disponibles, **cómo** invocarlas (parámetros, formato), **qué** respuestas esperar (datos, códigos de estado, errores) y **bajo qué condiciones** (autenticación, rate limits, SLAs).
 
-**Definición complementaria (IEEE 1471 / ISO/IEC/IEEE 42010):**
-Las interfaces son puntos de contacto entre componentes que se describen mediante **vistas de interfaz** en la arquitectura. Cada vista expone operaciones, flujos de datos, protocolos y restricciones de calidad (latencia, disponibilidad, seguridad) relevantes para los stakeholders.
+**Contrato**: Representación formal, verificable y versionable de una API. Materializa la interfaz en artefactos que herramientas pueden consumir: validación de payloads, generación de código (clientes, servidores, mocks), testing automatizado (contract testing), linting de estilo, detección de breaking changes, documentación viva. Ejemplos: OpenAPI 3.x (REST/HTTP), Protobuf/gRPC (RPC binario), AsyncAPI (eventos/mensajería), JSON Schema (datos), GraphQL SDL (GraphQL).
 
-**Síntesis SEKB:**
-- **API** = superficie de interacción (operaciones, parámetros, respuestas, errores, protocolos de transporte)
-- **Contrato** = especificación formal, versionada, máquina-leíble que captura la API + reglas de validación + semántica de versión + políticas de compatibilidad + SLAs
-- **Contrato ≠ Implementación**: el proveedor puede cambiar implementación sin romper el contrato; el consumidor migra cuando el contrato evoluciona (versionado semántico)
+**Especificación**: Documento técnico (legible por máquina y humano) que describe la API en un formato estandarizado. Diferencia clave: la especificación es el *artefacto*; el contrato es el *acuerdo semántico y operacional* entre proveedor y consumidor, que incluye versionado, políticas de deprecación, SLA, ownership y gobernanza.
 
-| Concepto | Alcance | Ejemplo |
-|----------|---------|---------|
-| **API** | Interfaz completa (transporte + operaciones + semántica) | "API REST de Pagos sobre HTTPS/JSON" |
-| **Contrato** | Esquema formal + reglas + versionado + compatibilidad | `openapi.yaml` v3.1 + `x-semver: 2.3.0` + política `backward-compatible` |
-| **Esquema** | Estructura de datos (tipos, validación) | `PaymentRequest` { amount: number, currency: ISO-4217, idempotencyKey: string } |
-| **Protocolo** | Reglas de intercambio (transporte, serialización, errores) | HTTP/1.1 + JSON + RFC 7807 Problem Details |
+**Interfaz**: En el sentido de Parnas (1972) e IEEE 1471, la interfaz es el **punto de contacto** entre un componente y su entorno. Define la **signatura** (operaciones, tipos), la **semántica** (pre/post-condiciones, invariantes), los **protocolos** (transporte, serialización, auth), los **contratos de datos** (esquemas, compatibilidad), la **calidad de servicio** (latencia, disponibilidad, throughput) y la **evolución** (versionado, deprecación).
+
+**Relación API/Contrato/Interfaz**:
+- La **interfaz** es el concepto arquitectónico (el "puerto" en arquitectura hexagonal).
+- La **API** es la realización concreta de esa interfaz para un estilo de comunicación (HTTP, gRPC, mensajería).
+- El **contrato** es el artefacto gobernado que captura la API para tooling y compliance.
 
 ## Estilos de API
 
-La elección del estilo condiciona acoplamiento, latencia, herramientado, gobernanza y experiencia de desarrollador. No hay "mejor" universal: hay *adecuado al contexto* (atributos de calidad, restricciones, equipo, ecosistema).
+| Estilo | Paradigma | Transporte | Serialización | Casos de uso típicos | Acoplamiento |
+|--------|-----------|------------|---------------|----------------------|--------------|
+| **REST / Resource-oriented** | Recursos + verbos HTTP | HTTP/1.1, HTTP/2 | JSON (predominante), XML | APIs públicas, CRUD, web/mobile, cacheable | Bajo (estándar web, HATEOAS opcional) |
+| **GraphQL** | Consulta flexible, esquema tipado | HTTP (POST), WebSockets (subscripciones) | JSON | UIs con necesidades variables, agregación, mobile (under/over-fetching) | Medio (esquema único, pero consultas acoplan a estructura) |
+| **gRPC** | RPC orientado a contratos (Protobuf) | HTTP/2 | Protobuf (binario, schema-first) | Microservicios internos, alto rendimiento, streaming, polyglot | Medio-Alto (contrato estricto, codegen obligatorio) |
+| **SOAP / WS-*** | RPC basado en XML, estándares WS-* | HTTP, SMTP, otros | XML (SOAP Envelope) | Enterprise legacy, WS-Security, transacciones distribuidas (WS-AT) | Alto (verboso, acoplamiento a WSDL/XSD) |
+| **AsyncAPI / Event-driven** | Eventos / comandos asíncronos | Kafka, RabbitMQ, MQTT, AMQP, HTTP Webhooks | Avro, Protobuf, JSON Schema, CloudEvents | EDA, CQRS, Event Sourcing, saga, auditoría, desacoplamiento temporal | Bajo (eventos inmutables, schema evolution) |
+| **WebSocket / Server-Sent Events** | Bidireccional / Push servidor | WS (TCP), SSE (HTTP) | JSON, MsgPack, Protobuf | Tiempo real, notificaciones, trading, gaming, collaboration | Medio (estado de conexión, reconexión) |
+| **tRPC / Type-safe RPC** | RPC inferido desde tipos TypeScript | HTTP | JSON | Full-stack TypeScript (Next.js, React), DX óptima | Bajo (tipos compartidos, sin codegen) |
 
-```mermaid
-flowchart TD
-    ESTILOS[Estilos de API]
-    
-    ESTILOS --> REST[REST / HTTP + JSON\nRecursos, verbos, HATEOAS opcional]
-    ESTILOS --> RPC[RPC / gRPC, tRPC, Connect\nProcedimientos, contratos fuertes, codegen]
-    ESTILOS --> GRAPHQL[GraphQL\nConsulta flexible, un endpoint, schema stitching]
-    ESTILOS --> ASYNC[Async / Event-driven\nKafka, RabbitMQ, NATS, AsyncAPI]
-    ESTILOS --> MQTT[MQTT / IoT\nPub/Sub ligero, QoS, temas jerárquicos]
-    ESTILOS --> GRPC_WEB[gRPC-Web / gRPC-Transcoding\nBrowser-friendly, REST gateway]
-```
+**Nota**: La elección no es binaria. Sistemas reales combinan estilos: REST público + gRPC interno + AsyncAPI para eventos + GraphQL para BFF (Backend for Frontend).
 
-| Estilo | Acoplamiento | Latencia típica | Herramientas | Casos de uso ideales |
-|--------|--------------|-----------------|--------------|----------------------|
-| **REST** | Bajo (hipermedia opcional) | Media (HTTP/JSON) | OpenAPI, Postman, Swagger UI | CRUD, recursos web, APIs públicas, integraciones B2B |
-| **gRPC** | Medio (contrato Protobuf) | Baja (HTTP/2, binario) | Protobuf, buf, grpcurl, Envoy | Microservicios internos, streaming, alta performance, poliglota |
-| **GraphQL** | Bajo (consumidor define forma) | Variable (resolver N+1) | Apollo, Relay, GraphQL Codegen | UIs complejas, móviles, agregación de backends, federación |
-| **AsyncAPI** | Muy bajo (event-driven) | Variable (broker) | AsyncAPI, Kafka, Schema Registry | Eventos de dominio, CQRS, saga, notificaciones, IoT |
-| **tRPC / Connect** | Bajo (TypeScript end-to-end) | Baja (HTTP/2 o HTTP/1.1) | tRPC, ConnectRPC, Vite | Full-stack TypeScript, monorepos, DX prioritario |
+## Contratos: Formatos y Herramientas
 
-**Criterios de decisión (extraídos de atributos de calidad y restricciones):**
+| Formato | Estilo asociado | Schema-first / Code-first | Validación | Codegen | Ecosistema maduro |
+|---------|-----------------|---------------------------|------------|---------|-------------------|
+| **OpenAPI 3.0/3.1** | REST/HTTP | Ambos (spec-first recomendado) | Sí (Spectral, vacuum, oas-validator) | Sí (OpenAPI Generator, swagger-codegen, oazapfts) | Muy alto |
+| **AsyncAPI 2.x/3.x** | Event-driven / Mensajería | Spec-first | Sí (asyncapi-validator) | Sí (generadores para Java, Go, JS, Python, Markdown) | Alto |
+| **Protocol Buffers (Protobuf)** | gRPC, mensajería binaria | Schema-first (`.proto`) | Sí (protoc, buf) | Sí (protoc plugins: Go, Java, Python, TS, Rust, C++, etc.) | Muy alto |
+| **JSON Schema (Draft 2020-12)** | REST, configuración, validación genérica | Schema-first | Sí (ajv, jsonschema, hyperjump) | Parcial (quicktype, json-schema-to-typescript) | Alto |
+| **GraphQL SDL (Schema Definition Language)** | GraphQL | Schema-first (SDL) o Code-first (resolvers) | Sí (introspection, graphql-val) | Sí (graphql-codegen, Apollo) | Alto |
+| **Avro** | Kafka, mensajería, big data | Schema-first (`.avsc`, `.avdl`) | Sí (schema registry) | Sí (avrogen, fastavro) | Alto (Confluent Schema Registry) |
+| **CloudEvents 1.0** | Eventos cloud-native | Spec-first (JSON/YAML) | Sí (cloudevents-sdk) | Parcial | Creciente (CNCF) |
 
-| Atributo / Restricción | Favorece | Penaliza |
-|------------------------|----------|----------|
-| **Interoperabilidad / Ecosistema heterogéneo** | REST, GraphQL | gRPC (requiere stubs), tRPC (TypeScript-only) |
-| **Performance / Baja latencia / Streaming** | gRPC, AsyncAPI | REST (overhead HTTP/JSON), GraphQL (resolver overhead) |
-| **Evolución independiente / Desacoplamiento temporal** | AsyncAPI, GraphQL | RPC sincrónico (acoplamiento temporal) |
-| **Experiencia desarrollador / Type-safety end-to-end** | tRPC, Connect, GraphQL | REST (sin codegen), AsyncAPI (tooling maduro pero disperso) |
-| **Gobernanza centralizada / Schema registry** | gRPC (Protobuf), AsyncAPI (Avro/Protobuf/JSON Schema) | REST (OpenAPI disperso), GraphQL (schema registry emergente) |
-| **Equipo full-stack TypeScript / Monorepo** | tRPC, Connect | REST (duplicación tipos), gRPC (tooling extra) |
-| **API pública / Consumidores externos no controlados** | REST (estándar universal), GraphQL (introspección) | gRPC (barrera entrada), tRPC (no público) |
+**Gobernanza de contratos (tooling)**:
+- **Linting / Style guides**: Spectral (OpenAPI/AsyncAPI), vacuum, buf (Protobuf) — reglas de naming, versionado, security, breaking changes.
+- **Schema Registry**: Confluent Schema Registry (Avro/Protobuf/JSON Schema), Apicurio, Buf Schema Registry — almacenamiento versionado, compatibilidad (BACKWARD, FORWARD, FULL, NONE), validación en produce/consume.
+- **Breaking change detection**: `oasdiff`, `openapi-diff`, `buf breaking`, `asyncapi-diff` — integrados en CI/CD para bloquear PRs con cambios incompatibles.
+- **Documentación viva**: Redoc, Scalar, Stoplight Elements, Swagger UI — generados desde spec, siempre sincronizados.
 
-## Contratos: formatos y herramientas
+## Versionado: Estrategias y Compatibilidad
 
-Un contrato completo incluye: **esquema de datos**, **definición de operaciones/eventos**, **códigos de error**, **políticas de versionado**, **ejemplos**, **metadatos de gobernanza** (owner, SLA, deprecación).
+| Estrategia | Mecanismo | Ventajas | Desventajas | Cuándo usar |
+|------------|-----------|----------|-------------|-------------|
+| **URL Versioning** | `/v1/orders`, `/v2/orders` | Explícito, cacheable, fácil debugging | Fragmenta URL, obliga a migrar clientes | APIs públicas, breaking changes frecuentes |
+| **Header Versioning** | `Accept: application/vnd.myapi.v2+json` | URLs limpias, content negotiation | Menos visible, cache complexo | APIs con versiones menores frecuentes |
+| **Query Param** | `/orders?version=2` | Simple, testable en browser | No RESTful, cache issues | APIs internas simples, prototipos |
+| **Semantic Versioning (SemVer) en contrato** | `info.version: "2.1.0"` en OpenAPI | Comunica intención (MAJOR=breaking, MINOR=additive, PATCH=fix) | No fuerza aislamiento técnico | Siempre, como metadato obligatorio |
+| **Consumer-Driven Contracts (CDC)** | Pact, Spring Cloud Contract | Detecta breaking *reales* (lo que consumidores usan), no teóricos | Requiere infra CI, cultura de ownership compartido | Microservicios, equipos autónomos, evolución continua |
 
-### Formatos principales
+**Compatibilidad (dirección)**:
+- **Backward compatibility (compatibilidad hacia atrás)**: Nuevo proveedor funciona con consumidores viejos. *Regla*: Solo añadir campos opcionales, nunca eliminar/renombrar requeridos, nunca cambiar tipos de forma incompatible. Es lo que garantiza **rolling deployments** sin downtime.
+- **Forward compatibility (compatibilidad hacia adelante)**: Consumidores nuevos funcionan con proveedor viejo. *Regla*: Consumidores ignoran campos desconocidos (tolerant reader), usan defaults. Clave para **canary releases** y **feature flags**.
+- **Full compatibility**: Ambos sentidos. Ideal pero restrictivo.
 
-| Formato | Estilo | Serialización | Ecosistema | Versionado nativo | Validación |
-|---------|--------|---------------|------------|-------------------|------------|
-| **OpenAPI 3.1** | REST, HTTP | JSON, YAML | Maduro (Swagger, Redoc, Scalar, Stoplight) | `info.version` + `servers` + `x-semver` | JSON Schema 2020-12 (completo) |
-| **AsyncAPI 3.0** | Event-driven | JSON, YAML, Avro, Protobuf | Kafka, RabbitMQ, NATS, MQTT, Solace | `info.version` + `channels` + `x-semver` | JSON Schema / Avro / Protobuf |
-| **Protobuf (proto3)** | gRPC, RPC | Binario (wire format) | gRPC, Connect, buf, Envoy, Buf Schema Registry | Package + option `java_multiple_files` + Buf breaking rules | Fuerte (tipado, required/optional removido) |
-| **Pact** | Consumer-driven | JSON (Pact spec) | Pact Broker, Pactflow, CI/CD | Consumer version + Provider verification | Matching rules (type, regex, min/max, eachLike) |
-| **JSON Schema 2020-12** | Agnóstico | JSON | Universal (Valibot, Zod, AJV, Hyperjump) | `$id` + `$schema` + version en URI | Completo (vocabularios, anchoring, bundling) |
+**Política de deprecación recomendada**:
+1. Anunciar con 12-18 meses de antelación (headers `Deprecation: true`, `Sunset: <date>`, `Link: <docs>; rel="deprecation"`).
+2. Mantener versión antigua operativa (sin nuevas features).
+3. Métricas de adopción por versión (`api_version` label en Prometheus).
+4. Comunicación proactiva a owners de consumidores (Slack, email, portal desarrolladores).
+5. Retirar solo cuando uso < umbral (ej: <1% tráfico, 0 consumers activos).
 
-### Herramientas de gobernanza de contratos
+## Diseño: Patrones y Principios
 
-| Categoría | Herramientas | Propósito |
-|-----------|--------------|-----------|
-| **Linting / Estilo** | `vacuum`, `spectral`, `buf lint`, `pactflow lint` | Reglas de nomenclatura, versionado, ejemplos, security schemes |
-| **Breaking change detection** | `buf breaking`, `oasdiff`, `openapi-diff`, `pactflow can-i-deploy` | Comparar versiones, detectar cambios incompatibles, bloquear PR |
-| **Schema Registry** | Buf Schema Registry, Confluent Schema Registry, Apicurio, AsyncAPI Registry | Almacenamiento centralizado, versionado, gobernanza, codegen |
-| **Contract Testing** | Pact, Spring Cloud Contract, Specmatic, Microcks | Verificar compatibilidad consumidor/proveedor en CI |
-| **Codegen / SDKs** | `openapi-generator`, `swagger-codegen`, `buf generate`, `graphql-codegen`, `orval`, `hey-api` | Clients, servers, stubs, types, validación runtime |
-| **Documentación interactiva** | Scalar, Redocly, Swagger UI, RapiDoc, Stoplight Elements | Docs vivas, playground, autenticación, ejemplos ejecutables |
+| Patrón | Descripción | Ventajas | Trade-offs |
+|--------|-------------|----------|------------|
+| **Resource-oriented (REST)** | Sustantivos (recursos) + verbos HTTP (GET, POST, PUT, PATCH, DELETE). Subrecursos anidados (`/orders/{id}/items`). HATEOPS opcional para descubribilidad. | Intuitivo, cacheable (GET), estándar web, tooling universal | Over-fetching/under-fetching, n+1 requests, verbos limitados para operaciones complejas |
+| **RPC / Action-oriented** | Verbos en URL o cuerpo (`/orders/{id}/cancel`, `POST /rpc { "method": "cancelOrder" }`). gRPC natural. | Expresivo para comandos no-CRUD, semántica de negocio clara | Menos cacheable, acoplamiento a operaciones, descubribilidad menor |
+| **CQRS (Command Query Responsibility Segregation)** | Separar modelo de escritura (Commands) y lectura (Queries). Commands → eventos → proyecciones → Queries. | Escalado independiente, modelos optimizados, auditoría natural (event log) | Complejidad (eventual consistency), duplicación, debugging distribuido |
+| **Event-driven / AsyncAPI** | Comandos y eventos en topics/colas. Contratos en AsyncAPI + Avro/Protobuf. Schema registry obligatorio. | Desacoplamiento temporal, resiliencia, replay, auditoría, polyglot | Eventual consistency, idempotencia obligatoria, ordering complejo, tooling menos maduro que REST |
+| **BFF (Backend for Frontend)** | API específica por cliente (web, mobile, partner). Agrega, transforma, filtra. GraphQL o REST dedicado. | Optimizado por cliente, evita over-fetching, ownership de UI team | Duplicación de lógica, más superficies de API, governance |
+| **API Gateway pattern** | Punto de entrada único: routing, authZ, rate limit, transformación, composición, observabilidad. | Cross-cutting centralizado, seguridad, canary, protocol translation | Single point of failure (mitigar HA), latencia añadida, configuración compleja |
 
-## Versionado y compatibilidad
+**Principios de diseño de APIs (basados en [[Abstracción, modularidad y separación de responsabilidades]] y [[Cohesión y acoplamiento]])**:
+1. **Ocultamiento de información (Parnas)**: Exponer *qué*, no *cómo*. No filtrar IDs de BD, estructura de tablas, nombres de colas, tecnologías internas.
+2. **Cohesión funcional**: Cada endpoint/operación sirve un caso de uso cohesivo. Evitar "god endpoints" con flags de control.
+3. **Acoplamiento por datos/mensaje**: Intercambiar DTOs/eventos inmutables, no objetos de dominio ni referencias internas.
+4. **Principio de menor sorpresa**: Convenciones consistentes (naming, paginación, errores, versionado). [[Manejo de errores]] define taxonomía y códigos HTTP mapeados.
+5. **Idempotencia en mutaciones**: `POST` con `Idempotency-Key` para retry seguro. `PUT`/`DELETE` idempotentes por definición.
+6. **Paginación consistente**: Cursor-based (opaco, estable) vs offset/limit (simple, pero inestable en datos mutables).
+7. **Filtering, sorting, field selection**: `?fields=id,name,price&filter[status]=active&sort=-createdAt` — estándar de facto (JSON:API, Google API Improvement Proposals).
 
-La **política de compatibilidad** define qué cambios son permitidos sin versión mayor. Es la decisión de gobernanza más impactante para la evolvibilidad.
+## Gobernanza: Schema Registry, Contract Testing, CDC
 
-### Versionado semántico aplicado a contratos
+| Práctica | Herramientas | Qué resuelve | Integración CI/CD |
+|----------|--------------|--------------|-------------------|
+| **Schema Registry** | Confluent Schema Registry, Apicurio, Buf Schema Registry, AWS Glue Schema Registry | Almacenar, versionar, validar compatibilidad (BACKWARD/FORWARD/FULL) en produce/consume | `mvn schema-registry:register`, `buf push`, GitHub Actions |
+| **Consumer-Driven Contract Testing (Pact)** | Pact (Ruby, JS, JVM, Go, .NET, Python), Pactflow (SaaS), Spring Cloud Contract | Consumidor define expectativas (pact), proveedor valida en CI. Detecta breaking changes *reales* antes de deploy. | `pact:verify` en pipeline proveedor; `pact:publish` en consumidor. Broker central (Pactflow) para visibilidad. |
+| **Provider-Driven Contract Testing** | Spring Cloud Contract (Groovy DSL), OpenAPI validation tests | Proveedor publica contrato, consumidor valida. Más simple pero menos realista. | Tests generados desde spec en pipeline consumidor. |
+| **API Linting / Style Enforcement** | Spectral (OpenAPI/AsyncAPI), vacuum, buf lint, graphql-schema-linter | Consistencia organizacional: naming, versionado, security, descripciones, ejemplos, deprecation. | `spectral lint openapi.yaml` en PR gate; `buf breaking` contra `main`. |
+| **API Catalog / Registry** | Backstage (Spotify), Port, Cortex, Apigee, Kong Konnect, Postman, Stoplight | Descubrimiento, ownership, lifecycle, documentación, métricas, deprecation tracking. | Source of truth para developers; integra con CI/CD para validar ownership antes de deploy. |
+| **Observabilidad por contrato** | OpenTelemetry + semantic conventions (http.route, rpc.method, messaging.operation), Prometheus labels `api_version`, `operation` | Métricas RED (Rate, Errors, Duration) por operación/versión, alertas SLO, debugging distribuido. | Instrumentación automática (OTel auto-instrumentation) + manual en boundary. |
 
-```
-MAJOR.MINOR.PATCH
-  MAJOR: Cambio incompatible (breaking) → nuevo contrato, migración consumidor
-  MINOR: Cambio compatible hacia atrás (additive) → consumidor existente sigue funcionando
-  PATCH: Corrección sin cambio de interfaz (docs, ejemplos, metadata) → transparente
-```
+**Madurez de gobernanza (modelo evolutivo)**:
+1. **Nivel 0**: Sin contratos formales (código como contrato). Alto riesgo.
+2. **Nivel 1**: OpenAPI/AsyncAPI escritos a mano, docs generadas. Validación manual.
+3. **Nivel 2**: Spec-first obligatorio, linting en CI, schema registry para eventos, breaking change detection automatizado.
+4. **Nivel 3**: CDC (Pact) en todos los límites de servicio, API catalog con ownership, deprecation policy aplicada, observabilidad por operación/versión.
+5. **Nivel 4**: Platform API management (gateway, developer portal, monetización, SLA contractual, governance federada).
 
-### Reglas de compatibilidad (backward / forward)
+## Seguridad: Autenticación, Autorización, Rate Limiting, Throttling
 
-| Cambio | Backward compatible (proveedor nuevo, consumidor viejo) | Forward compatible (proveedor viejo, consumidor nuevo) |
-|--------|--------------------------------------------------------|--------------------------------------------------------|
-| **Añadir campo opcional** | ✅ | ✅ |
-| **Añadir campo obligatorio** | ❌ (consumidor viejo no lo envía) | ✅ |
-| **Eliminar campo** | ❌ (consumidor viejo lo espera) | ✅ (consumidor nuevo lo ignora) |
-| **Cambiar tipo de campo** | ❌ (salvo widening seguro: int→long, string→enum superset) | ❌ |
-| **Cambiar nombre de campo** | ❌ (equivale a eliminar + añadir) | ❌ |
-| **Añadir valor a enum** | ⚠️ (consumidor viejo puede no manejarlo) | ✅ |
-| **Eliminar valor de enum** | ❌ | ✅ |
-| **Añadir operación/endpoint/evento** | ✅ | ✅ |
-| **Eliminar operación/endpoint/evento** | ❌ | ✅ |
-| **Cambiar código de error** | ❌ (consumidor viejo maneja específico) | ✅ |
-| **Añadir header/query param opcional** | ✅ | ✅ |
-| **Cambiar restricciones (minLength, pattern, maximum)** | ⚠️ (más estricto = breaking para consumidor) | ✅ (más permisivo = seguro) |
+| Capa | Mecanismo | Estándares / Implementaciones | Consideraciones clave |
+|------|-----------|-------------------------------|----------------------|
+| **AuthN (Autenticación)** | **API Keys** (simples, rotation, scopes limitados) | Header `X-API-Key`, query param (desaconsejado) | Solo identificación, no autorización fina. Rotación obligatoria. |
+| | **JWT / OIDC** (stateless, claims, delegación) | RFC 7519, OIDC Core, JWKS rotation | Validar `iss`, `aud`, `exp`, `nbf`, firma (RS256/ES256). Short-lived access tokens + refresh tokens. |
+| | **mTLS** (identidad de servicio a servicio) | SPIFFE/SPIRE, Istio, Linkerd, cert-manager | Zero-trust network. Certificate rotation automatizado. |
+| | **OAuth 2.0 Flows** | Authorization Code + PKCE (SPA/mobile), Client Credentials (machine-to-machine), Device Code (CLI/IoT) | PKCE obligatorio para public clients. Token exchange para impersonation/delegation. |
+| **AuthZ (Autorización)** | **RBAC** (roles: admin, editor, viewer) | Casbin, OPA/Gatekeeper, Keycloak, Cloud IAM | Simple, pero grueso. Roles compuestos para granularidad. |
+| | **ABAC / ReBAC** (atributos, relaciones) | OPA/Rego, Google Zanzibar (SpiceDB, OpenFGA), AuthZed | Políticas expresivas: `user.can("read", document) if user.org == document.org`. Evaluación en gateway o sidecar. |
+| | **Scope-based (OAuth scopes)** | `read:orders`, `write:payments`, `admin:users` | Granularidad media. Scopes en JWT. Validar en gateway + resource server (defense in depth). |
+| **Rate Limiting / Throttling** | **Token Bucket / Leaky Bucket** (algoritmos) | Redis (lua script), Envoy, Kong, NGINX, Cloudflare, AWS API Gateway, Azure APIM | Clave: `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `Retry-After` headers (RFC 6585, IETF draft). |
+| | **Quotas por tier** (free: 100/min, pro: 1000/min, enterprise: custom) | Planes en API Gateway / Developer Portal | Quotas persistentes (ventana día/mes) + burst (ventana segundo/minuto). |
+| | **Adaptive / Priority-based** | Priorizar tráfico crítico (pagos) vs batch (reportes) | Queueing con prioridad, shedding load no crítico bajo estrés. |
+| **Protección adicional** | **WAF / API Protection** | ModSecurity, Coraza, Cloudflare WAF, AWS WAF, Traceable, Noname | OWASP API Top 10: Broken Object Level Auth (BOLA), Broken Auth, Excessive Data Exposure, Lack of Resources/Rate Limiting, Broken Function Level Auth, Mass Assignment, Security Misconfiguration, Injection, Improper Assets Management, Insufficient Logging. |
+| | **Request/Response Validation** | Schema validation en gateway (OpenAPI/JSON Schema), sanitización, size limits | Rechazar temprano (fail-fast) en boundary. No confiar en validación solo en backend. |
+| | **Audit Logging** | Structured logs con `user_id`, `client_id`, `operation`, `decision` (allow/deny), `policy_id` | Inmutable, tamper-evident (CloudTrail, Auditd, custom). Retención legal. |
 
-### Estrategias de versionado en la práctica
+**Zero Trust para APIs**:
+- Never trust network location → authN/authZ en **cada hop** (gateway + service mesh + application).
+- Short-lived credentials (SPIFFE, workload identity).
+- Encryption in transit (mTLS/TLS 1.3) y at rest.
+- Continuous verification (device posture, risk signals).
 
-| Estrategia | Cómo se expresa | Ventajas | Desventajas |
-|------------|-----------------|----------|-------------|
-| **URL path** | `/v1/payments`, `/v2/payments` | Explícito, cacheable, routing simple | Fragmenta clientes, duplicación código |
-| **Header `Accept-Version`** | `Accept: application/vnd.miapi.v2+json` | Limpio, negociación contenido, un endpoint | Menos visible, caching complejo, requiere middleware |
-| **Query param** | `/payments?version=2` | Simple, debuggable | No RESTful, caching, seguridad (logs) |
-| **Content-Type versionado** | `application/vnd.miapi.v1+json` | Estándar HTTP, negociación nativa | Verboso, tooling limitado |
-| **Package/namespace (Protobuf/gRPC)** | `package payments.v2;` | Nativo, codegen aislado, buf breaking | Requiere regeneración stubs |
+---
 
-**Recomendación SEKB:** Para APIs REST públicas → **URL path** (visibilidad, simplicidad). Para APIs internas gRPC/AsyncAPI → **Package/namespace** (tooling nativo, breaking detection automático). **Nunca** mezclar estrategias en la misma API.
+## Ejemplos concretos
 
-### Política de deprecación y ciclo de vida
-
-```mermaid
-flowchart LR
-    ACTIVO[Activo\nSoporte completo] --> DEPRECADO[Deprecado\nWarning headers, docs, timeline]
-    DEPRECADO --> SUNSET[Sunset\nFecha fin soporte, solo seguridad]
-    SUNSET --> RETIRADO[Retirado\n410 Gone, redirect a versión nueva]
-    
-    style ACTIVO fill:#e8f5e9,stroke:#2e7d32
-    style DEPRECADO fill:#fff3e0,stroke:#ef6c00
-    style SUNSET fill:#ffcdd2,stroke:#c62828
-    style RETIRADO fill:#f5f5f5,stroke:#757575
-```
-
-**Headers de deprecación estándar (RFC 8594 / Sunset Header):**
-```
-Deprecation: true
-Sunset: Sat, 01 Jan 2027 00:00:00 GMT
-Link: <https://api.ejemplo.com/v2/payments>; rel="successor-version"
-Warning: 299 - "v1 será retirado 2027-01-01. Migre a v2."
-```
-
-## Diseño: patrones y principios
-
-### Principios de diseño de contratos (derivados de Parnas, Yourdon/Constantine, ISO 25010)
-
-| Principio | Descripción | Aplicación práctica |
-|-----------|-------------|---------------------|
-| **Ocultación de información (Parnas 1972)** | El contrato expone *qué*, no *cómo*. Detalles de implementación (BD, framework, algoritmos) no filtran al contrato. | No exponer IDs de BD internos, nombres de tablas, stack tecnológico en rutas o payloads. |
-| **Cohesión alta, acoplamiento bajo (Yourdon/Constantine)** | Cada operación/evento tiene una responsabilidad única. Contratos finos (fine-grained) vs gruesos (chatty). | `POST /orders/{id}/payment` no `POST /orders/{id}/doEverything`. Evitar "God APIs". |
-| **Diseño por contrato (Design by Contract - Meyer)** | Precondiciones, postcondiciones, invariantes expresadas en el esquema (validación) y documentación. | `amount > 0` (pre), `idempotencyKey` único (invariante), respuesta incluye `createdAt` (post). |
-| **Principio de robustez (Postel)** | "Sé conservador en lo que envías, liberal en lo que aceptas" — **matizado**: validación estricta en entrada, tolerancia controlada en evolución. | Rechazar campos desconocidos en `additionalProperties: false`; permitir enums extensibles con `x-extensible: true`. |
-| **Contrato como documentación viva** | El contrato *es* la especificación. Genera docs, tests, mocks, clients. Single source of truth. | `openapi.yaml` → Scalar docs, Pact tests, Orval client, Zod validators, Spectral lint. |
-
-### Patrones de diseño de APIs y contratos
-
-| Patrón | Problema | Solución | Trade-off |
-|--------|----------|----------|-----------|
-| **API Gateway / Backend for Frontend (BFF)** | Clientes heterogéneos (web, móvil, TV) con necesidades distintas | Capa de agregación/adaptación por cliente; contratos específicos por BFF | Latencia extra, duplicación lógica, gobernanza múltiple |
-| **Versionado por compatibilidad (no breaking)** | Evolución sin romper consumidores | Solo cambios additive; deprecation policy; feature flags | Acumulación debt, complejidad schema, testing combinatorio |
-| **Consumer-Driven Contracts (CDC / Pact)** | Proveedor rompe consumidores sin saberlo | Consumidor publica contrato esperado; proveedor verifica en CI | Requiere cultura/colaboración, tooling Pact, false positives |
-| **Schema Registry + Codegen** | Drift entre contrato y código; tipos duplicados | Contrato centralizado → genera types/clients/validators en build | Pipeline complejo, regeneración breaking, versionado tooling |
-| **Idempotency Keys** | Reintentos seguros en operaciones no idempotentes (pagos) | Cliente genera `Idempotency-Key`; servidor deduplica (TTL 24-48h) | Storage, TTL, claves colisionadas, complejidad distribuida |
-| **Problem Details (RFC 7807)** | Errores inconsistentes, sin máquina-leíbles | Estructura estándar: `type`, `title`, `status`, `detail`, `instance`, extensions | Requiere disciplina, no cubre todos casos (validación campo a campo) |
-| **Cursor / Keyset Pagination** | Offset/limit ineficiente en datasets grandes | `cursor` opaco (base64 de clave ordenación) o keyset (`created_at > ? AND id > ?`) | No saltar páginas, cursor opaco no debuggable, keyset requiere índice compuesto |
-| **Webhooks / Callbacks** | Polling ineficiente para eventos asíncronos | Proveedor POST a URL consumidor; retry con backoff; firma HMAC | Confiabilidad red, seguridad (HMAC, mTLS), idempotencia receptor |
-
-### Anti-patrones frecuentes
-
-| Anti-patrón | Síntoma | Corrección |
-|-------------|---------|------------|
-| **Chatty API** | 10+ calls para una tarea UI | BFF, GraphQL, batch endpoints, composite responses |
-| **God Object / Fat API** | Un endpoint con 50+ campos, múltiples responsabilidades | Descomponer por bounded context, cohesión funcional |
-| **Leaky Abstraction** | Nombres de tablas, IDs internos, stack en contrato | DTOs dedicados, mapeo interno, anti-corruption layer |
-| **Versionado "big bang"** | v1→v2 rompe todo, migración masiva | Evolución incremental, deprecation policy, feature flags |
-| **Sin contract testing** | Rompimientos en producción | Pact / Spring Cloud Contract en CI obligatorio |
-| **Esquemas sin ejemplos** | Consumidores adivinan formatos | `examples` en OpenAPI, `x-pact-example` en Pact |
-| **Validación solo en cliente** | Datos inválidos llegan a BD | Validación en gateway + contrato (JSON Schema) + servidor |
-
-## Gobernanza
-
-La gobernanza de APIs/contratos no es burocracia: es **habilitador de velocidad segura**. Sin ella, cada equipo define sus propias convenciones → fragmentación, duplicación, rompimientos silenciosos, onboarding costoso.
-
-### Modelo de gobernanza federada (recomendado)
-
-```mermaid
-flowchart TB
-    subgraph PLATAFORMA[Equipo Plataforma / API Platform]
-        STANDARDS[Estándares obligatorios\nNaming, versionado, errores, seguridad, observabilidad]
-        TOOLING[Tooling compartido\nLinting CI, Schema Registry, Portal, Codegen templates]
-        REVIEW[Design Review\nOpcional para APIs públicas/críticas]
-    end
-    
-    subgraph EQUIPOS[Equipos de producto (autónomos)]
-        EQUIPO_A[Equipo A\nDiseña, desarrolla, opera su API]
-        EQUIPO_B[Equipo B\nDiseña, desarrolla, opera su API]
-        EQUIPO_C[Equipo C\nDiseña, desarrolla, opera su API]
-    end
-    
-    STANDARDS -.->|Guía, no frena| EQUIPO_A
-    STANDARDS -.->|Guía, no frena| EQUIPO_B
-    STANDARDS -.->|Guía, no frena| EQUIPO_C
-    TOOLING -->|Habilita| EQUIPO_A
-    TOOLING -->|Habilita| EQUIPO_B
-    TOOLING -->|Habilita| EQUIPO_C
-    REVIEW -->|Valida| EQUIPO_A
-    REVIEW -->|Valida| EQUIPO_B
-    REVIEW -->|Valida| EQUIPO_C
-    
-    style PLATAFORMA fill:#e3f2fd,stroke:#1565c0
-    style EQUIPOS fill:#f3e5f5,stroke:#7b1fa2
-```
-
-### Estándares mínimos obligatorios (baseline)
-
-| Categoría | Estándar | Ejemplo |
-|-----------|----------|---------|
-| **Naming** | `kebab-case` paths, `camelCase` JSON, `PascalCase` tipos | `/payment-methods`, `paymentMethodId`, `PaymentMethod` |
-| **Versionado** | SemVer en `info.version` + URL path `/v1/` | `info.version: 2.3.0` + `servers[0].url: /v2` |
-| **Errores** | RFC 7807 Problem Details + códigos aplicación | `type: "https://api.ejemplo.com/errors/insufficient-funds"` |
-| **Paginación** | Cursor-based obligatorio para listas > 100 | `?cursor=eyJpZCI6MTAwfQ==&limit=50` |
-| **Idempotencia** | Header `Idempotency-Key` en POST/PUT/PATCH mutantes | `Idempotency-Key: 550e8400-e29b-41d4-a716-446655440000` |
-| **Seguridad** | OAuth 2.1 + OIDC + scopes finos + mTLS interno | `scope: payments:write refunds:read` |
-| **Observabilidad** | `traceparent` (W3C), `x-request-id`, métricas RED | `traceparent: 00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01` |
-| **Metadatos contrato** | `x-owner`, `x-sla`, `x-deprecation`, `x-semver` en `info` | `x-owner: team-pagos`, `x-sla: 99.9% P99<300ms` |
-
-### Proceso de Design Review (lightweight)
-
-1. **Draft**: Autor crea `openapi.yaml` / `asyncapi.yaml` en branch, ejecuta `spectral lint` + `buf breaking` (si aplica)
-2. **Self-review**: Autor verifica checklist (naming, errores, paginación, idempotencia, seguridad, ejemplos, versionado)
-3. **Peer review** (opcional, obligatorio para APIs públicas/críticas): 1-2 revisores validan checklist + breaking changes + alignment con domain model
-4. **Merge**: PR aprobado → merge a `main` → CI publica a Schema Registry → Portal actualiza docs
-5. **Deprecation tracking**: Bot/Job escanea `x-deprecation` / `Sunset` headers → alerta 90/30/7 días antes
-
-## Seguridad
-
-La seguridad en la capa de contrato/API no sustituye defensa en profundidad, pero **reduce superficie de ataque y hace cumplir políticas en el borde**.
-
-### Controles en el contrato
-
-| Control | Dónde se expresa | Ejemplo |
-|---------|------------------|---------|
-| **Autenticación** | `securitySchemes` (OpenAPI) / `security` (AsyncAPI) | `OAuth2`, `API Key`, `Mutual TLS`, `JWT Bearer` |
-| **Autorización / Scopes** | `security` por operación + `x-scopes` extensión | `security: [{ OAuth2: ['payments:write'] }]` |
-| **Rate limiting / Cuotas** | `x-rate-limit` extensión + headers respuesta | `X-RateLimit-Limit: 1000`, `X-RateLimit-Remaining: 999` |
-| **Validación de entrada** | JSON Schema estricto (`additionalProperties: false`, `pattern`, `maxLength`, `enum`) | `accountNumber: { pattern: '^ES\\d{22}$', maxLength: 24 }` |
-| **Sanitización / Inyección** | Reglas de validación + `x-content-type-options: nosniff` | Rechazar HTML/JS en campos texto, `Content-Security-Policy` |
-| **Cifrado en tránsito** | `servers[].url` solo `https://` / `wss://` + `x-tls-min-version: 1.3` | `servers: [{ url: 'https://api.ejemplo.com/v1' }]` |
-| **Auditoría / Trazabilidad** | `x-audit: true` en operaciones sensibles + `traceparent` obligatorio | `POST /payments { x-audit: true }` |
-
-### Amenazas específicas de APIs (OWASP API Top 10 2023 mapping)
-
-| API Top 10 | Mitigación en contrato/infra |
-|------------|------------------------------|
-| **API1: Broken Object Level Authorization** | Validación `objectId` vs `userId` en handler; scopes por recurso; tests de autorización |
-| **API2: Broken Authentication** | OAuth 2.1 + PKCE, rotación tokens, revocación, MFA, `x-fapi-auth-date` |
-| **API3: Broken Object Property Level Authorization** | `readOnly` / `writeOnly` en esquema; campos sensibles solo en respuestas autorizadas |
-| **API4: Unrestricted Resource Consumption** | Rate limiting (token bucket), timeouts, pagination obligatoria, `maxPageSize` |
-| **API5: Broken Function Level Authorization** | RBAC/ABAC por operación; `security` por endpoint; deny-by-default |
-| **API6: Unrestricted Access to Sensitive Business Flows** | Business logic tests, anomaly detection, CAPTCHA/WebAuthn en flujos críticos |
-| **API7: Server Side Request Forgery** | Allowlist URLs salientes, no seguir redirects, timeout, validación SSRF en schema |
-| **API8: Security Misconfiguration** | Security headers obligatorios, CORS restrictivo, no debug endpoints en prod |
-| **API9: Improper Inventory Management** | API Portal / Registry como fuente verdad; deprecation tracking; discovery automatizado |
-| **API10: Unsafe Consumption of APIs** | Validación respuesta proveedor (contract testing), timeouts, circuit breaker, sanitización |
-
-## Ejemplos
-
-### Ejemplo 1: OpenAPI 3.1 completo (API REST de Pagos)
-
+### Ejemplo 1: OpenAPI 3.1 (REST resource-oriented) — Servicio de Pedidos
 ```yaml
 openapi: 3.1.0
 info:
-  title: API de Pagos
-  version: 2.3.0
-  x-semver: "2.3.0"
-  x-owner: team-pagos
-  x-sla: "availability: 99.9%, latency-p99: 300ms"
-  x-deprecation:
-    version: "1.0.0"
-    sunset: "2027-01-01"
-    successor: "/v2/payments"
+  title: Orders API
+  version: "2.1.0"
   description: |
-    Gestión de pagos, reembolsos y métodos de pago.
-    Versión 2.x: Soporte multi-PSP, idempotencia obligatoria, webhooks.
+    API para gestión de pedidos. Versionada en URL (/v2/).
+    Deprecation policy: 12 meses, headers Sunset/Link.
 servers:
-  - url: https://api.ejemplo.com/v2
-    description: Producción
-  - url: https://api-staging.ejemplo.com/v2
-    description: Staging
-security:
-  - OAuth2: [payments:write, payments:read]
-  - ApiKey: []
+  - url: https://api.example.com/v2
+    description: Production
 paths:
-  /payments:
+  /orders:
     post:
-      operationId: createPayment
-      summary: Iniciar un pago
+      operationId: createOrder
+      summary: Crear pedido (idempotente)
       security:
-        - OAuth2: [payments:write]
+        - BearerAuth: [orders:write]
       parameters:
         - $ref: '#/components/parameters/IdempotencyKey'
       requestBody:
-        description: Datos del pago
         required: true
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/CreatePaymentRequest'
-            examples:
-              tarjeta:
-                summary: Pago con tarjeta tokenizada
-                value:
-                  amount: 9990
-                  currency: EUR
-                  paymentMethod:
-                    type: card_token
-                    token: "tok_visa_1234"
-                  idempotencyKey: "550e8400-e29b-41d4-a716-446655440000"
-                  metadata:
-                    orderId: "ord_abc123"
-                    customerId: "cus_xyz789"
+              $ref: '#/components/schemas/CreateOrderRequest'
       responses:
         '201':
-          description: Pago creado (pendiente autorización)
+          description: Pedido creado
           headers:
-            RateLimit-Limit:
-              schema: { type: integer, example: 1000 }
-              description: Límite requests/minuto
-            RateLimit-Remaining:
-              schema: { type: integer, example: 999 }
-              description: Requests restantes ventana actual
+            Location:
+              schema: { type: string, format: uri }
           content:
             application/json:
-              schema:
-                $ref: '#/components/schemas/PaymentResponse'
-              examples:
-                pendiente:
-                  $ref: '#/components/examples/PaymentPending'
-        '400':
-          $ref: '#/components/responses/ValidationError'
+              schema: { $ref: '#/components/schemas/Order' }
         '409':
           $ref: '#/components/responses/IdempotencyConflict'
         '422':
-          $ref: '#/components/responses/BusinessRuleViolation'
+          $ref: '#/components/responses/ValidationError'
         '429':
           $ref: '#/components/responses/RateLimited'
-      x-rate-limit: "1000/min"
-      x-audit: true
-  /payments/{paymentId}:
     get:
-      operationId: getPayment
-      summary: Consultar estado de un pago
-      security:
-        - OAuth2: [payments:read]
+      operationId: listOrders
+      summary: Listar pedidos del usuario autenticado
+      security: [BearerAuth: [orders:read]]
       parameters:
-        - $ref: '#/components/parameters/PaymentId'
+        - $ref: '#/components/parameters/Cursor'
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/StatusFilter'
       responses:
         '200':
-          description: Detalle del pago
+          description: Página de pedidos
           content:
             application/json:
-              schema:
-                $ref: '#/components/schemas/PaymentResponse'
-        '404':
-          $ref: '#/components/responses/NotFound'
-  /payments/{paymentId}/refund:
-    post:
-      operationId: refundPayment
-      summary: Reembolsar un pago
-      security:
-        - OAuth2: [payments:refund]
+              schema: { $ref: '#/components/schemas/OrderPage' }
+  /orders/{orderId}:
+    get:
+      operationId: getOrder
       parameters:
-        - $ref: '#/components/parameters/PaymentId'
-        - $ref: '#/components/parameters/IdempotencyKey'
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/RefundRequest'
+        - $ref: '#/components/parameters/OrderId'
       responses:
-        '201':
-          description: Reembolso iniciado
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/RefundResponse'
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Order' } } } }
+        '404': { $ref: '#/components/responses/NotFound' }
+    patch:
+      operationId: updateOrder
+      security: [BearerAuth: [orders:write]]
+      parameters: [ { $ref: '#/components/parameters/OrderId' } ]
+      requestBody:
+        content:
+          application/merge-patch+json:
+            schema: { $ref: '#/components/schemas/UpdateOrderRequest' }
+      responses:
+        '200': { description: Actualizado, content: { application/json: { schema: { $ref: '#/components/schemas/Order' } } } }
+        '409': { $ref: '#/components/responses/ConcurrencyConflict' }
+        '422': { $ref: '#/components/responses/ValidationError' }
 components:
   securitySchemes:
-    OAuth2:
-      type: oauth2
-      flows:
-        authorizationCode:
-          authorizationUrl: https://auth.ejemplo.com/oauth/authorize
-          tokenUrl: https://auth.ejemplo.com/oauth/token
-          scopes:
-            payments:write: Crear y gestionar pagos
-            payments:read: Consultar pagos
-            payments:refund: Procesar reembolsos
-    ApiKey:
-      type: apiKey
-      in: header
-      name: X-API-Key
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: "OIDC Access Token. Scopes: orders:read, orders:write"
   parameters:
     IdempotencyKey:
       name: Idempotency-Key
       in: header
-      description: Clave de idempotencia (UUID v4). Obligatoria en operaciones mutantes.
       required: true
-      schema:
-        type: string
-        format: uuid
-        example: "550e8400-e29b-41d4-a716-446655440000"
-    PaymentId:
-      name: paymentId
+      schema: { type: string, format: uuid }
+      description: "Clave para retry seguro. Máx 24h validez."
+    Cursor:
+      name: cursor
+      in: query
+      schema: { type: string }
+      description: "Cursor opaco para paginación estable."
+    Limit:
+      name: limit
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 100, default: 20 }
+    StatusFilter:
+      name: status
+      in: query
+      schema: { type: string, enum: [PENDING, PAID, SHIPPED, DELIVERED, CANCELLED] }
+    OrderId:
+      name: orderId
       in: path
       required: true
-      schema:
-        type: string
-        pattern: '^pay_[a-zA-Z0-9]{16,}$'
-      example: "pay_abc123def456ghi7"
+      schema: { type: string, format: uuid }
   schemas:
-    CreatePaymentRequest:
+    CreateOrderRequest:
       type: object
-      required: [amount, currency, paymentMethod, idempotencyKey]
-      additionalProperties: false
+      required: [cartId, shippingAddress, paymentMethodId]
       properties:
-        amount:
-          type: integer
-          minimum: 1
-          maximum: 999999999
-          description: Importe en céntimos (minor units)
-          example: 9990
-        currency:
-          type: string
-          pattern: '^[A-Z]{3}$'
-          description: ISO 4217
-          example: EUR
-        paymentMethod:
-          $ref: '#/components/schemas/PaymentMethod'
-        idempotencyKey:
-          $ref: '#/components/schemas/IdempotencyKey'
-        metadata:
-          type: object
-          maxProperties: 20
-          additionalProperties:
-            type: string
-            maxLength: 500
-          description: Pares clave-valor para conciliación y auditoría
-    PaymentMethod:
-      oneOf:
-        - $ref: '#/components/schemas/CardTokenPaymentMethod'
-        - $ref: '#/components/schemas/BankTransferPaymentMethod'
-        - $ref: '#/components/schemas/WalletPaymentMethod'
-      discriminator:
-        propertyName: type
-        mapping:
-          card_token: '#/components/schemas/CardTokenPaymentMethod'
-          bank_transfer: '#/components/schemas/BankTransferPaymentMethod'
-          wallet: '#/components/schemas/WalletPaymentMethod'
-    CardTokenPaymentMethod:
+        cartId: { type: string, format: uuid }
+        shippingAddress: { $ref: '#/components/schemas/Address' }
+        paymentMethodId: { type: string, format: uuid }
+      additionalProperties: false
+    Order:
       type: object
-      required: [type, token]
-      additionalProperties: false
       properties:
-        type: { type: string, enum: [card_token] }
-        token:
-          type: string
-          pattern: '^tok_[a-zA-Z0-9_]{10,}$'
-          description: Token de tarjeta (proveedor PSP o vault interno)
-          example: "tok_visa_1234"
-    PaymentResponse:
+        id: { type: string, format: uuid }
+        userId: { type: string, format: uuid }
+        status: { type: string, enum: [PENDING, PAID, SHIPPED, DELIVERED, CANCELLED] }
+        totalAmount: { type: string, pattern: '^\\d+\\.\\d{2}$' }
+        currency: { type: string, enum: [EUR, USD, GBP] }
+        items: { type: array, items: { $ref: '#/components/schemas/OrderItem' } }
+        createdAt: { type: string, format: date-time }
+        updatedAt: { type: string, format: date-time }
+      required: [id, userId, status, totalAmount, currency, items, createdAt, updatedAt]
+    OrderItem:
       type: object
-      required: [id, status, amount, currency, createdAt]
-      additionalProperties: false
+      required: [productId, quantity, unitPrice]
       properties:
-        id:
-          type: string
-          pattern: '^pay_[a-zA-Z0-9]{16,}$'
-          example: "pay_abc123def456ghi7"
-        status:
-          type: string
-          enum: [pending, authorized, captured, failed, cancelled, refunded, partially_refunded]
-          example: "authorized"
-        amount:
-          type: integer
-          example: 9990
-        currency:
-          type: string
-          example: EUR
-        paymentMethod:
-          $ref: '#/components/schemas/PaymentMethod'
-        metadata:
-          type: object
-        createdAt:
-          type: string
-          format: date-time
-          example: "2026-12-09T10:30:00Z"
-        authorizedAt:
-          type: string
-          format: date-time
-          nullable: true
-        capturedAt:
-          type: string
-          format: date-time
-          nullable: true
-    RefundRequest:
+        productId: { type: string, format: uuid }
+        quantity: { type: integer, minimum: 1 }
+        unitPrice: { type: string, pattern: '^\\d+\\.\\d{2}$' }
+    Address:
       type: object
-      required: [amount, reason]
-      additionalProperties: false
+      required: [line1, city, postalCode, country]
       properties:
-        amount:
-          type: integer
-          minimum: 1
-          description: Importe a reembolsar en céntimos. Debe ser <= amount capturado - refunded.
-        reason:
-          type: string
-          enum: [duplicate, fraudulent, requested_by_customer, expired_uncaptured]
-        metadata:
-          type: object
-    RefundResponse:
+        line1: { type: string, maxLength: 200 }
+        line2: { type: string, maxLength: 200 }
+        city: { type: string, maxLength: 100 }
+        postalCode: { type: string, maxLength: 20 }
+        country: { type: string, pattern: '^[A-Z]{2}$' }
+    OrderPage:
       type: object
-      required: [id, paymentId, amount, status, createdAt]
-      additionalProperties: false
+      required: [data, nextCursor]
       properties:
-        id:
-          type: string
-          pattern: '^re_[a-zA-Z0-9]{16,}$'
-        paymentId:
-          type: string
-          pattern: '^pay_[a-zA-Z0-9]{16,}$'
-        amount:
-          type: integer
-        status:
-          type: string
-          enum: [pending, completed, failed]
-        createdAt:
-          type: string
-          format: date-time
+        data: { type: array, items: { $ref: '#/components/schemas/Order' } }
+        nextCursor: { type: string, nullable: true }
   responses:
     ValidationError:
-      description: Error de validación (RFC 7807)
+      description: Error de validación (422)
       content:
         application/problem+json:
-          schema:
-            $ref: '#/components/schemas/ProblemDetails'
-          example:
-            type: "https://api.ejemplo.com/errors/validation-error"
-            title: "Validation error"
-            status: 400
-            detail: "amount must be greater than 0"
-            instance: "/v2/payments"
-            errors:
-              - field: "amount"
-                code: "MIN_VALUE"
-                message: "must be >= 1"
-    IdempotencyConflict:
-      description: Clave de idempotencia ya usada con payload distinto
-      content:
-        application/problem+json:
-          schema:
-            $ref: '#/components/schemas/ProblemDetails'
-    BusinessRuleViolation:
-      description: Regla de negocio violada (saldo insuficiente, método no disponible, etc.)
-      content:
-        application/problem+json:
-          schema:
-            $ref: '#/components/schemas/ProblemDetails'
-    RateLimited:
-      description: Límite de tasa excedido
-      headers:
-        Retry-After:
-          schema: { type: integer }
-          description: Segundos hasta próxima ventana
-      content:
-        application/problem+json:
-          schema:
-            $ref: '#/components/schemas/ProblemDetails'
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
     NotFound:
-      description: Recurso no encontrado
+      description: Recurso no encontrado (404)
       content:
         application/problem+json:
-          schema:
-            $ref: '#/components/schemas/ProblemDetails'
-  examples:
-    PaymentPending:
-      summary: Pago pendiente de autorización
-      value:
-        id: "pay_abc123def456ghi7"
-        status: "pending"
-        amount: 9990
-        currency: "EUR"
-        paymentMethod:
-          type: "card_token"
-          token: "tok_visa_1234"
-        metadata:
-          orderId: "ord_abc123"
-        createdAt: "2026-12-09T10:30:00Z"
-        authorizedAt: null
-        capturedAt: null
-  schemas:
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+    IdempotencyConflict:
+      description: Idempotency-Key ya usada con payload distinto (409)
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+    ConcurrencyConflict:
+      description: Conflicto de concurrencia optimista (409)
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
+    RateLimited:
+      description: Rate limit excedido (429)
+      headers:
+        Retry-After: { schema: { type: integer }, description: "Segundos hasta reintentar" }
+        X-RateLimit-Limit: { schema: { type: integer } }
+        X-RateLimit-Remaining: { schema: { type: integer } }
+        X-RateLimit-Reset: { schema: { type: integer, format: unix-time } }
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/ProblemDetails' }
     ProblemDetails:
       type: object
       required: [type, title, status, detail, instance]
-      additionalProperties: true
       properties:
-        type:
-          type: string
-          format: uri
-          description: URI que identifica el tipo de error
-        title:
-          type: string
-          description: Resumen legible por humano
-        status:
-          type: integer
-          description: Código HTTP
-        detail:
-          type: string
-          description: Explicación específica
-        instance:
-          type: string
-          format: uri
-          description: URI de la ocurrencia concreta
-        errors:
-          type: array
-          items:
-            type: object
-            properties:
-              field: { type: string }
-              code: { type: string }
-              message: { type: string }
-    IdempotencyKey:
-      type: string
-      format: uuid
-      description: UUID v4 generado por el cliente para deduplicación
+        type: { type: string, format: uri, description: "URI tipo error (RFC 9457)" }
+        title: { type: string }
+        status: { type: integer, minimum: 100, maximum: 599 }
+        detail: { type: string }
+        instance: { type: string, format: uri }
+        errors: { type: array, items: { type: object } }
 ```
 
-### Ejemplo 2: AsyncAPI 3.0 (Eventos de dominio - Pedidos)
-
+### Ejemplo 2: AsyncAPI 3.0 (Event-driven) — Eventos de Pedidos
 ```yaml
 asyncapi: 3.0.0
 info:
-  title: Eventos de Pedidos
-  version: 1.2.0
-  x-semver: "1.2.0"
-  x-owner: team-pedidos
-  x-sla: "delivery: at-least-once, latency-p99: 5s"
-  description: |
-    Eventos de ciclo de vida de pedidos para consumidores downstream
-    (inventario, facturación, notificaciones, analytics).
+  title: Orders Domain Events
+  version: "1.3.0"
+  description: Eventos de dominio publicados por el servicio de Pedidos en Kafka. Schema registry: Confluent (Avro).
 servers:
   kafka-prod:
-    url: kafka.ejemplo.com:9093
+    url: kafka.prod.example.com:9092
     protocol: kafka
-    protocolVersion: "3.6"
-    description: Kafka producción (SASL_SSL)
-    security:
-      - saslScram: []
-  kafka-staging:
-    url: kafka-staging.ejemplo.com:9093
-    protocol: kafka
-    protocolVersion: "3.6"
-    security:
-      - saslScram: []
-defaultContentType: application/json
+    security: [SASL_SCRAM: []]
 channels:
-  pedidos.creado:
-    address: pedidos.creado.v1
+  orders.events.created:
+    address: orders.events.created
     messages:
-      pedidoCreado:
-        $ref: '#/components/messages/PedidoCreado'
-    bindings:
-      kafka:
-        topic: pedidos.creado.v1
-        partitions: 12
-        replicationFactor: 3
-        config:
-          retention.ms: 604800000
-          cleanup.policy: delete
-  pedidos.pagado:
-    address: pedidos.pagado.v1
+      OrderCreated:
+        $ref: '#/components/messages/OrderCreated'
+  orders.events.paid:
+    address: orders.events.paid
     messages:
-      pedidoPagado:
-        $ref: '#/components/messages/PedidoPagado'
-  pedidos.enviado:
-    address: pedidos.enviado.v1
+      OrderPaid:
+        $ref: '#/components/messages/OrderPaid'
+  orders.commands.cancel:
+    address: orders.commands.cancel
     messages:
-      pedidoEnviado:
-        $ref: '#/components/messages/PedidoEnviado'
-  pedidos.cancelado:
-    address: pedidos.cancelado.v1
-    messages:
-      pedidoCancelado:
-        $ref: '#/components/messages/PedidoCancelado'
+      CancelOrderCommand:
+        $ref: '#/components/messages/CancelOrderCommand'
 components:
   messages:
-    PedidoCreado:
-      name: PedidoCreado
+    OrderCreated:
+      name: OrderCreated
       title: Pedido creado
-      summary: Emitido cuando un pedido se crea en estado PENDING_PAYMENT
-      contentType: application/json
-      payload:
-        $ref: '#/components/schemas/PedidoCreadoPayload'
+      summary: Publicado tras crear pedido (transacción confirmada)
+      contentType: application/avro
+      payload: { $ref: '#/components/schemas/OrderCreatedPayload' }
       headers:
         type: object
-        required: [eventId, occurredAt, correlationId, causationId]
+        required: [eventId, eventType, timestamp, correlationId, causationId]
         properties:
-          eventId:
-            type: string
-            format: uuid
-            description: ID único del evento (para idempotencia consumidor)
-          occurredAt:
-            type: string
-            format: date-time
-            description: Timestamp de generación del evento (UTC)
-          correlationId:
-            type: string
-            format: uuid
-            description: ID de correlación (traza flujo negocio end-to-end)
-          causationId:
-            type: string
-            format: uuid
-            description: ID del evento/comando que causó este evento
-          schemaVersion:
-            type: string
-            pattern: '^\d+\.\d+\.\d+$'
-            enum: ["1.0.0", "1.1.0", "1.2.0"]
-            default: "1.2.0"
-      examples:
-        - name: Pedido estándar
-          headers:
-            eventId: "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
-            occurredAt: "2026-12-09T10:30:00.123Z"
-            correlationId: "c1d2e3f4-a5b6-7890-cdef-1234567890ab"
-            causationId: "b2c3d4e5-f6a7-8901-bcde-2345678901bc"
-            schemaVersion: "1.2.0"
-          payload:
-            pedidoId: "ped_abc123def456"
-            clienteId: "cus_xyz789"
-            lineas:
-              - productoId: "prod_001"
-                cantidad: 2
-                precioUnitario: 2990
-                moneda: "EUR"
-            total: 5980
-            moneda: "EUR"
-            direccionEnvio:
-              calle: "Calle Mayor 123"
-              ciudad: "Madrid"
-              codigoPostal: "28013"
-              pais: "ES"
-            creadoEn: "2026-12-09T10:30:00Z"
-    PedidoPagado:
-      name: PedidoPagado
-      title: Pedido pagado
-      summary: Emitido cuando el pago se autoriza/captura exitosamente
-      payload:
-        $ref: '#/components/schemas/PedidoPagadoPayload'
-      headers:
-        $ref: '#/components/schemas/EventHeaders'
-    PedidoEnviado:
-      name: PedidoEnviado
-      title: Pedido enviado
-      summary: Emitido cuando el almacén marca el pedido como enviado
-      payload:
-        $ref: '#/components/schemas/PedidoEnviadoPayload'
-      headers:
-        $ref: '#/components/schemas/EventHeaders'
-    PedidoCancelado:
-      name: PedidoCancelado
-      title: Pedido cancelado
-      summary: Emitido cuando un pedido se cancela (cliente, fraude, stock)
-      payload:
-        $ref: '#/components/schemas/PedidoCanceladoPayload'
-      headers:
-        $ref: '#/components/schemas/EventHeaders'
+          eventId: { type: string, format: uuid }
+          eventType: { const: "OrderCreated" }
+          timestamp: { type: string, format: date-time }
+          correlationId: { type: string, format: uuid }
+          causationId: { type: string, format: uuid }
+          schemaVersion: { type: string, pattern: '^\\d+\\.\\d+\\.\\d+$' }
+    OrderPaid:
+      name: OrderPaid
+      payload: { $ref: '#/components/schemas/OrderPaidPayload' }
+    CancelOrderCommand:
+      name: CancelOrderCommand
+      payload: { $ref: '#/components/schemas/CancelOrderCommandPayload' }
   schemas:
-    EventHeaders:
+    OrderCreatedPayload:
       type: object
-      required: [eventId, occurredAt, correlationId, causationId, schemaVersion]
+      required: [orderId, userId, totalAmount, currency, items]
       properties:
-        eventId: { type: string, format: uuid }
-        occurredAt: { type: string, format: date-time }
-        correlationId: { type: string, format: uuid }
-        causationId: { type: string, format: uuid }
-        schemaVersion: { type: string, pattern: '^\d+\.\d+\.\d+$' }
-    PedidoCreadoPayload:
-      type: object
-      required: [pedidoId, clienteId, lineas, total, moneda, direccionEnvio, creadoEn]
-      additionalProperties: false
-      properties:
-        pedidoId:
-          type: string
-          pattern: '^ped_[a-zA-Z0-9]{12,}$'
-        clienteId:
-          type: string
-          pattern: '^cus_[a-zA-Z0-9]{12,}$'
-        lineas:
+        orderId: { type: string, format: uuid }
+        userId: { type: string, format: uuid }
+        totalAmount: { type: string, pattern: '^\\d+\\.\\d{2}$' }
+        currency: { type: string, enum: [EUR, USD, GBP] }
+        items:
           type: array
-          minItems: 1
-          maxItems: 100
           items:
             type: object
-            required: [productoId, cantidad, precioUnitario, moneda]
-            additionalProperties: false
+            required: [productId, quantity, unitPrice]
             properties:
-              productoId:
-                type: string
-                pattern: '^prod_[a-zA-Z0-9]{8,}$'
-              cantidad:
-                type: integer
-                minimum: 1
-                maximum: 999
-              precioUnitario:
-                type: integer
-                minimum: 1
-              moneda:
-                type: string
-                pattern: '^[A-Z]{3}$'
-        total:
-          type: integer
-          minimum: 1
-        moneda:
-          type: string
-          pattern: '^[A-Z]{3}$'
-        direccionEnvio:
-          type: object
-          required: [calle, ciudad, codigoPostal, pais]
-          additionalProperties: false
-          properties:
-            calle: { type: string, maxLength: 200 }
-            ciudad: { type: string, maxLength: 100 }
-            codigoPostal: { type: string, pattern: '^[A-Z0-9]{3,10}$' }
-            pais: { type: string, pattern: '^[A-Z]{2}$' }
-        creadoEn:
-          type: string
-          format: date-time
-    PedidoPagadoPayload:
+              productId: { type: string, format: uuid }
+              quantity: { type: integer, minimum: 1 }
+              unitPrice: { type: string, pattern: '^\\d+\\.\\d{2}$' }
+    OrderPaidPayload:
       type: object
-      required: [pedidoId, pagoId, importe, moneda, metodoPago, pagadoEn]
-      additionalProperties: false
+      required: [orderId, paymentId, paidAt]
       properties:
-        pedidoId: { type: string, pattern: '^ped_[a-zA-Z0-9]{12,}$' }
-        pagoId: { type: string, pattern: '^pay_[a-zA-Z0-9]{16,}$' }
-        importe: { type: integer, minimum: 1 }
-        moneda: { type: string, pattern: '^[A-Z]{3}$' }
-        metodoPago:
-          type: object
-          required: [tipo]
-          properties:
-            tipo: { type: string, enum: [card, transfer, wallet, cash] }
-            detalles: { type: object }
-        pagadoEn: { type: string, format: date-time }
-    PedidoEnviadoPayload:
+        orderId: { type: string, format: uuid }
+        paymentId: { type: string, format: uuid }
+        paidAt: { type: string, format: date-time }
+    CancelOrderCommandPayload:
       type: object
-      required: [pedidoId, envioId, transportista, trackingUrl, enviadoEn]
-      additionalProperties: false
+      required: [orderId, reason]
       properties:
-        pedidoId: { type: string, pattern: '^ped_[a-zA-Z0-9]{12,}$' }
-        envioId: { type: string, pattern: '^shp_[a-zA-Z0-9]{12,}$' }
-        transportista: { type: string, maxLength: 100 }
-        trackingUrl: { type: string, format: uri }
-        enviadoEn: { type: string, format: date-time }
-    PedidoCanceladoPayload:
-      type: object
-      required: [pedidoId, motivo, canceladoEn]
-      additionalProperties: false
-      properties:
-        pedidoId: { type: string, pattern: '^ped_[a-zA-Z0-9]{12,}$' }
-        motivo:
-          type: string
-          enum: [cliente_solicita, fraude_detectado, stock_insuficiente, pago_expirado, duplicado]
-        detalle:
-          type: string
-          maxLength: 500
-        canceladoEn:
-          type: string
-          format: date-time
-  securitySchemes:
-    saslScram:
-      type: scramSha512
-      description: SASL/SCRAM-SHA-512 para autenticación Kafka
+        orderId: { type: string, format: uuid }
+        reason: { type: string, enum: [USER_REQUEST, PAYMENT_FAILED, FRAUD_SUSPECTED, OUT_OF_STOCK] }
 ```
 
-### Ejemplo 3: Pact (Consumer-Driven Contract - Consumidor Notificaciones → Proveedor Pedidos)
+### Ejemplo 3: Pact Consumer-Driven Contract (TypeScript/Jest) — Frontend consume Orders API
+```typescript
+// orders-api.consumer.test.ts
+import { PactV3, MatchersV3 } from '@pact-foundation/pact';
+import { OrdersClient } from './orders-client';
 
-```json
-{
-  "consumer": {
-    "name": "servicio-notificaciones"
-  },
-  "provider": {
-    "name": "servicio-pedidos"
-  },
-  "interactions": [
-    {
-      "description": "Recibir evento PedidoCreado para enviar email de confirmación",
-      "request": {
-        "method": "POST",
-        "path": "/webhooks/pedidos",
-        "headers": {
-          "Content-Type": "application/json",
-          "X-Event-Type": "PedidoCreado",
-          "X-Schema-Version": "1.2.0"
+const { like, eachLike, uuid, iso8601DateTime } = MatchersV3;
+
+const provider = new PactV3({
+  consumer: 'web-frontend',
+  provider: 'orders-service',
+  dir: './pacts',
+  logLevel: 'WARN',
+});
+
+describe('Orders API - Consumer Contract', () => {
+  beforeAll(() => provider.setup());
+  afterAll(() => provider.finalize());
+
+  test('createOrder - success', async () => {
+    await provider.addInteraction({
+      state: 'carrito válido con items y stock disponible',
+      uponReceiving: 'una petición para crear pedido',
+      withRequest: {
+        method: 'POST',
+        path: '/v2/orders',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9...',
+          'Idempotency-Key': like(uuid()),
         },
-        "body": {
-          "eventId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-          "occurredAt": "2026-12-09T10:30:00.123Z",
-          "correlationId": "c1d2e3f4-a5b6-7890-cdef-1234567890ab",
-          "causationId": "b2c3d4e5-f6a7-8901-bcde-2345678901bc",
-          "schemaVersion": "1.2.0",
-          "payload": {
-            "pedidoId": "ped_abc123def456",
-            "clienteId": "cus_xyz789",
-            "lineas": [
-              {
-                "productoId": "prod_001",
-                "cantidad": 2,
-                "precioUnitario": 2990,
-                "moneda": "EUR"
-              }
-            ],
-            "total": 5980,
-            "moneda": "EUR",
-            "direccionEnvio": {
-              "calle": "Calle Mayor 123",
-              "ciudad": "Madrid",
-              "codigoPostal": "28013",
-              "pais": "ES"
-            },
-            "creadoEn": "2026-12-09T10:30:00Z"
-          }
+        body: {
+          cartId: like(uuid()),
+          shippingAddress: {
+            line1: like('Calle Mayor 123'),
+            city: like('Madrid'),
+            postalCode: like('28013'),
+            country: like('ES'),
+          },
+          paymentMethodId: like(uuid()),
         },
-        "matchingRules": {
-          "$.body.eventId": { "match": "uuid" },
-          "$.body.occurredAt": { "match": "timestamp" },
-          "$.body.correlationId": { "match": "uuid" },
-          "$.body.causationId": { "match": "uuid" },
-          "$.body.schemaVersion": { "match": "regex", "regex": "^\\d+\\.\\d+\\.\\d+$" },
-          "$.body.payload.pedidoId": { "match": "regex", "regex": "^ped_[a-zA-Z0-9]{12,}$" },
-          "$.body.payload.clienteId": { "match": "regex", "regex": "^cus_[a-zA-Z0-9]{12,}$" },
-          "$.body.payload.lineas[*].productoId": { "match": "regex", "regex": "^prod_[a-zA-Z0-9]{8,}$" },
-          "$.body.payload.lineas[*].cantidad": { "match": "type" },
-          "$.body.payload.lineas[*].precioUnitario": { "match": "type" },
-          "$.body.payload.lineas[*].moneda": { "match": "regex", "regex": "^[A-Z]{3}$" },
-          "$.body.payload.total": { "match": "type" },
-          "$.body.payload.moneda": { "match": "regex", "regex": "^[A-Z]{3}$" },
-          "$.body.payload.direccionEnvio.calle": { "match": "type" },
-          "$.body.payload.direccionEnvio.ciudad": { "match": "type" },
-          "$.body.payload.direccionEnvio.codigoPostal": { "match": "regex", "regex": "^[A-Z0-9]{3,10}$" },
-          "$.body.payload.direccionEnvio.pais": { "match": "regex", "regex": "^[A-Z]{2}$" },
-          "$.body.payload.creadoEn": { "match": "timestamp" }
-        }
       },
-      "response": {
-        "status": 202,
-        "headers": {
-          "Content-Type": "application/json"
+      willRespondWith: {
+        status: 201,
+        headers: {
+          'Content-Type': 'application/json',
+          'Location': like('/v2/orders/{{uuid}}'),
         },
-        "body": {
-          "received": true,
-          "eventId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+        body: {
+          id: like(uuid()),
+          userId: like(uuid()),
+          status: 'PENDING',
+          totalAmount: like('129.99'),
+          currency: 'EUR',
+          items: eachLike({
+            productId: like(uuid()),
+            quantity: like(2),
+            unitPrice: like('64.99'),
+          }),
+          createdAt: like(iso8601DateTime()),
+          updatedAt: like(iso8601DateTime()),
         },
-        "matchingRules": {
-          "$.body.received": { "match": "type" },
-          "$.body.eventId": { "match": "uuid" }
-        }
       },
-      "providerStates": [
-        {
-          "name": "Un pedido válido existe",
-          "params": {
-            "pedidoId": "ped_abc123def456",
-            "clienteId": "cus_xyz789"
-          }
-        }
-      ]
-    }
-  ],
-  "metadata": {
-    "pactSpecification": { "version": "3.0.0" },
-    "pactRust": { "version": "0.2.0" }
-  }
-}
+    });
+
+    const client = new OrdersClient('http://localhost:' + provider.mockServer.port);
+    const order = await client.createOrder({
+      cartId: 'c1', shippingAddress: { line1: 'Calle Mayor 123', city: 'Madrid', postalCode: '28013', country: 'ES' },
+      paymentMethodId: 'pm1',
+      idempotencyKey: 'idem-1',
+    });
+
+    expect(order.status).toBe('PENDING');
+    expect(order.totalAmount).toBe('129.99');
+  });
+
+  test('createOrder - idempotency conflict (409)', async () => {
+    await provider.addInteraction({
+      state: 'idempotency key ya usada con payload distinto',
+      uponReceiving: 'una petición con Idempotency-Key duplicada',
+      withRequest: {
+        method: 'POST',
+        path: '/v2/orders',
+        headers: { 'Idempotency-Key': 'duplicate-key' },
+        body: { cartId: 'c1', shippingAddress: { ... }, paymentMethodId: 'pm1' },
+      },
+      willRespondWith: {
+        status: 409,
+        headers: { 'Content-Type': 'application/problem+json' },
+        body: {
+          type: 'https://api.example.com/errors/idempotency-conflict',
+          title: 'Idempotency key conflict',
+          status: 409,
+          detail: 'The provided idempotency key has already been used with a different payload',
+          instance: '/v2/orders',
+        },
+      },
+    });
+
+    const client = new OrdersClient('http://localhost:' + provider.mockServer.port);
+    await expect(client.createOrder({ ..., idempotencyKey: 'duplicate-key' }))
+      .rejects.toThrow('Idempotency key conflict');
+  });
+});
 ```
 
-### Ejemplo 4: Protobuf (gRPC - Servicio de Pagos)
-
+### Ejemplo 4: Protobuf / gRPC (RPC interno) — Servicio de Pagos
 ```protobuf
+// payment.proto
 syntax = "proto3";
 
-package pagos.v2;
+package payments.v1;
 
-option go_package = "github.com/ejemplo/pagos/gen/go/pagos/v2";
-option java_package = "com.ejemplo.pagos.v2";
+option go_package = "github.com/example/payments/gen/go/payments/v1";
+option java_package = "com.example.payments.v1";
 option java_multiple_files = true;
-option csharp_namespace = "Ejemplo.Pagos.V2";
 
-// ===== Mensajes de petición/respuesta =====
-
-message CreatePaymentRequest {
-  int64 amount_cents = 1 [(buf.validate.field) = {int64: {gt: 0, lt: 1000000000}}];
-  string currency = 2 [(buf.validate.field) = {string: {pattern: "^[A-Z]{3}$"}}];
-  PaymentMethod payment_method = 3 [(buf.validate.field) = {required: true}];
-  string idempotency_key = 4 [(buf.validate.field) = {string: {uuid: true}}];
-  map<string, string> metadata = 5 [(buf.validate.field) = {map: {max_pairs: 20}}];
+service PaymentService {
+  // Cargar pago (idempotente)
+  rpc Charge(ChargeRequest) returns (ChargeResponse);
+  // Reembolso
+  rpc Refund(RefundRequest) returns (RefundResponse);
+  // Estado de pago
+  rpc GetPayment(GetPaymentRequest) returns (Payment);
+  // Streaming de eventos de pago (para notificaciones en tiempo real)
+  rpc WatchPayments(WatchPaymentsRequest) returns (stream PaymentEvent);
 }
 
-message CreatePaymentResponse {
+message ChargeRequest {
+  string idempotency_key = 1;           // UUID, obligatorio
+  string order_id = 2;                  // UUID
+  string user_id = 3;                   // UUID
+  Money amount = 4;                     // Importe + moneda
+  PaymentMethod payment_method = 5;     // Tokenizado, no PAN
+  map<string, string> metadata = 6;     // Extensible
+}
+
+message ChargeResponse {
   Payment payment = 1;
+  // Campos de idempotencia para cliente
+  bool already_processed = 2;
+  string original_request_id = 3;
 }
 
-message GetPaymentRequest {
-  string payment_id = 1 [(buf.validate.field) = {string: {pattern: "^pay_[a-zA-Z0-9]{16,}$"}}];
+message RefundRequest {
+  string idempotency_key = 1;
+  string payment_id = 2;
+  Money amount = 3;          // Parcial o total
+  string reason = 4;         // USER_REQUEST, FRAUD, DUPLICATE, etc.
 }
 
-message RefundPaymentRequest {
-  string payment_id = 1 [(buf.validate.field) = {string: {pattern: "^pay_[a-zA-Z0-9]{16,}$"}}];
-  int64 amount_cents = 2 [(buf.validate.field) = {int64: {gt: 0}}];
-  RefundReason reason = 3;
-  string idempotency_key = 4 [(buf.validate.field) = {string: {uuid: true}}];
-  map<string, string> metadata = 5;
-}
-
-message RefundPaymentResponse {
+message RefundResponse {
   Refund refund = 1;
 }
 
-// ===== Tipos de dominio =====
+message GetPaymentRequest {
+  string payment_id = 1;
+}
+
+message WatchPaymentsRequest {
+  string user_id = 1;
+  repeated PaymentStatus status_filter = 2;
+}
 
 message Payment {
-  string id = 1 [(buf.validate.field) = {string: {pattern: "^pay_[a-zA-Z0-9]{16,}$"}}];
-  PaymentStatus status = 2;
-  int64 amount_cents = 3;
-  string currency = 4;
-  PaymentMethod payment_method = 5;
-  map<string, string> metadata = 6;
+  string payment_id = 1;
+  string order_id = 2;
+  string user_id = 3;
+  Money amount = 4;
+  PaymentStatus status = 5;
+  PaymentMethod payment_method = 6;
   google.protobuf.Timestamp created_at = 7;
-  google.protobuf.Timestamp authorized_at = 8;
-  google.protobuf.Timestamp captured_at = 9;
+  google.protobuf.Timestamp updated_at = 8;
+  map<string, string> metadata = 9;
 }
 
 message Refund {
-  string id = 1 [(buf.validate.field) = {string: {pattern: "^re_[a-zA-Z0-9]{16,}$"}}];
-  string payment_id = 2 [(buf.validate.field) = {string: {pattern: "^pay_[a-zA-Z0-9]{16,}$"}}];
-  int64 amount_cents = 3;
+  string refund_id = 1;
+  string payment_id = 2;
+  Money amount = 3;
   RefundStatus status = 4;
   google.protobuf.Timestamp created_at = 5;
 }
 
-message PaymentMethod {
-  oneof method {
-    CardTokenPaymentMethod card_token = 1;
-    BankTransferPaymentMethod bank_transfer = 2;
-    WalletPaymentMethod wallet = 3;
-  }
+message PaymentEvent {
+  string event_id = 1;
+  string event_type = 2;  // PAYMENT_CHARGED, PAYMENT_REFUNDED, PAYMENT_FAILED
+  google.protobuf.Timestamp timestamp = 3;
+  Payment payment = 4;
 }
 
-message CardTokenPaymentMethod {
-  string token = 1 [(buf.validate.field) = {string: {pattern: "^tok_[a-zA-Z0-9_]{10,}$"}}];
-}
-
-message BankTransferPaymentMethod {
-  string iban = 1 [(buf.validate.field) = {string: {pattern: "^[A-Z]{2}\\d{2}[A-Z0-9]{11,30}$"}}];
-  string bic = 2 [(buf.validate.field) = {string: {pattern: "^[A-Z]{6}[A-Z0-9]{2}([A-Z0-9]{3})?$"}}];
-}
-
-message WalletPaymentMethod {
-  string wallet_type = 1; // apple_pay, google_pay, paypal
-  string token = 2;
+message Money {
+  string amount = 1;      // Decimal string: "129.99"
+  string currency = 2;    // ISO 4217: "EUR", "USD"
 }
 
 enum PaymentStatus {
   PAYMENT_STATUS_UNSPECIFIED = 0;
-  PAYMENT_STATUS_PENDING = 1;
-  PAYMENT_STATUS_AUTHORIZED = 2;
-  PAYMENT_STATUS_CAPTURED = 3;
-  PAYMENT_STATUS_FAILED = 4;
-  PAYMENT_STATUS_CANCELLED = 5;
-  PAYMENT_STATUS_REFUNDED = 6;
-  PAYMENT_STATUS_PARTIALLY_REFUNDED = 7;
-}
-
-enum RefundReason {
-  REFUND_REASON_UNSPECIFIED = 0;
-  REFUND_REASON_DUPLICATE = 1;
-  REFUND_REASON_FRAUDULENT = 2;
-  REFUND_REASON_REQUESTED_BY_CUSTOMER = 3;
-  REFUND_REASON_EXPIRED_UNCAPTURED = 4;
+  PENDING = 1;
+  AUTHORIZED = 2;
+  CAPTURED = 3;
+  FAILED = 4;
+  REFUNDED = 5;
+  PARTIALLY_REFUNDED = 6;
 }
 
 enum RefundStatus {
   REFUND_STATUS_UNSPECIFIED = 0;
-  REFUND_STATUS_PENDING = 1;
-  REFUND_STATUS_COMPLETED = 2;
-  REFUND_STATUS_FAILED = 3;
+  PENDING = 1;
+  PROCESSED = 2;
+  FAILED = 3;
 }
 
-// ===== Errores (RFC 7807 mapeado a gRPC) =====
-
-message ErrorDetail {
-  string field = 1;
-  string code = 2;
-  string message = 3;
-}
-
-message ProblemDetails {
-  string type = 1;           // URI tipo error
-  string title = 2;          // Resumen humano
-  int32 status = 3;          // Código HTTP equivalente
-  string detail = 4;         // Explicación específica
-  string instance = 5;       // URI ocurrencia
-  repeated ErrorDetail errors = 6;
-}
-
-// ===== Servicio gRPC =====
-
-service PagosService {
-  // Crear pago (idempotente via idempotency_key)
-  rpc CreatePayment(CreatePaymentRequest) returns (CreatePaymentResponse) {
-    option (google.api.http) = {
-      post: "/v2/payments"
-      body: "*"
-    };
-  }
-  
-  // Consultar pago
-  rpc GetPayment(GetPaymentRequest) returns (Payment) {
-    option (google.api.http) = {
-      get: "/v2/payments/{payment_id}"
-    };
-  }
-  
-  // Reembolsar pago (idempotente)
-  rpc RefundPayment(RefundPaymentRequest) returns (RefundPaymentResponse) {
-    option (google.api.http) = {
-      post: "/v2/payments/{payment_id}/refund"
-      body: "*"
-    };
-  }
-  
-  // Stream de pagos (para reconciliation, analytics)
-  rpc ListPayments(ListPaymentsRequest) returns (stream Payment) {
-    option (google.api.http) = {
-      get: "/v2/payments"
-    };
+message PaymentMethod {
+  oneof method {
+    CardToken card_token = 1;
+    BankAccountToken bank_account_token = 2;
+    WalletToken wallet_token = 3;
   }
 }
 
-message ListPaymentsRequest {
-  int32 page_size = 1 [(buf.validate.field) = {int32: {gte: 1, lte: 100}}];
-  string page_token = 2; // cursor opaco
-  PaymentStatus status_filter = 3;
-  google.protobuf.Timestamp created_after = 4;
-  google.protobuf.Timestamp created_before = 5;
+message CardToken {
+  string token = 1;           // Token PCI DSS (no PAN)
+  string brand = 2;           // VISA, MASTERCARD, AMEX
+  string last4 = 3;
+  string exp_month = 4;
+  string exp_year = 5
 }
 ```
+
+---
 
 ## Confusiones frecuentes
 
 | Confusión | Aclaración |
-|-----------|------------|
-| **API = Contrato** | API = interfaz completa (transporte + operaciones + semántica + gobernanza). Contrato = especificación formal máquina-leíble de esa interfaz (esquema + versionado + compatibilidad). |
-| **OpenAPI = Contrato** | OpenAPI es *un formato* para expresar contratos REST. El contrato incluye además: políticas de versionado, deprecación, SLA, ejemplos, metadatos de gobernanza, contract tests. |
-| **Versionado = Romper todo en v2** | Versionado semántico bien aplicado = mayoría de cambios son MINOR (additive). MAJOR solo para incompatibilidades reales. Deprecation policy evita "big bang". |
-| **Contract testing = Testing de integración** | Contract testing (Pact) verifica *compatibilidad de interfaz* (consumidor/proveedor) en aislamiento, rápido, determinista. Testing de integración verifica *comportamiento del sistema* con dependencias reales. |
-| **gRPC = Solo para microservicios internos** | gRPC + gRPC-Web / Connect / gRPC-Transcoding permite exponer APIs públicas con clientes generados, REST gateway, streaming bidireccional. No es exclusivo de interno. |
-| **AsyncAPI = Solo para Kafka** | AsyncAPI 3.0 soporta Kafka, RabbitMQ, NATS, MQTT, Solace, HTTP Webhooks, WebSockets, Server-Sent Events, AMQP, Pulsar, Kinesis. Es agnóstico al broker. |
-| **Más campos en el contrato = Mejor** | Contratos gruesos (fat) acoplan consumidores a detalles innecesarios. Principio de segregación de interfaces: contratos finos, cohesivos, específicos por caso de uso / bounded context. |
-| **Validación en contrato = Validación de negocio** | JSON Schema / Protobuf validan *estructura y restricciones básicas* (tipo, formato, rangos, enums). Reglas de negocio complejas (saldo, stock, reglas temporales) pertenecen a la capa de aplicación, no al contrato. |
-| **Schema Registry = Solo para Avro/Protobuf** | Buf Schema Registry, Apicurio, Confluent SR soportan JSON Schema, OpenAPI, AsyncAPI, Protobuf, Avro. El registro es agnóstico al formato. |
-| **API Gateway = Sustituto de gobernanza de contratos** | Gateway aplica políticas transversales (auth, rate limit, logging, routing). Gobernanza de contratos (linting, breaking detection, versionado, design review) es responsabilidad de los equipos + plataforma, no del gateway. |
+|-----------|-----------|
+| **API = Endpoint** | API = contrato completo (operaciones, datos, protocolos, errores, evolución). Endpoint = una operación. |
+| **Contrato = OpenAPI** | Contrato = acuerdo semántico + artefactos (OpenAPI, Protobuf, AsyncAPI). OpenAPI es un formato. |
+| **REST = HTTP + JSON** | REST = estilo arquitectónico (recursos, HATEOAS, cache, stateless). HTTP+JSON es implementación. |
+| **Versionado = URL** | Versionado = política (SemVer, deprecation, compatibilidad). URL es una estrategia. |
+| **Contrato = Documentación** | Contrato = artefacto verificable para tooling (validación, testing, codegen). Docs son subproducto. |
+| **gRPC = Solo interno** | gRPC también sirve para APIs públicas (con gateway gRPC-Web/Envoy). |
+| **GraphQL = Reemplaza REST** | GraphQL complementa REST (BFF, agregación). REST sigue siendo base para recursos cacheables. |
+| **Contrato = Solo tipos** | Contrato = tipos + semántica de errores + versionado + SLA + auth + gobernanza. |
+| **Testing de contrato = Opcional** | CDC (Pact) es crítico en microservicios para detectar breaking changes antes de deploy. |
+| **Seguridad = Auth** | Seguridad = AuthN + AuthZ + Rate limiting + Validation + WAF + Audit + Zero Trust. |
+
+---
 
 ## Idea clave
 
-**El contrato es la frontera explícita que permite la autonomía.** Sin contratos máquina-leíbles, versionados y gobernados, cada integración es acoplamiento implícito, rompimientos en producción y coordinación manual. Con contratos: equipos autónomos, evolución independiente, validación automática (linting, breaking detection, contract testing), generación de código/clients/docs, y observabilidad de la superficie de integración. La madurez de ingeniería de una organización se mide por **qué tan bien gestiona sus contratos**, no por cuántos microservicios tiene.
+Una **API es la interfaz; el contrato es el artefacto gobernado que la materializa**. Sin contrato verificable (OpenAPI, Protobuf, AsyncAPI), la API es una promesa verbal; con contrato, es una especificación ejecutable que herramientas validan, testean y documentan. La gobernanza de contratos (linting, schema registry, CDC, versionado, deprecation) es lo que permite evolucionar sistemas distribuidos sin romper consumidores. **Diseña la API para el consumidor, gobierna el contrato para la organización**.
+
+---
 
 ## Enlaces
 
-- [[MOC - Arquitectura]]
-- [[MOC - Diseño y Construcción]]
-- [[MOC - Seguridad]]
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Manejo de errores]]
+- [[MOC - Arquitectura]]
+- [[MOC - Diseño y Construcción]]
+- [[MOC - Seguridad]]
 - [[Patrones de diseño]]
 - *Decisiones arquitectónicas y ADR* (pendiente en MOC Arquitectura)
 - [[Microservicios]]
-- [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO/IEC 25010 - Calidad de sistemas y software]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
