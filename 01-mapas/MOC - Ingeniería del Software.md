@@ -6,7 +6,7 @@ estado: draft
 
 # MOC - Ingeniería del Software
 
-Este es el punto de entrada para recorrer la biblioteca completa. Organiza el conocimiento en diez áreas complementarias, desde los fundamentos y los requisitos hasta la arquitectura, la calidad, la seguridad, la operación y las tecnologías utilizadas.
+Este es el punto de entrada para recorrer la biblioteca completa. Organiza el conocimiento en diez áreas centrales de Ingeniería del Software y un área transversal dedicada a sus aplicaciones de IA.
 
 Cada MOC temático delimita su área, presenta sus subtemas y enlaza con las notas disponibles. Utiliza este mapa para elegir por dónde empezar; utiliza el mapa de cobertura para consultar el alcance previsto y distinguir el contenido existente del que todavía está pendiente.
 
@@ -29,6 +29,7 @@ Cada MOC temático delimita su área, presenta sus subtemas y enlaza con las not
 8. [[01-mapas/MOC - Operaciones y DevOps|Operaciones y DevOps]] — entrega, despliegue, observabilidad y operación.
 9. [[01-mapas/MOC - Gestión y Procesos|Gestión y Procesos]] — organización, planificación y colaboración.
 10. [[01-mapas/MOC - Herramientas y Tecnologías|Herramientas y Tecnologías]] — ecosistema técnico para construir y operar software.
+11. [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a la Ingeniería del Software]] — aplicaciones de IA en las distintas disciplinas y actividades de ingeniería (área transversal).
 
 ## Rutas de aprendizaje
 
