@@ -18,6 +18,7 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Complejidad y gestión de la complejidad]] ✅
 - [[Deuda técnica]] ✅
 - [[Evolución y mantenimiento del software]] ✅
+- [[Qué es arquitectura y qué decisiones incluye]] ✅
 
 ## Véase también
 

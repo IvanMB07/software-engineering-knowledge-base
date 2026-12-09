@@ -1,0 +1,26 @@
+run_id: "run-20261209-001"
+created_at: "2026-12-09T17:24:00"
+branch: "orquestacionAgentes"
+block: 4
+block_name: "Arquitectura de software"
+concepts:
+  - id: "concept-001"
+    title: "Qué es arquitectura y qué decisiones incluye"
+    type: "concept"
+    ambitos: ["arquitectura", "fundamentos"]
+    estado: "draft"
+    status: "integrated_formato_alineado"
+    dependencies: []
+    research_path: ".sekb-work/runs/run-20261209-001/staging/research-concept-001.md"
+    draft_path: ".sekb-work/runs/run-20261209-001/staging/que-es-arquitectura-y-que-decisiones-incluye.md"
+    audit_path: ".sekb-work/audit.md"
+    review_path: ".sekb-work/staging/review.md"
+    final_path: "02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md"
+    correction_cycles: 0
+    max_corrections: 3
+    integrated_at: "2026-12-09T17:50:00"
+rate_limit:
+  capacity: 40
+  reserved: 8
+  used: 0
+  tokens_remaining: 32

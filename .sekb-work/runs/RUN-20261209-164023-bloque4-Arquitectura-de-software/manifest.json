@@ -1,0 +1,80 @@
+﻿{
+    "run_id":  "RUN-20261209-164023-bloque4-Arquitectura-de-software",
+    "timestamp":  "2026-12-09T16:40:23.4773305+01:00",
+    "block":  "4",
+    "block_name":  "Arquitectura de software",
+    "status":  "completed",
+    "concepts":  [
+                     {
+                         "id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                         "title":  "Qué es arquitectura y qué decisiones incluye",
+                         "type":  "concept",
+                         "scopes":  "fundamentos",
+                         "status":  "failed",
+                         "dependencies":  [
+
+                                          ],
+                         "assigned_agent":  null,
+                         "attempts":  0,
+                         "results":  {
+                                         "research":  null,
+                                         "draft":  null,
+                                         "review":  null,
+                                         "audit":  null,
+                                         "final":  null
+                                     }
+                     }
+                 ],
+    "tasks":  [
+                  {
+                      "id":  "task-001",
+                      "concept_id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                      "phase":  "research",
+                      "status":  "failed",
+                      "started_at":  "2026-12-09T16:40:23.5438253+01:00",
+                      "completed_at":  "2026-12-09T16:43:35.0968665+01:00",
+                      "error":  "No se encuentra ningún parámetro de posición que acepte el argumento \u0027research.md\u0027.",
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-002",
+                      "concept_id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                      "phase":  "write",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-003",
+                      "concept_id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                      "phase":  "audit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-004",
+                      "concept_id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                      "phase":  "review",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-005",
+                      "concept_id":  "que-es-arquitectura-y-que-decisiones-incluye",
+                      "phase":  "finalaudit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  }
+              ]
+}

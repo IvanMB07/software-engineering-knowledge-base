@@ -1,0 +1,2465 @@
+﻿[2026-12-09 12:37:04] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:37:04] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:37:04] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:37:04] [INFO] Analyzing block 4...
+[2026-12-09 12:39:45] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:39:45] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:39:45] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:39:45] [INFO] Analyzing block 4...
+[2026-12-09 12:39:46] [INFO] DEBUG: Calling Init-Run with WorkDir=.\.sekb-work, Block=4, BlockName=Arquitectura de software
+[2026-12-09 12:41:12] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:41:12] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:41:12] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:41:12] [INFO] Analyzing block 4...
+[2026-12-09 12:41:13] [INFO] DEBUG: Calling Init-Run with WorkDir=.\.sekb-work, Block=4, BlockName=Arquitectura de software
+[2026-12-09 12:41:58] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:41:58] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:41:59] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:41:59] [INFO] Analyzing block 4...
+[2026-12-09 12:41:59] [INFO] DEBUG: Calling Init-Run with WorkDir=.\.sekb-work, Block=4, BlockName=Arquitectura de software
+[2026-12-09 12:43:16] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:43:16] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:43:16] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:43:16] [INFO] Analyzing block 4...
+[2026-12-09 12:43:16] [INFO] DEBUG: Calling Init-Run with WorkDir=.\.sekb-work, Block=4, BlockName=Arquitectura de software
+[2026-12-09 12:43:16] [INFO] DEBUG: Init-Run returned: RUN-20261209-124316-bloque4-Arquitectura-de-software
+[2026-12-09 12:43:16] [INFO] DEBUG: About to create runDir
+[2026-12-09 12:44:08] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:44:08] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:44:08] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:44:08] [INFO] Analyzing block 4...
+[2026-12-09 12:44:08] [INFO] DEBUG: Calling Init-Run with WorkDir=.\.sekb-work, Block=4, BlockName=Arquitectura de software
+[2026-12-09 12:44:08] [INFO] DEBUG: Init-Run returned: RUN-20261209-124408-bloque4-Arquitectura-de-software
+[2026-12-09 12:44:08] [INFO] DEBUG: About to create runDir
+[2026-12-09 12:44:08] [INFO] DEBUG: runDir=.\.sekb-work\runs\RUN-20261209-124408-bloque4-Arquitectura-de-software
+[2026-12-09 12:44:08] [INFO] DEBUG: About to call Load-Manifest
+[2026-12-09 12:44:08] [INFO] DEBUG: Load-Manifest returned
+[2026-12-09 12:44:08] [INFO] New run created: RUN-20261209-124408-bloque4-Arquitectura-de-software
+[2026-12-09 12:44:08] [INFO] DRY RUN - Plan:
+[2026-12-09 12:44:43] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:44:43] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:44:43] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:44:43] [INFO] Analyzing block 4...
+[2026-12-09 12:44:43] [INFO] New run created: RUN-20261209-124443-bloque4-Arquitectura-de-software
+[2026-12-09 12:44:43] [INFO] DRY RUN - Plan:
+[2026-12-09 12:55:21] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:55:21] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:55:21] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:55:21] [INFO] Analyzing block 4...
+[2026-12-09 12:55:22] [INFO] New run created: RUN-20261209-125522-bloque4-Arquitectura-de-software
+[2026-12-09 12:55:22] [INFO] DRY RUN - Plan:
+[2026-12-09 12:56:50] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 12:56:50] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 3 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 12:56:50] [INFO] Block name: Arquitectura de software
+[2026-12-09 12:56:50] [INFO] Analyzing block 4...
+[2026-12-09 12:56:51] [INFO] New run created: RUN-20261209-125651-bloque4-Arquitectura-de-software
+[2026-12-09 12:56:51] [INFO] DRY RUN - Plan:
+[2026-12-09 13:03:31] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:03:31] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:03:31] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:03:31] [INFO] Analyzing block 4...
+[2026-12-09 13:03:31] [INFO] New run created: RUN-20261209-130331-bloque4-Arquitectura-de-software
+[2026-12-09 13:03:31] [INFO] Generating final report
+[2026-12-09 13:04:24] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:04:24] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:04:24] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:04:24] [INFO] Analyzing block 4...
+[2026-12-09 13:04:24] [INFO] New run created: RUN-20261209-130424-bloque4-Arquitectura-de-software
+[2026-12-09 13:04:24] [INFO] Generating final report
+[2026-12-09 13:04:24] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-130424-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:04:24] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:04:24] [INFO] Report: .\.sekb-work\runs\RUN-20261209-130424-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:05:35] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:05:35] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:05:35] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:05:35] [INFO] Analyzing block 4...
+[2026-12-09 13:05:35] [INFO] New run created: RUN-20261209-130535-bloque4-Arquitectura-de-software
+[2026-12-09 13:05:35] [INFO] Generating final report
+[2026-12-09 13:05:35] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-130535-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:05:35] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:05:35] [INFO] Report: .\.sekb-work\runs\RUN-20261209-130535-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:08:22] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:08:22] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:08:22] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:08:22] [INFO] Analyzing block 4...
+[2026-12-09 13:08:22] [INFO] New run created: RUN-20261209-130822-bloque4-Arquitectura-de-software
+[2026-12-09 13:08:22] [INFO] Generating final report
+[2026-12-09 13:08:22] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-130822-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:08:22] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:08:22] [INFO] Report: .\.sekb-work\runs\RUN-20261209-130822-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:12:15] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:12:15] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:12:15] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:12:15] [INFO] Analyzing block 4...
+[2026-12-09 13:12:16] [INFO] New run created: RUN-20261209-131216-bloque4-Arquitectura-de-software
+[2026-12-09 13:12:16] [INFO] Generating final report
+[2026-12-09 13:12:16] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-131216-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:12:16] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:12:16] [INFO] Report: .\.sekb-work\runs\RUN-20261209-131216-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:13:42] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:13:42] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:13:42] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:13:42] [INFO] Analyzing block 4...
+[2026-12-09 13:13:43] [INFO] New run created: RUN-20261209-131343-bloque4-Arquitectura-de-software
+[2026-12-09 13:13:43] [INFO] Generating final report
+[2026-12-09 13:13:43] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-131343-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:13:43] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:13:43] [INFO] Report: .\.sekb-work\runs\RUN-20261209-131343-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:14:47] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:14:47] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:14:47] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:14:48] [INFO] Analyzing block 4...
+[2026-12-09 13:14:49] [INFO] New run created: RUN-20261209-131449-bloque4-Arquitectura-de-software
+[2026-12-09 13:14:49] [INFO] Generating final report
+[2026-12-09 13:14:49] [INFO] Report saved to .\.sekb-work\runs\RUN-20261209-131449-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:14:49] [INFO] === EXECUTION COMPLETE ===
+[2026-12-09 13:14:49] [INFO] Report: .\.sekb-work\runs\RUN-20261209-131449-bloque4-Arquitectura-de-software\report.md
+[2026-12-09 13:16:07] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:16:07] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:16:07] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:16:07] [INFO] Analyzing block 4...
+[2026-12-09 13:16:08] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 13:16:08] [INFO] New run created: RUN-20261209-131608-bloque4-Arquitectura-de-software
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [ERROR] Task failed: Unknown phase: 
+[2026-12-09 13:16:08] [INFO] Generating final report
+[2026-12-09 13:26:06] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:26:06] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:26:06] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:26:06] [INFO] Analyzing block 4...
+[2026-12-09 13:26:07] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 13:26:07] [INFO] New run created: RUN-20261209-132607-bloque4-Arquitectura-de-software
+[2026-12-09 13:26:07] [INFO] Researching: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:26:07] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:26:08] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:10] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:26:11] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:15] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:26:16] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:16] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:16] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:16] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:26:16] [INFO] Structural audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:26:16] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:26:17] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:19] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:26:20] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:24] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:26:26] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:26] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:26] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:26] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:26:26] [INFO] Final audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:26:26] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:26:27] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: LÇðmites, mÇüdulos y dependencias
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:29] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:26:30] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: LÇðmites, mÇüdulos y dependencias
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:34] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:26:35] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: LÇðmites, mÇüdulos y dependencias
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:35] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: LÇðmites, mÇüdulos y dependencias
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:35] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: LÇðmites, mÇüdulos y dependencias
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:35] [INFO] Researching: Atributos de calidad y trade-offs
+[2026-12-09 13:26:35] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:26:36] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:38] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:26:39] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:43] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:26:44] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:44] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:44] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:26:44] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:26:44] [INFO] Structural audit: Atributos de calidad y trade-offs
+[2026-12-09 13:26:44] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:26:45] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:47] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:26:48] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:52] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:26:53] [ERROR] Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:53] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:53] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: En l¡nea: 9 Car cter: 4
++ 1. Nomenclatura archivo (kebab-case)
++    ~~~~~~~~~~~~
+Token 'Nomenclatura' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 10 Car cter: 4
++ 2. UbicaciÇün correcta segÇ§n tipo
++    ~~~~~~~~~~
+Token 'UbicaciÇün' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 4
++ 3. Duplicados semÇ­nticos en 02-conocimiento/ y 01-mapas/
++    ~~~~~~~~~~
+Token 'Duplicados' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 4
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++    ~~~~~~~
+Token 'Enlaces' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 12 Car cter: 32
++ 4. Enlaces internos vÇ­lidos ([[...]] resuelven a archivo existente)
++                                ~
+Falta el nombre de tipo despu‚s de '['.
+En l¡nea: 13 Car cter: 4
++ 5. Relaciones tipo-Ç­mbito consistentes
++    ~~~~~~~~~~
+Token 'Relaciones' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 14 Car cter: 4
++ 6. MOCs afectados que deben actualizarse
++    ~~~~
+Token 'MOCs' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 4
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++    ~~~~~~~
+Token 'Calidad' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 15 Car cter: 35
++ 7. Calidad frontmatter (snake_case, fechas ISO, listas YAML)
++                                   ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 18 Car cter: 2
++ - Resultado global: PASS/FAIL
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+ 
+
+[2026-12-09 13:26:53] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:26:53] [INFO] Final audit: Atributos de calidad y trade-offs
+[2026-12-09 13:26:53] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:26:54] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: Atributos de calidad y trade-offs
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:26:56] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:26:57] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: Atributos de calidad y trade-offs
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:27:01] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:27:02] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: Atributos de calidad y trade-offs
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:27:02] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: Atributos de calidad y trade-offs
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:27:02] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+Concepto: : El t‚rmino 'Concepto:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 2 Car cter: 1
++ Concepto: Atributos de calidad y trade-offs
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Concepto::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Tipo: : El t‚rmino 'Tipo:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa ejecutable. 
+Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta es correcta e 
+int‚ntelo de nuevo.
+En l¡nea: 3 Car cter: 1
++ Tipo: concept
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (Tipo::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ç?mbitos: : El t‚rmino 'Ç?mbitos:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 4 Car cter: 1
++ Ç?mbitos: fundamentos
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ç?mbitos::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Ejecuta: : El t‚rmino 'Ejecuta:' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 6 Car cter: 1
++ Ejecuta: powershell -File 07-auditoria/audit.ps1 -VaultPath .sekb-wor ...
++ ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Ejecuta::String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Valida : El t‚rmino 'Valida' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 7 Car cter: 1
++ Valida que todos los issues previos estÇ¸n resueltos.
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Valida:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Entrega : El t‚rmino 'Entrega' no se reconoce como nombre de un cmdlet, funci¢n, archivo de script o programa 
+ejecutable. Compruebe si escribi¢ correctamente el nombre o, si incluy¢ una ruta de acceso, compruebe que dicha ruta 
+es correcta e int‚ntelo de nuevo.
+En l¡nea: 9 Car cter: 1
++ Entrega audit.md con PASS/FAIL y detalle.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Entrega:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+[2026-12-09 13:27:02] [INFO] Researching: QuÃ© es arquitectura y quÃ© decisiones incluye
+[2026-12-09 13:27:02] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:27:04] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:27:06] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:27:07] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:27:11] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:27:12] [ERROR] Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:27:12] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:27:12] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: En l¡nea: 7 Car cter: 2
++ - Resumen ejecutivo
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 7 Car cter: 3
++ - Resumen ejecutivo
++   ~~~~~~~
+Token 'Resumen' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 8 Car cter: 2
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 8 Car cter: 3
++ - Fuentes consultadas (tabla con tipo, URL, fecha, confianza)
++   ~~~~~~~
+Token 'Fuentes' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 2
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 9 Car cter: 3
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++   ~~~~~~~~~
+Token 'Hallazgos' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 9 Car cter: 40
++ - Hallazgos por dimensiÇün (definiciÇün, clasificaciÇün, funcionamien ...
++                                        ~
+Falta un argumento en la lista de par metros.
+En l¡nea: 10 Car cter: 2
++ - Nivel de confianza global
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+En l¡nea: 10 Car cter: 3
++ - Nivel de confianza global
++   ~~~~~
+Token 'Nivel' inesperado en la expresi¢n o la instrucci¢n.
+En l¡nea: 11 Car cter: 2
++ - Incertidumbres
++  ~
+Falta una expresi¢n despu‚s del operador unario '-'.
+No se notificaron todos los errores de an lisis. Corrija los errores notificados e int‚ntelo de nuevo.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+ 
+
+[2026-12-09 13:27:12] [INFO] All concepts processed
+[2026-12-09 13:27:12] [INFO] Generating final report
+[2026-12-09 13:28:22] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:28:22] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:28:22] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:28:22] [INFO] Analyzing block 4...
+[2026-12-09 13:28:23] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 13:28:23] [INFO] New run created: RUN-20261209-132823-bloque4-Arquitectura-de-software
+[2026-12-09 13:28:23] [INFO] Researching: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:28:23] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:28:24] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:26] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:28:27] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:31] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:28:32] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:32] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:32] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:32] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:28:32] [INFO] Structural audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:28:32] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:28:33] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:35] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:28:36] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:40] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:28:41] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:41] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:41] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:41] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:28:41] [INFO] Final audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:28:41] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:28:42] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:44] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:28:45] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:49] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:28:51] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:51] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:51] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:51] [INFO] Researching: Atributos de calidad y trade-offs
+[2026-12-09 13:28:51] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:28:52] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:54] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:28:55] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:28:59] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:29:00] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:00] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:00] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:00] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:29:00] [INFO] Structural audit: Atributos de calidad y trade-offs
+[2026-12-09 13:29:00] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:29:01] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:03] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:29:04] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:08] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:29:09] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:09] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:09] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:09] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:29:09] [INFO] Final audit: Atributos de calidad y trade-offs
+[2026-12-09 13:29:09] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:29:10] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:12] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:29:13] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:17] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:29:18] [ERROR] Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:18] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:18] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:18] [INFO] Researching: QuÃ© es arquitectura y quÃ© decisiones incluye
+[2026-12-09 13:29:18] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:29:19] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:21] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:29:22] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:26] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:29:27] [ERROR] Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:27] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:27] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: 
+ERROR
+  Unrecognized flag: --prompt in command opencode run
+
+[2026-12-09 13:29:27] [INFO] All concepts processed
+[2026-12-09 13:29:27] [INFO] Generating final report
+[2026-12-09 13:30:20] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:30:20] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:30:20] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:30:20] [INFO] Analyzing block 4...
+[2026-12-09 13:30:21] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 13:30:21] [INFO] New run created: RUN-20261209-133021-bloque4-Arquitectura-de-software
+[2026-12-09 13:30:21] [INFO] Researching: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:30:21] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:30:22] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:24] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:30:25] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:29] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:30:30] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:30] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:30] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:30] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:30:30] [INFO] Structural audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:30:30] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:30:31] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:33] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:30:34] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:38] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:30:39] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:39] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:39] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:39] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:30:39] [INFO] Final audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:30:39] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:30:40] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:42] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:30:43] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:47] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:30:48] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:48] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:48] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:30:49] [INFO] Researching: Atributos de calidad y trade-offs
+[2026-12-09 13:30:49] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:30:50] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:52] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:30:53] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:57] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:30:58] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:58] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:58] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:30:58] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:30:58] [INFO] Structural audit: Atributos de calidad y trade-offs
+[2026-12-09 13:30:58] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:30:59] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:01] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:31:02] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:06] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:31:07] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:07] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:07] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:07] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:31:07] [INFO] Final audit: Atributos de calidad y trade-offs
+[2026-12-09 13:31:07] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:31:08] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:10] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:31:11] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:15] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:31:16] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:16] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:16] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:31:16] [INFO] Researching: QuÃ© es arquitectura y quÃ© decisiones incluye
+[2026-12-09 13:31:16] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:31:17] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:31:19] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:31:20] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:31:24] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:31:25] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:31:25] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:31:25] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:31:25] [INFO] All concepts processed
+[2026-12-09 13:31:25] [INFO] Generating final report
+[2026-12-09 13:31:55] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 13:31:55] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 13:31:56] [INFO] Block name: Arquitectura de software
+[2026-12-09 13:31:56] [INFO] Analyzing block 4...
+[2026-12-09 13:31:57] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 13:31:57] [INFO] New run created: RUN-20261209-133157-bloque4-Arquitectura-de-software
+[2026-12-09 13:31:57] [INFO] Researching: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:31:57] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:31:58] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:00] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:32:01] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:05] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:32:06] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:06] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:06] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:06] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:32:06] [INFO] Structural audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:32:06] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:32:07] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:09] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:32:10] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:14] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:32:15] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:15] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:15] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:16] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:32:16] [INFO] Final audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 13:32:16] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:32:17] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:19] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:32:20] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:24] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:32:25] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:25] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:25] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:25] [INFO] Researching: Atributos de calidad y trade-offs
+[2026-12-09 13:32:25] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:32:26] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:28] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:32:29] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:33] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:32:34] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:34] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:34] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:34] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:32:34] [INFO] Structural audit: Atributos de calidad y trade-offs
+[2026-12-09 13:32:34] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:32:35] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:37] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:32:38] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:42] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:32:43] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:43] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:43] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:43] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 13:32:43] [INFO] Final audit: Atributos de calidad y trade-offs
+[2026-12-09 13:32:43] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 13:32:44] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:46] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 13:32:47] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:51] [INFO] Invoking subagent (native): sekb-auditor (attempt 3)
+[2026-12-09 13:32:52] [ERROR] Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:52] [ERROR] Subagent invocation failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:52] [ERROR] Task failed: Subagent sekb-auditor exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-auditor"
+
+[2026-12-09 13:32:52] [INFO] Researching: QuÃ© es arquitectura y quÃ© decisiones incluye
+[2026-12-09 13:32:52] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 13:32:54] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:32:56] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 13:32:57] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:33:01] [INFO] Invoking subagent (native): sekb-researcher (attempt 3)
+[2026-12-09 13:33:02] [ERROR] Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:33:02] [ERROR] Subagent invocation failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:33:02] [ERROR] Task failed: Subagent sekb-researcher exited with code 1. Errors: [91m[1mError: [0mAgent not found: "sekb-researcher"
+
+[2026-12-09 13:33:02] [INFO] All concepts processed
+[2026-12-09 13:33:02] [INFO] Generating final report
+[2026-12-09 15:04:58] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 15:04:58] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 15:04:58] [INFO] Block name: Arquitectura de software
+[2026-12-09 15:04:58] [INFO] Analyzing block 4...
+[2026-12-09 15:04:59] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 15:04:59] [INFO] New run created: RUN-20261209-150459-bloque4-Arquitectura-de-software
+[2026-12-09 15:04:59] [INFO] Researching: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 15:05:00] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 15:07:39] [ERROR] Subagent sekb-researcher exited with code -1073741510. Errors: [0m
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mSkill "agent-browser" 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâœ— [0mWeb Search via OpenCode "software architecture module boundaries dependencies Parnas information hiding coupling cohesion IEEE standard" failed
+[91m[1mError: [0mWeb search request failed (HTTP 402)
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâš™ [0mexecute {"code":"const tools = await import('npm:agent-browser');\nconst browser = await tools.agent_browser.launch();\nawait browser.goto('https://www.google.com/search?q=software+architecture+module+boundaries+dependencies+Parnas+information+hiding+coupling+cohesion');\nconst content = await browser.content();\nawait browser.close();\ncontent.substring(0, 5000);"} 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâœ— [0mWebFetch https://en.wikipedia.org/wiki/Module_(software) failed
+[91m[1mError: [0mStatusCode: non 2xx status code (404 GET https://en.wikipedia.org/wiki/Module_(software))
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Coupling_(computer_programming) 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Cohesion_(computer_science) 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Modular_programming 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Information_hiding 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Software_architecture 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/ISO/IEC_42010 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/Separation_of_concerns 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0m% [0mWebFetch https://en.wikipedia.org/wiki/David_Parnas 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+
+[2026-12-09 15:07:41] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)
+[2026-12-09 15:13:33] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:13:33] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:13:33] [INFO] Structural audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 15:13:33] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 15:14:51] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'audit.md'.
+[2026-12-09 15:14:51] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:14:51] [INFO] Final audit: LÃ­mites, mÃ³dulos y dependencias
+[2026-12-09 15:14:51] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 15:16:02] [ERROR] Subagent invocation failed: No se puede llamar a un método en una expresión con valor NULL.
+[2026-12-09 15:16:04] [INFO] Invoking subagent (native): sekb-auditor (attempt 2)
+[2026-12-09 15:17:11] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'audit_final.md'.
+[2026-12-09 15:17:11] [INFO] Researching: Atributos de calidad y trade-offs
+[2026-12-09 15:17:11] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 15:19:16] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:19:16] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:19:16] [INFO] Structural audit: Atributos de calidad y trade-offs
+[2026-12-09 15:19:16] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 15:20:28] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'audit.md'.
+[2026-12-09 15:20:28] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:20:28] [INFO] Final audit: Atributos de calidad y trade-offs
+[2026-12-09 15:20:28] [INFO] Invoking subagent (native): sekb-auditor (attempt 1)
+[2026-12-09 15:21:53] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'audit_final.md'.
+[2026-12-09 15:21:53] [INFO] Researching: QuÃ© es arquitectura y quÃ© decisiones incluye
+[2026-12-09 15:21:53] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 15:28:29] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:28:29] [INFO] All concepts processed
+[2026-12-09 15:28:29] [INFO] Generating final report
+[2026-12-09 15:48:38] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 15:48:38] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 15:48:38] [INFO] Block name: Arquitectura de software
+[2026-12-09 15:48:38] [INFO] Analyzing block 4...
+[2026-12-09 15:48:40] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 15:48:41] [INFO] New run created: RUN-20261209-154841-bloque4-Arquitectura-de-software
+[2026-12-09 15:48:41] [INFO] DRY RUN - Plan:
+[2026-12-09 15:49:29] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 15:49:29] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 15:49:29] [INFO] Block name: Arquitectura de software
+[2026-12-09 15:49:29] [INFO] Analyzing block 4...
+[2026-12-09 15:49:30] [INFO] New run created: RUN-20261209-154930-bloque4-Arquitectura-de-software
+[2026-12-09 15:49:30] [INFO] DRY RUN - Plan:
+[2026-12-09 15:54:15] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 15:54:15] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 15:54:16] [INFO] Block name: Arquitectura de software
+[2026-12-09 15:54:16] [INFO] Analyzing block 4...
+[2026-12-09 15:54:17] [INFO] Limiting to 3 concepts (of 10 total in block)
+[2026-12-09 15:54:17] [INFO] New run created: RUN-20261209-155417-bloque4-Arquitectura-de-software
+[2026-12-09 15:54:17] [INFO] DRY RUN - Plan:
+[2026-12-09 15:54:31] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 15:54:31] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 15:54:31] [INFO] Block name: Arquitectura de software
+[2026-12-09 15:54:31] [INFO] Analyzing block 4...
+[2026-12-09 15:54:32] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 15:54:32] [INFO] New run created: RUN-20261209-155432-bloque4-Arquitectura-de-software
+[2026-12-09 15:54:33] [INFO] Researching: Qué es arquitectura y qué decisiones incluye
+[2026-12-09 15:54:33] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 15:58:41] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 15:58:41] [INFO] All concepts processed
+[2026-12-09 15:58:41] [INFO] Generating final report
+[2026-12-09 16:22:44] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 16:22:44] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 16:22:44] [INFO] Block name: Arquitectura de software
+[2026-12-09 16:22:44] [INFO] Analyzing block 4...
+[2026-12-09 16:22:46] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 16:22:46] [INFO] New run created: RUN-20261209-162246-bloque4-Arquitectura-de-software
+[2026-12-09 16:22:46] [INFO] Researching: Qué es arquitectura y qué decisiones incluye
+[2026-12-09 16:22:46] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 16:28:09] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 16:28:09] [INFO] All concepts processed
+[2026-12-09 16:28:09] [INFO] Generating final report
+[2026-12-09 16:37:56] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 16:37:56] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 16:37:56] [INFO] Block name: Arquitectura de software
+[2026-12-09 16:37:56] [INFO] Analyzing block 4...
+[2026-12-09 16:37:57] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 16:37:58] [INFO] New run created: RUN-20261209-163757-bloque4-Arquitectura-de-software
+[2026-12-09 16:37:58] [INFO] DRY RUN - Plan:
+[2026-12-09 16:40:22] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 16:40:22] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 16:40:22] [INFO] Block name: Arquitectura de software
+[2026-12-09 16:40:22] [INFO] Analyzing block 4...
+[2026-12-09 16:40:23] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 16:40:23] [INFO] New run created: RUN-20261209-164023-bloque4-Arquitectura-de-software
+[2026-12-09 16:40:23] [INFO] Researching: Qué es arquitectura y qué decisiones incluye
+[2026-12-09 16:40:23] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 16:43:35] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 16:43:35] [INFO] All concepts processed
+[2026-12-09 16:43:35] [INFO] Generating final report
+[2026-12-09 16:50:44] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 16:50:44] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 16:50:44] [INFO] Block name: Arquitectura de software
+[2026-12-09 16:50:44] [INFO] Analyzing block 4...
+[2026-12-09 16:50:46] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 16:50:46] [INFO] New run created: RUN-20261209-165046-bloque4-Arquitectura-de-software
+[2026-12-09 16:50:46] [INFO] Researching: Qué es arquitectura y qué decisiones incluye
+[2026-12-09 16:50:46] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 16:55:03] [ERROR] Task failed: No se encuentra ningún parámetro de posición que acepte el argumento 'research.md'.
+[2026-12-09 16:55:03] [INFO] All concepts processed
+[2026-12-09 16:55:03] [INFO] Generating final report
+[2026-12-09 16:59:49] [INFO] === SEKB Multi-Agent Orchestrator Started ===
+[2026-12-09 16:59:49] [INFO] Block: 4 | Model: nvidia/nvidia/nemotron-3-ultra-550b-a55b | Concurrency: 1 (note: sequential execution in v1, parallelism planned for v2)
+[2026-12-09 16:59:50] [INFO] Block name: Arquitectura de software
+[2026-12-09 16:59:50] [INFO] Analyzing block 4...
+[2026-12-09 16:59:52] [INFO] Limiting to 1 concepts (of 10 total in block)
+[2026-12-09 16:59:52] [INFO] New run created: RUN-20261209-165952-bloque4-Arquitectura-de-software
+[2026-12-09 16:59:52] [INFO] Researching: Qué es arquitectura y qué decisiones incluye
+[2026-12-09 16:59:52] [INFO] Invoking subagent (native): sekb-researcher (attempt 1)
+[2026-12-09 17:05:49] [ERROR] Subagent sekb-researcher exited with code -1073741510. Errors: [0m
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâœ± [0mGlob "**/*" [90min . Â· 100 matches[0m
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 01-mapas/MOC - Arquitectura.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 04-plantillas/architecture.md 
+[0mâ†’ [0mRead 04-plantillas/concept.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 01-mapas/MOC - Fundamentos.md 
+[0mâ†’ [0mRead 03-fuentes/IEEE 1471 - Arquitectura de sistemas.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 02-conocimiento/conceptos/AbstracciÃ³n, modularidad y separaciÃ³n de responsabilidades.md 
+[0mâ†’ [0mRead 02-conocimiento/conceptos/Sistemas, componentes e interfaces.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 02-conocimiento/conceptos/Atributos de calidad y restricciones.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 03-fuentes/SWEBOK Guide v4.0 - IEEE Computer Society.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+[0mâ†’ [0mRead 03-fuentes/IEEE 610.12-1990 - Glosario de terminologÃ­a de IngenierÃ­a del Software.md 
+> sekb-researcher Â· nvidia/nemotron-3-ultra-550b-a55b
+
+[2026-12-09 17:05:51] [INFO] Invoking subagent (native): sekb-researcher (attempt 2)

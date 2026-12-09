@@ -10,7 +10,7 @@ Mapa temático para notas enlazadas de Arquitectura de Software.
 
 ## Subtemas
 
-- [[Qué es arquitectura y qué decisiones incluye]] ⬜
+- [[Qué es arquitectura y qué decisiones incluye]] ✅
 - [[Atributos de calidad y trade-offs]] ⬜
 - [[Límites, módulos y dependencias]] ⬜
 - [[Arquitecturas en capas, hexagonal y limpia]] ⬜

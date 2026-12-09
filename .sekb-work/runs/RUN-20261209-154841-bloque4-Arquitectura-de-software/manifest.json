@@ -1,0 +1,218 @@
+﻿{
+    "run_id":  "RUN-20261209-154841-bloque4-Arquitectura-de-software",
+    "timestamp":  "2026-12-09T15:48:41.0268572+01:00",
+    "block":  "4",
+    "block_name":  "Arquitectura de software",
+    "status":  "in_progress",
+    "concepts":  [
+                     {
+                         "id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                         "title":  "QuÃ© es arquitectura y quÃ© decisiones incluye",
+                         "type":  "concept",
+                         "scopes":  "fundamentos",
+                         "status":  "pending",
+                         "dependencies":  [
+
+                                          ],
+                         "assigned_agent":  null,
+                         "attempts":  0,
+                         "results":  {
+                                         "research":  null,
+                                         "draft":  null,
+                                         "review":  null,
+                                         "audit":  null,
+                                         "final":  null
+                                     }
+                     },
+                     {
+                         "id":  "atributos-de-calidad-y-trade-offs",
+                         "title":  "Atributos de calidad y trade-offs",
+                         "type":  "concept",
+                         "scopes":  "fundamentos",
+                         "status":  "pending",
+                         "dependencies":  [
+
+                                          ],
+                         "assigned_agent":  null,
+                         "attempts":  0,
+                         "results":  {
+                                         "research":  null,
+                                         "draft":  null,
+                                         "review":  null,
+                                         "audit":  null,
+                                         "final":  null
+                                     }
+                     },
+                     {
+                         "id":  "la-mites-ma3dulos-y-dependencias",
+                         "title":  "LÃ­mites, mÃ³dulos y dependencias",
+                         "type":  "concept",
+                         "scopes":  "fundamentos",
+                         "status":  "pending",
+                         "dependencies":  [
+
+                                          ],
+                         "assigned_agent":  null,
+                         "attempts":  0,
+                         "results":  {
+                                         "research":  null,
+                                         "draft":  null,
+                                         "review":  null,
+                                         "audit":  null,
+                                         "final":  null
+                                     }
+                     }
+                 ],
+    "tasks":  [
+                  {
+                      "id":  "task-001",
+                      "concept_id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                      "phase":  "research",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-002",
+                      "concept_id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                      "phase":  "write",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-003",
+                      "concept_id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                      "phase":  "audit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-004",
+                      "concept_id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                      "phase":  "review",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-005",
+                      "concept_id":  "qua-es-arquitectura-y-qua-decisiones-incluye",
+                      "phase":  "finalaudit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-006",
+                      "concept_id":  "atributos-de-calidad-y-trade-offs",
+                      "phase":  "research",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-007",
+                      "concept_id":  "atributos-de-calidad-y-trade-offs",
+                      "phase":  "write",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-008",
+                      "concept_id":  "atributos-de-calidad-y-trade-offs",
+                      "phase":  "audit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-009",
+                      "concept_id":  "atributos-de-calidad-y-trade-offs",
+                      "phase":  "review",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-010",
+                      "concept_id":  "atributos-de-calidad-y-trade-offs",
+                      "phase":  "finalaudit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-011",
+                      "concept_id":  "la-mites-ma3dulos-y-dependencias",
+                      "phase":  "research",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-012",
+                      "concept_id":  "la-mites-ma3dulos-y-dependencias",
+                      "phase":  "write",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-013",
+                      "concept_id":  "la-mites-ma3dulos-y-dependencias",
+                      "phase":  "audit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-014",
+                      "concept_id":  "la-mites-ma3dulos-y-dependencias",
+                      "phase":  "review",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-015",
+                      "concept_id":  "la-mites-ma3dulos-y-dependencias",
+                      "phase":  "finalaudit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  }
+              ]
+}

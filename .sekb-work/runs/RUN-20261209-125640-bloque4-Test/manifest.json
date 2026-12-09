@@ -1,0 +1,82 @@
+﻿{
+    "run_id":  "RUN-20261209-125640-bloque4-Test",
+    "timestamp":  "2026-12-09T12:56:40.7081698+01:00",
+    "block":  "4",
+    "block_name":  "Test",
+    "status":  "in_progress",
+    "concepts":  [
+                     {
+                         "id":  "test-1",
+                         "title":  "Test Concept",
+                         "type":  "concept",
+                         "scopes":  [
+                                        "fundamentos"
+                                    ],
+                         "status":  "pending",
+                         "dependencies":  [
+
+                                          ],
+                         "assigned_agent":  null,
+                         "attempts":  0,
+                         "results":  {
+                                         "research":  null,
+                                         "draft":  null,
+                                         "review":  null,
+                                         "audit":  null,
+                                         "final":  null
+                                     }
+                     }
+                 ],
+    "tasks":  [
+                  {
+                      "id":  "task-001",
+                      "concept_id":  "test-1",
+                      "phase":  "research",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-002",
+                      "concept_id":  "test-1",
+                      "phase":  "write",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-003",
+                      "concept_id":  "test-1",
+                      "phase":  "audit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-004",
+                      "concept_id":  "test-1",
+                      "phase":  "review",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  },
+                  {
+                      "id":  "task-005",
+                      "concept_id":  "test-1",
+                      "phase":  "finalaudit",
+                      "status":  "queued",
+                      "started_at":  null,
+                      "completed_at":  null,
+                      "error":  null,
+                      "result_path":  null
+                  }
+              ]
+}

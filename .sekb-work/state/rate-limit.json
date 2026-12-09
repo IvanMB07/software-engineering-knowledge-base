@@ -1,0 +1,19 @@
+﻿{
+    "bucket":  {
+                   "capacity":  40,
+                   "tokens":  39,
+                   "refill_rate":  0.6667,
+                   "last_refill":  "2026-12-09T17:05:51.5263650+01:00"
+               },
+    "concurrency":  {
+                        "current":  3,
+                        "max":  3,
+                        "reserved_for_orchestrator":  1
+                    },
+    "stats":  {
+                  "total_requests":  99,
+                  "total_429_errors":  0,
+                  "total_retries":  0,
+                  "current_backoff":  0
+              }
+}
