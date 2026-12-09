@@ -30,6 +30,7 @@ Sistema personal y estructurado para aprender, conectar y aplicar conocimiento d
 - [[01-mapas/MOC - Operaciones y DevOps|Entrega, operación y evolución]]
 - [[01-mapas/MOC - Gestión y Procesos|Procesos, equipos y gestión]]
 - [[01-mapas/MOC - Herramientas y Tecnologías|Tecnologías y herramientas]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a la Ingeniería del Software (transversal)]]
 
 ## Modelo de conocimiento
 
