@@ -182,9 +182,11 @@ foreach($file in $files){
     if(($fenceCount % 2) -ne 0){ $issues += "Bloques de código Markdown sin cerrar: $relPath" }
 
     $lineNumber = 0
+    $insideFence = $false
     foreach($line in ($content -split "\r?\n")){
         $lineNumber++
-        if($line -match '\[![^\]]+\]' -and $line -notmatch '^\s*>\s*\[![^\]]+\]'){
+        if($line -match '^\s*```'){ $insideFence = -not $insideFence; continue }
+        if(-not $insideFence -and $line -match '\[![^\]]+\]' -and $line -notmatch '^\s*>\s*\[![^\]]+\]'){
             $issues += "Callout con sintaxis incorrecta en ${relPath}:$lineNumber"
         }
     }
