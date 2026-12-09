@@ -1,4 +1,15 @@
-﻿\r\n# Software e Ingeniería del Software
+﻿---
+tipo: concept
+ambitos:
+  - fundamentos
+estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
+  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+---
+
+# Software e Ingeniería del Software
 
 El **software** es el conjunto de programas y elementos relacionados que permiten que un sistema realice funciones útiles y pueda construirse, ejecutarse, utilizarse y mantenerse. La **Ingeniería del Software** es la disciplina que aplica conocimientos, métodos y prácticas de forma sistemática para desarrollar, operar y evolucionar ese software.
 
@@ -83,16 +94,11 @@ La Ingeniería del Software conecta la necesidad de las personas con un producto
 
 ## Relaciones
 
-- [[Mapa de cobertura de Ingeniería del Software]]
+- [[MOC - Fundamentos]]
 - [[Ciclo de vida y proceso de desarrollo]]
-- [[Requisitos funcionales y no funcionales]]
-- [[Atributos de calidad y restricciones]]
-- [[Calidad del software]]
+- [[Sistemas, componentes e interfaces]]
+- [[Abstracción, modularidad y separación de responsabilidades]]
+- [[Cohesión y acoplamiento]]
+- [[Complejidad y gestión de la complejidad]]
+- [[Deuda técnica]]
 - [[Evolución y mantenimiento del software]]
-
-
-
-
-
-
-

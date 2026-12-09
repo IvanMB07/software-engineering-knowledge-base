@@ -3,7 +3,7 @@ tipo: principle
 ambitos:
   - fundamentos
   - arquitectura
-  - diseno
+  - diseño
   - gestion
 estado: draft
 fuentes:

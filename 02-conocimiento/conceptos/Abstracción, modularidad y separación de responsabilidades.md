@@ -3,7 +3,7 @@ tipo: principle
 ambitos:
   - fundamentos
   - arquitectura
-  - diseno
+  - diseño
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"

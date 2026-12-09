@@ -28,13 +28,13 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
 | Software e Ingeniería del Software | concept | ✅ | [[Software e Ingeniería del Software]] |
-| Ciclo de vida y proceso de desarrollo | concept | ⬜ | |
-| Sistemas, componentes e interfaces | concept | ⬜ | |
-| Abstracción, modularidad y separación de responsabilidades | principle | ⬜ | |
-| Cohesión y acoplamiento | concept | ⬜ | |
-| Complejidad y gestión de la complejidad | concept | ⬜ | |
-| Deuda técnica | concept | ⬜ | |
-| Evolución y mantenimiento del software | concept | ⬜ | [[Evolución y mantenimiento del software]] |
+| Ciclo de vida y proceso de desarrollo | concept | ✅ | [[Ciclo de vida y proceso de desarrollo]] |
+| Sistemas, componentes e interfaces | concept | ✅ | [[Sistemas, componentes e interfaces]] |
+| Abstracción, modularidad y separación de responsabilidades | principle | ✅ | [[Abstracción, modularidad y separación de responsabilidades]] |
+| Cohesión y acoplamiento | concept | ✅ | [[Cohesión y acoplamiento]] |
+| Complejidad y gestión de la complejidad | principle | ✅ | [[Complejidad y gestión de la complejidad]] |
+| Deuda técnica | concept | ✅ | [[Deuda técnica]] |
+| Evolución y mantenimiento del software | concept | ✅ | [[Evolución y mantenimiento del software]] |
 
 **MOC relacionado:** [[MOC - Fundamentos]]
 
