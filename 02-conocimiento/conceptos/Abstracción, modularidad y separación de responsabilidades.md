@@ -310,3 +310,6 @@ class EmailNotificationService implements NotificationService { ... }
 - [[Patrones de diseño]]
 - [[Decisiones arquitectónicas y ADR]]
 - [[Refactorización]]
+- [[Stakeholders y usuarios]]
+- [[Requisitos funcionales y no funcionales]]
+- [[Historias de usuario y casos de uso]]

@@ -296,3 +296,6 @@ La arquitectura de un sistema de software **es, fundamentalmente, el diseño de 
 - [[Comunicación síncrona y asíncrona]]
 - [[Eventos y mensajería]]
 - [[Decisiones arquitectónicas y ADR]]
+- [[Stakeholders y usuarios]]
+- [[Historias de usuario y casos de uso]]
+- [[Descubrimiento, análisis y especificación de requisitos]]

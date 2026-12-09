@@ -237,3 +237,5 @@ flowchart TD
 - [[Definition of Done y Quality Gates]]
 - [[Gestión de riesgos en proyectos de software]]
 - [[Evolución y mantenimiento del software]]
+- [[Atributos de calidad y restricciones]]
+- [[Priorización y trazabilidad]]
