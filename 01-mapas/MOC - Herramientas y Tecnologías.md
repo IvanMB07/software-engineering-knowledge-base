@@ -24,3 +24,4 @@ Incluye lenguajes, paradigmas, frameworks, bibliotecas, herramientas de desarrol
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#10. Tecnologías y herramientas]]
 - [[01-mapas/MOC - Diseño y Construcción]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
