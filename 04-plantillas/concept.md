@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: concept
 ambitos: []  # ej: [fundamentos, arquitectura, patrones]
 estado: draft

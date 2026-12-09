@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: tool
 ambitos: []  # ej: [herramientas, devops, testing, calidad]
 estado: draft

@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: architecture
 ambitos: []  # ej: [arquitectura, distribuidos, cloud, seguridad]
 estado: draft

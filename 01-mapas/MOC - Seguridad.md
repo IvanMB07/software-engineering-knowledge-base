@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [seguridad]
 estado: draft

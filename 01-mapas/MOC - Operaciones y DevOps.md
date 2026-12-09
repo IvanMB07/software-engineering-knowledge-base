@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [devops, operaciones]
 estado: draft

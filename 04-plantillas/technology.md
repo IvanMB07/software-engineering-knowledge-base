@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: technology
 ambitos: []  # ej: [tecnologias, lenguajes, web, movil, cloud, ia]
 estado: draft

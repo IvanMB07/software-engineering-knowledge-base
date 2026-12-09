@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [herramientas, tecnologias]
 estado: draft

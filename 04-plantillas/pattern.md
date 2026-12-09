@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: pattern
 ambitos: []  # ej: [patrones, arquitectura, diseno, programacion]
 estado: draft

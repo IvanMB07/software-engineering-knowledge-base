@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: []  # ej: [fundamentos, arquitectura, testing, devops]
 estado: draft

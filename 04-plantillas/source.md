@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: source
 ambitos: []  # ej: [fundamentos, arquitectura, testing, metodologias]
 estado: draft

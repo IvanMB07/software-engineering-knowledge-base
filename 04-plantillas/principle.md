@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: principle
 ambitos: []  # ej: [arquitectura, calidad, seguridad, rendimiento]
 estado: draft

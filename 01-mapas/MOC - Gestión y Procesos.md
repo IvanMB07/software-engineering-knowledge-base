@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [gestion, metodologias]
 estado: draft

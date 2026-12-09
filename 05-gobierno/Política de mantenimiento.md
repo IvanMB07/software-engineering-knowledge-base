@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: concept
 ambitos: [mantenimiento, evolucion]
 estado: draft

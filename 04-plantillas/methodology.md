@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: methodology
 ambitos: []  # ej: [metodologias, gestion, producto]
 estado: draft

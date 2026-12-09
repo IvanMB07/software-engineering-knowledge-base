@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: concept
 ambitos: [metodologias, ia]
 estado: draft

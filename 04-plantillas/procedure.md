@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: procedure
 ambitos: []  # ej: [operaciones, devops, testing, seguridad]
 estado: draft
