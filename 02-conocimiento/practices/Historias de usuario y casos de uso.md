@@ -3,8 +3,8 @@ tipo: practice
 ambitos:
   - requisitos
   - metodologias
-  - agil
-  - analisis
+  - ágil
+  - análisis
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -209,6 +209,8 @@ flowchart TD
 - [[Priorización y trazabilidad]]
 - [[Validación de requisitos]]
 - [[Producto, alcance y valor]]
+- [[Sistemas, componentes e interfaces]]
+- [[Abstracción, modularidad y separación de responsabilidades]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[Cohn - User Stories Applied (2004)]]

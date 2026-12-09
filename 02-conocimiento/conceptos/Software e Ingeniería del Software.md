@@ -102,3 +102,5 @@ La Ingeniería del Software conecta la necesidad de las personas con un producto
 - [[Complejidad y gestión de la complejidad]]
 - [[Deuda técnica]]
 - [[Evolución y mantenimiento del software]]
+- [[Priorización y trazabilidad]]
+- [[Historias de usuario y casos de uso]]

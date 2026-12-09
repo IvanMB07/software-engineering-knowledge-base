@@ -204,6 +204,8 @@ Enfoque que centra el diseño en el **progreso** que el usuario quiere lograr, n
 - [[Problema, necesidad y oportunidad]]
 - [[Requisitos funcionales y no funcionales]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
+- [[Sistemas, componentes e interfaces]]
+- [[Abstracción, modularidad y separación de responsabilidades]]
 - [[ISO/IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]

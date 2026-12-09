@@ -152,6 +152,8 @@ flowchart TD
 - [[Historias de usuario y casos de uso]]
 - [[Validación de requisitos]]
 - [[Producto, alcance y valor]]
+- [[Deuda técnica]]
+- [[Complejidad y gestión de la complejidad]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[ISO/IEC 12207 - Ciclo de vida del software]]

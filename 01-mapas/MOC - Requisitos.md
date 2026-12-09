@@ -1,6 +1,6 @@
 ---
 tipo: map
-ambitos: [requisitos, analisis]
+ambitos: [requisitos, análisis]
 estado: draft
 ---
 

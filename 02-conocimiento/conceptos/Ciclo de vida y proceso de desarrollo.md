@@ -223,3 +223,4 @@ El ciclo de vida no es una gabardina que hay que ponerse tal cual; es un **esque
 - [[Decisiones arquitectónicas y ADR]]
 - [[Verificación y validación]]
 - [[Gestión de riesgos]]
+- [[Validación de requisitos]]

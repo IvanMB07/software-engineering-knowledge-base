@@ -124,6 +124,8 @@ La idea central es que **validar temprano y continuamente** (shift-left validati
 - [[Priorización y trazabilidad]]
 - [[Historias de usuario y casos de uso]]
 - [[Producto, alcance y valor]]
+- [[Evolución y mantenimiento del software]]
+- [[Ciclo de vida y proceso de desarrollo]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[IEEE 1012 - Verificación y validación de software]]

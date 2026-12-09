@@ -173,3 +173,6 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 - [[Gestión de dependencias y obsolescencia]]
 - [[Métricas DORA y SPACE]]
 - [[Observabilidad: logs, métricas y trazas]]
+- [[Validación de requisitos]]
+- [[Producto, alcance y valor]]
+- [[Priorización y trazabilidad]]

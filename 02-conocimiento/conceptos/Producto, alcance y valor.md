@@ -267,6 +267,8 @@ flowchart TD
 - [[Priorización y trazabilidad]]
 - [[Historias de usuario y casos de uso]]
 - [[Validación de requisitos]]
+- [[Software e Ingeniería del Software]]
+- [[Evolución y mantenimiento del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO/IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
