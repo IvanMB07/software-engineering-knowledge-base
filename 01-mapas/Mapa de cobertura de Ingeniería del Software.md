@@ -63,13 +63,13 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Modelado y diseño de software | concept | ⬜ | |
-| Diseño orientado a objetos y otros paradigmas | concept | ⬜ | |
-| API y contratos | concept | ⬜ | |
-| Manejo de errores | practice | ⬜ | |
-| Estado y concurrencia | concept | ⬜ | |
+| Modelado y diseño de software | concept | ✅ | [[Modelado y diseño de software]] |
+| Diseño orientado a objetos y otros paradigmas | concept | ✅ | [[Diseño orientado a objetos y otros paradigmas]] |
+| API y contratos | concept | ✅ | [[API y contratos]] |
+| Manejo de errores | practice | ✅ | [[Manejo de errores]] |
+| Estado y concurrencia | concept | ✅ | [[Estado y concurrencia]] |
 | Inmutabilidad | principle | ⬜ | |
-| Patrones de diseño | pattern | ⬜ | |
+| Patrones de diseño | pattern | ✅ | [[Patrones de diseño]] |
 | Principios de diseño | principle | ⬜ | |
 | Legibilidad y mantenibilidad del código | practice | ⬜ | |
 | Refactorización | practice | ⬜ | |
@@ -82,7 +82,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Qué es arquitectura y qué decisiones incluye | concept | ⬜ | |
+| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[Qué es arquitectura y qué decisiones incluye]] |
 | Atributos de calidad y trade-offs | concept | ⬜ | |
 | Límites, módulos y dependencias | concept | ⬜ | |
 | Arquitecturas en capas, hexagonal y limpia | architecture | ⬜ | |

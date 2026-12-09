@@ -1,4 +1,4 @@
----
+﻿---
 tipo: map
 ambitos: [calidad, testing]
 estado: draft
@@ -6,9 +6,7 @@ estado: draft
 
 # MOC - Calidad y Testing
 
-Este bloque aborda cómo evaluar si un producto software cumple sus requisitos y alcanza el nivel de calidad esperado. La calidad se considera una propiedad del producto y del proceso, mientras que las pruebas y revisiones aportan evidencias para valorar esa calidad.
-
-Incluye verificación y validación, niveles y tipos de pruebas, dobles de prueba, comprobabilidad, métricas, rendimiento, seguridad e integración continua. También conecta las prácticas de construcción con la detección temprana de defectos y la mejora continua.
+Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
 
 ## Subtemas
 
@@ -22,11 +20,8 @@ Incluye verificación y validación, niveles y tipos de pruebas, dobles de prueb
 - [[Pruebas de rendimiento y seguridad]] ⬜
 - [[Revisión de código]] ⬜
 - [[Integración continua y calidad automatizada]] ⬜
+- [[Manejo de errores]] ✅
 
 ## Véase también
 
-- [[01-mapas/Mapa de cobertura de Ingeniería del Software#6. Verificación, pruebas y calidad]]
-- [[01-mapas/MOC - Diseño y Construcción]]
-- [[01-mapas/MOC - Seguridad]]
-- [[01-mapas/MOC - Operaciones y DevOps]]
-- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
+- [[Mapa de cobertura de Ingeniería del Software#6-verificación-pruebas-y-calidad]]

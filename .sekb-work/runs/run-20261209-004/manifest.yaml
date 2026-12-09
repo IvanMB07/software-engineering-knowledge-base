@@ -1,0 +1,53 @@
+run_id: "run-20261209-004"
+created_at: "2026-12-09T23:25:00"
+branch: "orquestacionAgentes"
+block: 3
+block_name: "Diseño y construcción de software"
+concepts:
+  - id: "concept-001"
+    title: "Diseño orientado a objetos y otros paradigmas"
+    type: "concept"
+    ambitos: ["diseño", "fundamentos"]
+    estado: "inbox"
+    status: "draft_done"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-004/staging/diseno-orientado-a-objetos-y-otros-paradigmas.md"
+    audit_path: ""
+    review_path: ""
+    final_path: ""
+    correction_cycles: 0
+    max_corrections: 3
+  - id: "concept-002"
+    title: "API y contratos"
+    type: "concept"
+    ambitos: ["diseño", "arquitectura"]
+    estado: "inbox"
+    status: "draft_done"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-004/staging/api-y-contratos.md"
+    audit_path: ""
+    review_path: ""
+    final_path: ""
+    correction_cycles: 0
+    max_corrections: 3
+  - id: "concept-003"
+    title: "Estado y concurrencia"
+    type: "concept"
+    ambitos: ["diseño", "calidad"]
+    estado: "inbox"
+    status: "draft_done"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-004/staging/estado-y-concurrencia.md"
+    audit_path: ""
+    review_path: ""
+    final_path: ""
+    correction_cycles: 0
+    max_corrections: 3
+rate_limit:
+  capacity: 40
+  reserved: 8
+  used: 0
+  tokens_remaining: 32

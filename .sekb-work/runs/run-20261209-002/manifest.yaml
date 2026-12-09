@@ -1,0 +1,56 @@
+run_id: "run-20261209-002"
+created_at: "2026-12-09T19:04:00"
+branch: "orquestacionAgentes"
+block: 3
+block_name: "Diseño y construcción de software"
+concepts:
+  - id: "concept-001"
+    title: "Modelado y diseño de software"
+    type: "concept"
+    ambitos: ["diseño", "fundamentos"]
+    estado: "validated"
+    status: "integrated"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-002/staging/modelado-y-diseno-de-software.md"
+    audit_path: ".sekb-work/runs/run-20261209-002/audit.md"
+    review_path: ".sekb-work/runs/run-20261209-002/review.md"
+    final_path: "02-conocimiento/conceptos/modelado-y-diseno-de-software.md"
+    correction_cycles: 0
+    max_corrections: 3
+    integrated_at: "2026-12-09T19:35:00"
+  - id: "concept-002"
+    title: "Patrones de diseño"
+    type: "pattern"
+    ambitos: ["patrones", "diseño"]
+    estado: "validated"
+    status: "integrated"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-002/staging/patrones-de-diseno.md"
+    audit_path: ".sekb-work/runs/run-20261209-002/audit.md"
+    review_path: ".sekb-work/runs/run-20261209-002/review.md"
+    final_path: "02-conocimiento/patrones/patrones-de-diseno.md"
+    correction_cycles: 0
+    max_corrections: 3
+    integrated_at: "2026-12-09T19:35:00"
+  - id: "concept-003"
+    title: "Manejo de errores"
+    type: "practice"
+    ambitos: ["calidad", "diseño"]
+    estado: "validated"
+    status: "integrated"
+    dependencies: []
+    research_path: "research-completed"
+    draft_path: ".sekb-work/runs/run-20261209-002/staging/manejo-de-errores.md"
+    audit_path: ".sekb-work/runs/run-20261209-002/audit.md"
+    review_path: ".sekb-work/runs/run-20261209-002/review.md"
+    final_path: "02-conocimiento/practicas/manejo-de-errores.md"
+    correction_cycles: 0
+    max_corrections: 3
+    integrated_at: "2026-12-09T19:35:00"
+rate_limit:
+  capacity: 40
+  reserved: 8
+  used: 0
+  tokens_remaining: 32

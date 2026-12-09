@@ -102,7 +102,7 @@ Script `audit.ps1` que verifica:
 
 | Agente | Rol | Modelo | Modo | Permisos clave |
 |--------|-----|--------|------|----------------|
-| `sekb-orchestrator` | Principal - Planifica, coordina, integra | NVIDIA Nemotron 3 Ultra (heredado) | primary | read, write (staging), subagent delegation, git (read) |
+| `sekb-orchestrator` | Principal - Planifica, coordena, integra | NVIDIA Nemotron 3 Ultra (heredado) | primary | read, write (staging), subagent delegation, git (read) |
 | `sekb-researcher` | Investigación técnica con fuentes | NVIDIA Nemotron 3 Ultra | subagent | read, web search, no write |
 | `sekb-writer` | Redacción de notas en staging | NVIDIA Nemotron 3 Ultra | subagent | write (staging only), read templates |
 | `sekb-reviewer` | Revisión técnica independiente | NVIDIA Nemotron 3 Ultra | subagent | read only |
@@ -126,10 +126,18 @@ Script `audit.ps1` que verifica:
 ├── runs/
 │   └── RUN-{timestamp}-{block}/
 │       ├── manifest.yaml      # Bloque, conceptos, dependencias
-│       ├── tasks/
+│       ├── tasks/             # Una subcarpeta por concepto
+│       │   └── {concept-id}/
+│       │       ├── task.yaml
+│       │       ├── research.md
+│       │       ├── draft.md
+│       │       ├── review.md
+│       │       ├── audit.md
+│       │       └── final.md
 │       ├── results/
 │       └── report.md
-├── staging/
+├── staging/                   # Notas pendientes de integración
+│   └── {concept-id}.md
 ├── state/
 │   ├── rate-limit.json        # Token bucket estado actual
 │   └── last-run.yaml          # Para recuperación

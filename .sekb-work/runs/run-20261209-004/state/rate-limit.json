@@ -1,0 +1,8 @@
+{
+  "capacity": 40,
+  "reserved": 8,
+  "used": 0,
+  "tokens_remaining": 32,
+  "last_refill": "2026-12-09T23:25:00",
+  "requests_log": []
+}
