@@ -29,3 +29,4 @@ Reúne estilos arquitectónicos, modularidad a escala de sistema, sistemas distr
 - [[01-mapas/MOC - Diseño y Construcción]]
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
