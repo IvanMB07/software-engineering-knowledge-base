@@ -202,8 +202,6 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## 11. IA aplicada a la Ingeniería del Software
 
-Este bloque transversal organiza las aplicaciones de IA en las actividades y disciplinas de ingeniería. No describe los fundamentos de la IA ni constituye una fase independiente del ciclo de vida; conecta prácticas y casos de uso con las áreas en las que pueden aportar valor.
-
 | Ámbito de aplicación | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
 | Descubrimiento y análisis de requisitos | practice | ⬜ | |
