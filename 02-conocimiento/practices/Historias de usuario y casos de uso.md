@@ -163,7 +163,7 @@ Y se envía email de confirmación
 
 ```mermaid
 flowchart TD
-    A[Problema / Necesidad\n(Oportunidad)] --> B[Actor-Goal List\n(Cockburn) / Impact Mapping]
+    A["Problema / Necesidad<br/>(Oportunidad)"] --> B["Actor-Goal List<br/>(Cockburn) / Impact Mapping"]
     B --> C{¿Flujo complejo\n/múltiples alternativas?}
     C -->|Sí| D[Caso de uso Sea Level\nFlujo principal + Extensiones]
     C -->|No| E[Historia de usuario\nFormato INVEST]

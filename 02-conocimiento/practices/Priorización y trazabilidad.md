@@ -112,7 +112,7 @@ Prioridad = CoD / Duración estimada  (≈ WSJF)
 
 ```mermaid
 flowchart TD
-    A[Backlog Priorizado\n(WSJF actualizado)] --> B[Sprint Planning\nSelección por capacidad]
+    A["Backlog Priorizado<br/>(WSJF actualizado)"] --> B[Sprint Planning\nSelección por capacidad]
     B --> C[Definition of Ready\nTrazabilidad: Req ID + ACs + Test IDs]
     C --> D[Desarrollo\nCommits referencian Req ID]
     D --> E[CI/CD Pipeline\nQuality Gates: tests, coverage, static analysis]

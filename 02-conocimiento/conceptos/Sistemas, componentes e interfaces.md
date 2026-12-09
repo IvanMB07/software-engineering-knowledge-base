@@ -162,9 +162,9 @@ flowchart LR
         end
         
         subgraph Datos[Capa de Datos]
-            PG[(PostgreSQL\nTransaccional)]
-            ES[(Elasticsearch\nBúsqueda)]
-            RED[(Redis\nCaché, Sesiones)]
+            PG[("PostgreSQL<br/>Transaccional")]
+            ES[("Elasticsearch<br/>Búsqueda")]
+            RED[("Redis<br/>Caché, Sesiones")]
             KAFKA[/Kafka\nEvent Bus/]
         end
         

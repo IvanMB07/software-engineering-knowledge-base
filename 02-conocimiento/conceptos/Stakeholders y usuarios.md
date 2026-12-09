@@ -96,10 +96,10 @@ flowchart TB
         BajoInteres2[Bajo Interés\nMONITOREAR\n- Comunidad OSS\n- Futuros mantenedores\n- Analistas mercado]
     end
     
-    AltoPoder --> AltoInteres
-    AltoPoder --> BajoInteres
-    BajoPoder --> AltoInteres2
-    BajoPoder --> BajoInteres2
+    Alto_Poder --> AltoInteres
+    Alto_Poder --> BajoInteres
+    Bajo_Poder --> AltoInteres2
+    Bajo_Poder --> BajoInteres2
 ```
 
 | Cuadrante | Acción | Ejemplos |
