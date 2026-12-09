@@ -27,3 +27,4 @@ Incluye modelado de amenazas, principios de seguridad, autenticación y autoriza
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/MOC - Calidad y Testing]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
