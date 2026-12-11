@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: practice
 ambitos: []  # ej: [metodologias, calidad, testing, gestion]
 estado: draft

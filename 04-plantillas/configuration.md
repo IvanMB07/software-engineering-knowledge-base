@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: configuration
 ambitos: []  # ej: [herramientas, calidad, devops, cloud]
 estado: draft

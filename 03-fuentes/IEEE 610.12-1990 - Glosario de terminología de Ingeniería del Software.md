@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: source
 ambitos: [fundamentos, terminologia]
 estado: draft

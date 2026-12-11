@@ -1,0 +1,70 @@
+# SEKB Multi-Agent Orchestrator - Rate Limit Configuration
+# NVIDIA API quota management via token bucket algorithm
+
+provider:
+  name: "nvidia"
+  base_url: "https://integrate.api.nvidia.com/v1"
+  api_key_env: "NVIDIA_API_KEY"
+  model: "nvidia/nemotron-3-ultra-550b-a55b"
+
+token_bucket:
+  capacity: 40              # Max requests per minute (RPM)
+  refill_rate: 0.6667       # Tokens per second (40/60)
+  initial_tokens: 40        # Start with full bucket
+  reserve_ratio: 0.20       # Reserve 20% for orchestrator (8 tokens)
+  
+concurrency:
+  default: 3                # Default concurrent subagents
+  max: 5                    # Absolute maximum
+  min: 1                    # Minimum (never go below)
+  reserved_for_orchestrator: 1  # Slots reserved for orchestrator own calls
+
+retry_policy:
+  max_attempts: 3
+  backoff:
+    base_seconds: 1
+    max_seconds: 30
+    multiplier: 2           # Exponential: 1s, 2s, 4s, 8s...
+    jitter: true            # Add random jitter to prevent thundering herd
+
+http_429_handling:
+  detect_patterns:
+    - "429"
+    - "rate limit"
+    - "quota exceeded"
+    - "too many requests"
+  on_429:
+    increment_error_counter: true
+    apply_backoff: true
+    reduce_concurrency_after: 3  # After 3 429s, reduce concurrency
+    concurrency_reduction_step: 1
+    min_concurrency: 1
+
+monitoring:
+  log_requests: true
+  log_errors: true
+  stats_file: ".sekb-work/state/rate-limit.json"
+  stats_flush_interval_seconds: 10
+
+# Per-agent token consumption estimates (for planning)
+agent_token_estimates:
+  researcher:
+    avg_requests_per_concept: 3
+    avg_input_tokens: 2000
+    avg_output_tokens: 3000
+  writer:
+    avg_requests_per_concept: 2
+    avg_input_tokens: 5000
+    avg_output_tokens: 4000
+  reviewer:
+    avg_requests_per_concept: 2
+    avg_input_tokens: 8000
+    avg_output_tokens: 2000
+  auditor:
+    avg_requests_per_concept: 1
+    avg_input_tokens: 5000
+    avg_output_tokens: 1500
+  orchestrator:
+    avg_requests_per_concept: 1
+    avg_input_tokens: 3000
+    avg_output_tokens: 1000

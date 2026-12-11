@@ -1,0 +1,126 @@
+# SEKB Multi-Agent Orchestrator - Quality Configuration
+# Defines review rubric, thresholds, and correction policies
+
+review_rubric:
+  criteria:
+    - name: "technical_correctness"
+      display_name: "Corrección técnica"
+      weight: 25
+      description: "Exactitud conceptual, sin errores factuales, trade-offs bien caracterizados"
+      evaluation_guide: |
+        - ¿Los conceptos, definiciones y explicaciones son técnicamente exactos?
+        - ¿No hay errores factuales, confusiones de términos o afirmaciones incorrectas?
+        - ¿Los trade-offs y limitaciones están bien caracterizados?
+    - name: "evidence_sources"
+      display_name: "Fundamentación y fuentes"
+      weight: 20
+      description: "Afirmaciones clave con fuentes trazables, fuentes primarias cuando procede"
+      evaluation_guide: |
+        - ¿Las afirmaciones clave tienen fuentes trazables?
+        - ¿Las fuentes son primarias/oficiales cuando el tema lo requiere?
+        - ¿Se distingue entre hecho, síntesis, recomendación y experiencia?
+        - ¿Incertidumbres marcadas explícitamente?
+    - name: "completeness"
+      display_name: "Completitud"
+      weight: 15
+      description: "Cubre la idea central sin gaps significativos"
+      evaluation_guide: |
+        - ¿Cubre la idea central sin gaps significativos?
+        - ¿Incluye contexto, explicación, ejemplo y límites según plantilla?
+        - ¿No hay secciones vacías sin justificación?
+    - name: "clarity"
+      display_name: "Claridad"
+      weight: 15
+      description: "Resumen inicial directo, términos explicados, estructura lógica"
+      evaluation_guide: |
+        - ¿Resumen inicial directo y comprensible?
+        - ¿Términos especializados explicados o enlazados?
+        - ¿Estructura lógica, encabezados descriptivos?
+        - ¿Ejemplos/código claros y anotados?
+    - name: "practical_examples"
+      display_name: "Ejemplos prácticos"
+      weight: 10
+      description: "Ejemplo desarrollado, analogía o código relevante cuando aporta valor"
+      evaluation_guide: |
+        - ¿Incluye ejemplo desarrollado, analogía o código cuando aporta valor?
+        - ¿El código indica lenguaje, versión, supuestos?
+        - ¿No es pseudocódigo presentado como probado?
+    - name: "sekb_coherence"
+      display_name: "Coherencia con SEKB"
+      weight: 10
+      description: "Tipo correcto, ámbitos válidos, enlaces internos, terminología consistente"
+      evaluation_guide: |
+        - ¿Tipo correcto según guía de tipos?
+        - ¿Ámbitos válidos del vocabulario controlado (1-4)?
+        - ¿Enlaces a notas existentes relevantes?
+        - ¿Terminología consistente con biblioteca?
+    - name: "documentation_quality"
+      display_name: "Calidad documental"
+      weight: 5
+      description: "YAML válido, Markdown portable, Mermaid válido, kebab-case"
+      evaluation_guide: |
+        - ¿Frontmatter YAML completo y válido?
+        - ¿Formato Markdown portable (Obsidian-compatible)?
+        - ¿Diagramas Mermaid válidos si se usan?
+        - ¿Nombres de archivo kebab-case?
+
+thresholds:
+  approval_score: 85
+  critical_defect_score: 0
+
+critical_defects:
+  - name: "fabricated_information"
+    description: "Información inventada: fuentes, URLs, autores, fechas, citas, resultados, código, ejecución"
+    action: "auto_reject"
+  - name: "fundamental_technical_error"
+    description: "Error técnico fundamental que invalida la utilidad de la nota"
+    action: "auto_reject"
+  - name: "plagiarism"
+    description: "Plagio o copia sin atribución"
+    action: "auto_reject"
+  - name: "security_violation"
+    description: "Violación de seguridad/credenciales"
+    action: "auto_reject"
+  - name: "source_contradiction"
+    description: "Contradicción directa con fuente primaria citada"
+    action: "auto_reject"
+
+correction_policy:
+  max_cycles: 3
+  track_fixed_defects: true
+  require_previous_fixed: true
+  final_rejection_on_max_cycles: true
+
+audit_checks:
+  deterministic:
+    - name: "valid_type"
+      description: "Tipo válido (uno de 15 oficiales)"
+      script: "audit.ps1"
+    - name: "valid_scopes"
+      description: "Ámbitos no vacíos, valores del vocabulario controlado"
+      script: "audit.ps1"
+    - name: "valid_state"
+      description: "Estado válido (inbox/draft/validated/deprecated)"
+      script: "audit.ps1"
+    - name: "required_sources"
+      description: "Fuentes obligatorias para 9 tipos versionables"
+      script: "audit.ps1"
+    - name: "valid_yaml"
+      description: "Sintaxis YAML correcta, sin frontmatters duplicados"
+      script: "audit.ps1"
+  
+  llm_validations:
+    - name: "file_naming"
+      description: "Archivo kebab-case descriptivo"
+    - name: "correct_location"
+      description: "Ubicación correcta según tipo"
+    - name: "semantic_duplicates"
+      description: "Sin duplicados semánticos en la base de conocimiento"
+    - name: "internal_links"
+      description: "Todos los enlaces [[...]] resuelven a archivo existente"
+    - name: "type_scope_consistency"
+      description: "Tipo y ámbitos consistentes con contenido"
+    - name: "moc_updates"
+      description: "Identifica MOCs que deben actualizarse"
+    - name: "frontmatter_quality"
+      description: "Propiedades snake_case, fechas ISO, listas YAML válidas"

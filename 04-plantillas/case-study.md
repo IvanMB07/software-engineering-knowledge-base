@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: case-study
 ambitos: []  # ej: [arquitectura, seguridad, rendimiento, evolucion, gestion]
 estado: draft

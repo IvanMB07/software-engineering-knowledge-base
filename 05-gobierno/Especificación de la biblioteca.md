@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: concept
 ambitos: [fundamentos, arquitectura]
 estado: draft

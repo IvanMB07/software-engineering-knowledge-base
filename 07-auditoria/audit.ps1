@@ -5,7 +5,9 @@ param(
 
 $types=@('concept','principle','pattern','practice','methodology','architecture','technology','tool','standard','procedure','configuration','case-study','decision','map','source')
 
-$files=Get-ChildItem $VaultPath -Recurse -Filter *.md
+$excludedPathPattern = '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+$files=Get-ChildItem $VaultPath -Recurse -Filter *.md -File -Force |
+    Where-Object { $_.FullName -notmatch $excludedPathPattern -and $_.DirectoryName -ne $VaultPath }
 Write-Output "Notas: $($files.Count)"
 
 $issues = @()
@@ -67,7 +69,7 @@ function Clean-Frontmatters {
 foreach($file in $files){
     $path = $file.FullName
     $relPath = $path.Substring($VaultPath.Length+1)
-    $isTemplate = $relPath -match '^04-plantillas\\'
+    $isTemplate = $relPath -match '^04-plantillas[\\/]'
     $t = Get-Content -Raw $path
     
     $tipoMatch = Get-Tipo $t
@@ -76,13 +78,13 @@ foreach($file in $files){
     if(-not $tipoMatch -or $types -notcontains $tipoMatch){
         $issues += "Sin tipo: $path"
         if($Fix){
-            $inferredType = if($relPath -match '^04-plantillas\\') { 'source' } 
-                          elseif($relPath -match '^01-mapas\\') { 'map' }
-                          elseif($relPath -match '^03-fuentes\\') { 'source' }
-                          elseif($relPath -match '^00-inicio\\') { 'map' }
-                          elseif($relPath -match '^05-gobierno\\') { 'concept' }
-                          elseif($relPath -match '^06-ia\\') { 'concept' }
-                          elseif($relPath -match '^07-auditoria\\') { 'concept' }
+            $inferredType = if($relPath -match '^04-plantillas[\\/]') { 'source' } 
+                          elseif($relPath -match '^01-mapas[\\/]') { 'map' }
+                          elseif($relPath -match '^03-fuentes[\\/]') { 'source' }
+                          elseif($relPath -match '^00-inicio[\\/]') { 'map' }
+                          elseif($relPath -match '^05-gobierno[\\/]') { 'concept' }
+                          elseif($relPath -match '^06-ia[\\/]') { 'concept' }
+                          elseif($relPath -match '^07-auditoria[\\/]') { 'concept' }
                           else { 'concept' }
             
             $newContent = Update-Field $t 'tipo' $inferredType
@@ -170,6 +172,56 @@ foreach($file in $files){
     }
 }
 
+# --- Auditoría estructural de Markdown y diagramas ---
+# Comprobaciones estáticas: no sustituyen la previsualización en Obsidian.
+$mermaidBlocks = 0
+$diagramTypes = 'flowchart|graph|sequenceDiagram|classDiagram|stateDiagram(?:-v2)?|erDiagram|journey|gantt|pie|gitGraph|mindmap|timeline|quadrantChart|xychart-beta|block-beta|packet-beta'
+
+foreach($file in $files){
+    $content = Get-Content -Raw -Encoding UTF8 $file.FullName
+    $relPath = $file.FullName.Substring($VaultPath.Length+1)
+    $fenceCount = [regex]::Matches($content, '(?m)^\s*```').Count
+    if(($fenceCount % 2) -ne 0){ $issues += "Bloques de código Markdown sin cerrar: $relPath" }
+
+    $lineNumber = 0
+    $insideFence = $false
+    foreach($line in ($content -split "\r?\n")){
+        $lineNumber++
+        if($line -match '^\s*```'){ $insideFence = -not $insideFence; continue }
+        if(-not $insideFence -and $line -match '\[![^\]]+\]' -and $line -notmatch '^\s*>\s*\[![^\]]+\]'){
+            $issues += "Callout con sintaxis incorrecta en ${relPath}:$lineNumber"
+        }
+    }
+
+    $mermaidMatches = [regex]::Matches($content, '(?ms)^\s*```mermaid\s*\r?\n(.*?)^\s*```\s*$')
+    $mermaidOpeners = [regex]::Matches($content, '(?m)^\s*```mermaid\s*$').Count
+    if($mermaidOpeners -ne $mermaidMatches.Count){ $issues += "Bloque Mermaid sin cierre o mal delimitado: $relPath" }
+
+    foreach($match in $mermaidMatches){
+        $mermaidBlocks++
+        $diagram = $match.Groups[1].Value
+        $firstLine = (($diagram -split "\r?\n" | Where-Object { $_.Trim() } | Select-Object -First 1) -as [string]).Trim()
+        if(-not $firstLine -or $firstLine -notmatch "^(?:$diagramTypes)\b"){ $issues += "Declaración inicial Mermaid no reconocida: $relPath" }
+        if([string]::IsNullOrWhiteSpace($diagram)){ $issues += "Diagrama Mermaid vacío: $relPath"; continue }
+        $subgraphs = [regex]::Matches($diagram, '(?m)^\s*subgraph\b').Count
+        $ends = [regex]::Matches($diagram, '(?m)^\s*end\s*$').Count
+        if($subgraphs -ne $ends){ $issues += "Bloques subgraph/end desequilibrados ($subgraphs/$ends): $relPath" }
+        $unsafeLabels = [regex]::Matches($diagram, '(?m)^\s*[A-Za-z_][A-Za-z0-9_]*\[(?!["(])[^\]\r\n]*\([^\]\r\n]*\)[^\]\r\n]*\]')
+        foreach($unsafe in $unsafeLabels){ $issues += "Etiqueta Mermaid con paréntesis sin comillas ($($unsafe.Value.Trim())): $relPath" }
+        $subgraphIds = @([regex]::Matches($diagram, '(?m)^\s*subgraph\s+([A-Za-z_][A-Za-z0-9_]*)') | ForEach-Object { $_.Groups[1].Value })
+        foreach($subgraphId in $subgraphIds){
+            $baseId = $subgraphId -replace '_',''
+            $wrongReference = [regex]::Escape($baseId)
+            if($baseId -ne $subgraphId -and $diagram -match "(?m)^\s*$wrongReference\s*(?:-->|---|-.->|==>)"){
+                $issues += "Conexión Mermaid usa '$baseId' pero el subgraph se llama '$subgraphId': $relPath"
+            }
+        }
+    }
+}
+
+Write-Output "Diagramas Mermaid revisados: $mermaidBlocks"
+Write-Output "Comprobaciones: fences Markdown, callouts, bloques Mermaid, subgraph/end y etiquetas con paréntesis."
+
 if($issues.Count -gt 0){
     Write-Warning "Problemas encontrados: $($issues.Count)"
     $issues | ForEach-Object { Write-Warning $_ }
@@ -180,3 +232,8 @@ if($issues.Count -gt 0){
 if($Fix){
     Write-Host "=== Correcciones aplicadas: $fixed ==="
 }
+
+if($issues.Count -gt 0){
+    exit 1
+}
+exit 0

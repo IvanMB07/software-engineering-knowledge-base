@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [herramientas, tecnologias]
 estado: draft
@@ -6,7 +6,9 @@ estado: draft
 
 # MOC - Herramientas y Tecnologías
 
-Mapa temático para notas enlazadas de Tecnologías y Herramientas.
+Este bloque organiza el conocimiento sobre las tecnologías y herramientas que se utilizan para desarrollar, probar, desplegar y operar software. No pretende ser un catálogo de productos: cada nota debe explicar el propósito de una tecnología o herramienta y el contexto en el que resulta adecuada.
+
+Incluye lenguajes, paradigmas, frameworks, bibliotecas, herramientas de desarrollo, plataformas cloud y sistemas de build, testing, observabilidad y seguridad. Se conecta con las áreas donde estas soluciones se aplican, para evitar que la tecnología quede separada de sus fundamentos y decisiones de ingeniería.
 
 ## Subtemas
 
@@ -19,4 +21,7 @@ Mapa temático para notas enlazadas de Tecnologías y Herramientas.
 
 ## Véase también
 
-- [[Mapa de cobertura de Ingeniería del Software#10-tecnologías-y-herramientas]]
+- [[01-mapas/Mapa de cobertura de Ingeniería del Software#10. Tecnologías y herramientas]]
+- [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]

@@ -1,0 +1,139 @@
+# Legacy agent mapping for the PowerShell orchestrator; native OpenCode agents live in .opencode/agents/
+# SEKB Multi-Agent Orchestrator - Agents Configuration
+# Maps agent roles to OpenCode agent configurations
+
+agents:
+  orchestrator:
+    role: "primary"
+    description: "Agente principal - Planifica, coordena, integra y reporta"
+    config_file: ".opencode/agents/sekb-orchestrator.json"
+    model_source: "env:SEKB_MODEL"
+    fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    permissions:
+      - read: "*"
+      - write: 
+          - ".sekb-work/**"
+          - "02-conocimiento/**"
+          - "01-mapas/**"
+      - subagent: 
+          - "sekb-researcher"
+          - "sekb-writer"
+          - "sekb-reviewer"
+          - "sekb-auditor"
+      - shell:
+          - "git status"
+          - "git diff*"
+          - "07-auditoria/audit.ps1*"
+      - deny:
+          - "git commit*"
+          - "git push*"
+          - "04-plantillas/**" (write)
+          - "05-gobierno/**" (write)
+    max_steps: 0  # No limit for primary
+
+  researcher:
+    role: "subagent"
+    description: "Investigación técnica con fuentes fiables"
+    config_file: ".opencode/agents/sekb-researcher.json"
+    model_source: "env:SEKB_MODEL"
+    fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    permissions:
+      - read: "*"
+      - shell: "web*"
+    max_steps: 15
+    timeout_minutes: 10
+
+  writer:
+    role: "subagent"
+    description: "Redacción de notas SEKB en staging"
+    config_file: ".opencode/agents/sekb-writer.json"
+    model_source: "env:SEKB_MODEL"
+    fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    permissions:
+      - read: "*"
+      - write: ".sekb-work/staging/**"
+      - read: "04-plantillas/**"
+    max_steps: 20
+    timeout_minutes: 15
+
+  reviewer:
+    role: "subagent"
+    description: "Revisión técnica independiente"
+    config_file: ".opencode/agents/sekb-reviewer.json"
+    model_source: "env:SEKB_MODEL"
+    fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    permissions:
+      - read: "*"
+    max_steps: 15
+    timeout_minutes: 10
+
+  auditor:
+    role: "subagent"
+    description: "Validación estructural y documental determinista"
+    config_file: ".opencode/agents/sekb-auditor.json"
+    model_source: "env:SEKB_MODEL"
+    fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+    permissions:
+      - read: "*"
+      - shell: "07-auditoria/audit.ps1*"
+    max_steps: 10
+    timeout_minutes: 5
+
+# Agent invocation patterns
+invocation:
+  researcher:
+    prompt_template: |
+      Investiga el concepto: {concept_title}
+      Tipo: {concept_type}
+      Ámbitos: {concept_scopes}
+      
+      Contexto: Este concepto pertenece al bloque {block_number} ({block_name}) de la SEKB.
+      Entrega research.md con: resumen ejecutivo, fuentes consultadas (tabla), hallazgos por dimensión,
+      nivel de confianza global, incertidumbres.
+      Usa fuentes primarias y oficiales. No inventes nada.
+  
+  writer:
+    prompt_template: |
+      Redacta la nota completa para: {concept_title}
+      Tipo: {concept_type}
+      Ámbitos: {concept_scopes}
+      Plantilla: 04-plantillas/{concept_type}.md
+      
+      Research disponible:
+      {research_content}
+      
+      Instrucciones: usa plantilla, YAML válido, estado draft, ejemplos cuando aporten,
+      enlaces wiki-style, referencia fuentes. Escribe en .sekb-work/staging/{concept_id}.md
+  
+  reviewer:
+    prompt_template: |
+      Revisa independientemente la nota: {concept_title}
+      Tipo: {concept_type}
+      Ámbitos: {concept_scopes}
+      
+      NOTA A REVISAR:
+      {note_content}
+      
+      RESEARCH DE REFERENCIA:
+      {research_content}
+      
+      Aplica rúbrica SEKB (pesos: técnica 25%, fuentes 20%, completitud 15%, claridad 15%,
+      ejemplos 10%, coherencia 10%, calidad 5%). Umbral: 85/100. Defectos críticos = rechazo.
+      Entrega review.md con puntuación, desglose, defectos, correcciones requeridas.
+  
+  auditor:
+    prompt_template: |
+      Audita la nota en: .sekb-work/staging/{concept_id}.md
+      Concepto: {concept_title}
+      Tipo: {concept_type}
+      Ámbitos: {concept_scopes}
+      
+      Ejecuta audit.ps1 y validaciones LLM (nomenclatura, ubicación, duplicados, enlaces,
+      relaciones, MOCs, frontmatter). Entrega audit.md con PASS/FAIL y detalle.
+
+# Model inheritance
+model_inheritance:
+  enabled: true
+  env_var: "SEKB_MODEL"
+  default: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  # All subagents inherit from this unless overridden

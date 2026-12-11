@@ -10,16 +10,17 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## Índice de bloques
 
-1. [[#1-fundamentos-de-ingeniería-del-software]] — Fundamentos de Ingeniería del Software
-2. [[#2-problemas-requisitos-y-producto]] — Problemas, requisitos y producto
-3. [[#3-diseño-y-construcción-de-software]] — Diseño y construcción de software
-4. [[#4-arquitectura-de-software]] — Arquitectura de software
-5. [[#5-datos-y-persistencia]] — Datos y persistencia
-6. [[#6-verificación-pruebas-y-calidad]] — Verificación, pruebas y calidad
-7. [[#7-seguridad-privacidad-y-confianza]] — Seguridad, privacidad y confianza
-8. [[#8-entrega-operación-y-evolución]] — Entrega, operación y evolución
-9. [[#9-procesos-equipo-y-gestión]] — Procesos, equipo y gestión
-10. [[#10-tecnologías-y-herramientas]] — Tecnologías y herramientas
+1. [[#1. Fundamentos de Ingeniería del Software]] — Fundamentos de Ingeniería del Software
+2. [[#2. Problemas, requisitos y producto]] — Problemas, requisitos y producto
+3. [[#3. Diseño y construcción de software]] — Diseño y construcción de software
+4. [[#4. Arquitectura de software]] — Arquitectura de software
+5. [[#5. Datos y persistencia]] — Datos y persistencia
+6. [[#6. Verificación, pruebas y calidad]] — Verificación, pruebas y calidad
+7. [[#7. Seguridad, privacidad y confianza]] — Seguridad, privacidad y confianza
+8. [[#8. Entrega, operación y evolución]] — Entrega, operación y evolución
+9. [[#9. Procesos, equipo y gestión]] — Procesos, equipo y gestión
+10. [[#10. Tecnologías y herramientas]] — Tecnologías y herramientas
+11. [[#11. IA aplicada a la Ingeniería del Software]] — IA aplicada a la Ingeniería del Software (área transversal)
 
 ---
 
@@ -36,7 +37,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Deuda técnica | concept | ✅ | [[Deuda técnica]] |
 | Evolución y mantenimiento del software | concept | ✅ | [[Evolución y mantenimiento del software]] |
 
-**MOC relacionado:** [[MOC - Fundamentos]]
+**MOC relacionado:** [[01-mapas/MOC - Fundamentos]]
 
 ---
 
@@ -54,7 +55,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Validación de requisitos | procedure | ✅ | [[Validación de requisitos]] |
 | Producto, alcance y valor | concept | ✅ | [[Producto, alcance y valor]] |
 
-**MOC relacionado:** [[MOC - Requisitos]]
+**MOC relacionado:** [[01-mapas/MOC - Requisitos]]
 
 ---
 
@@ -73,7 +74,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Legibilidad y mantenibilidad del código | practice | ✅ | [[Legibilidad y mantenibilidad del código]] |
 | Refactorización | practice | ✅ | [[Refactorización]] |
 
-**MOC relacionado:** [[MOC - Diseño y Construcción]]
+**MOC relacionado:** [[01-mapas/MOC - Diseño y Construcción]]
 
 ---
 
@@ -92,7 +93,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Resiliencia y tolerancia a fallos | architecture | ⬜ | |
 | Decisiones arquitectónicas y ADR | decision | ⬜ | |
 
-**MOC relacionado:** [[MOC - Arquitectura]]
+**MOC relacionado:** [[01-mapas/MOC - Arquitectura]]
 
 ---
 
@@ -109,7 +110,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Replicación y particionamiento | architecture | ⬜ | |
 | Integridad, retención y ciclo de vida de datos | practice | ⬜ | |
 
-**MOC relacionado:** [[MOC - Datos y Persistencia]]
+**MOC relacionado:** [[01-mapas/MOC - Datos y Persistencia]]
 
 ---
 
@@ -128,7 +129,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Revisión de código | practice | ⬜ | |
 | Integración continua y calidad automatizada | procedure | ⬜ | |
 
-**MOC relacionado:** [[MOC - Calidad y Testing]]
+**MOC relacionado:** [[01-mapas/MOC - Calidad y Testing]]
 
 ---
 
@@ -145,7 +146,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Privacidad y minimización de datos | concept | ⬜ | |
 | Registro seguro y respuesta a incidentes | procedure | ⬜ | |
 
-**MOC relacionado:** [[MOC - Seguridad]]
+**MOC relacionado:** [[01-mapas/MOC - Seguridad]]
 
 ---
 
@@ -163,7 +164,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Gestión de cambios y releases | procedure | ⬜ | |
 | Incidentes y aprendizaje operativo | practice | ⬜ | |
 
-**MOC relacionado:** [[MOC - Operaciones y DevOps]]
+**MOC relacionado:** [[01-mapas/MOC - Operaciones y DevOps]]
 
 ---
 
@@ -180,7 +181,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Revisiones y retrospectivas | procedure | ⬜ | |
 | Métricas de flujo y resultados | practice | ⬜ | |
 
-**MOC relacionado:** [[MOC - Gestión y Procesos]]
+**MOC relacionado:** [[01-mapas/MOC - Gestión y Procesos]]
 
 ---
 
@@ -195,9 +196,25 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Sistemas de build y CI/CD | tool | ⬜ | |
 | Herramientas de testing, observabilidad y seguridad | tool | ⬜ | |
 
-**MOC relacionado:** [[MOC - Herramientas y Tecnologías]]
+**MOC relacionado:** [[01-mapas/MOC - Herramientas y Tecnologías]]
 
 ---
+
+## 11. IA aplicada a la Ingeniería del Software
+
+| Ámbito de aplicación | Tipo sugerido | Estado | Nota |
+|---------|---------------|--------|------|
+| Descubrimiento y análisis de requisitos | practice | ⬜ | |
+| Diseño, modelado y arquitectura asistidos por IA | practice | ⬜ | |
+| Desarrollo, comprensión y refactorización de código | practice | ⬜ | |
+| Testing, verificación y aseguramiento de calidad | practice | ⬜ | |
+| Seguridad y análisis de vulnerabilidades | practice | ⬜ | |
+| Datos, documentación y gestión del conocimiento técnico | practice | ⬜ | |
+| DevOps, observabilidad y operaciones | practice | ⬜ | |
+| Gestión de proyectos, planificación y colaboración | practice | ⬜ | |
+| Mantenimiento, modernización y evolución del software | practice | ⬜ | |
+
+**MOC relacionado:** [[01-mapas/MOC - IA aplicada a la Ingeniería del Software]]
 
 ## Leyenda
 
@@ -207,13 +224,14 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## MOCs principales
 
-- [[MOC - Fundamentos]]
-- [[MOC - Requisitos]]
-- [[MOC - Diseño y Construcción]]
-- [[MOC - Arquitectura]]
-- [[MOC - Datos y Persistencia]]
-- [[MOC - Calidad y Testing]]
-- [[MOC - Seguridad]]
-- [[MOC - Operaciones y DevOps]]
-- [[MOC - Gestión y Procesos]]
-- [[MOC - Herramientas y Tecnologías]]
+- [[01-mapas/MOC - Fundamentos]]
+- [[01-mapas/MOC - Requisitos]]
+- [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - Arquitectura]]
+- [[01-mapas/MOC - Datos y Persistencia]]
+- [[01-mapas/MOC - Calidad y Testing]]
+- [[01-mapas/MOC - Seguridad]]
+- [[01-mapas/MOC - Operaciones y DevOps]]
+- [[01-mapas/MOC - Gestión y Procesos]]
+- [[01-mapas/MOC - Herramientas y Tecnologías]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software]]

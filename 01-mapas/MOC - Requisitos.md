@@ -6,7 +6,9 @@ estado: draft
 
 # MOC - Requisitos
 
-Mapa temático para notas enlazadas de Problemas, Requisitos y Producto.
+Este bloque se centra en comprender el problema que merece resolverse y traducir las necesidades de las partes interesadas en requisitos verificables. Conecta el descubrimiento del producto con su alcance, la especificación y la validación.
+
+Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar requisitos funcionales y atributos de calidad, priorizar necesidades y mantener la trazabilidad. Su objetivo es orientar desde la oportunidad inicial hasta la comprobación de que la solución responde a lo acordado.
 
 ## Subtemas
 
@@ -22,6 +24,7 @@ Mapa temático para notas enlazadas de Problemas, Requisitos y Producto.
 
 ## Véase también
 
-- [[Mapa de cobertura de Ingeniería del Software#2-problemas-requisitos-y-producto]]
-- [[MOC - Fundamentos]]
-- [[MOC - Diseño y Construcción]]
+- [[01-mapas/Mapa de cobertura de Ingeniería del Software#2. Problemas, requisitos y producto]]
+- [[01-mapas/MOC - Fundamentos]]
+- [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]

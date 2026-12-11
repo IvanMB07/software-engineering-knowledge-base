@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: standard
 ambitos: []  # ej: [calidad, seguridad, apis, datos]
 estado: draft

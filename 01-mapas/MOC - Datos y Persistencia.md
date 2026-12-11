@@ -6,7 +6,9 @@ estado: draft
 
 # MOC - Datos y Persistencia
 
-Mapa temático para notas enlazadas de Datos y Persistencia.
+Este bloque reúne los fundamentos y decisiones relacionados con la representación, almacenamiento, consulta y ciclo de vida de los datos. Su alcance abarca tanto el modelado lógico como las tecnologías y mecanismos que mantienen la información disponible y consistente.
+
+Incluye bases de datos relacionales y no relacionales, transacciones, índices, migraciones, caché, replicación, particionamiento e integridad. Se relaciona con Arquitectura por las decisiones de persistencia y con Seguridad por la protección y retención de la información.
 
 ## Subtemas
 
@@ -21,4 +23,7 @@ Mapa temático para notas enlazadas de Datos y Persistencia.
 
 ## Véase también
 
-- [[Mapa de cobertura de Ingeniería del Software#5-datos-y-persistencia]]
+- [[01-mapas/Mapa de cobertura de Ingeniería del Software#5. Datos y persistencia]]
+- [[01-mapas/MOC - Arquitectura]]
+- [[01-mapas/MOC - Seguridad]]
+- [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]

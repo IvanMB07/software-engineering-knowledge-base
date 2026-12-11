@@ -146,8 +146,8 @@ flowchart LR
     subgraph Código[Métricas de Código]
         CC[Ciclomática\n>10 ⚠️ >20 🔴]
         Cog[Cognitiva\n>15 ⚠️ >30 🔴]
-        Ca[Ca (Aferente)\n>20 ⚠️]
-        Ce[Ce (Eferente)\n>20 ⚠️]
+        Ca["Ca (Aferente)<br/>>20 ⚠️"]
+        Ce["Ce (Eferente)<br/>>20 ⚠️"]
         I[Inestabilidad\n>0.8 🔴]
         Cycles[Ciclos de dep.\n>0 🔴]
     end

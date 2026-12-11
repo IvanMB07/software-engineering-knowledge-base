@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: decision
 ambitos: []  # ej: [arquitectura, tecnologia, seguridad, calidad, gestion]
 estado: draft
