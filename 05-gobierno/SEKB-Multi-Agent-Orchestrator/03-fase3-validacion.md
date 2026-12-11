@@ -70,7 +70,7 @@ $concepts = @(
 $runId = .\state-manager.ps1 -Action init -Block "99" -BlockName "Test" -ConceptsJson $concepts
 
 # 2. Verificar manifest creado
-cat .\.sekb-work\runs\$runId\manifest.yaml
+cat .\.sekb-work\runs\$runId\manifest.json
 
 # 3. Update task
 .\state-manager.ps1 -Action update-task -RunId $runId -TaskConceptId "test-concept-1" -TaskPhase "research" -TaskStatus "running"
