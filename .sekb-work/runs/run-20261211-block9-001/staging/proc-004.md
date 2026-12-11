@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion", "equipo"]
+ambitos: ["gestion"]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"

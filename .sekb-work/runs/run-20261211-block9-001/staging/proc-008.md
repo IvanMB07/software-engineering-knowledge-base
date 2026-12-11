@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion", "metricas"]
+ambitos: ["gestion"]
 estado: draft
 fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
@@ -78,6 +78,5 @@ Contexto: equipo de producto con tablero Kanban (Backlog → Análisis → Desar
 
 - [[MOC - Procesos, equipo y gestión]]
 - [[Revisiones y retrospectivas]]
-- [[Observabilidad: logs, métricas y trazas]]
+- [[Observabilidad logs, métricas y trazas]]
 - [[Cobertura y límites de las métricas]]
-- [[MOC - Métricas y medición]]

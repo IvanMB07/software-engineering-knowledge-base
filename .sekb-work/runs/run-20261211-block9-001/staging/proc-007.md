@@ -4,11 +4,10 @@ ambitos: ["operaciones", "gestion"]
 estado: draft
 version: ""
 fuentes:
-  - "[[Scrum Guide - Sprint Retrospective]]"
-  - "[[Agile Retrospectives - Derby y Larsen]]"
-  - "[[Prime Directive - Norm Kerth]]"
-  - "[[ISO/IEC/IEEE 12207 - Ciclo de vida de software]]"
-  - "[[IEEE SWEBOK - Gestión de ingeniería de software]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
 ---
 
 # Revisiones y retrospectivas
@@ -62,10 +61,46 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 - **Acciones sin propietario ni fecha.** Asigna propietario y fecha de cierre a cada acción; las que no se cierran se revisan como bloqueo en la siguiente cadencia.
 - **Revisiones largas y sin preparación.** Reduce el tamaño de los artefactos a revisar, exige lectura previa y aplica time-box estricto.
 
+## Artefactos
+
+- Actas de revisión de código/pull requests con comentarios y decisiones de aprobación o rechazo.
+- Checklists de revisión por tipo de artefacto (código, requisitos, diseño, seguridad, despliegue).
+- Actas de retrospectiva de equipo con las acciones de mejora acordadas, propietario y fecha de cierre.
+- Tablero o registro de acciones de mejora con estado (pendiente, en curso, cerrada) y seguimiento de cierre.
+- Cronología y análisis de causa raíz de post-mortems tras incidentes severos.
+
+## Limitaciones
+
+- **El Prime Directive no elimina la responsabilidad individual por negligencia grave o conducta intencional; aplica a errores de juicio en contexto, no a incumplimientos deliberados.**
+- **Las retrospectivas no sustituyen a las revisiones de artefactos:** inspeccionan el proceso, no validan la corrección de un artefacto específico.
+- **Un máximo de 3 acciones por retrospectiva puede quedarse corto tras incidentes complejos; prioriza las de mayor impacto y deja el resto para la siguiente cadencia.**
+- **Requiere datos fiables:** sin métricas, logs o registros de defectos, las decisiones se basan en opiniones y el riesgo de acciones erróneas aumenta.
+
+## Ejemplo práctico
+
+Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos semanas.
+
+**Retrospectiva de fin de sprint (5 fases, Derby & Larsen):**
+
+1. **Preparar el escenario:** el facilitador recuerda el Prime Directive y establece el objetivo: mejorar la fluidez del sprint sin asignar culpas.
+2. **Recopilar datos:** el equipo revisa el tablero y observa que 4 de 8 historias quedaron en "Revisión" al final del sprint y 2 defectos escaparon a producción.
+3. **Generar ideas:** se identifican causas — el revisor senior es cuello de botella y no hay pruebas automáticas en la rama de feature.
+4. **Decidir qué hacer (máximo 3 acciones):**
+   - Acción 1: establecer límite de WIP de 2 en la columna "Revisión" y rotar el revisor cada semana (propietario: lead técnico, cierre: próximo sprint).
+   - Acción 2: añadir un paso de pruebas unitarias obligatorias en el pull request antes de pedir revisión (propietario: QA, cierre: próxima semana).
+   - Acción 3: programar un post-mortem blameless de los 2 defectos en producción (propietario: dueño del incidente, cierre: 3 días).
+5. **Cerrar la retrospectiva:** se acuerda verificar las 3 acciones en la retrospectiva del siguiente sprint.
+
+**Resultado:** en el siguiente sprint, todas las historias pasan revisión a tiempo y los defectos en producción se reducen a cero. Las acciones se marcan como cerradas en el tablero.
+
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Gestión de cambios y releases]]
 - [[Estrategias de branching y revisión]]
 - [[Incidentes y aprendizaje operativo]]
 - [[Métricas de flujo y resultados]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[IEEE 1074 - Procesos de ciclo de vida del software]]
+- [[CMMI v2.0 - Marco de madurez]]
