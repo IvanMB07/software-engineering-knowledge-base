@@ -97,10 +97,10 @@ El evento debe incluir un identificador estable, fecha, versión de esquema y da
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Comunicación síncrona y asíncrona]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
 - [[Microservicios]]
-- [[Monolitos y sistemas distribuidos]]
-- [[Resiliencia y tolerancia a fallos]]
-- [[API y contratos]]
-- [[Manejo de errores]]
-- [[Estado y concurrencia]]
+- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[api-y-contratos|API y contratos]]
+- [[manejo-de-errores|Manejo de errores]]
+- [[estado-y-concurrencia|Estado y concurrencia]]
