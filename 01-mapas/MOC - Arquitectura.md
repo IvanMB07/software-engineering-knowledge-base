@@ -11,21 +11,21 @@ Mapa temático para notas enlazadas de Arquitectura de Software. El bloque abord
 ## Subtemas
 
 - [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]] ✅
-- [[Atributos de calidad y trade-offs]] ✅
-- [[Límites, módulos y dependencias]] ✅
-- [[Arquitecturas en capas, hexagonal y limpia]] ✅
-- [[Monolitos y sistemas distribuidos]] ✅
+- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]] ✅
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]] ✅
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]] ✅
+- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]] ✅
 - [[Microservicios]] ✅
-- [[Comunicación síncrona y asíncrona]] ✅
-- [[Eventos y mensajería]] ✅
-- [[Resiliencia y tolerancia a fallos]] ✅
-- [[Decisiones arquitectónicas y ADR]] ✅
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]] ✅
+- [[eventos-y-mensajeria|Eventos y mensajería]] ✅
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]] ✅
+- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]] ✅
 
 ## Relaciones con otros bloques
 
 - **Requisitos y producto**: [[Atributos de calidad y restricciones]], [[Requisitos funcionales y no funcionales]].
 - **Fundamentos**: [[Sistemas, componentes e interfaces]], [[Abstracción, modularidad y separación de responsabilidades]], [[Cohesión y acoplamiento]].
-- **Diseño y construcción**: [[API y contratos]], [[Patrones de diseño]], [[Manejo de errores]], [[Estado y concurrencia]], [[Refactorización]].
+- **Diseño y construcción**: [[api-y-contratos|API y contratos]], [[patrones-de-diseno|Patrones de diseño]], [[manejo-de-errores|Manejo de errores]], [[estado-y-concurrencia|Estado y concurrencia]], [[refactorizacion|Refactorización]].
 - **Evolución**: [[Deuda técnica]], [[Evolución y mantenimiento del software]].
 
 ## Véase también
