@@ -2,7 +2,7 @@
 .SYNOPSIS
     State Manager for SEKB Multi-Agent Orchestrator - Module
 .DESCRIPTION
-    Handles manifest.yaml, task queue, and run state persistence.
+    Handles manifest.json, task queue, and run state persistence.
     Supports recovery from interruptions.
     This is a MODULE - only exports functions, no execution on import.
 .NOTES
