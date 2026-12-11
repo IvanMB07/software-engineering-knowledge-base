@@ -67,7 +67,7 @@ Una llamada entre módulos puede utilizar una interfaz pública y un contrato ex
 
 Un límite de módulo organiza responsabilidades dentro de una unidad de ejecución. Un límite de servicio introduce además una frontera de proceso, red, despliegue y operación. Convertir cada módulo en un microservicio puede añadir latencia, fallos parciales, contratos versionados, observabilidad distribuida y coordinación de datos.
 
-Por eso es frecuente empezar con un [[Monolitos y sistemas distribuidos|monolito modular]] y revisar la separación cuando existe una necesidad demostrable de despliegue independiente, escalado diferenciado, aislamiento u ownership organizativo. Los bounded contexts de Domain-Driven Design pueden ayudar a razonar sobre límites de dominio, pero no determinan automáticamente que cada contexto deba convertirse en un servicio.
+Por eso es frecuente empezar con un [[monolitos-y-sistemas-distribuidos|monolito modular]] y revisar la separación cuando existe una necesidad demostrable de despliegue independiente, escalado diferenciado, aislamiento u ownership organizativo. Los bounded contexts de Domain-Driven Design pueden ayudar a razonar sobre límites de dominio, pero no determinan automáticamente que cada contexto deba convertirse en un servicio.
 
 ## Señales de límites problemáticos
 
