@@ -196,5 +196,4 @@ public class DescuentoAplicador {
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-- [[Fowler - Refactoring (1990)]]
-- [[Martin - Clean Code (2008)]]
+
