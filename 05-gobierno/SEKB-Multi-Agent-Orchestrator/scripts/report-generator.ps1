@@ -175,10 +175,10 @@ if (Test-Path $rlPath) {
         "- Reintentos: $($rl.stats.total_retries)"
         "- Backoff actual: $($rl.stats.current_backoff)s"
         "- Concurrencia final: $($rl.concurrency.current)/$($rl.concurrency.max)"
-    ) -join "\`n"
+    ) -join [Environment]::NewLine
 }
 
-$report += "\`n$rlStats\`n\`n## Próximos Pasos Recomendados\`n"
+$report += [Environment]::NewLine + $rlStats + [Environment]::NewLine + [Environment]::NewLine + "## Próximos Pasos Recomendados" + [Environment]::NewLine
 
 if ($failed -gt 0) {
     $report += "- Revisar y resolver los $failed conceptos fallidos`n"
