@@ -98,6 +98,6 @@ estado: draft
 ## Enlaces
 
 - [[Ciclo de vida y proceso de desarrollo]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[Metodologías ágiles vs predictivas]]
