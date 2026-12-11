@@ -7,7 +7,8 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
 ---
 
 # Qué es arquitectura y qué decisiones incluye
@@ -18,7 +19,7 @@ La idea central es que la arquitectura no es "todo el diseño", sino el subconju
 
 ## Qué es arquitectura de software
 
-Existen definiciones complementarias que convergen en la misma idea. El estándar **IEEE 1471** (posteriormente adoptado como ISO/IEC/IEEE 42010) la describe como la *organización fundamental de un sistema, encarnada en sus componentes, sus relaciones entre sí y con el entorno, y los principios que guían su diseño y evolución*. **Bass, Clements y Kazman** (SEI) la definen como el *conjunto de estructuras necesarias para razonar sobre el sistema, que comprenden elementos de software, relaciones entre ellos y propiedades de ambos*. El **SWEBOK v4.0** la trata como una de sus áreas de conocimiento centrales, subrayando que incluye tanto las estructuras como las decisiones y su justificación.
+Existen definiciones complementarias que convergen en la misma idea. La práctica recomendada **IEEE 1471-2000** introdujo una formulación ampliamente utilizada sobre la organización fundamental de un sistema, sus componentes, relaciones y principios de diseño y evolución. La familia normativa evolucionó a ISO/IEC/IEEE 42010; la edición vigente consultada es **ISO/IEC/IEEE 42010:2022**, que especifica requisitos para la estructura y expresión de una descripción de arquitectura, distinguiéndola de la arquitectura de la entidad descrita. **Bass, Clements y Kazman** (SEI) la definen como el *conjunto de estructuras necesarias para razonar sobre el sistema, que comprenden elementos de software, relaciones entre ellos y propiedades de ambos*. El **SWEBOK v4.0** la trata como una de sus áreas de conocimiento centrales, subrayando que incluye tanto las estructuras como las decisiones y su justificación.
 
 De estas definiciones se extraen tres rasgos recurrentes:
 
@@ -175,4 +176,5 @@ La arquitectura es el conjunto de decisiones que determinan la forma del sistema
 - [[Evolución y mantenimiento del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+- [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
