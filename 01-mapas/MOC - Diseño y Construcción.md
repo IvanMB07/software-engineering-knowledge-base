@@ -10,16 +10,16 @@ Mapa temático para notas enlazadas de Diseño y Construcción de Software.
 
 ## Subtemas
 
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]] ✅
-- [[diseno-orientado-a-objetos-y-otros-paradigmas|Diseño orientado a objetos y otros paradigmas]] ✅
-- [[api-y-contratos|API y contratos]] ✅
-- [[manejo-de-errores|Manejo de errores]] ✅
-- [[estado-y-concurrencia|Estado y concurrencia]] ✅
-- [[inmutabilidad|Inmutabilidad]] ✅
-- [[patrones-de-diseno|Patrones de diseño]] ✅
-- [[principios-de-diseno|Principios de diseño]] ✅
-- [[legibilidad-y-mantenibilidad-del-codigo|Legibilidad y mantenibilidad del código]] ✅
-- [[refactorizacion|Refactorización]] ✅
+- [[Modelado y diseño de software]] ✅
+- [[Diseño orientado a objetos y otros paradigmas]] ✅
+- [[API y contratos]] ✅
+- [[Manejo de errores]] ✅
+- [[Estado y concurrencia]] ✅
+- [[Inmutabilidad]] ✅
+- [[Patrones de diseño]] ✅
+- [[Principios de diseño]] ✅
+- [[Legibilidad y mantenibilidad del código]] ✅
+- [[Refactorización]] ✅
 
 ## Relaciones con Arquitectura
 

@@ -18,9 +18,9 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Complejidad y gestión de la complejidad]] ✅
 - [[Deuda técnica]] ✅
 - [[Evolución y mantenimiento del software]] ✅
-- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]] ✅
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]] → desarrollo en [[MOC - Arquitectura]]
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]] ✅
+- [[Qué es arquitectura y qué decisiones incluye]] ✅
+- [[Límites, módulos y dependencias]] → desarrollo en [[MOC - Arquitectura]]
+- [[Modelado y diseño de software]] ✅
 
 ## Véase también
 

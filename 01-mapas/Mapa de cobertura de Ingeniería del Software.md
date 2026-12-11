@@ -159,7 +159,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Build, integración y despliegue continuos | procedure | ✅ | [[Build, integración y despliegue continuos]] |
 | Entornos y configuración | configuration | ✅ | [[Entornos y configuración]] |
 | Contenedores e infraestructura como código | technology | ✅ | [[Contenedores e infraestructura como código]] |
-| Observabilidad: logs, métricas y trazas | practice | ✅ | [[Observabilidad: logs, métricas y trazas]] |
+| Observabilidad: logs, métricas y trazas | practice | ✅ | [[Observabilidad logs, métricas y trazas]] |
 | Fiabilidad, disponibilidad y recuperación | architecture | ✅ | [[Fiabilidad, disponibilidad y recuperación]] |
 | Gestión de cambios y releases | procedure | ✅ | [[Gestión de cambios y releases]] |
 | Incidentes y aprendizaje operativo | practice | ✅ | [[Incidentes y aprendizaje operativo]] |
@@ -193,7 +193,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Frameworks y bibliotecas | technology | ✅ | [[Frameworks y bibliotecas]] |
 | Herramientas de desarrollo | tool | ✅ | [[Herramientas de desarrollo]] |
 | Plataformas cloud | technology | ✅ | [[Plataformas cloud]] |
-| Sistemas de build y CI/CD | tool | ✅ | [[Sistemas de build y CI-CD]] |
+| Sistemas de build y CI-CD | tool | ✅ | [[Sistemas de build y CI-CD]] |
 | Herramientas de testing, observabilidad y seguridad | tool | ✅ | [[Herramientas de testing, observabilidad y seguridad]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Herramientas y Tecnologías]]
