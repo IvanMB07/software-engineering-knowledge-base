@@ -220,7 +220,19 @@ $mocPath = '01-mapas/MOC - Arquitectura.md'
 $coveragePath = '01-mapas/Mapa de cobertura de Ingeniería del Software.md'
 $mocContent = Get-Content -LiteralPath (Join-Path $root $mocPath) -Raw
 $coverageContent = Get-Content -LiteralPath (Join-Path $root $coveragePath) -Raw
-$linkCheckPaths = @($mocPath, $coveragePath)
+$block3Paths = @(
+    '02-conocimiento/conceptos/modelado-y-diseno-de-software.md',
+    '02-conocimiento/conceptos/diseno-orientado-a-objetos-y-otros-paradigmas.md',
+    '02-conocimiento/conceptos/api-y-contratos.md',
+    '02-conocimiento/practicas/manejo-de-errores.md',
+    '02-conocimiento/conceptos/estado-y-concurrencia.md',
+    '02-conocimiento/conceptos/inmutabilidad.md',
+    '02-conocimiento/patrones/patrones-de-diseno.md',
+    '02-conocimiento/conceptos/principios-de-diseno.md',
+    '02-conocimiento/practicas/legibilidad-y-mantenibilidad-del-codigo.md',
+    '02-conocimiento/practicas/refactorizacion.md'
+)
+$linkCheckPaths = @($mocPath, $coveragePath, '01-mapas/MOC - Diseño y Construcción.md') + $block3Paths
 foreach ($entry in $block4Notes.GetEnumerator()) {
     $fullPath = Join-Path $root $entry.Key
     if (-not (Test-Path -LiteralPath $fullPath)) {
@@ -284,17 +296,22 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     }
     $text = Get-Content -LiteralPath $sourcePath -Raw
     if ($relativePath -eq $coveragePath) {
-        $sectionStart = $text.IndexOf('## 4. Arquitectura de software')
-        $sectionEnd = $text.IndexOf('## 5. Datos y persistencia', $sectionStart)
-        if ($sectionStart -lt 0 -or $sectionEnd -lt 0) {
-            throw 'Coverage map does not contain a bounded Block 4 section.'
+        $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
+        $block4Start = $text.IndexOf('## 4. Arquitectura de software')
+        $block5Start = $text.IndexOf('## 5. Datos y persistencia')
+        if ($block3Start -lt 0 -or $block4Start -lt 0 -or $block5Start -lt 0) {
+            throw 'Coverage map does not contain bounded Block 3 and Block 4 sections.'
         }
-        $text = $text.Substring($sectionStart, $sectionEnd - $sectionStart)
+        $block3Text = $text.Substring($block3Start, $block4Start - $block3Start)
+        $block4Text = $text.Substring($block4Start, $block5Start - $block4Start)
+        $text = $block3Text + "`n" + $block4Text
     }
     foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
         $target = ($match.Groups[1].Value -split '\|')[0].Trim()
         $target = ($target -split '#')[0].Trim()
-        if ([string]::IsNullOrWhiteSpace($target)) { continue }
+        if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
+            throw "Empty or placeholder wikilink found in $relativePath : [[$target]]"
+        }
         $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
         if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
         $candidatePath = Join-Path $root $candidate
