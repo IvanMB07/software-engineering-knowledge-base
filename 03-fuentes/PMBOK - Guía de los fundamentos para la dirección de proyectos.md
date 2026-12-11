@@ -137,7 +137,7 @@ estado: draft
 - [[Gestión de riesgos en proyectos de software]]
 - [[Metodologías ágiles vs predictivas]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
