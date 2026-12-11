@@ -35,7 +35,7 @@ La arquitectura hexagonal ayuda a aislar lógica de aplicación de interfaces, p
 
 ## Enlaces
 
-- [[Arquitecturas en capas, hexagonal y limpia]]
-- [[Límites, módulos y dependencias]]
-- [[API y contratos]]
-- [[Patrones de diseño]]
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[api-y-contratos|API y contratos]]
+- [[patrones-de-diseno|Patrones de diseño]]
