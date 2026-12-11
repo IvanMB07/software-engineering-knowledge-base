@@ -27,7 +27,7 @@ Un fallo de componente no tiene por qué convertirse en una interrupción visibl
 
 En sistemas distribuidos, una dependencia puede estar lenta, inaccesible o responder de forma ambigua. El sistema debe evitar esperar indefinidamente o multiplicar la carga sobre un componente que ya está degradado.
 
-~~~mermaid
+```mermaid
 flowchart TD
     REQ[Solicitud] --> TIMEOUT[Limite de espera]
     TIMEOUT --> OK{Respuesta a tiempo}
@@ -36,7 +36,7 @@ flowchart TD
     RETRY -->|Si| BACKOFF[Espera con backoff]
     BACKOFF --> TIMEOUT
     RETRY -->|No| DEGRADED[Respuesta degradada o error controlado]
-~~~
+```
 
 El diagrama es una simplificación. En una implementación real, el presupuesto total de tiempo, el número de reintentos y la política de degradación deben estar coordinados.
 
