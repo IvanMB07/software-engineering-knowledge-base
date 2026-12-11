@@ -37,6 +37,6 @@ Esta fuente respalda las notas sobre vistas, stakeholders, concerns, límites y 
 ## Enlaces
 
 - [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
-- [[Límites, módulos y dependencias]]
-- [[Decisiones arquitectónicas y ADR]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
