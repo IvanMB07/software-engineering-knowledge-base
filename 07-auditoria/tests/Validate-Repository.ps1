@@ -35,6 +35,22 @@ foreach ($agentFile in $agentFiles) {
     }
 }
 
+# Parse every PowerShell source file so broken scripts cannot hide behind static checks.
+$powerShellFiles = Get-ChildItem $root -Recurse -File |
+    Where-Object {
+        $_.Extension -in @('.ps1', '.psm1') -and
+        $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+    }
+foreach ($scriptFile in $powerShellFiles) {
+    $tokens = $null
+    $parseErrors = $null
+    [System.Management.Automation.Language.Parser]::ParseFile($scriptFile.FullName, [ref]$tokens, [ref]$parseErrors) | Out-Null
+    if ($parseErrors.Count -gt 0) {
+        $details = ($parseErrors | ForEach-Object { $_.Message }) -join '; '
+        throw "PowerShell parse error in $($scriptFile.FullName): $details"
+    }
+}
+
 # Native OpenCode agents must share the per-run staging contract.
 Assert-Contains '.opencode/agents/sekb-orchestrator.json' '.sekb-work/runs/{run_id}/staging/{id}.md'
 Assert-Contains '.opencode/agents/sekb-writer.json' '.sekb-work/runs/{run_id}/staging/{concept-id}.md'
