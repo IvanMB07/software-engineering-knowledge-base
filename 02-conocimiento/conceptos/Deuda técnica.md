@@ -225,6 +225,8 @@ flowchart TD
 **Ciclo virtuoso**: Visibilizar → Cuantificar → Priorizar → Pagar → Prevenir → (vuelve a Visibilizar con menos deuda).
 
 ## Enlaces
+- [[Decisiones arquitectónicas y ADR]]
+- [[Monolitos y sistemas distribuidos]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
