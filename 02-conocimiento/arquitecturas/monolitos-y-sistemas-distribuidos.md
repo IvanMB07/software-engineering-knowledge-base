@@ -88,11 +88,11 @@ No basta con que el proyecto crezca, tenga muchas clases o utilice contenedores.
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Límites, módulos y dependencias]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
 - [[Microservicios]]
-- [[Comunicación síncrona y asíncrona]]
-- [[Eventos y mensajería]]
-- [[Resiliencia y tolerancia a fallos]]
-- [[Estado y concurrencia]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[estado-y-concurrencia|Estado y concurrencia]]
 - [[Deuda técnica]]
 - [[Evolución y mantenimiento del software]]
