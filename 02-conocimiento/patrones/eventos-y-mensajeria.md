@@ -34,7 +34,7 @@ Los nombres de eventos suelen expresarse en pasado porque describen algo ocurrid
 - **Contrato de mensaje**: define esquema, semántica, versión y metadatos.
 - **Suscripción**: representa el interés de un consumidor en un flujo o topic.
 
-~~~mermaid
+```mermaid
 flowchart LR
     P[Productor] --> T[Topic o canal]
     T --> B[Broker]
@@ -42,7 +42,7 @@ flowchart LR
     B --> S2[Suscripcion analitica]
     S1 --> C1[Consumidor de pedidos]
     S2 --> C2[Consumidor de analitica]
-~~~
+```
 
 El broker puede distribuir el evento a varios suscriptores. En una cola de trabajo con consumidores competidores, en cambio, cada mensaje suele ser procesado por una instancia del grupo, según las garantías del sistema.
 
