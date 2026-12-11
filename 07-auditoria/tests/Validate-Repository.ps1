@@ -116,6 +116,28 @@ finally {
 }
 
 
+# Audit the complete Block 4 set from a run-scoped staging directory.
+$block4Run = Join-Path (Join-Path $root '.sekb-work/runs') ('ci-block4-' + [guid]::NewGuid().ToString('N'))
+$block4Staging = Join-Path $block4Run 'staging'
+New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
+try {
+    foreach ($relativeNote in $block4Notes.Keys) {
+        Copy-Item -LiteralPath (Join-Path $root $relativeNote) -Destination $block4Staging
+    }
+    $auditScript = Join-Path $root '07-auditoria/audit.ps1'
+    $block4AuditOutput = & pwsh -NoProfile -File $auditScript -VaultPath $block4Staging 2>&1 | Out-String
+    $block4AuditExitCode = $LASTEXITCODE
+    if ($block4AuditExitCode -ne 0) {
+        throw "Block 4 staging audit failed (exit $block4AuditExitCode): $block4AuditOutput"
+    }
+    if ($block4AuditOutput -notmatch 'Notas:\s*10') {
+        throw "Block 4 staging audit did not process all ten notes: $block4AuditOutput"
+    }
+}
+finally {
+    Remove-Item -LiteralPath $block4Run -Recurse -Force -ErrorAction SilentlyContinue
+}
+
     # Exercise the PowerShell manifest writer and the independent report generator.
     $manifestFixture = Join-Path (Join-Path $root '.sekb-work') ('ci-manifest-' + [guid]::NewGuid().ToString('N'))
     $workDir = Join-Path $manifestFixture 'work'
