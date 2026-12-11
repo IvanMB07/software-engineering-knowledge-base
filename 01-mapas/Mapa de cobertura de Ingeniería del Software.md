@@ -67,11 +67,11 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | API y contratos | concept | ✅ | [[API y contratos]] |
 | Manejo de errores | practice | ✅ | [[Manejo de errores]] |
 | Estado y concurrencia | concept | ✅ | [[Estado y concurrencia]] |
-| Inmutabilidad | principle | ⬜ | |
+| Inmutabilidad | principle | ✅ | [[Inmutabilidad]] |
 | Patrones de diseño | pattern | ✅ | [[Patrones de diseño]] |
-| Principios de diseño | principle | ⬜ | |
-| Legibilidad y mantenibilidad del código | practice | ⬜ | |
-| Refactorización | practice | ⬜ | |
+| Principios de diseño | principle | ✅ | [[Principios de diseño]] |
+| Legibilidad y mantenibilidad del código | practice | ✅ | [[Legibilidad y mantenibilidad del código]] |
+| Refactorización | practice | ✅ | [[Refactorización]] |
 
 **MOC relacionado:** [[MOC - Diseño y Construcción]]
 

@@ -306,6 +306,7 @@ from(orderIds).pipe(
 - [[Cohesión y acoplamiento]]
 - [[Patrones de diseño]]
 - [[Manejo de errores]]
+- [[Principios de diseño]]
 - [[Atributos de calidad y restricciones]]
 - *Resiliencia y tolerancia a fallos* (pendiente en MOC Arquitectura)
 - *Comunicación síncrona y asíncrona* (pendiente en MOC Arquitectura)

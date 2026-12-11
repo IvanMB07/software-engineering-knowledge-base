@@ -242,6 +242,7 @@ flowchart LR
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
+- [[Legibilidad y mantenibilidad del código]]
 - [[Deuda técnica]]
 - [[Refactorización]]
 - [[Arquitecturas en capas, hexagonal y limpia]]

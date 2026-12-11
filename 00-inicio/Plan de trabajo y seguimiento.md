@@ -18,7 +18,7 @@ fuentes: []
 |---|---|---|---:|:---:|:---:|:---:|
 | **1** | Fundamentos de Ingeniería del Software | ✅ **COMPLETO** | 8/8 | ✅ | ✅ | ✅ 0 warnings |
 | **2** | Problemas, Requisitos y Producto | ✅ **COMPLETO** | 9/9 | ✅ | ✅ | ✅ 0 warnings |
-| **3** | Diseño y Construcción de Software | ⬜ Pendiente | 0/10 | ⬜ | ⬜ | — |
+| **3** | Diseño y Construcción de Software | 🔄 En progreso | 10/10 | ✅ | ⬜ | — |
 | **4** | Arquitectura de Software | ⬜ Pendiente | 0/10 | ⬜ | ⬜ | — |
 | **5** | Datos y Persistencia | ⬜ Pendiente | 0/8 | ⬜ | ⬜ | — |
 | **6** | Verificación, Pruebas y Calidad | ⬜ Pendiente | 0/10 | ⬜ | ⬜ | — |

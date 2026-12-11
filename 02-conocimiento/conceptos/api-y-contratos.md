@@ -693,6 +693,7 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Manejo de errores]]
+- [[Principios de diseño]]
 - [[MOC - Arquitectura]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Seguridad]]

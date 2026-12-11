@@ -239,3 +239,4 @@ flowchart TD
 - [[Evolución y mantenimiento del software]]
 - [[Atributos de calidad y restricciones]]
 - [[Priorización y trazabilidad]]
+- [[Refactorización]]
