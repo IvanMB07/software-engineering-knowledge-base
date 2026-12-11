@@ -203,12 +203,12 @@ graph TD
 Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son directrices con juicio contextual. **SOLID proporciona el marco estructural para el diseño orientado a objetos**, **GRASP ofrece patronos más granulares y prácticos de asignación de responsabilidades**, y los **principios de arquitectura (SoC, ocultamiento, DIP) operan a niveles superiores de granularidad y organización del sistema**. La verdadera competencia en diseño de software radica en saber cuándo aplicar cada principio, cuándo combinarlos y cuándo excederse (abstracción prematura, over-engineering). El objetivo no es aplicar todos los principios al pie de la letra, sino usarlos como lentes para evaluar y mejorar la calidad del diseño, equilibrando la necesidad de cambio contra la complejidad introducida. **Un diseño que respeta SRP, DIP y cohesión funcional, pero que evita sobre-aplicar OCP o crear interfaces excesivas, suele ser más mantenible que un diseño "puramente SOLID" que sofoca la productividad.**
 
 ## Enlaces
-- [[Límites, módulos y dependencias]]
-- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
 
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[Patrones de diseño]]
-- [[API y contratos]]
+- [[patrones-de-diseno|Patrones de diseño]]
+- [[api-y-contratos|API y contratos]]
 - [[MOC - Diseño y Construcción]]
-- [[Manejo de errores]]
+- [[manejo-de-errores|Manejo de errores]]
