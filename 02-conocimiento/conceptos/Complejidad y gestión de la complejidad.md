@@ -9,7 +9,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Brooks 1986 - No Silver Bullet]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[Curtis 1988 - Complexity Metrics]]"
   - "[[McCabe 1976 - A Complexity Measure]]"
 ---
