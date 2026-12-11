@@ -57,7 +57,7 @@ $lines.Add("**Run ID:** $($manifest.run_id)")
 $lines.Add("**Estado:** $executionStatus")
 $lines.Add("**Inicio:** $($manifest.timestamp)")
 $lines.Add("**Fin:** $($endTime.ToString('o'))")
-$lines.Add("**Duración:** $($duration.ToString('hh\\:mm\\:ss'))")
+$lines.Add("**Duración:** $($duration.ToString('hh\:mm\:ss'))")
 $lines.Add('')
 $lines.Add('## Resumen Ejecutivo')
 $lines.Add('')
@@ -90,14 +90,14 @@ foreach ($concept in $concepts) {
 
     if (Test-Path -LiteralPath $reviewPath) {
         $reviewContent = Get-Content -LiteralPath $reviewPath -Raw
-        if ($reviewContent -match 'Puntuación global:\\s*(\\d+)') {
+        if ($reviewContent -match 'Puntuación global:\s*(\d+)') {
             $score = $matches[1]
         }
     }
 
     if (Test-Path -LiteralPath $auditPath) {
         $auditContent = Get-Content -LiteralPath $auditPath -Raw
-        $audit = if ($auditContent -match '(?im)^\\s*PASS\\b') { 'PASS' } else { 'FAIL' }
+        $audit = if ($auditContent -match '(?im)^\s*PASS\b') { 'PASS' } else { 'FAIL' }
     }
 
     $lines.Add("| $($concept.title) | $($concept.type) | $statusLabel | $score | $audit | 0 |")
@@ -128,10 +128,10 @@ foreach ($concept in $concepts) {
     $researchPath = Join-Path (Join-Path (Join-Path $runDir 'tasks') $concept.id) 'research.md'
     if (Test-Path -LiteralPath $researchPath) {
         $researchContent = Get-Content -LiteralPath $researchPath -Raw
-        if ($researchContent -match '(?s)## Fuentes consultadas\\s*\\n\\|.*?\\n((?:\\|.*?\\n)+)') {
-            $rows = $matches[1] -split '\\r?\\n' | Where-Object { $_ -match '^\\|' -and $_ -notmatch '^\\|[-:\\s]+\\|' }
+        if ($researchContent -match '(?s)## Fuentes consultadas\s*\n\|.*?\n((?:\|.*?\n)+)') {
+            $rows = $matches[1] -split '\r?\n' | Where-Object { $_ -match '^\|' -and $_ -notmatch '^\|[-:\s]+\|' }
             foreach ($row in $rows) {
-                $cells = $row -split '\\|' | Where-Object { $_ -ne '' } | ForEach-Object { $_.Trim() }
+                $cells = $row -split '\|' | Where-Object { $_ -ne '' } | ForEach-Object { $_.Trim() }
                 if ($cells.Count -ge 3) {
                     $sources += "$($cells[0]) ($($cells[1])) - $($cells[2])"
                 }
@@ -195,7 +195,7 @@ if ($done -eq $total -and $failed -eq 0) {
     $lines.Add('- Revisar las notas integradas y autorizar la PR correspondiente')
 }
 $lines.Add('- Verificar los enlaces de los MOCs actualizados')
-$lines.Add('- Ejecutar la auditoría completa: .\\07-auditoria\\audit.ps1')
+$lines.Add('- Ejecutar la auditoría completa: .\07-auditoria\audit.ps1')
 $lines.Add('')
 $lines.Add('---')
 $lines.Add('*Generado automáticamente por SEKB Multi-Agent Orchestrator*')
