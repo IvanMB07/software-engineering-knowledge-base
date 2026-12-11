@@ -11,7 +11,7 @@ fuentes:
   - "[[IEEE 830 - Especificación de requisitos de software]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
 # Historias de usuario y casos de uso
@@ -215,7 +215,7 @@ flowchart TD
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Definition of Done y Quality Gates]]
 - [[Definition of Ready]]
 - [[BDD y Specification by Example]]

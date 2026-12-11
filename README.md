@@ -66,7 +66,7 @@ The coverage map organizes the planned library into ten core Software Engineerin
 
 The AI map focuses on practical applications across requirements, design, architecture, development, testing, security, data, operations, management and maintenance. It does not duplicate AI fundamentals or replace the specialist maps; it connects use cases and practices to the engineering areas where they apply.
 
-The first two blocks are complete. Block 3 (Software design and construction) is in progress with 6 of 10 topics documented; Block 4 (Software architecture) has 1 of 10 topics documented. The [coverage map](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) is the detailed source of truth; the [work plan](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) summarizes current progress.
+The first two blocks are complete. Block 3 (Software design and construction) has all 10 of 10 topics integrated; content validation remains in progress. Block 4 (Software architecture) has 1 of 10 topics documented. The [coverage map](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) is the detailed source of truth; the [work plan](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) summarizes current progress.
 
 ## AI-assisted knowledge workflow
 

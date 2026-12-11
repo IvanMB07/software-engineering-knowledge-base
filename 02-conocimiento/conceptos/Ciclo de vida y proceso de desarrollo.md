@@ -5,7 +5,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
 ---

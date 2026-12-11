@@ -95,7 +95,7 @@ Definen **acoplamiento** como "la medida de la fuerza de la asociación entre m�
 
 - [[Cohesión y acoplamiento]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Principios SOLID]]

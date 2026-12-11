@@ -305,7 +305,10 @@ function Update-MOCs {
     
     foreach ($moc in $mocFiles) {
         $content = Get-Content $moc.FullName -Raw
-        $scopes = $content -match 'ambitos:\s*\[(.*?)\]' ? $matches[1] -split ',' | ForEach-Object { $_.Trim().Trim('"') } : @()
+        $scopes = @()
+        if ($content -match 'ambitos:\s*\[(.*?)\]') {
+            $scopes = $matches[1] -split ',' | ForEach-Object { $_.Trim().Trim('"') }
+        }
         
         # Check if any concept scope matches MOC scope
         $matches = $Concept.scopes | Where-Object { $_ -in $scopes }

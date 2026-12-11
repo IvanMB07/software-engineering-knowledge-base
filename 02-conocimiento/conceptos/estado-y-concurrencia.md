@@ -6,7 +6,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Brooks 1986 - No Silver Bullet]]"
@@ -314,7 +314,7 @@ from(orderIds).pipe(
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Arquitectura]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Brooks 1986 - No Silver Bullet]]

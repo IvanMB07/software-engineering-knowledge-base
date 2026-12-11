@@ -8,7 +8,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 830 - Especificación de requisitos de software]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
 ---
 
@@ -319,10 +319,10 @@ Usar Event Sourcing + CQRS para módulo de conciliación.
 - [[Ciclo de vida y proceso de desarrollo]]
 - [[Sistemas, componentes e interfaces]]
 - [[IEEE 830 - Especificación de requisitos de software]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[User Story Mapping]]
 - [[Behavior Driven Development (BDD)]]
 - [[Consumer-Driven Contracts]]

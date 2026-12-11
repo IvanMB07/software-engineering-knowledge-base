@@ -44,9 +44,9 @@ estado: draft
 | Componente | Estado | Verificación |
 |------------|--------|--------------|
 | 5 agentes OpenCode configurados | ✅ | `.opencode/agents/sekb-*.json` existen |
-| Pipeline Research→Write→Audit→Review→Correction→Integration | ✅ | `orchestrator.ps1` implementa todas las fases |
+| Pipeline heredado secuencial: Research→Write→Audit→Review→Correction→Integration (sin fase independiente Final Audit) | ✅ | `orchestrator.ps1` implementa todas las fases |
 | Rate limiting token bucket NVIDIA | ✅ | `rate-limiter.ps1` + config YAML |
-| Persistencia manifest + recovery | ✅ | `state-manager.ps1` + `manifest.yaml` |
+| Persistencia manifest + recovery | ✅ | `state-manager.ps1` + `manifest.json` |
 | Análisis bloque + dependencias | ✅ | `task-coordinator.ps1` parsea mapa cobertura |
 | Auditoría determinista (audit.ps1) | ✅ | Integrada en `orchestrator.ps1` fase Audit |
 | Rúbrica review 7 criterios ponderados | ✅ | `quality.yaml` + `sekb-reviewer.json` system prompt |

@@ -7,10 +7,10 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
 # Deuda técnica

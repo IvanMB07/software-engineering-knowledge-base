@@ -9,6 +9,8 @@ fuentes:
 
 # Arquitectura del SEKB Multi-Agent Orchestrator
 
+> **Alcance de implementación:** este documento describe la arquitectura objetivo del orquestador. El ejecutor PowerShell disponible es heredado: procesa tareas secuencialmente y todavía no implementa una fase independiente `finalaudit`. La delegación nativa de OpenCode sigue su contrato en `.opencode/agents/` y en el esquema de trazabilidad.
+
 ## Visión general
 
 Sistema multiagente integrado exclusivamente en el repositorio SEKB para automatizar el ciclo completo de desarrollo de bloques de conocimiento: investigación, redacción, revisión, auditoría e integración.
@@ -150,7 +152,7 @@ graph TB
 
 ## Persistencia y recuperación
 
-### Manifest (`.sekb-work/runs/RUN-*/manifest.yaml`)
+### Manifest (`.sekb-work/runs/RUN-*/manifest.json`)
 ```yaml
 run_id: RUN-20261209-143000-bloque4-arquitectura
 status: in_progress
@@ -173,7 +175,7 @@ tasks:
 
 ### Recuperación ante interrupción
 1. Usuario ejecuta con `-Resume -RunId "RUN-..."`
-2. Sistema carga manifest.yaml
+2. Sistema carga manifest.json
 3. Identifica tareas `completed` → **NO se repiten**
 4. Identifica tareas `running` → Se reintentan (idempotencia por archivo de resultado)
 5. Continúa desde siguiente tarea `queued` con dependencias satisfechas

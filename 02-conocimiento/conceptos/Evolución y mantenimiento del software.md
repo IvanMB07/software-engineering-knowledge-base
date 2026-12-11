@@ -8,10 +8,10 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
-  - "[[ISO/IEC 14764 - Ingeniería de software — Mantenimiento de software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 # Evolución y mantenimiento del software

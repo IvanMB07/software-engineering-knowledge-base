@@ -174,5 +174,5 @@ Prioridad: Alta | Frecuencia: 500/día | Riesgo: Medio
 - [[Cohn - User Stories Applied (2004)]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Definition of Done y Quality Gates]]
