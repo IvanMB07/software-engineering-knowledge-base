@@ -149,7 +149,7 @@ En lugar de que `PedidoService` sepa de todos los detalles del sistema, el patr�
 | **SRP** | Código más comprensible, testing más fácil, cambio localizado | Puede crear muchas clases pequeñas, dificultad en el nombramiento coherente |
 | **OCP** | Código extensible sin riesgos de romper lo existente | Abstracción prematura (YAGNI), interfaces innecesarias, sobre-ingeniería |
 | **LSP** | Subtipado seguro, polymorphism funcional, jerarquías saludables | *Fragile base class problem*, jerarquías profundas, subclases frágiles |
-| **ISP** | Interfaces pequeñas y focadas, implementaciones limpias | *Interface explosion*, muchas interfaces pequeñas que complican el mantenimiento |
+| **ISP** | Interfaces pequeñas y enfocadas, implementaciones limpias | *Interface explosion*, muchas interfaces pequeñas que complican el mantenimiento |
 | **DIP** | Desacoplamiento fuerte, testabilidad, implementaciones swappable | *Indirección overhead*, capa extra de complejidad, curva de aprendizaje |
 | **Alta Cohesion** | Módulos comprensibles, cambio localizado, responsabilidad única | Riesgo de sobre-cohesión artificial, acoplamiento interno forzado |
 | **Low Coupling** | Módulos intercambiables, evolución independiente, testing en aislamiento | Mayor número de interfaces/contratos que mantener, posible sobre-capas |
