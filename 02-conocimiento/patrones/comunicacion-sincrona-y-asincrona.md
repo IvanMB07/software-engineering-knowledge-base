@@ -20,7 +20,7 @@ Son modelos de interacción, no protocolos concretos. HTTP suele utilizar reques
 
 El cliente envía una solicitud a un servidor y espera una respuesta correlacionada. RFC 9110 define la semántica HTTP de solicitudes y respuestas, pero el patrón request/response también puede implementarse con otros protocolos.
 
-~~~mermaid
+```mermaid
 sequenceDiagram
     participant C as Cliente
     participant S as Servicio
@@ -28,7 +28,7 @@ sequenceDiagram
     S->>S: Procesa operacion
     S-->>C: Respuesta
     C->>C: Continua flujo
-~~~
+```
 
 **Ventajas**
 - Modelo fácil de entender para consultas y operaciones que necesitan respuesta inmediata.
@@ -44,7 +44,7 @@ sequenceDiagram
 
 El emisor publica o envía un mensaje a un canal, cola o broker. El receptor lo procesa cuando está disponible y puede emitir una respuesta o un evento posterior.
 
-~~~mermaid
+```mermaid
 sequenceDiagram
     participant P as Productor
     participant B as Broker
@@ -55,7 +55,7 @@ sequenceDiagram
     C->>B: Obtiene mensaje
     C->>C: Procesa trabajo
     C->>B: Confirma procesamiento
-~~~
+```
 
 La confirmación del broker puede significar que el mensaje se ha aceptado o persistido, no que la operación de negocio haya terminado. El contrato debe distinguir aceptación, procesamiento y resultado.
 
