@@ -66,13 +66,13 @@ El mapa de cobertura organiza la biblioteca prevista en diez áreas centrales de
 
 El MOC de IA recoge aplicaciones prácticas en requisitos, diseño, arquitectura, desarrollo, pruebas, seguridad, datos, operaciones, gestión y mantenimiento. No duplica los fundamentos de la IA ni sustituye los mapas especializados: conecta casos de uso y prácticas con las áreas de ingeniería en las que se aplican.
 
-El plan de trabajo registra los dos primeros bloques como completados. Consulta el [mapa de cobertura](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) y el [plan de trabajo](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) para conocer el detalle.
+Los dos primeros bloques están completados. El Bloque 3 (Diseño y construcción de software) está en curso, con 6 de sus 10 subtemas documentados; el Bloque 4 (Arquitectura de software) cuenta con 1 de sus 10 subtemas documentado. El [mapa de cobertura](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) es la fuente detallada de estado; el [plan de trabajo](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) resume el progreso.
 
 ## Flujo de conocimiento asistido por IA
 
 SEKB incluye instrucciones operativas compartidas para asistentes de IA. El flujo contempla leer las reglas y notas existentes, detectar duplicados, clasificar el conocimiento, investigar evidencias, redactar notas Markdown completas, actualizar enlaces y navegación, revisar la calidad y preparar los cambios para revisión humana.
 
-Las instrucciones compartidas son la autoridad para el trabajo asistido por IA. No implican que exista actualmente un orquestador multiagente de OpenCode instalado u operativo.
+El repositorio incluye configuraciones versionadas de agentes OpenCode en `.opencode/agents/` para los roles de orquestador, investigador, redactor, revisor y auditor. Los registros de ejecución se almacenan en `.sekb-work/runs/`. Esto acredita que existen configuraciones y artefactos de ejecución versionados, pero no demuestra que OpenCode o el proveedor del modelo estén instalados, autenticados o puedan ejecutarse en cualquier equipo. El orquestador PowerShell de `05-gobierno/SEKB-Multi-Agent-Orchestrator/` es una implementación separada y no debe confundirse con la delegación nativa de subagentes de OpenCode.
 
 ## Control de calidad
 
