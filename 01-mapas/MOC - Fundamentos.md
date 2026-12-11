@@ -19,6 +19,7 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Deuda técnica]] ✅
 - [[Evolución y mantenimiento del software]] ✅
 - [[Qué es arquitectura y qué decisiones incluye]] ✅
+- [[Límites, módulos y dependencias]] → desarrollo en [[MOC - Arquitectura]]
 - [[Modelado y diseño de software]] ✅
 
 ## Véase también
