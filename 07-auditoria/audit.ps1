@@ -11,7 +11,8 @@ $files = Get-ChildItem $vaultFullPath -Recurse -Filter *.md -File -Force |
     Where-Object {
         $relativePath = [System.IO.Path]::GetRelativePath($vaultFullPath, $_.FullName)
         $relativePath -notmatch '(?i)(^|[\\/])(?:\.git|\.obsidian|\.github|node_modules)(?:[\\/]|$)' -and
-        ($vaultIsOperational -or $relativePath -notmatch '(?i)(^|[\\/])\.sekb-work(?:[\\/]|$)')
+        ($vaultIsOperational -or $relativePath -notmatch '(?i)(^|[\\/])\.sekb-work(?:[\\/]|$)') -and
+        ($vaultIsOperational -or $_.DirectoryName -ne $vaultFullPath)
     }
 Write-Output "Notas: $($files.Count)"
 
