@@ -5,7 +5,7 @@ ambitos:
   - diseño
 estado: draft
 fuentes:
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
   - "[[Fowler - Refactoring (1990)]]"
 ---
@@ -200,6 +200,6 @@ for (let index = 0; index < customerTransactions.length; index++) {
 - [[Principios de diseño]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 - [[Fowler - Refactoring (1990)]]
