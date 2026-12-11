@@ -124,6 +124,10 @@ try {
     foreach ($relativeNote in $block4Notes.Keys) {
         Copy-Item -LiteralPath (Join-Path $root $relativeNote) -Destination $block4Staging
     }
+    $stagedBlock4Files = @(Get-ChildItem -LiteralPath $block4Staging -Filter '*.md' -File)
+    if ($stagedBlock4Files.Count -ne 10) {
+        throw "Expected ten Block 4 staging files, found $($stagedBlock4Files.Count) in $block4Staging"
+    }
     $auditScript = Join-Path $root '07-auditoria/audit.ps1'
     $block4AuditOutput = & pwsh -NoProfile -File $auditScript -VaultPath $block4Staging 2>&1 | Out-String
     $block4AuditExitCode = $LASTEXITCODE
