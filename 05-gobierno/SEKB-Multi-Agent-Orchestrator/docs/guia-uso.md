@@ -6,7 +6,9 @@ estado: draft
 
 # Guía de Uso - SEKB Multi-Agent Orchestrator
 
-## Inicio rápido
+> **Implementación heredada (PowerShell).** Este script es independiente del flujo actual de delegación nativa de OpenCode. Invoca agentes mediante `opencode run --agent` y procesa una tarea por iteración, de forma secuencial. No implementa una fase independiente `finalaudit` ni ofrece concurrencia real. Para el flujo nativo, utiliza `.opencode/agents/sekb-orchestrator.json` y el esquema de trazabilidad. Esta guía describe únicamente cómo ejecutar la implementación heredada.
+
+## Inicio rápido (solo implementación PowerShell heredada)
 
 ### Prerrequisitos
 1. OpenCode v2.5.0+ instalado y configurado
@@ -34,7 +36,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrato
 |-----------|-------------|---------|
 | `-Block` | Número de bloque (1-10 del mapa de cobertura) | **Requerido** |
 | `-Model` | Modelo OpenCode a usar | `nvidia/nvidia/nemotron-3-ultra-550b-a55b` |
-| `-Concurrency` | Subagentes paralelos máximos | 3 (configurable en YAML) |
+| `-Concurrency` | Paralelismo | No implementado; el bucle procesa tareas secuencialmente |
 | `-MaxConcepts` | Límite de conceptos por ejecución | 15 |
 | `-WorkDir` | Directorio de trabajo operativo | `.\.sekb-work` |
 | `-DryRun` | Solo muestra plan, no ejecuta | false |
@@ -43,7 +45,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrato
 
 ## Ejemplos de uso
 
-### 1. Ejecución estándar (bloque 4 - Arquitectura)
+### 1. Ejecución estándar (bloque 4 - Arquitectura; secuencial)
 ```powershell
 powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4"
 ```
@@ -69,14 +71,14 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrato
 powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4" -Concurrency 1
 ```
 
-## Flujo de ejecución automático
+## Flujo de ejecución heredado
 
 Al ejecutar `orchestrator.ps1 -Block "4"`:
 
 1. **Análisis**: Lee mapa de cobertura → identifica 11 conceptos ⬜ pendientes
-2. **Planificación**: Crea RUN-ID, manifest.yaml, resuelve dependencias
+2. **Planificación**: Crea RUN-ID y `manifest.json`, resuelve dependencias
 3. **Ejecución paralela** (máx 3 concurrentes):
-   - Para cada concepto: Research → Write → Audit → Review → [Corrección] → Final Audit
+   - Para cada concepto: Research → Write → Audit → Review → [Corrección]
 4. **Integración**: Mueve staging → 02-conocimiento/, actualiza MOCs y mapa cobertura
 5. **Reporte**: Genera report.md con resultados verificables
 
@@ -109,7 +111,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\report-gene
 ├── config/                 # Configuración del sistema
 ├── runs/
 │   └── RUN-20261209-143000-bloque4-arquitectura/
-│       ├── manifest.yaml   # Estado completo de la ejecución
+│       ├── manifest.json   # Estado completo de la ejecución
 │       ├── tasks/
 │       │   └── arquitectura-que-es/
 │       │       ├── research.md
@@ -119,7 +121,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\report-gene
 │       │       └── final.md
 │       ├── results/
 │       └── report.md       # Informe final
-├── staging/                # Notas pendientes de integración
+├── staging/                # Staging global de esta implementación heredada
 │   └── arquitectura-que-es.md
 ├── state/
 │   ├── rate-limit.json     # Token bucket NVIDIA
