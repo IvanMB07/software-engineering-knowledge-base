@@ -48,12 +48,12 @@ Una dependencia puede existir en un plano y no en otro. Dos módulos dentro del 
 
 La dirección importa tanto como la cantidad. Las reglas arquitectónicas pueden exigir que módulos de alto nivel dependan de abstracciones estables y no de detalles de infraestructura. La inversión de dependencias permite que el flujo de ejecución cruce una frontera sin invertir necesariamente la dirección de las dependencias de código.
 
-~~~mermaid
+```mermaid
 flowchart TD
     APP[Aplicacion y casos de uso] --> PORT[Puerto o contrato estable]
     ADAPTER[Adaptador de infraestructura] --> PORT
     ADAPTER --> DB[Base de datos o servicio externo]
-~~~
+```
 
 En el esquema, el adaptador implementa el contrato que necesita la aplicación; el núcleo no importa clases concretas de persistencia. El flujo de ejecución puede entrar desde un adaptador, mientras las dependencias de código se mantienen orientadas hacia la abstracción.
 
