@@ -61,18 +61,18 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## 3. Diseño y construcción de software
 
-| Subtema | Tipo sugerido | Estado | Nota |
-|---------|---------------|--------|------|
-| Modelado y diseño de software | concept | ✅ | [[Modelado y diseño de software]] |
-| Diseño orientado a objetos y otros paradigmas | concept | ✅ | [[Diseño orientado a objetos y otros paradigmas]] |
-| API y contratos | concept | ✅ | [[API y contratos]] |
-| Manejo de errores | practice | ✅ | [[Manejo de errores]] |
-| Estado y concurrencia | concept | ✅ | [[Estado y concurrencia]] |
-| Inmutabilidad | principle | ✅ | [[Inmutabilidad]] |
-| Patrones de diseño | pattern | ✅ | [[Patrones de diseño]] |
-| Principios de diseño | principle | ✅ | [[Principios de diseño]] |
-| Legibilidad y mantenibilidad del código | practice | ✅ | [[Legibilidad y mantenibilidad del código]] |
-| Refactorización | practice | ✅ | [[Refactorización]] |
+| Subtema                                       | Tipo sugerido | Estado | Nota                                              |
+| --------------------------------------------- | ------------- | ------ | ------------------------------------------------- |
+| Modelado y diseño de software                 | concept       | ✅      | [[Modelado y diseño de software]]                 |
+| Diseño orientado a objetos y otros paradigmas | concept       | ✅      | [[Diseño orientado a objetos y otros paradigmas]] |
+| API y contratos                               | concept       | ✅      | [[API y contratos]]                               |
+| Manejo de errores                             | practice      | ✅      | [[Manejo de errores]]                             |
+| Estado y concurrencia                         | concept       | ✅      | [[Estado y concurrencia]]                         |
+| Inmutabilidad                                 | principle     | ✅      | [[Inmutabilidad]]                                 |
+| Patrones de diseño                            | pattern       | ✅      | [[Patrones de diseño]]                            |
+| Principios de diseño                          | principle     | ✅      | [[Principios de diseño]]                          |
+| Legibilidad y mantenibilidad del código       | practice      | ✅      | [[Legibilidad y mantenibilidad del código]]       |
+| Refactorización                               | practice      | ✅      | [[Refactorización]]                               |
 
 **MOC relacionado:** [[01-mapas/MOC - Diseño y Construcción]]
 
@@ -94,8 +94,6 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Decisiones arquitectónicas y ADR | concept | ✅ | [[Decisiones arquitectónicas y ADR]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Arquitectura]]
-
-**Estado del bloque:** los diez subtemas tienen nota enlazada. La cobertura indica presencia e integración, no aprobación editorial; las notas nuevas permanecen en estado `draft` hasta su revisión.
 
 ---
 
