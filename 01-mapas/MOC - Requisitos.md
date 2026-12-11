@@ -16,6 +16,7 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 - [[Stakeholders y usuarios]] ✅
 - [[Requisitos funcionales y no funcionales]] ✅
 - [[Atributos de calidad y restricciones]] ✅
+- [[Atributos de calidad y trade-offs]] → desarrollo arquitectónico en [[MOC - Arquitectura]]
 - [[Descubrimiento, análisis y especificación de requisitos]] ✅
 - [[Priorización y trazabilidad]] ✅
 - [[Historias de usuario y casos de uso]] ✅
@@ -27,4 +28,5 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#2. Problemas, requisitos y producto]]
 - [[01-mapas/MOC - Fundamentos]]
 - [[01-mapas/MOC - Diseño y Construcción]]
+- [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - IA aplicada a la Ingeniería del Software|IA aplicada a esta área]]
