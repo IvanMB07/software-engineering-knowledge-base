@@ -121,7 +121,7 @@ powershell -File ...\orchestrator.ps1 -Block "4" -Resume -RunId "RUN-20261209-14
 ```
 
 ### Qué hace el resume
-1. Carga `manifest.yaml` del run
+1. Carga `manifest.json` del run
 2. Tareas con `status: completed` → **NO se re-ejecutan**
 3. Tareas con `status: running` → Se reintentan (idempotencia por archivo resultado)
 4. Tareas `queued` con dependencias satisfechas → Se ejecutan normalmente
@@ -134,7 +134,7 @@ powershell -File ...\orchestrator.ps1 -Block "4"
 
 # Opción B: Editar manifest manualmente (avanzado)
 # Cambiar status de tareas problemáticas a "queued" o "pending"
-notepad .\.sekb-work\runs\RUN-...\manifest.yaml
+notepad .\.sekb-work\runs\RUN-...\manifest.json
 ```
 
 ---
@@ -297,15 +297,15 @@ system:
 ### Diagnóstico
 ```powershell
 # Ver grafo de dependencias en manifest
-$manifest = Get-Content ".\.sekb-work\runs\RUN-...\manifest.yaml" -Raw | ConvertFrom-Json
+$manifest = Get-Content ".\.sekb-work\runs\RUN-...\manifest.json" -Raw | ConvertFrom-Json
 $manifest.concepts | Select-Object id, title, dependencies | Format-Table
 ```
 
 ### Resolución
 ```powershell
-# Editar manifest.yaml - romper ciclo eliminando dependencia
+# Editar manifest.json - romper ciclo eliminando dependencia
 # Buscar: dependencies: ["concepto-b"] donde concepto-b depende de este
-notepad ".\.sekb-work\runs\RUN-...\manifest.yaml"
+notepad ".\.sekb-work\runs\RUN-...\manifest.json"
 # Cambiar dependencies: [] para desbloquear
 ```
 
@@ -331,7 +331,7 @@ Write-Log "DEBUG: $variable" "DEBUG"  # Añadir logs debug
 cat .\.sekb-work\state\rate-limit.json | jq
 
 # Manifest actual
-cat .\.sekb-work\runs\RUN-...\manifest.yaml | jq
+cat .\.sekb-work\runs\RUN-...\manifest.json | jq
 
 # Última tarea ejecutada
 ls .\.sekb-work\runs\RUN-...\tasks\*\*.md | Sort-Object LastWriteTime -Descending | Select-Object -First 5
@@ -352,7 +352,7 @@ Si el problema persiste:
 
 1. **Recopila**:
    - `orchestrator.log` completo
-   - `manifest.yaml` del run fallido
+   - `manifest.json` del run fallido
    - `rate-limit.json`
    - Salida de `opencode --version` y `opencode models`
 
