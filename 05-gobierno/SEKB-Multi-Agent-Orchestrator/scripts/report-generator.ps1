@@ -96,7 +96,7 @@ foreach ($c in $manifest.concepts) {
 $report += @"
 
 ## MOCs Actualizados
-"
+"@
 
 # Check which MOCs were modified (would need git diff or tracking)
 $mocDir = ".\01-mapas"
@@ -115,7 +115,7 @@ $report += @"
 - Mapa de cobertura de Ingeniería del Software.md: $(if ($done -gt 0) { "$done conceptos marcados como ✅" } else { "Sin cambios" })
 
 ## Fuentes Utilizadas
-"
+"@
 
 # Collect unique sources from all research files
 $sources = @()
@@ -142,7 +142,7 @@ if ($sources.Count -eq 0) { $report += "_No hay fuentes registradas_`n" }
 $report += @"
 
 ## Problemas Encontrados
-"
+"@
 
 $issues = @()
 foreach ($c in $manifest.concepts) {
