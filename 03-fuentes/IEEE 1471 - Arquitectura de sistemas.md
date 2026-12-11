@@ -6,7 +6,9 @@ estado: draft
 
 # IEEE 1471 - Arquitectura de sistemas
 
-**Referencia completa**: IEEE Std 1471-2000, *Recommended Practice for Architectural Description of Software-Intensive Systems*. IEEE Computer Society, 2000. (Posteriormente adoptado como ISO/IEC/IEEE 42010:2011).
+**Referencia completa**: IEEE Std 1471-2000, *Recommended Practice for Architectural Description of Software-Intensive Systems*. IEEE Computer Society, 2000. Su línea de evolución dio lugar a ISO/IEC/IEEE 42010:2011, edición que figura como retirada y fue sustituida por ISO/IEC/IEEE 42010:2022.
+
+**Referencia vigente**: [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]].
 
 **Alcance**: Estándar para la descripción de arquitectura de sistemas intensivos en software. Define conceptos fundamentales: *stakeholders*, *concerns*, *views*, *viewpoints*, *architecture description*, *architecture framework*, *architecture rationale*.
 
@@ -41,7 +43,7 @@ estado: draft
 
 ## Relación con otros estándares
 
-- **ISO/IEC/IEEE 42010:2011** — Versión internacional revisada (añade *architecture frameworks*, *viewpoint libraries*)
+- **ISO/IEC/IEEE 42010:2022** — Segunda edición vigente; consultar la fuente actual enlazada arriba.
 - **TOGAF** — Usa IEEE 1471/42010 como base para *Architecture Content Framework*
 - **SWEBOK KA "Software Architecture"** — Alinea terminología y procesos
 
