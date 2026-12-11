@@ -66,7 +66,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 
 ## Cómo usar los atributos al diseñar
 
-1. Identifica stakeholders y sus concerns mediante [[Qué es arquitectura y qué decisiones incluye]].
+1. Identifica stakeholders y sus concerns mediante [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]].
 2. Recupera requisitos y restricciones desde [[Requisitos funcionales y no funcionales]] y [[Atributos de calidad y restricciones]].
 3. Prioriza escenarios por impacto, probabilidad y coste de incumplimiento.
 4. Compara alternativas y explicita sus consecuencias.
@@ -85,7 +85,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Qué es arquitectura y qué decisiones incluye]]
+- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y restricciones]]
 - [[Requisitos funcionales y no funcionales]]
 - [[limites-modulos-dependencias|Límites, módulos y dependencias]]
