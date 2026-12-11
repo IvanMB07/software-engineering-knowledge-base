@@ -1,0 +1,128 @@
+---
+tipo: procedure
+ambitos: ["operaciones", "devops"]
+estado: draft
+fuentes:
+  - "[[Continuous Integration - Martin Fowler]]"
+  - "[[The State of DevOps Report (DORA)]]"
+  - "[[12-Factor App]]"
+---
+
+# Build, Integración y Despliegue Continuos (CI/CD)
+
+## Objetivo
+
+Fusionar cambios de código frecuentemente en una rama compartida, verificando cada integración mediante builds automáticos y pruebas, y llevar automáticamente los cambios aprobados a entornos de staging y producción.
+
+## Integración Continua (CI)
+
+### Componentes del Pipeline CI
+
+1. **Build**: Compilar código, resolver dependencias, generar artefactos
+2. **Pruebas automatizadas**: Unitarias, integración, estáticas, de seguridad
+3. **Análisis estático**: Linting, revisión de vulnerabilidades, complejidad ciclomática
+4. **Empaquetado**: Crear imágenes de contenedores, binarios, paquetes
+
+### Mejores Prácticas CI
+
+- **Commit frecuente**: Al menos una vez al día por desarrollador
+- **Build rápido**: El pipeline debe completarse en menos de 10 minutos
+- **Siempre verde**: Main debe estar siempre en estado desplegable
+- **Fallo rápido**: Si falla el build, parar y corregir antes de continuar
+- **Paralelismo**: Ejecutar pruebas independientes en paralelo para reducir tiempo
+
+## Despliegue Continuo (CD)
+
+### Niveles de CD
+
+1. **Continuous Delivery**: Los cambios están listos para desplegarse, pero requieren aprobación manual para producción
+2. **Continuous Deployment**: Cada cambio aprobado se despliega automáticamente a producción sin intervención humana
+
+### Estrategias de Despliegue
+
+#### Blue-Green Deployment
+- Dos entornos idénticos (blue y green)
+- Desplegar nueva versión en green, probar, luego cambiar tráfico
+- Rollback instantáneo cambiando tráfico de vuelta a blue
+
+#### Canary Deployment
+- Desplegar nueva versión a un pequeño porcentaje de usuarios
+- Monitorear métricas, expandir gradualmente si todo va bien
+- Rollback si se detectan anomalías
+
+#### Rolling Update
+- Reemplazar instancias gradualmente una por una
+- Mantener capacidad durante el despliegue
+
+## Ejemplo de Pipeline (GitHub Actions)
+
+```yaml
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+      - run: npm ci
+      - run: npm test
+      - run: npm run lint
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: docker build -t app:${{ github.sha }} .
+      - run: docker push mi-registro/app:${{ github.sha }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - run: kubectl set image deployment/app app=mi-registro/app:${{ github.sha }}
+```
+
+## Métricas Clave (DORA)
+
+- **Deployment Frequency**: Cuán seguido se despliega a producción
+- **Lead Time for Changes**: Tiempo desde commit hasta producción
+- **Change Failure Rate**: % de despliegues que fallan o requieren remediación
+- **Time to Restore Service**: Tiempo para recuperarse de una falla
+
+## Referencias
+
+- [Continuous Integration - Martin Fowler](https://martinfowler.com/articles/continuousIntegration.html)
+- [Continuous Delivery - Jez Humble & David Farley](https://continuousdelivery.com/)
+- [GitHub Actions Documentation](https://docs.github.com/en/actions)
+- [The State of DevOps Report (DORA)](https://dora.dev/)
+- [12-Factor App](https://12factor.net/)
+
+## Ejemplo de aplicación
+
+Equipo de desarrollo de microservicios:
+
+1. Desarrollador pushea a rama `feature/nuevo-endpoint`
+2. GitHub Actions detecta PR, ejecuta: `npm ci`, `npm test`, `npm run lint`, `npm run audit`
+3. Si todo pasa, revisor aprueba PR y hace merge a `main`
+4. Pipeline de `main` construye imagen Docker, la push al registro
+5. Despliega automáticamente a staging, ejecuta tests de integración
+6. Si staging pasa, despliega a producción con estrategia canary (10% tráfico)
+7. Monitorea métricas durante 30 min, expande al 100% si todo estable
+
+## Enlaces
+
+- [[MOC - Operaciones y DevOps]]
+- [[Control de versiones y colaboración]]
+- [[Estrategias de branching y revisión]]
+- [[Contenedores e infraestructura como código]]

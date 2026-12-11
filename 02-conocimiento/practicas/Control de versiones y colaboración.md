@@ -1,18 +1,20 @@
+---
+tipo: practice
+ambitos: ["herramientas", "gestion"]
+estado: draft
+fuentes:
+  - "[[Pro Git Book]]"
+  - "[[GitHub Flow Guide]]"
+  - "[[GitFlow - A successful Git branching model]]"
+---
+
 # Control de Versiones y Colaboración
 
-## Qué es
+## Objetivo
 
-El control de versiones es el sistema que registra cambios en archivos a lo largo del tiempo, permitiendo recuperar versiones anteriores, comparar modificaciones y colaborar de manera coordinada entre múltiples desarrolladores. La colaboración mediante control de versiones incluye flujos de trabajo, revisiones de código y procesos coordinados para integrar cambios de forma segura.
+Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versiones anteriores, comparar modificaciones y colaborar de manera coordinada entre múltiples desarrolladores. El control de versiones proporciona historial completo, trazabilidad y capacidad de recuperación ante errores.
 
-## Por qué es importante
-
-- **Historial completo**: Rastrea quién cambió qué, cuándo y por qué
-- **Recuperación**: Permite revertir a estados anteriores cuando se introduce un error
-- **Colaboración paralela**: Múltiples desarrolladores trabajan simultáneamente sin sobrescribirse
-- **Trazabilidad**: Conecta cambios con requisitos, issues y decisiones de diseño
-- **Auditoría**: Proporciona evidencia para cumplimiento normativo y revisión de seguridad
-
-## Conceptos Clave
+## Alcance y Conceptos Clave
 
 ### Repositorio
 - **Local**: Copia completa del historial en la máquina del desarrollador
@@ -40,7 +42,7 @@ El control de versiones es el sistema que registra cambios en archivos a lo larg
 - Mensajes claros: tipo (feat, fix, docs, refactor, test, chore) + descripción
 - Ejemplo: `feat: agregar autenticación OAuth2 para API de pagos`
 
-### Escribir antes de commitar
+### Revisión antes de commitar
 - Revisar `git diff` antes de commitar
 - No incluir archivos temporales, credenciales, binarios grandes
 - Usar `.gitignore` para excluir archivos innecesarios
@@ -57,6 +59,12 @@ El control de versiones es el sistema que registra cambios en archivos a lo larg
 
 ## Flujos de Trabajo Comunes
 
+### GitHub Flow
+- `main`: Código de producción estable y siempre desplegable
+- Ramas de feature cortas directamente desde main
+- PR con revisión y CI antes de merge
+- Despliegue continuo después de merge
+
 ### GitFlow
 - `main`: Código de producción estable
 - `develop`: Rama de integración para próxima versión
@@ -64,14 +72,8 @@ El control de versiones es el sistema que registra cambios en archivos a lo larg
 - `release/*`: Preparación de release
 - `hotfix/*`: Correcciones urgentes de producción
 
-### GitHub Flow
-- `main`: Siempre desplegable
-- Ramas de feature cortas directamente desde main
-- PR con revisión y CI antes de merge
-- Despliegue continuo después de merge
-
 ### Trunk-Based Development
-- Todos commitean a `main` (o rama principal) varias veces al día
+- Todos commitean a `main` varias veces al día
 - Feature flags para ocultar funcionalidad incompleta
 - Requiere automatización de pruebas muy madura
 
@@ -94,3 +96,10 @@ Equipo de desarrollo de una aplicación SaaS:
 5. CI ejecuta tests automatizados (unitarias, integración, seguridad)
 6. Merge a `main`, despliegue automático a entorno de staging
 7. Después de validación, despliegue a producción
+
+## Enlaces
+
+- [[MOC - Operaciones y DevOps]]
+- [[Estrategias de branching y revisión]]
+- [[Build, integración y despliegue continuos]]
+- [[Gestión de cambios y releases]]

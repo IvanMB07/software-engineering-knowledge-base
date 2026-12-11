@@ -154,15 +154,15 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Control de versiones y colaboración | practice | ⬜ | |
-| Estrategias de branching y revisión | practice | ⬜ | |
-| Build, integración y despliegue continuos | procedure | ⬜ | |
-| Entornos y configuración | configuration | ⬜ | |
-| Contenedores e infraestructura como código | technology | ⬜ | |
-| Observabilidad: logs, métricas y trazas | practice | ⬜ | |
-| Fiabilidad, disponibilidad y recuperación | architecture | ⬜ | |
-| Gestión de cambios y releases | procedure | ⬜ | |
-| Incidentes y aprendizaje operativo | practice | ⬜ | |
+| Control de versiones y colaboración | practice | ✅ | [[Control de versiones y colaboración]] |
+| Estrategias de branching y revisión | practice | ✅ | [[Estrategias de branching y revisión]] |
+| Build, integración y despliegue continuos | procedure | ✅ | [[Build, integración y despliegue continuos]] |
+| Entornos y configuración | configuration | ✅ | [[Entornos y configuración]] |
+| Contenedores e infraestructura como código | technology | ✅ | [[Contenedores e infraestructura como código]] |
+| Observabilidad: logs, métricas y trazas | practice | ✅ | [[Observabilidad: logs, métricas y trazas]] |
+| Fiabilidad, disponibilidad y recuperación | architecture | ✅ | [[Fiabilidad, disponibilidad y recuperación]] |
+| Gestión de cambios y releases | procedure | ✅ | [[Gestión de cambios y releases]] |
+| Incidentes y aprendizaje operativo | practice | ✅ | [[Incidentes y aprendizaje operativo]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Operaciones y DevOps]]
 

@@ -1,8 +1,18 @@
+---
+tipo: practice
+ambitos: ["herramientas", "gestion"]
+estado: draft
+fuentes:
+  - "[[Atlassian Comparing Workflows]]"
+  - "[[Google Engineering Practices - Code Review]]"
+  - "[[Trunk Based Development]]"
+---
+
 # Estrategias de Branching y Revisión
 
-## Qué es
+## Objetivo
 
-Las estrategias de branching y revisión definen cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código, garantizando que solo cambios revisados y probados lleguen a producción.
+Definir cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código, garantizando que solo cambios revisados y probados lleguen a producción.
 
 ## Estrategias de Branching
 
@@ -11,25 +21,20 @@ Las estrategias de branching y revisión definen cómo se organizan las ramas en
 - **Flujo**: Crea rama desde main → implementa → abre PR → revisa → mergea a main → despliega
 - **Cuándo usar**: Equipos que despliegan frecuentemente, aplicaciones web, SaaS
 - **Ventajas**: Simple, rápido, main siempre desplegable
-- **Desventajas**: Menos control sobre versiones simultáneas en producción
 
 ### GitFlow
 - **Estructura**: `main` (producción), `develop` (integración), `feature/*`, `release/*`, `hotfix/*`
-- **Flujo**: Feature desde develop → develop → release → main + develop → hotfix desde main
 - **Cuándo usar**: Software con versiones lanzadas, productos de escritorio, móviles
 - **Ventajas**: Control sobre múltiples versiones, separación clara de etapas
-- **Desventajas**: Más complejo, ciclo de release más lento
 
 ### Trunk-Based Development
 - **Estructura**: Una sola rama principal (`main` o `trunk`)
 - **Flujo**: Todos commitean a trunk varias veces al día, ramas cort-lived (max 1-2 días)
 - **Cuándo usar**: Equipos maduros con CI/CD avanzado, microservicios
 - **Ventajas**: Integración continua real, evita "merge hell"
-- **Desventajas**: Requiere feature flags y tests muy maduros
 
 ### GitLab Flow
 - **Estructura**: `main` + ramas de entorno (`production`, `staging`, `development`)
-- **Flujo**: Feature → development → staging → production
 - **Cuándo usar**: Equipos con múltiples entornos de despliegue
 - **Ventajas**: Mapeo claro a entornos, releases controladas
 
@@ -43,17 +48,14 @@ Las estrategias de branching y revisión definen cómo se organizan las ramas en
 ### Revisión por Pareja (Pair Programming)
 - Dos desarrolladores escriben código juntos en tiempo real
 - Revisión continua sin necesidad de PR formal
-- Bueno para onboarding y conocimiento compartido
 
 ### Revisión Asíncrona
 - PR abierto, revisores comentan en su tiempo
 - Comentarios en líneas específicas de código
-- Debe resolverse conversación antes del merge
 
 ### Revisión Síncrona (Over-the-shoulder)
 - Revisor se sienta con el autor y revisa juntos
 - Rápido para cambios pequeños
-- Menos documentación de la revisión
 
 ## Checklist de Revisión de Código
 
@@ -75,7 +77,6 @@ Las estrategias de branching y revisión definen cómo se organizan las ramas en
 ### Mantenibilidad
 - ¿Los nombres de variables/funciones son claros?
 - ¿El código sigue el estilo del proyecto?
-- ¿Hay documentación/comentarios donde es necesario?
 
 ### Pruebas
 - ¿Hay pruebas unitarias para la lógica nueva?
@@ -87,7 +88,6 @@ Las estrategias de branching y revisión definen cómo se organizan las ramas en
 - [Atlassian Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
 - [GitHub Flow](https://guides.github.com/introduction/flow/)
 - [Google Engineering Practices - Code Review](https://google.github.io/eng-practices/review/)
-- [Microsoft Code Review Best Practices](https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-requests/)
 - [Trunk Based Development](https://trunkbaseddevelopment.com/)
 
 ## Ejemplo de aplicación
@@ -100,3 +100,10 @@ Equipo de 6 desarrolladores con GitHub Flow:
 4. CI ejecuta: lint, tests unitarios, tests de integración, análisis de seguridad
 5. Después del merge a `main`, CD despliega a producción automáticamente
 6. Ramas se borran después del merge para mantener limpieza
+
+## Enlaces
+
+- [[MOC - Operaciones y DevOps]]
+- [[Control de versiones y colaboración]]
+- [[Build, integración y despliegue continuos]]
+- [[Revisión de código]]
