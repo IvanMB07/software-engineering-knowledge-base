@@ -121,11 +121,28 @@ $block4Run = Join-Path (Join-Path $root '.sekb-work/runs') ('ci-block4-' + [guid
 $block4Staging = Join-Path $block4Run 'staging'
 New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
 try {
-    foreach ($block4Entry in $block4Notes.GetEnumerator()) {
-        $relativeNote = $block4Entry.Key
+    $block4StagingPaths = @(
+        '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md'
+        '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md'
+        '02-conocimiento/conceptos/limites-modulos-dependencias.md'
+        '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md'
+        '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md'
+        '02-conocimiento/arquitecturas/microservicios.md'
+        '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md'
+        '02-conocimiento/patrones/eventos-y-mensajeria.md'
+        '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md'
+        '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md'
+    )
+    foreach ($relativeNote in $block4StagingPaths) {
         $sourceNote = Join-Path $root $relativeNote
         $stagedNote = Join-Path $block4Staging ([System.IO.Path]::GetFileName($relativeNote))
-        Copy-Item -LiteralPath $sourceNote -Destination $stagedNote -Force
+        if (-not (Test-Path -LiteralPath $sourceNote)) {
+            throw "Block 4 source note missing before staging: $sourceNote"
+        }
+        Copy-Item -LiteralPath $sourceNote -Destination $stagedNote -Force -ErrorAction Stop
+        if (-not (Test-Path -LiteralPath $stagedNote)) {
+            throw "Block 4 note was not copied to staging: $stagedNote"
+        }
     }
     $stagedBlock4Files = @(Get-ChildItem -LiteralPath $block4Staging -Filter '*.md' -File)
     if ($stagedBlock4Files.Count -ne 10) {
