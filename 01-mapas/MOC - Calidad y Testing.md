@@ -1,4 +1,4 @@
-﻿---
+---
 tipo: map
 ambitos: [calidad, testing]
 estado: draft
