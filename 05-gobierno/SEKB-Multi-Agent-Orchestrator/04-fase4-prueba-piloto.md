@@ -216,20 +216,20 @@ while ($true) {
 - [x] Definición precisa (IEEE 1471, Bass et al.)
 - [x] Ejemplo: sistema e-commerce capas
 - [x] Límites: vs diseño, vs patrones
-- [x] Enlaces: [[Ciclo de vida...]], [[Sistemas...]], [[Abstracción...]]
+- [x] Enlaces: [[Ciclo de vida y proceso de desarrollo]], [[Sistemas, componentes e interfaces]], [[Abstracción, modularidad y separación de responsabilidades]]
 - [x] Fuentes: IEEE 1471, ISO 42010, Bass 2021
 
 ### arquitectura-atributos-calidad.md
 - [x] ISO 25010 referenciado (8 atributos)
 - [x] Trade-offs tabla: rendimiento vs mantenibilidad, etc.
 - [x] Ejemplo: decisión DB SQL vs NoSQL
-- [x] Enlaces: [[ISO 25010...]], [[Calidad software...]]
+- [x] Enlaces: [[ISO-IEC 25010 - Calidad de sistemas y software]], [[Atributos de calidad y restricciones]]
 
 ### arquitectura-limites-modulos.md
 - [x] Acoplamiento/cohesión definidos
 - [x] Principios: SRP, CCP, CRP
 - [x] Ejemplo: módulo pagos vs notificaciones
-- [x] Enlaces: [[Cohesión...]], [[Patrones...]]
+- [x] Enlaces: [[Cohesión y acoplamiento]], [[patrones-de-diseno|Patrones de diseño]]
 
 ## Integración SEKB
 - [x] 3 notas en `02-conocimiento/conceptos/`
