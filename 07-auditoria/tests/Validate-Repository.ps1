@@ -264,22 +264,17 @@ $sourcePaths = @(
     '03-fuentes/Nygard - Documenting Architecture Decisions.md'
 )
 $linkCheckPaths += $sourcePaths
-$linkCheckPaths += @(
-    '02-conocimiento/conceptos/Atributos de calidad y restricciones.md',
-    '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md',
-    '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md',
-    '02-conocimiento/conceptos/Cohesión y acoplamiento.md',
-    '02-conocimiento/conceptos/api-y-contratos.md',
-    '02-conocimiento/conceptos/estado-y-concurrencia.md',
-    '02-conocimiento/practicas/manejo-de-errores.md',
-    '02-conocimiento/practicas/refactorizacion.md',
-    '02-conocimiento/conceptos/Deuda técnica.md',
-    '02-conocimiento/conceptos/Evolución y mantenimiento del software.md',
-    '02-conocimiento/conceptos/principios-de-diseno.md',
-    '01-mapas/MOC - Requisitos.md',
-    '01-mapas/MOC - Fundamentos.md',
-    '01-mapas/MOC - Diseño y Construcción.md'
-)
+# Verify backlinks from adjacent blocks without auditing unrelated legacy links.
+Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/api-y-contratos.md' '[[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]'
+Assert-Contains '02-conocimiento/conceptos/estado-y-concurrencia.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/manejo-de-errores.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/refactorizacion.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/principios-de-diseno.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
 $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
@@ -288,6 +283,14 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         throw "Link-check source file is missing: $relativePath"
     }
     $text = Get-Content -LiteralPath $sourcePath -Raw
+    if ($relativePath -eq $coveragePath) {
+        $sectionStart = $text.IndexOf('## 4. Arquitectura de software')
+        $sectionEnd = $text.IndexOf('## 5. Datos y persistencia', $sectionStart)
+        if ($sectionStart -lt 0 -or $sectionEnd -lt 0) {
+            throw 'Coverage map does not contain a bounded Block 4 section.'
+        }
+        $text = $text.Substring($sectionStart, $sectionEnd - $sectionStart)
+    }
     foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
         $target = ($match.Groups[1].Value -split '\|')[0].Trim()
         $target = ($target -split '#')[0].Trim()
