@@ -2,7 +2,7 @@
 .SYNOPSIS
     State Manager for SEKB Multi-Agent Orchestrator
 .DESCRIPTION
-    Handles manifest.yaml, task queue, and run state persistence.
+    Handles manifest.json, task queue, and run state persistence.
     Supports recovery from interruptions.
 .NOTES
     Part of SEKB Multi-Agent Orchestrator
@@ -32,7 +32,7 @@ function Get-RunDir {
 
 function Get-ManifestPath {
     param($RunDir)
-    return Join-Path $RunDir "manifest.yaml"
+    return Join-Path $RunDir "manifest.json"
 }
 
 function Ensure-Directories {
