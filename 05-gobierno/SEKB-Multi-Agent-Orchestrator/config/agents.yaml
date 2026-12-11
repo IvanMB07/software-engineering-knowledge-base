@@ -1,3 +1,4 @@
+# Legacy agent mapping for the PowerShell orchestrator; native OpenCode agents live in .opencode/agents/
 # SEKB Multi-Agent Orchestrator - Agents Configuration
 # Maps agent roles to OpenCode agent configurations
 
@@ -50,7 +51,7 @@ agents:
     fallback_model: "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
     permissions:
       - read: "*"
-      - write: ".sekb-work/runs/{run_id}/staging/**"
+      - write: ".sekb-work/staging/**"
       - read: "04-plantillas/**"
     max_steps: 20
     timeout_minutes: 15
@@ -102,7 +103,7 @@ invocation:
       {research_content}
       
       Instrucciones: usa plantilla, YAML válido, estado draft, ejemplos cuando aporten,
-      enlaces wiki-style, referencia fuentes. Escribe en .sekb-work/runs/{run_id}/staging/{concept_id}.md
+      enlaces wiki-style, referencia fuentes. Escribe en .sekb-work/staging/{concept_id}.md
   
   reviewer:
     prompt_template: |
@@ -122,7 +123,7 @@ invocation:
   
   auditor:
     prompt_template: |
-      Audita la nota en: .sekb-work/runs/{run_id}/staging/{concept_id}.md
+      Audita la nota en: .sekb-work/staging/{concept_id}.md
       Concepto: {concept_title}
       Tipo: {concept_type}
       Ámbitos: {concept_scopes}
