@@ -71,7 +71,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 3. Prioriza escenarios por impacto, probabilidad y coste de incumplimiento.
 4. Compara alternativas y explicita sus consecuencias.
 5. Define medidas y mecanismos de verificación con las prácticas de calidad pertinentes.
-6. Registra decisiones significativas en [[Decisiones arquitectónicas y ADR]].
+6. Registra decisiones significativas en [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]].
 7. Revisa resultados con métricas y feedback real; los supuestos iniciales pueden cambiar.
 
 ## Límites y confusiones frecuentes
@@ -88,7 +88,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 - [[Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y restricciones]]
 - [[Requisitos funcionales y no funcionales]]
-- [[Límites, módulos y dependencias]]
-- [[Resiliencia y tolerancia a fallos]]
-- [[Decisiones arquitectónicas y ADR]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
