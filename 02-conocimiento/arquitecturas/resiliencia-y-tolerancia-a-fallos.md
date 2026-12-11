@@ -75,7 +75,7 @@ Los objetivos de recuperación deben derivarse del impacto de negocio:
 - **RTO (Recovery Time Objective)**: tiempo objetivo para recuperar el servicio tras una interrupción.
 - **RPO (Recovery Point Objective)**: pérdida de datos máxima expresada como intervalo temporal que la organización puede aceptar.
 
-La disponibilidad, fiabilidad y recuperabilidad se relacionan con [[Atributos de calidad y trade-offs]]. Las copias de seguridad no son suficientes por sí solas: la restauración debe probarse y su resultado debe verificarse.
+La disponibilidad, fiabilidad y recuperabilidad se relacionan con [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]]. Las copias de seguridad no son suficientes por sí solas: la restauración debe probarse y su resultado debe verificarse.
 
 ## Ejemplo: dependencia de pagos degradada
 
@@ -97,11 +97,11 @@ La resiliencia no se demuestra únicamente con un diagrama o con la existencia d
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Atributos de calidad y trade-offs]]
+- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]]
 - [[Microservicios]]
-- [[Monolitos y sistemas distribuidos]]
-- [[Comunicación síncrona y asíncrona]]
-- [[Eventos y mensajería]]
-- [[Manejo de errores]]
-- [[Estado y concurrencia]]
+- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
+- [[manejo-de-errores|Manejo de errores]]
+- [[estado-y-concurrencia|Estado y concurrencia]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
