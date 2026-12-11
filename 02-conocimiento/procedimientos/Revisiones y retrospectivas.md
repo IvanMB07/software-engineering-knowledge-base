@@ -1,0 +1,106 @@
+---
+tipo: procedure
+ambitos: ["operaciones", "gestion"]
+estado: draft
+version: ""
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
+---
+
+# Revisiones y retrospectivas
+
+## Objetivo
+
+Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar defectos, validar conformidad y asegurar calidad, convirtiendo la experiencia en mejoras concretas (inspección y adaptación) sin asignar culpas a las personas.
+
+## Prerequisitos
+
+- Un equipo con artefactos de trabajo definidos (requisitos, diseño, código, configuración, releases).
+- Un canal o tablero donde registrar acciones de mejora con propietario y fecha de cierre.
+- Un facilitador para la retrospectiva (puede rotar entre miembros del equipo).
+- Disponibilidad de datos y evidencias (logs, métricas, casos de prueba, defectos encontrados) para fundamentar hallazgos.
+
+## Pasos
+
+### Para revisiones de artefactos (código, requisitos, diseño, release)
+
+1. **Selecciona el artefacto y el tipo de revisión.** Código (pull request), requisitos, diseño, arquitectura, seguridad o revisión de release antes del despliegue a producción.
+2. **Prepara con antelación.** Los participantes leen el artefacto o reúnen datos antes de la reunión; la reunión sirve para discutir y decidir, no para leer por primera vez.
+3. **Aplica una checklist estandarizada.** Listas de verificación por tipo de revisión (código, requisitos, seguridad, despliegue) reducen la variabilidad y el olvido.
+4. **Revisa el artefacto, no a la persona.** Crítica al trabajo, nunca al individuo. Aplica el *Prime Directive* de Norm Kerth: todos hicieron lo mejor que pudieron con la información que tenían en ese momento.
+5. **Fundamenta hallazgos en datos.** Evidencia (logs, métricas, pruebas, defectos) sobre opiniones.
+6. **Acuerda acciones concretas.** Cada revisión termina con acciones, propietario y fecha de cierre; sin acciones no hay mejora.
+7. **Time-boxea.** Las revisiones largas pierden efectividad; preferir revisiones pequeñas y frecuentes.
+
+### Para retrospectivas de equipo
+
+1. **Fija una cadencia.** Al final de cada sprint en Scrum, o cada 1-2 semanas en Kanban/operaciones.
+2. **Aplica el marco de 5 fases (Derby & Larsen).** 1) Preparar el escenario, 2) Recopilar datos, 3) Generar ideas, 4) Decidir qué hacer, 5) Cerrar la retrospectiva.
+3. **Limita las acciones.** Máximo 3 acciones de mejora por retrospectiva, con propietario asignado.
+4. **Haz un post-mortem blameless tras incidentes severos.** Cronología, causa raíz, factores contribuyentes, acciones.
+5. **Rota el facilitador.** Evita dependencia de una sola persona.
+6. **Separa revisión del producto de retrospectiva del proceso.** La revisión valida el *qué* (artefacto); la retrospectiva valida el *cómo* (equipo y proceso).
+7. **Realiza seguimiento hasta cierre.** Las acciones de mejora se rastrean (tablero, issues) y se verifican en la siguiente cadencia.
+
+## Verificación
+
+- Cada revisión de artefacto termina con aprobación documentada o lista de acciones pendientes antes del merge/despliegue.
+- Cada retrospectiva produce como máximo 3 acciones de mejora con propietario y fecha de cierre.
+- Las acciones de mejora se verifican como cerradas en la siguiente cadencia de revisión o retrospectiva.
+- El equipo reporta detección temprana de defectos (coste de cambio reducido al revisar temprano).
+- Existen evidencias de revisión para auditorías y normas de ciclo de vida (ISO/IEC/IEEE 12207).
+
+## Recuperación ante errores
+
+- **Retrospectiva sin acciones (reunión de quejas).** Reenfoca la siguiente retrospectiva en generar máximo 3 acciones con propietario y fecha; si el equipo pierde confianza, restaura la seguridad psicológica aplicando el Prime Directive.
+- **Asignar culpas a individuos.** Detén la reunión, restablece el enfoque blameless (procesos y sistemas, no personas) y reanuda inspeccionando el artefacto o el proceso, no a la persona.
+- **Revisar solo el producto y nunca el proceso.** Introduce retrospectivas de proceso con la cadencia definida para romper la repetición de defectos de proceso sprint tras sprint.
+- **Acciones sin propietario ni fecha.** Asigna propietario y fecha de cierre a cada acción; las que no se cierran se revisan como bloqueo en la siguiente cadencia.
+- **Revisiones largas y sin preparación.** Reduce el tamaño de los artefactos a revisar, exige lectura previa y aplica time-box estricto.
+
+## Artefactos
+
+- Actas de revisión de código/pull requests con comentarios y decisiones de aprobación o rechazo.
+- Checklists de revisión por tipo de artefacto (código, requisitos, diseño, seguridad, despliegue).
+- Actas de retrospectiva de equipo con las acciones de mejora acordadas, propietario y fecha de cierre.
+- Tablero o registro de acciones de mejora con estado (pendiente, en curso, cerrada) y seguimiento de cierre.
+- Cronología y análisis de causa raíz de post-mortems tras incidentes severos.
+
+## Limitaciones
+
+- **El Prime Directive no elimina la responsabilidad individual por negligencia grave o conducta intencional; aplica a errores de juicio en contexto, no a incumplimientos deliberados.**
+- **Las retrospectivas no sustituyen a las revisiones de artefactos:** inspeccionan el proceso, no validan la corrección de un artefacto específico.
+- **Un máximo de 3 acciones por retrospectiva puede quedarse corto tras incidentes complejos; prioriza las de mayor impacto y deja el resto para la siguiente cadencia.**
+- **Requiere datos fiables:** sin métricas, logs o registros de defectos, las decisiones se basan en opiniones y el riesgo de acciones erróneas aumenta.
+
+## Ejemplo práctico
+
+Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos semanas.
+
+**Retrospectiva de fin de sprint (5 fases, Derby & Larsen):**
+
+1. **Preparar el escenario:** el facilitador recuerda el Prime Directive y establece el objetivo: mejorar la fluidez del sprint sin asignar culpas.
+2. **Recopilar datos:** el equipo revisa el tablero y observa que 4 de 8 historias quedaron en "Revisión" al final del sprint y 2 defectos escaparon a producción.
+3. **Generar ideas:** se identifican causas — el revisor senior es cuello de botella y no hay pruebas automáticas en la rama de feature.
+4. **Decidir qué hacer (máximo 3 acciones):**
+   - Acción 1: establecer límite de WIP de 2 en la columna "Revisión" y rotar el revisor cada semana (propietario: lead técnico, cierre: próximo sprint).
+   - Acción 2: añadir un paso de pruebas unitarias obligatorias en el pull request antes de pedir revisión (propietario: QA, cierre: próxima semana).
+   - Acción 3: programar un post-mortem blameless de los 2 defectos en producción (propietario: dueño del incidente, cierre: 3 días).
+5. **Cerrar la retrospectiva:** se acuerda verificar las 3 acciones en la retrospectiva del siguiente sprint.
+
+**Resultado:** en el siguiente sprint, todas las historias pasan revisión a tiempo y los defectos en producción se reducen a cero. Las acciones se marcan como cerradas en el tablero.
+
+## Enlaces
+
+- [[MOC - Gestión y Procesos]]
+- [[Gestión de cambios y releases]]
+- [[Estrategias de branching y revisión]]
+- [[Incidentes y aprendizaje operativo]]
+- [[Métricas de flujo y resultados]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[IEEE 1074 - Procesos de ciclo de vida del software]]
+- [[CMMI v2.0 - Marco de madurez]]

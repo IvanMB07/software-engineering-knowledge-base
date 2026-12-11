@@ -10,15 +10,15 @@ Este bloque reúne las aplicaciones de la inteligencia artificial en las distint
 
 ## Subtemas
 
-- [[Descubrimiento y análisis de requisitos]] ⬜
-- [[Diseño, modelado y arquitectura asistidos por IA]] ⬜
-- [[Desarrollo, comprensión y refactorización de código]] ⬜
-- [[Testing, verificación y aseguramiento de calidad]] ⬜
-- [[Seguridad y análisis de vulnerabilidades]] ⬜
-- [[Datos, documentación y gestión del conocimiento técnico]] ⬜
-- [[DevOps, observabilidad y operaciones]] ⬜
-- [[Gestión de proyectos, planificación y colaboración]] ⬜
-- [[Mantenimiento, modernización y evolución del software]] ⬜
+- [[Descubrimiento y análisis de requisitos]] ✅
+- [[Diseño, modelado y arquitectura asistidos por IA]] ✅
+- [[Desarrollo, comprensión y refactorización de código]] ✅
+- [[Testing, verificación y aseguramiento de calidad]] ✅
+- [[Seguridad y análisis de vulnerabilidades]] ✅
+- [[Datos, documentación y gestión del conocimiento técnico]] ✅
+- [[DevOps, observabilidad y operaciones]] ✅
+- [[Gestión de proyectos, planificación y colaboración]] ✅
+- [[Mantenimiento, modernización y evolución del software]] ✅
 
 ## Véase también
 

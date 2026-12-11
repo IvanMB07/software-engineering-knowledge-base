@@ -172,14 +172,14 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Ciclo de desarrollo y modelos de proceso | methodology | ⬜ | |
-| Ágil, Scrum, Kanban y cuándo aplican | methodology | ⬜ | |
-| Estimación, planificación y priorización | practice | ⬜ | |
-| Trabajo en equipo y colaboración | practice | ⬜ | |
-| Gestión de riesgos | practice | ⬜ | |
-| Documentación técnica | practice | ⬜ | |
-| Revisiones y retrospectivas | procedure | ⬜ | |
-| Métricas de flujo y resultados | practice | ⬜ | |
+| Ciclo de desarrollo y modelos de proceso | methodology | ✅ | [[Ciclo de desarrollo y modelos de proceso]] |
+| Ágil, Scrum, Kanban y cuándo aplican | methodology | ✅ | [[Ágil, Scrum, Kanban y cuándo aplican]] |
+| Estimación, planificación y priorización | practice | ✅ | [[Estimación, planificación y priorización]] |
+| Trabajo en equipo y colaboración | practice | ✅ | [[Trabajo en equipo y colaboración]] |
+| Gestión de riesgos | practice | ✅ | [[Gestión de riesgos]] |
+| Documentación técnica | practice | ✅ | [[Documentación técnica]] |
+| Revisiones y retrospectivas | procedure | ✅ | [[Revisiones y retrospectivas]] |
+| Métricas de flujo y resultados | practice | ✅ | [[Métricas de flujo y resultados]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Gestión y Procesos]]
 
@@ -189,12 +189,12 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Lenguajes y paradigmas | technology | ⬜ | |
-| Frameworks y bibliotecas | technology | ⬜ | |
-| Herramientas de desarrollo | tool | ⬜ | |
-| Plataformas cloud | technology | ⬜ | |
-| Sistemas de build y CI/CD | tool | ⬜ | |
-| Herramientas de testing, observabilidad y seguridad | tool | ⬜ | |
+| Lenguajes y paradigmas | technology | ✅ | [[Lenguajes y paradigmas]] |
+| Frameworks y bibliotecas | technology | ✅ | [[Frameworks y bibliotecas]] |
+| Herramientas de desarrollo | tool | ✅ | [[Herramientas de desarrollo]] |
+| Plataformas cloud | technology | ✅ | [[Plataformas cloud]] |
+| Sistemas de build y CI/CD | tool | ✅ | [[Sistemas de build y CI-CD]] |
+| Herramientas de testing, observabilidad y seguridad | tool | ✅ | [[Herramientas de testing, observabilidad y seguridad]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Herramientas y Tecnologías]]
 
@@ -204,15 +204,15 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Ámbito de aplicación | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Descubrimiento y análisis de requisitos | practice | ⬜ | |
-| Diseño, modelado y arquitectura asistidos por IA | practice | ⬜ | |
-| Desarrollo, comprensión y refactorización de código | practice | ⬜ | |
-| Testing, verificación y aseguramiento de calidad | practice | ⬜ | |
-| Seguridad y análisis de vulnerabilidades | practice | ⬜ | |
-| Datos, documentación y gestión del conocimiento técnico | practice | ⬜ | |
-| DevOps, observabilidad y operaciones | practice | ⬜ | |
-| Gestión de proyectos, planificación y colaboración | practice | ⬜ | |
-| Mantenimiento, modernización y evolución del software | practice | ⬜ | |
+| Descubrimiento y análisis de requisitos | practice | ✅ | [[Descubrimiento y análisis de requisitos]] |
+| Diseño, modelado y arquitectura asistidos por IA | practice | ✅ | [[Diseño, modelado y arquitectura asistidos por IA]] |
+| Desarrollo, comprensión y refactorización de código | practice | ✅ | [[Desarrollo, comprensión y refactorización de código]] |
+| Testing, verificación y aseguramiento de calidad | practice | ✅ | [[Testing, verificación y aseguramiento de calidad]] |
+| Seguridad y análisis de vulnerabilidades | practice | ✅ | [[Seguridad y análisis de vulnerabilidades]] |
+| Datos, documentación y gestión del conocimiento técnico | practice | ✅ | [[Datos, documentación y gestión del conocimiento técnico]] |
+| DevOps, observabilidad y operaciones | practice | ✅ | [[DevOps, observabilidad y operaciones]] |
+| Gestión de proyectos, planificación y colaboración | practice | ✅ | [[Gestión de proyectos, planificación y colaboración]] |
+| Mantenimiento, modernización y evolución del software | practice | ✅ | [[Mantenimiento, modernización y evolución del software]] |
 
 **MOC relacionado:** [[01-mapas/MOC - IA aplicada a la Ingeniería del Software]]
 

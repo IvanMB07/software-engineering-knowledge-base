@@ -1,0 +1,202 @@
+{
+  "run_id": "run-20261211-block11-001",
+  "created_at": "2026-12-12T00:06:00+01:00",
+  "branch": "main",
+  "block": 11,
+  "block_name": "IA aplicada a la Ingeniería del Software",
+  "objective": "Desarrollar los 9 subtemas pendientes del Bloqueo 11: Descubrimiento y análisis de requisitos, Diseño, modelado y arquitectura asistidos por IA, Desarrollo, comprensión y refactorización de código, Testing, verificación y aseguramiento de calidad, Seguridad y análisis de vulnerabilidades, Datos, documentación y gestión del conocimiento técnico, DevOps, observabilidad y operaciones, Gestión de proyectos, planificación y colaboración, Mantenimiento, modernización y evolución del software, respetando la taxonomía, plantillas, estilo, fuentes, navegación y validación del repositorio.",
+  "execution_mode": "delegated-agents",
+  "status": "integrated",
+  "phases": {
+    "research": {
+      "status": "completed",
+      "executor": "general",
+      "evidence": "tasks/*/research.md"
+    },
+    "write": {
+      "status": "completed",
+      "executor": "general",
+      "evidence": "staging/*.md"
+    },
+    "audit": {
+      "status": "completed",
+      "executor": "sekb-auditor",
+      "evidence": "audit.md"
+    },
+    "review": {
+      "status": "completed",
+      "executor": "general",
+      "evidence": "review.md"
+    },
+    "correction": {
+      "status": "completed",
+      "executor": "general",
+      "evidence": "staging/*.md (corregidos)"
+    },
+    "final_audit": {
+      "status": "completed",
+      "executor": "sekb-auditor",
+      "evidence": "audit.md"
+    },
+    "integration": {
+      "status": "completed",
+      "executor": "assistant",
+      "target_branch": "main"
+    }
+  },
+  "concepts": [
+    {
+      "id": "ia-001",
+      "title": "Descubrimiento y análisis de requisitos",
+      "type": "practice",
+      "ambitos": ["ia", "requisitos"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-001/research.md",
+      "draft_path": "02-conocimiento/practicas/Descubrimiento y análisis de requisitos.md",
+      "final_path": "02-conocimiento/practicas/Descubrimiento y análisis de requisitos.md",
+      "review_score": 92,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-002",
+      "title": "Diseño, modelado y arquitectura asistidos por IA",
+      "type": "practice",
+      "ambitos": ["ia", "arquitectura"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-002/research.md",
+      "draft_path": "02-conocimiento/practicas/Diseño, modelado y arquitectura asistidos por IA.md",
+      "final_path": "02-conocimiento/practicas/Diseño, modelado y arquitectura asistidos por IA.md",
+      "review_score": 89,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-003",
+      "title": "Desarrollo, comprensión y refactorización de código",
+      "type": "practice",
+      "ambitos": ["ia", "desarrollo"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-003/research.md",
+      "draft_path": "02-conocimiento/practicas/Desarrollo, comprensión y refactorización de código.md",
+      "final_path": "02-conocimiento/practicas/Desarrollo, comprensión y refactorización de código.md",
+      "review_score": 87,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-004",
+      "title": "Testing, verificación y aseguramiento de calidad",
+      "type": "practice",
+      "ambitos": ["ia", "calidad"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-004/research.md",
+      "draft_path": "02-conocimiento/practicas/Testing, verificación y aseguramiento de calidad.md",
+      "final_path": "02-conocimiento/practicas/Testing, verificación y aseguramiento de calidad.md",
+      "review_score": 91,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-005",
+      "title": "Seguridad y análisis de vulnerabilidades",
+      "type": "practice",
+      "ambitos": ["ia", "seguridad"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-005/research.md",
+      "draft_path": "02-conocimiento/practicas/Seguridad y análisis de vulnerabilidades.md",
+      "final_path": "02-conocimiento/practicas/Seguridad y análisis de vulnerabilidades.md",
+      "review_score": 86,
+      "review_status": "passed_after_correction",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-006",
+      "title": "Datos, documentación y gestión del conocimiento técnico",
+      "type": "practice",
+      "ambitos": ["ia", "datos"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-006/research.md",
+      "draft_path": "02-conocimiento/practicas/Datos, documentación y gestión del conocimiento técnico.md",
+      "final_path": "02-conocimiento/practicas/Datos, documentación y gestión del conocimiento técnico.md",
+      "review_score": 87,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-007",
+      "title": "DevOps, observabilidad y operaciones",
+      "type": "practice",
+      "ambitos": ["ia", "operaciones"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-007/research.md",
+      "draft_path": "02-conocimiento/practicas/DevOps, observabilidad y operaciones.md",
+      "final_path": "02-conocimiento/practicas/DevOps, observabilidad y operaciones.md",
+      "review_score": 89,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-008",
+      "title": "Gestión de proyectos, planificación y colaboración",
+      "type": "practice",
+      "ambitos": ["ia", "gestion"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-008/research.md",
+      "draft_path": "02-conocimiento/practicas/Gestión de proyectos, planificación y colaboración.md",
+      "final_path": "02-conocimiento/practicas/Gestión de proyectos, planificación y colaboración.md",
+      "review_score": 93,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    },
+    {
+      "id": "ia-009",
+      "title": "Mantenimiento, modernización y evolución del software",
+      "type": "practice",
+      "ambitos": ["ia", "evolucion"],
+      "estado": "draft",
+      "status": "integrated",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block11-001/tasks/ia-009/research.md",
+      "draft_path": "02-conocimiento/practicas/Mantenimiento, modernización y evolución del software.md",
+      "final_path": "02-conocimiento/practicas/Mantenimiento, modernización y evolución del software.md",
+      "review_score": 91,
+      "review_status": "passed",
+      "final_audit_status": "passed",
+      "correction_cycles": 1,
+      "max_corrections": 3
+    }
+  ]
+}

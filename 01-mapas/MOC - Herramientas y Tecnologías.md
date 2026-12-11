@@ -12,12 +12,12 @@ Incluye lenguajes, paradigmas, frameworks, bibliotecas, herramientas de desarrol
 
 ## Subtemas
 
-- [[Lenguajes y paradigmas]] ⬜
-- [[Frameworks y bibliotecas]] ⬜
-- [[Herramientas de desarrollo]] ⬜
-- [[Plataformas cloud]] ⬜
-- [[Sistemas de build y CI/CD]] ⬜
-- [[Herramientas de testing, observabilidad y seguridad]] ⬜
+- [[Lenguajes y paradigmas]] ✅
+- [[Frameworks y bibliotecas]] ✅
+- [[Herramientas de desarrollo]] ✅
+- [[Plataformas cloud]] ✅
+- [[Sistemas de build y CI-CD]] ✅
+- [[Herramientas de testing, observabilidad y seguridad]] ✅
 
 ## Véase también
 
