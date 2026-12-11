@@ -107,7 +107,7 @@ La norma [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]] trata requisi
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Qué es arquitectura y qué decisiones incluye]]
+- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y trade-offs]]
 - [[Límites, módulos y dependencias]]
 - [[Arquitecturas en capas, hexagonal y limpia]]
