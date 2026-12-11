@@ -12,14 +12,14 @@ Incluye modelado de amenazas, principios de seguridad, autenticación y autoriza
 
 ## Subtemas
 
-- [[Modelado de amenazas]] ⬜
-- [[Principios de seguridad]] ⬜
-- [[Autenticación y autorización]] ⬜
-- [[Gestión de secretos]] ⬜
-- [[Validación de entradas]] ⬜
-- [[Seguridad de dependencias y cadena de suministro]] ⬜
-- [[Privacidad y minimización de datos]] ⬜
-- [[Registro seguro y respuesta a incidentes]] ⬜
+- [[Modelado de amenazas]] ✅
+- [[Principios de seguridad]] ✅
+- [[Autenticación y autorización]] ✅
+- [[Gestión de secretos]] ✅
+- [[Validación de entradas]] ✅
+- [[Seguridad de dependencias y cadena de suministro]] ✅
+- [[Privacidad y minimización de datos]] ✅
+- [[Registro seguro y respuesta a incidentes]] ✅
 
 ## Véase también
 

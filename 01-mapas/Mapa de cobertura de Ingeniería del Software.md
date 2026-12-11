@@ -137,14 +137,14 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Modelado de amenazas | practice | ⬜ | |
-| Principios de seguridad | principle | ⬜ | |
-| Autenticación y autorización | technology | ⬜ | |
-| Gestión de secretos | configuration | ⬜ | |
-| Validación de entradas | practice | ⬜ | |
-| Seguridad de dependencias y cadena de suministro | practice | ⬜ | |
-| Privacidad y minimización de datos | concept | ⬜ | |
-| Registro seguro y respuesta a incidentes | procedure | ⬜ | |
+| Modelado de amenazas | practice | ✅ | [[Modelado de amenazas]] |
+| Principios de seguridad | principle | ✅ | [[Principios de seguridad]] |
+| Autenticación y autorización | technology | ✅ | [[Autenticación y autorización]] |
+| Gestión de secretos | configuration | ✅ | [[Gestión de secretos]] |
+| Validación de entradas | practice | ✅ | [[Validación de entradas]] |
+| Seguridad de dependencias y cadena de suministro | practice | ✅ | [[Seguridad de dependencias y cadena de suministro]] |
+| Privacidad y minimización de datos | concept | ✅ | [[Privacidad y minimización de datos]] |
+| Registro seguro y respuesta a incidentes | procedure | ✅ | [[Registro seguro y respuesta a incidentes]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Seguridad]]
 
