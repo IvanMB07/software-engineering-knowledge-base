@@ -150,6 +150,6 @@ flowchart LR
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 830 - Especificación de requisitos de software]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Definition of Done y Quality Gates]]
 - [[Estimación, planificación y priorización]]
