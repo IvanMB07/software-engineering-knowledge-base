@@ -285,6 +285,8 @@ responses:
 La arquitectura de un sistema de software **es, fundamentalmente, el diseño de sus componentes y las interfaces que los conectan**. Una buena descomposición aísla lo que cambia por razones distintas, expone contratos estables y mínimos, y permite que cada parte evolucione sin romper el todo. La interfaz es el *contrato social* entre componentes: si el contrato es claro, estable y testeable, el sistema es mantenible; si es difuso, filtrado o frágil, el sistema se vuelve rígido y frágil.
 
 ## Enlaces
+- [[Límites, módulos y dependencias]]
+- [[Monolitos y sistemas distribuidos]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
