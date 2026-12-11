@@ -101,7 +101,9 @@ finally {
 
 
     # Exercise the PowerShell manifest writer and the independent report generator.
-    $workDir = Join-Path $fixture 'manifest-smoke-work'
+    $manifestFixture = Join-Path (Join-Path $root '.sekb-work') ('ci-manifest-' + [guid]::NewGuid().ToString('N'))
+    $workDir = Join-Path $manifestFixture 'work'
+    try {
     $conceptsJson = '[{"id":"ci-concept","title":"CI smoke test","type":"concept","scopes":["fundamentos"],"dependencies":[]}]'
     $stateManagerScript = Join-Path $root '05-gobierno/SEKB-Multi-Agent-Orchestrator/scripts/state-manager.ps1'
     $initOutput = & pwsh -NoProfile -File $stateManagerScript -Action init -Block '99' -BlockName 'CI Smoke' -ConceptsJson $conceptsJson -WorkDir $workDir 2>&1 | Out-String
@@ -109,7 +111,7 @@ finally {
     if ($initExitCode -ne 0) {
         throw "PowerShell state manager smoke test failed (exit $initExitCode): $initOutput"
     }
-    $runId = ($initOutput -split "\\r?\\n" | Where-Object { $_ -match '^RUN-' } | Select-Object -Last 1).Trim()
+    $runId = ($initOutput -split "\r?\n" | Where-Object { $_ -match '^RUN-' } | Select-Object -Last 1).Trim()
     if ([string]::IsNullOrWhiteSpace($runId)) {
         throw "State manager did not return a run identifier: $initOutput"
     }
@@ -131,6 +133,11 @@ finally {
     }
     if (-not (Test-Path -LiteralPath (Join-Path $runDir 'report.md'))) {
         throw 'Report generator did not create report.md from manifest.json.'
+    }
+
+    }
+    finally {
+        Remove-Item -LiteralPath $manifestFixture -Recurse -Force -ErrorAction SilentlyContinue
     }
 
 Write-Output 'PASS: SEKB repository consistency checks'
