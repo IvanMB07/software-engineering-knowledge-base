@@ -36,5 +36,5 @@ El formato ADR es una práctica de documentación; no sustituye a una descripci�
 ## Enlaces
 
 - [[Decisiones arquitectónicas y ADR]]
-- [[Qué es arquitectura y qué decisiones incluye]]
+- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Evolución y mantenimiento del software]]
