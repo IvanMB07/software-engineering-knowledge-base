@@ -182,6 +182,9 @@ public class DescuentoAplicador {
 ---
 
 ## Enlaces
+- [[Límites, módulos y dependencias]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[Decisiones arquitectónicas y ADR]]
 
 - [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
