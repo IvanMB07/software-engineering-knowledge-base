@@ -1,3 +1,4 @@
+# Legacy agent mapping for the PowerShell orchestrator; native OpenCode agents live in .opencode/agents/
 # SEKB Multi-Agent Orchestrator - Agents Configuration
 # Maps agent roles to OpenCode agent configurations
 

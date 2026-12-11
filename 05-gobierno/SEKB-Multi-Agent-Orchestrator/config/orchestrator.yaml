@@ -1,3 +1,4 @@
+# Legacy PowerShell orchestrator configuration (not the native OpenCode agent source of truth)
 # SEKB Multi-Agent Orchestrator - Configuration
 # All settings can be overridden via environment variables or CLI args
 
@@ -41,7 +42,7 @@ paths:
   templates: "04-plantillas"
   knowledge_base: "02-conocimiento"
   maps: "01-mapas"
-  audit_script: "07-auditoria/audit.psi"
+  audit_script: "07-auditoria/audit.ps1"
   sources: "03-fuentes"
 
 integration:

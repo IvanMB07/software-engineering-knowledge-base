@@ -5,7 +5,9 @@ param(
 
 $types=@('concept','principle','pattern','practice','methodology','architecture','technology','tool','standard','procedure','configuration','case-study','decision','map','source')
 
-$files=Get-ChildItem $VaultPath -Recurse -Filter *.md
+$excludedPathPattern = '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+$files=Get-ChildItem $VaultPath -Recurse -Filter *.md -File -Force |
+    Where-Object { $_.FullName -notmatch $excludedPathPattern -and $_.DirectoryName -ne $VaultPath }
 Write-Output "Notas: $($files.Count)"
 
 $issues = @()
@@ -67,7 +69,7 @@ function Clean-Frontmatters {
 foreach($file in $files){
     $path = $file.FullName
     $relPath = $path.Substring($VaultPath.Length+1)
-    $isTemplate = $relPath -match '^04-plantillas\\'
+    $isTemplate = $relPath -match '^04-plantillas[\\/]'
     $t = Get-Content -Raw $path
     
     $tipoMatch = Get-Tipo $t
@@ -76,13 +78,13 @@ foreach($file in $files){
     if(-not $tipoMatch -or $types -notcontains $tipoMatch){
         $issues += "Sin tipo: $path"
         if($Fix){
-            $inferredType = if($relPath -match '^04-plantillas\\') { 'source' } 
-                          elseif($relPath -match '^01-mapas\\') { 'map' }
-                          elseif($relPath -match '^03-fuentes\\') { 'source' }
-                          elseif($relPath -match '^00-inicio\\') { 'map' }
-                          elseif($relPath -match '^05-gobierno\\') { 'concept' }
-                          elseif($relPath -match '^06-ia\\') { 'concept' }
-                          elseif($relPath -match '^07-auditoria\\') { 'concept' }
+            $inferredType = if($relPath -match '^04-plantillas[\\/]') { 'source' } 
+                          elseif($relPath -match '^01-mapas[\\/]') { 'map' }
+                          elseif($relPath -match '^03-fuentes[\\/]') { 'source' }
+                          elseif($relPath -match '^00-inicio[\\/]') { 'map' }
+                          elseif($relPath -match '^05-gobierno[\\/]') { 'concept' }
+                          elseif($relPath -match '^06-ia[\\/]') { 'concept' }
+                          elseif($relPath -match '^07-auditoria[\\/]') { 'concept' }
                           else { 'concept' }
             
             $newContent = Update-Field $t 'tipo' $inferredType
@@ -230,3 +232,8 @@ if($issues.Count -gt 0){
 if($Fix){
     Write-Host "=== Correcciones aplicadas: $fixed ==="
 }
+
+if($issues.Count -gt 0){
+    exit 1
+}
+exit 0
