@@ -8,7 +8,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
   - "[[IEEE 830 - Especificación de requisitos de software]]"
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 # Requisitos funcionales y no funcionales
@@ -222,7 +222,7 @@ flowchart TB
 - [[Descubrimiento, análisis y especificación de requisitos]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
