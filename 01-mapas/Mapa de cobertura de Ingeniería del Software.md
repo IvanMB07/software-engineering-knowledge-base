@@ -83,17 +83,19 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
 | Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[Qué es arquitectura y qué decisiones incluye]] |
-| Atributos de calidad y trade-offs | concept | ⬜ | |
-| Límites, módulos y dependencias | concept | ⬜ | |
-| Arquitecturas en capas, hexagonal y limpia | architecture | ⬜ | |
-| Monolitos y sistemas distribuidos | architecture | ⬜ | |
-| Microservicios | architecture | ⬜ | |
-| Comunicación síncrona y asíncrona | pattern | ⬜ | |
-| Eventos y mensajería | pattern | ⬜ | |
-| Resiliencia y tolerancia a fallos | architecture | ⬜ | |
-| Decisiones arquitectónicas y ADR | decision | ⬜ | |
+| Atributos de calidad y trade-offs | concept | ✅ | [[Atributos de calidad y trade-offs]] |
+| Límites, módulos y dependencias | concept | ✅ | [[Límites, módulos y dependencias]] |
+| Arquitecturas en capas, hexagonal y limpia | architecture | ✅ | [[Arquitecturas en capas, hexagonal y limpia]] |
+| Monolitos y sistemas distribuidos | architecture | ✅ | [[Monolitos y sistemas distribuidos]] |
+| Microservicios | architecture | ✅ | [[Microservicios]] |
+| Comunicación síncrona y asíncrona | pattern | ✅ | [[Comunicación síncrona y asíncrona]] |
+| Eventos y mensajería | pattern | ✅ | [[Eventos y mensajería]] |
+| Resiliencia y tolerancia a fallos | architecture | ✅ | [[Resiliencia y tolerancia a fallos]] |
+| Decisiones arquitectónicas y ADR | concept | ✅ | [[Decisiones arquitectónicas y ADR]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Arquitectura]]
+
+**Estado del bloque:** los diez subtemas tienen nota enlazada. La cobertura indica presencia e integración, no aprobación editorial; las notas nuevas permanecen en estado `draft` hasta su revisión.
 
 ---
 
