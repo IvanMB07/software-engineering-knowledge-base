@@ -40,31 +40,36 @@ $done = ($manifest.concepts | Where-Object { $_.status -eq "done" }).Count
 $failed = ($manifest.concepts | Where-Object { $_.status -eq "failed" }).Count
 $inProgress = ($manifest.concepts | Where-Object { $_.status -notin @("pending", "done", "failed") }).Count
 
-$report = @"
-# SEKB — INFORME DE EJECUCIÓN
+$executionStatus = if ($failed -eq 0 -and $inProgress -eq 0) { "COMPLETADO" } elseif ($failed -gt 0) { "COMPLETADO CON ERRORES" } else { "EN PROGRESO" }
+$endTimeText = $endTime.ToString("o")
+$durationText = $duration.ToString("hh\:mm\:ss")
+$pending = $total - $done - $failed - $inProgress
 
-**Bloque:** $($manifest.block_name)
-**Run ID:** $($manifest.run_id)
-**Estado:** $(if ($failed -eq 0 -and $inProgress -eq 0) { "COMPLETADO" } elseif ($failed -gt 0) { "COMPLETADO CON ERRORES" } else { "EN PROGRESO" })
-**Inicio:** $($manifest.timestamp)
-**Fin:** $($endTime.ToString("o"))
-**Duración:** $($duration.ToString("hh\:mm\:ss"))
-
-## Resumen Ejecutivo
-
-| Métrica | Valor |
-|---------|-------|
-| Conceptos detectados | $total |
-| Conceptos completados | $done |
-| Conceptos fallidos | $failed |
-| Conceptos en progreso | $inProgress |
-| Conceptos pendientes | $($total - $done - $failed - $inProgress) |
-
-## Detalle por Concepto
-
-| Concepto | Tipo | Estado | Review Score | Audit | Ciclos Corrección |
-|----------|------|--------|--------------|-------|-------------------|
-"@
+$report = @(
+    "# SEKB — INFORME DE EJECUCIÓN",
+    "",
+    "**Bloque:** $($manifest.block_name)",
+    "**Run ID:** $($manifest.run_id)",
+    "**Estado:** $executionStatus",
+    "**Inicio:** $($manifest.timestamp)",
+    "**Fin:** $endTimeText",
+    "**Duración:** $durationText",
+    "",
+    "## Resumen Ejecutivo",
+    "",
+    "| Métrica | Valor |",
+    "|---------|-------|",
+    "| Conceptos detectados | $total |",
+    "| Conceptos completados | $done |",
+    "| Conceptos fallidos | $failed |",
+    "| Conceptos en progreso | $inProgress |",
+    "| Conceptos pendientes | $pending |",
+    "",
+    "## Detalle por Concepto",
+    "",
+    "| Concepto | Tipo | Estado | Review Score | Audit | Ciclos Corrección |",
+    "|----------|------|--------|--------------|-------|-------------------|"
+) -join [Environment]::NewLine
 
 foreach ($c in $manifest.concepts) {
     $statusIcon = switch ($c.status) {
@@ -93,10 +98,7 @@ foreach ($c in $manifest.concepts) {
     $report += "| $($c.title) | $($c.type) | $statusIcon | $score | $audit | $cycles |`n"
 }
 
-$report += @"
-
-## MOCs Actualizados
-"@
+$report += [Environment]::NewLine + [Environment]::NewLine + "## MOCs Actualizados" + [Environment]::NewLine
 
 # Check which MOCs were modified (would need git diff or tracking)
 $mocDir = ".\01-mapas"
@@ -109,13 +111,10 @@ if ($mocFiles) {
     $report += "_Por determinar (ejecutar git diff para ver cambios)_`n"
 }
 
-$report += @"
-
-## Cobertura Actualizada
-- Mapa de cobertura de Ingeniería del Software.md: $(if ($done -gt 0) { "$done conceptos marcados como ✅" } else { "Sin cambios" })
-
-## Fuentes Utilizadas
-"@
+$coverageSummary = if ($done -gt 0) { "$done conceptos marcados como ✅" } else { "Sin cambios" }
+$report += [Environment]::NewLine + [Environment]::NewLine + "## Cobertura Actualizada" + [Environment]::NewLine
+$report += "- Mapa de cobertura de Ingeniería del Software.md: $coverageSummary" + [Environment]::NewLine
+$report += [Environment]::NewLine + "## Fuentes Utilizadas" + [Environment]::NewLine
 
 # Collect unique sources from all research files
 $sources = @()
@@ -139,10 +138,7 @@ $sources = $sources | Sort-Object -Unique
 foreach ($s in $sources) { $report += "- $s`n" }
 if ($sources.Count -eq 0) { $report += "_No hay fuentes registradas_`n" }
 
-$report += @"
-
-## Problemas Encontrados
-"@
+$report += [Environment]::NewLine + [Environment]::NewLine + "## Problemas Encontrados" + [Environment]::NewLine
 
 $issues = @()
 foreach ($c in $manifest.concepts) {
