@@ -15,11 +15,11 @@ Mapa temático para notas enlazadas de Diseño y Construcción de Software.
 - [[API y contratos]] ✅
 - [[Manejo de errores]] ✅
 - [[Estado y concurrencia]] ✅
-- [[Inmutabilidad]] ⬜
+- [[Inmutabilidad]] ✅
 - [[Patrones de diseño]] ✅
-- [[Principios de diseño]] ⬜
-- [[Legibilidad y mantenibilidad del código]] ⬜
-- [[Refactorización]] ⬜
+- [[Principios de diseño]] ✅
+- [[Legibilidad y mantenibilidad del código]] ✅
+- [[Refactorización]] ✅
 
 ## Véase también
 

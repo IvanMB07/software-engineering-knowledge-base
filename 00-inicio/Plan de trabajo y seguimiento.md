@@ -15,7 +15,7 @@ fuentes: []
 |---|---|---:|---:|---|
 | **1** | Fundamentos de Ingeniería del Software | ✅ Completo | 8/8 | MOC y mapa de cobertura completados. |
 | **2** | Problemas, requisitos y producto | ✅ Completo | 9/9 | MOC y mapa de cobertura completados. |
-| **3** | Diseño y construcción de software | 🔄 En progreso | 6/10 | Pendientes: Inmutabilidad, Principios de diseño, Legibilidad y mantenibilidad del código, Refactorización. |
+| **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 | Todas las notas integradas; auditoría estructural pendiente. |
 | **4** | Arquitectura de software | 🔄 En progreso | 1/10 | Existe la nota «Qué es arquitectura y qué decisiones incluye». |
 | **5** | Datos y persistencia | ⬜ Pendiente | 0/8 | — |
 | **6** | Verificación, pruebas y calidad | ⬜ Pendiente | 0/10 | — |
@@ -30,10 +30,9 @@ fuentes: []
 
 ## Siguiente paso
 
-1. Completar los cuatro subtemas pendientes del Bloque 3.
-2. Actualizar MOC y mapa de cobertura al integrar cada nota.
-3. Ejecutar la auditoría estructural y revisar enlaces en Obsidian.
-4. Continuar el Bloque 4 desde sus nueve subtemas pendientes, respetando el orden y las dependencias del mapa de cobertura.
+1. Ejecutar la auditoría estructural y revisar enlaces en Obsidian.
+2. Corregir cualquier incidencia detectada y mantener actualizado el MOC y el mapa de cobertura.
+3. Continuar el Bloque 4 desde sus nueve subtemas pendientes, respetando el orden y las dependencias del mapa de cobertura.
 
 ## Criterios de actualización
 

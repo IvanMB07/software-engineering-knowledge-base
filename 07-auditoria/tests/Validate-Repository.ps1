@@ -18,11 +18,11 @@ function Assert-NotContains {
 }
 
 # Progress figures must match the canonical coverage map.
-Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '6/10'
+Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '10/10'
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '1/10'
 Assert-Contains '01-mapas/Mapa de cobertura de Ingeniería del Software.md' 'Modelado y diseño de software | concept | ✅'
 Assert-Contains '01-mapas/Mapa de cobertura de Ingeniería del Software.md' 'Qué es arquitectura y qué decisiones incluye | concept | ✅'
-Assert-Contains '01-mapas/MOC - Diseño y Construcción.md' '[[Inmutabilidad]] ⬜'
+Assert-Contains '01-mapas/MOC - Diseño y Construcción.md' '[[Inmutabilidad]] ✅'
 Assert-Contains '01-mapas/MOC - Arquitectura.md' '[[Qué es arquitectura y qué decisiones incluye]] ✅'
 
 # Documentation must distinguish versioned OpenCode configuration from local availability.

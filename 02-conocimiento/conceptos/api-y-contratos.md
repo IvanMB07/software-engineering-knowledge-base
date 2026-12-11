@@ -697,6 +697,7 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Seguridad]]
 - [[Patrones de diseño]]
+- [[Principios de diseño]]
 - *Decisiones arquitectónicas y ADR* (pendiente en MOC Arquitectura)
 - *Microservicios* (pendiente en MOC Arquitectura)
 - [[IEEE 1471 - Arquitectura de sistemas]]

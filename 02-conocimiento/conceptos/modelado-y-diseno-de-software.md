@@ -213,6 +213,7 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[MOC - Fundamentos]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
+- [[Inmutabilidad]]
 - [[Sistemas, componentes e interfaces]]
 - [[Qué es arquitectura y qué decisiones incluye]]
 - [[Complejidad y gestión de la complejidad]]
