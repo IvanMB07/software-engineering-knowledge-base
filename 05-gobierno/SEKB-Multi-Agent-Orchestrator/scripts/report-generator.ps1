@@ -199,7 +199,7 @@ $report += @"
 ---
 *Generado automáticamente por SEKB Multi-Agent Orchestrator v1.0*
 *Run ID: $($manifest.run_id) | $(Get-Date -Format "yyyy-MM-dd HH:mm:ss")*
-"
+"@
 
 Set-Content $OutputPath $report -Encoding UTF8
 Write-Host "Report generated: $OutputPath"
