@@ -22,10 +22,9 @@ Divide el sistema en niveles con responsabilidades diferenciadas. Una organizaci
 
 ~~~mermaid
 flowchart TD
-    UI[Presentacion] --> APP[Aplicacion]
-    APP --> DOMAIN[Dominio]
-    DOMAIN --> INFRA[Interfaces o puertos]
-    INFRA --> DATA[Adaptadores y persistencia]
+    UI[Presentacion] --> BUSINESS[Logica de negocio]
+    BUSINESS --> DATA[Acceso a datos]
+    DATA --> DB[(Base de datos)]
 ~~~
 
 El diagrama representa una posible organización, no una regla universal. En una arquitectura estricta, cada capa solo utiliza las capas permitidas; en una arquitectura relajada pueden existir accesos directos. Si las capas se convierten en simples carpetas y todas pueden acceder a todas, la separación pierde fuerza.
