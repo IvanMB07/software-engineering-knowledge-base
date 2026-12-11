@@ -10,7 +10,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 830 - Especificación de requisitos de software]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[Cohn - User Stories Applied (2004)]]"
 ---
@@ -129,7 +129,7 @@ La idea central es que **validar temprano y continuamente** (shift-left validati
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[IEEE 1012 - Verificación y validación de software]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[Definition of Done y Quality Gates]]
