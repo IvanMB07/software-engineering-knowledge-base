@@ -7,10 +7,10 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO/IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 # Producto, alcance y valor
@@ -270,10 +270,10 @@ flowchart TD
 - [[Software e Ingeniería del Software]]
 - [[Evolución y mantenimiento del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Definition of Done y Quality Gates]]
 - [[Definition of Ready]]
 - [[Arquitectura evolutiva y fitness functions]]
