@@ -36,12 +36,12 @@ rate_limit:
   min_concurrency: 1
 
 paths:
-  staging: ".sekb-work/staging"
+  staging: ".sekb-work/runs/{run_id}/staging"
   runs: ".sekb-work/runs"
   templates: "04-plantillas"
   knowledge_base: "02-conocimiento"
   maps: "01-mapas"
-  audit_script: "07-auditoria/audit.psi"
+  audit_script: "07-auditoria/audit.ps1"
   sources: "03-fuentes"
 
 integration:
