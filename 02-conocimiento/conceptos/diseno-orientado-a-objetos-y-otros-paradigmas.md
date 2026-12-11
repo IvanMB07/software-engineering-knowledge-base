@@ -359,7 +359,7 @@ El diseño orientado a objetos **no es "usar clases"**, sino una **disciplina de
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
-- [[Modelado y diseño de software]]
+- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
