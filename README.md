@@ -66,13 +66,13 @@ The coverage map organizes the planned library into ten core Software Engineerin
 
 The AI map focuses on practical applications across requirements, design, architecture, development, testing, security, data, operations, management and maintenance. It does not duplicate AI fundamentals or replace the specialist maps; it connects use cases and practices to the engineering areas where they apply.
 
-The project work plan records the first two blocks as complete. Consult the [coverage map](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) and [work plan](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) for current detail.
+The first two blocks are complete. Block 3 (Software design and construction) is in progress with 6 of 10 topics documented; Block 4 (Software architecture) has 1 of 10 topics documented. The [coverage map](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) is the detailed source of truth; the [work plan](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) summarizes current progress.
 
 ## AI-assisted knowledge workflow
 
 SEKB includes shared operating instructions for AI assistants. The documented workflow covers reading existing rules and notes, checking for duplicates, classifying knowledge, researching evidence, drafting complete Markdown notes, updating links and navigation, reviewing quality, and preparing changes for human review.
 
-The shared instructions are the authority for AI-assisted work. They do not imply that a multi-agent OpenCode orchestrator is currently installed or operational.
+The repository includes versioned OpenCode agent definitions in `.opencode/agents/` for the orchestrator and researcher, writer, reviewer and auditor roles. Execution records are stored under `.sekb-work/runs/`. This confirms that configuration and run artifacts are versioned; it does not prove that OpenCode or its model provider is installed, authenticated or runnable on every machine. The PowerShell orchestrator under `05-gobierno/SEKB-Multi-Agent-Orchestrator/` is a separate implementation and must not be confused with native OpenCode subagent delegation.
 
 ## Quality assurance
 
