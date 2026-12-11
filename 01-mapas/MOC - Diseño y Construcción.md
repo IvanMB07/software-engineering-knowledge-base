@@ -21,6 +21,14 @@ Mapa temático para notas enlazadas de Diseño y Construcción de Software.
 - [[Legibilidad y mantenibilidad del código]] ✅
 - [[Refactorización]] ✅
 
+## Relaciones con Arquitectura
+
+- [[Límites, módulos y dependencias]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[Comunicación síncrona y asíncrona]]
+- [[Eventos y mensajería]]
+- [[Resiliencia y tolerancia a fallos]]
+
 ## Véase también
 
 - [[Mapa de cobertura de Ingeniería del Software#3-diseño-y-construcción-de-software]]
