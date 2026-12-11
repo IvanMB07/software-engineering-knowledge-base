@@ -12,7 +12,7 @@ fuentes:
 
 # Cohesión y acoplamiento
 
-La **cohesión** mide qué tan enfocadas y relacionadas están las responsabilidades *dentro* de un módulo o componente. El **acoplamiento** mide qué tan dependientes están unos módulos de otros. Juntos son los criterios fundamentales para evaluar y diseñar la estructura modular de un sistema de software: **cohesión alta, acoplamiento bajo** es el objetivo de una buena descomposición.
+La **cohesión** mide qué tan enenfocadas y relacionadas están las responsabilidades *dentro* de un módulo o componente. El **acoplamiento** mide qué tan dependientes están unos módulos de otros. Juntos son los criterios fundamentales para evaluar y diseñar la estructura modular de un sistema de software: **cohesión alta, acoplamiento bajo** es el objetivo de una buena descomposición.
 
 La idea central es que un sistema bien estructurado agrupa funcionalidades que cambian juntas (cohesión) y minimiza las dependencias entre partes que cambian por razones distintas (acoplamiento). Esto reduce el coste de cambio, facilita el testing, la comprensión y la evolución independiente de los componentes.
 
