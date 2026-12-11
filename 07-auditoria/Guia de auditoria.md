@@ -46,7 +46,7 @@ El script admite el parámetro -Fix:
 ### Markdown
 
 - Comprueba que el número de delimitadores de bloques cercados sea par.
-- Detecta marcadores de callout [!TIPO] que no aparecen en la forma de cita esperada.
+- Detecta marcadores de callout mal formados que no aparecen en la forma de cita esperada.
 
 ### Mermaid
 
