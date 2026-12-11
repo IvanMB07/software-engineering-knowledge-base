@@ -10,16 +10,16 @@ Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
 
 ## Subtemas
 
-- [[Verificación y validación]] ⬜
-- [[Calidad del software]] ⬜
-- [[Niveles y tipos de pruebas]] ⬜
-- [[Pruebas unitarias, integración y extremo a extremo]] ⬜
-- [[Dobles de prueba]] ⬜
-- [[Diseño para la comprobabilidad]] ⬜
-- [[Cobertura y límites de las métricas]] ⬜
-- [[Pruebas de rendimiento y seguridad]] ⬜
-- [[Revisión de código]] ⬜
-- [[Integración continua y calidad automatizada]] ⬜
+- [[Verificación y validación]] ✅
+- [[Calidad del software]] ✅
+- [[Niveles y tipos de pruebas]] ✅
+- [[Pruebas unitarias, integración y extremo a extremo]] ✅
+- [[Dobles de prueba]] ✅
+- [[Diseño para la comprobabilidad]] ✅
+- [[Cobertura y límites de las métricas]] ✅
+- [[Pruebas de rendimiento y seguridad]] ✅
+- [[Revisión de código]] ✅
+- [[Integración continua y calidad automatizada]] ✅
 - [[Manejo de errores]] ✅
 
 ## Véase también

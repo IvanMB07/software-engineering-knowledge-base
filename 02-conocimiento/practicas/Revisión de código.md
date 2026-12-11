@@ -1,0 +1,54 @@
+---
+tipo: practice
+ambitos:
+  - calidad
+  - diseno
+estado: draft
+---
+
+# Revisión de código
+
+## Objetivo
+
+Garantizar que cada cambio integrado al código base cumpla con los estándares de calidad, legibilidad, seguridad y diseño del equipo, mediante una revisión sistemática realizada por uno o más pares antes de la fusión (*merge*). La revisión de código (*code review*, *pull request review*) deteja defectos, propaga conocimiento, homogénea el estilo y protege el sistema contra regresiones y deuda técnica.
+
+## Cuándo aplicarla
+
+En cada pull request o cambio de código antes de integrarse en la rama principal. También es aplicable en revisiones de código legado antes de refactorizaciones importantes, en auditorías de seguridad periódicas y en la incorporación de nuevos miembros al equipo (como mecanismo de aprendizaje del código base).
+
+Es especialmente crítica cuando el cambio toca módulos de negocio complejos, código de seguridad (autenticación, autorización, criptografía), integraciones externas o rutas de rendimiento crítico.
+
+## Cómo aplicarla
+
+1. **Definir una definición de revisión (*Definition of Done* del PR):** criterios claros sobre qué se revisa (funcionalidad, pruebas, legibilidad, seguridad, documentación, rendimiento) y qué se considera aprobatorio.
+2. **Mantener los PR pequeños y enfocados:** revisiones de menos de 400 líneas y con un único propósito son más efectivas y menos propensas a aprobaciones superficiales.
+3. **Asignar revisores adecuados:** al menos un revisor con conocimiento del área modificada; para cambios críticos, dos revisores o un experto (*tech lead*, arquitecto).
+4. **Usar una plantilla de PR:** descripción del cambio, motivo, pruebas realizadas, capturas o enlaces relevantes, y lista de verificación (*checklist*) de revisión.
+5. **Revisar por capas:** diseño y arquitectura, lógica de negocio, pruebas (unitarias, integración, e2e), seguridad, legibilidad y mantenibilidad, documentación y comentarios.
+6. **Comentar de forma constructiva:** enfocarse en el código y en los objetivos del producto, no en la persona; usar tono respetuoso y ofrecer alternativas concretas.
+7. **Verificar que las pruebas acompañan al cambio:** cada funcionalidad nueva o modificación debe incluir pruebas que la cubran; los casos límite deben estar contemplados.
+8. **Aprobar o solicitar cambios:** el autor debe resolver los comentarios antes del *merge*; los cambios solicitados deben revisarse nuevamente si afectan la lógica.
+9. **Fusionar solo tras aprobación:** ninguna integración a la rama principal sin la aprobación requerida y las pruebas del pipeline pasando.
+
+## Señales de que funciona
+
+- Los defectos se detectan en la revisión, no en producción ni en el pipeline de CI.
+- El conocimiento del código se distribuye entre varios miembros del equipo (no hay "solo una persona entiende ese módulo").
+- El estilo y los estándares de diseño son consistentes en todo el código base.
+- Los cambios pequeños se revisan y aprueban rápidamente; los cambios grandes se dividen en PRs más pequeños.
+- Los comentarios de revisión son constructivos y se resuelven antes del *merge*.
+- La velocidad de revisión no se convierte en cuello de botella (los PR no esperan días sin revisarse).
+
+## Enlaces
+
+- [[MOC - Calidad y Testing]]
+- [[MOC - Diseño y Construcción]]
+- [[Diseño para la comprobabilidad]]
+- [[Legibilidad y mantenibilidad del código]]
+- [[Principios de diseño]]
+- [[Manejo de errores]]
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Cobertura y límites de las métricas]]
+- [[Integración continua y calidad automatizada]]
+- [[IEEE 1012 - Verificación y validación de software]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]]

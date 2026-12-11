@@ -101,14 +101,14 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Modelado de datos | concept | ⬜ | |
-| Bases de datos relacionales y no relacionales | technology | ⬜ | |
-| Transacciones y consistencia | concept | ⬜ | |
-| Índices y consultas | practice | ⬜ | |
-| Migraciones de esquema | procedure | ⬜ | |
-| Caché | pattern | ⬜ | |
-| Replicación y particionamiento | architecture | ⬜ | |
-| Integridad, retención y ciclo de vida de datos | practice | ⬜ | |
+| Modelado de datos | concept | ✅ | [[Modelado de datos]] |
+| Bases de datos relacionales y no relacionales | technology | ✅ | [[Bases de datos relacionales y no relacionales]] |
+| Transacciones y consistencia | concept | ✅ | [[Transacciones y consistencia]] |
+| Índices y consultas | practice | ✅ | [[Índices y consultas]] |
+| Migraciones de esquema | procedure | ✅ | [[Migraciones de esquema]] |
+| Caché | pattern | ✅ | [[Caché]] |
+| Replicación y particionamiento | architecture | ✅ | [[Replicación y particionamiento]] |
+| Integridad, retención y ciclo de vida de datos | practice | ✅ | [[Integridad, retención y ciclo de vida de datos]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Datos y Persistencia]]
 
@@ -118,16 +118,16 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Verificación y validación | concept | ⬜ | |
-| Calidad del software | concept | ⬜ | |
-| Niveles y tipos de pruebas | concept | ⬜ | |
-| Pruebas unitarias, integración y extremo a extremo | practice | ⬜ | |
-| Dobles de prueba | pattern | ⬜ | |
-| Diseño para la comprobabilidad | principle | ⬜ | |
-| Cobertura y límites de las métricas | practice | ⬜ | |
-| Pruebas de rendimiento y seguridad | practice | ⬜ | |
-| Revisión de código | practice | ⬜ | |
-| Integración continua y calidad automatizada | procedure | ⬜ | |
+| Verificación y validación | concept | ✅ | [[Verificación y validación]] |
+| Calidad del software | concept | ✅ | [[Calidad del software]] |
+| Niveles y tipos de pruebas | concept | ✅ | [[Niveles y tipos de pruebas]] |
+| Pruebas unitarias, integración y extremo a extremo | practice | ✅ | [[Pruebas unitarias, integración y extremo a extremo]] |
+| Dobles de prueba | pattern | ✅ | [[Dobles de prueba]] |
+| Diseño para la comprobabilidad | principle | ✅ | [[Diseño para la comprobabilidad]] |
+| Cobertura y límites de las métricas | practice | ✅ | [[Cobertura y límites de las métricas]] |
+| Pruebas de rendimiento y seguridad | practice | ✅ | [[Pruebas de rendimiento y seguridad]] |
+| Revisión de código | practice | ✅ | [[Revisión de código]] |
+| Integración continua y calidad automatizada | procedure | ✅ | [[Integración continua y calidad automatizada]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Calidad y Testing]]
 

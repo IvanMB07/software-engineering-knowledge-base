@@ -1,0 +1,99 @@
+---
+tipo: procedure
+ambitos:
+  - calidad
+  - operaciones
+  - devops
+estado: draft
+version: ""
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
+---
+
+# Integración continua y calidad automatizada
+
+## Objetivo
+
+Automatizar la verificación de calidad en cada integración de código, para detectar defectos temprano, garantizar que la rama principal esté siempre en un estado verificable y desplegable, y reducir el ciclo de feedback entre la escritura de código y la detección de problemas. La integración continua (*CI*) combinada con calidad automatizada convierte la calidad en una propiedad medible y aplicable de forma sistemática, no puntual.
+
+## Prerequisitos
+
+| Prerequisito | Verificación |
+|--------------|--------------|
+| **Control de versiones** | Repositorio Git con estrategia de branching definida (trunk-based, GitFlow o similar) |
+| **Pipeline de CI** | Plataforma configurada (GitHub Actions, GitLab CI, Azure DevOps, Jenkins) con capacidad de ejecutar jobs en cada push y pull request |
+| **Suite de pruebas automatizadas** | Pruebas unitarias y de integración escritas y ejecutables sin intervención manual |
+| **Definición de hecho (*Definition of Done*)** | Incluye pruebas aprobadas, análisis estático aprobado y cobertura dentro del umbral |
+| **Entorno de compilación aislado** | Agentes o contenedores de CI con dependencias declaradas y reproducibles |
+| **Calidad gates definidos** | Umbrales de cobertura, complejidad, seguridad y errores permitidos documentados y acordados por el equipo |
+
+## Pasos
+
+### Fase 1: Configuración del pipeline de CI
+
+1. **Configurar desencadenadores:** ejecutar el pipeline en cada push a cualquier rama y en cada pull request hacia la rama principal.
+2. **Definir etapas del pipeline:** checkout, instalación de dependencias, compilación, pruebas, análisis estático, publicación de artefactos.
+3. **Cachear dependencias:** acelerar builds cacheando módulos, paquetes y contenedores entre ejecuciones.
+4. **Aislar entornos:** ejecutar cada build en un entorno efímero y limpio para evitar efectos secundarios entre ejecuciones.
+
+### Fase 2: Ejecución de pruebas automatizadas
+
+5. **Ejecutar pruebas unitarias:** suite rápida de pruebas aisladas en cada build; fallar el build si alguna prueba falla.
+6. **Ejecutar pruebas de integración:** pruebas que verifican la interacción entre componentes, bases de datos de prueba y servicios mock; ejecutar en pre-merge si el tiempo lo permite.
+7. **Medir cobertura de pruebas:** generar informe de cobertura y publicarlo como artefacto del build.
+
+### Fase 3: Análisis estático y calidad de código
+
+8. **Ejecutar linters y formateadores:** verificar estilo, formato y posibles errores estáticos (ESLint, Pylint, Checkstyle, SonarLint).
+9. **Medir complejidad y mantenibilidad:** complejidad ciclomática, duplicación de código, tamaño de funciones y clases; comparar contra umbrales definidos.
+10. **Análisis de seguridad estático (*SAST*):** detectar vulnerabilidades en el código (inyección, exposición de secretos, funciones inseguras).
+11. **Análisis de dependencias (*SCA*):** revisar librerías en busca de vulnerabilidades conocidas (CVE).
+
+### Fase 4: Quality gate y toma de decisión
+
+12. **Aplicar quality gate:** bloquear el *merge* si hay pruebas fallando, cobertura por debajo del umbral, vulnerabilidades críticas o errores de análisis estático no resueltos.
+13. **Publicar resultados:** informe de pruebas, cobertura y análisis estático disponible para el equipo y vinculado al pull request.
+14. **Notificar al equipo:** avisar de builds fallidos o aprobados mediante el canal de comunicación del equipo.
+
+### Fase 5: Retroalimentación y mejora continua
+
+15. **Revisar métricas de CI:** tiempo de ejecución del pipeline, tasa de fallos, tiempo medio de reparación (*MTTR*) de builds rotos.
+16. **Ajustar umbrales y pruebas:** modificar quality gates, añadir pruebas para casos no cubiertos y retirar pruebas flaky.
+17. **Documentar excepciones:** si se permite saltar un quality gate, registrar la justificación, el responsable y la fecha de revisión.
+
+## Verificación
+
+| Criterio de verificación | Cómo comprobar | Umbral de éxito |
+|--------------------------|----------------|-----------------|
+| **Build verde en rama principal** | Dashboard de CI, historial de builds | 100 % de builds en `main` pasando |
+| **Ningún PR se fusiona con fallos** | Revisar PRs fusionados y checks asociados | 0 fusiones con pruebas o análisis fallando |
+| **Tiempo de retroalimentación** | Medir desde push hasta resultado del pipeline | < 10 minutos para el 90 % de los builds |
+| **Cobertura de pruebas** | Informe de cobertura publicado en CI | Cumple umbral definido por el equipo |
+| **Vulnerabilidades críticas resueltas** | Informe de análisis de seguridad | 0 críticas abiertas en la rama principal |
+
+## Recuperación ante errores
+
+| Escenario de fallo | Acción correctiva | Prevención |
+|--------------------|-------------------|------------|
+| **Build roto en rama principal** | 1. Revertir el commit o aplicar *hotfix* inmediato<br>2. Investigar causa raíz (*5 Whys*)<br>3. Añadir prueba que evite la regresión | Pipeline obligatorio en PR; prohibir *push* directo a `main` |
+| **Pruebas flaky** | 1. Aislar la prueba flaky<br>2. Reparar o deshabilitar temporalmente con ticket vinculado<br>3. Volver a habilitar una vez corregida | Evitar dependencias de tiempo, orden o estado compartido entre pruebas |
+| **Cobertura por debajo del umbral** | 1. Bloquear el *merge*<br>2. Añadir pruebas para las zonas no cubiertas antes de integrar | Umbral mínimo definido y aplicado en calidad gate |
+| **Vulnerabilidad en dependencia** | 1. Actualizar la dependencia a versión parcheada<br>2. Si no hay parche, aplicar mitigación o aislar el componente<br>3. Registrar en el backlog de seguridad | Análisis de dependencias (*SCA*) en cada build; alertas automáticas |
+| **Pipeline lento** | 1. Identificar etapas costosas<br>2. Paralelizar jobs, cachear dependencias, reducir alcance de pruebas en PRs pequeños | Monitoreo continuo de tiempos de build; optimización periódica |
+
+## Enlaces
+
+- [[MOC - Operaciones y DevOps]]
+- [[MOC - Calidad y Testing]]
+- [[Diseño para la comprobabilidad]]
+- [[Cobertura y límites de las métricas]]
+- [[Revisión de código]]
+- [[Pruebas de rendimiento y seguridad]]
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[IEEE 1012 - Verificación y validación de software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[AWS Well-Architected - Reliability Pillar]]

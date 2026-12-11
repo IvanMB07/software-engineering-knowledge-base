@@ -1,0 +1,61 @@
+---
+tipo: practice
+ambitos:
+  - calidad
+  - seguridad
+  - rendimiento
+estado: draft
+---
+
+# Pruebas de rendimiento y seguridad
+
+## Objetivo
+
+Validar que el software cumple con los requisitos no funcionales de rendimiento (tiempo de respuesta, capacidad de carga, consumo de recursos, escalabilidad) y seguridad (autenticación, autorización, validación de entradas, protección de datos, resistencia a ataques) antes de llegar a producción. Estas pruebas se ejecutan de forma continua en entornos controlados para detectar regresiones y vulnerabilidades de forma temprana (*shift-left* en rendimiento y seguridad).
+
+## Cuándo aplicarla
+
+- **Pruebas de rendimiento:** antes de releases relevantes, tras cambios en rutas críticas, consultas de base de datos, integraciones con servicios externos o arquitectura; en entornos de preproducción que reproduzcan la carga esperada; y de forma continua en CI para detectar regresiones de rendimiento en cada pull request.
+- **Pruebas de seguridad:** en cada ciclo de desarrollo, antes de cada release, tras cambios en control de acceso, manejo de secretos, validación de entradas o dependencias; y de forma recurrente (mensual o por release) con análisis de dependencias y escaneo de código.
+
+Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen requisitos de SLA de latencia o disponibilidad, o están expuestos a usuarios externos o Internet.
+
+## Cómo aplicarla
+
+**Pruebas de rendimiento:**
+
+1. **Definir requisitos y SLA:** tiempo de respuesta por transacción, capacidad de solicitudes por segundo, volumen de usuarios concurrentes, consumo máximo de CPU/memoria/red.
+2. **Seleccionar el tipo de prueba:** pruebas de carga (carga esperada), de estrés (más allá de la capacidad), de pico (cargas repentinas), de resistencia (*soak*, carga sostenida) y de escalabilidad.
+3. **Preparar entorno representativo:** hardware, red y configuración similares a producción; datos realistas y volumen proporcional.
+4. **Ejecutar y medir:** usar herramientas como JMeter, Gatling, k6, Locust o Artillery; recopilar tiempos de respuesta, percentiles (p95, p99), tasas de error y uso de recursos.
+5. **Analizar cuellos de botella:** identificar consultas lentas, bloqueos de base de datos, fugas de memoria, serialización excesiva o llamadas en cadena a servicios externos.
+6. **Establecer umbrales de no-regresión:** fallar el build si el tiempo de respuesta medio o el percentil p99 supera el umbral definido.
+
+**Pruebas de seguridad:**
+
+1. **Análisis estático de seguridad (*SAST*):** escanear código fuente en busca de vulnerabilidades comunes (inyección SQL, cross-site scripting, exposición de secretos, uso de funciones inseguras).
+2. **Análisis de dependencias (*SCA*):** revisar librerías y paquetes en busca de vulnerabilidades conocidas (CVE) con herramientas como Dependabot, Snyk o OWASP Dependency-Check.
+3. **Pruebas dinámicas (*DAST*):** lanzar ataques controlados contra la aplicación en ejecución (inyección, autenticación rota, configuración insegura de cabeceras HTTP).
+4. **Pruebas de autenticación y autorización:** verificar que los controles de acceso se aplican en todos los endpoints, que las sesiones se invalidan correctamente y que no hay escalada de privilegios.
+5. **Validación de entradas y salida:** comprobar saneamiento de datos de usuario, codificación de salida y protección contra ataques de inyección.
+6. **Revisar configuración y secretos:** asegurar que no hay credenciales en el código, que se usan variables de entorno o gestores de secretos, y que las cabeceras de seguridad están configuradas.
+
+## Señales de que funciona
+
+- Las pruebas de rendimiento se ejecutan en cada pull request o release y fallan cuando hay regresiones significativas.
+- Los tiempos de respuesta y el consumo de recursos se mantienen dentro de los SLA definidos bajo carga esperada.
+- Las vulnerabilidades de dependencias se detectan y parchan antes de llegar a producción.
+- No hay credenciales ni secretos expuestos en el repositorio ni en los artefactos de build.
+- Los hallazgos de seguridad tienen dueño, fecha de resolución y estado visible en el backlog del equipo.
+- Los tests de seguridad cubren los flujos de autenticación, autorización y validación de entradas de los endpoints críticos.
+
+## Enlaces
+
+- [[MOC - Calidad y Testing]]
+- [[MOC - Seguridad]]
+- [[Diseño para la comprobabilidad]]
+- [[Cobertura y límites de las métricas]]
+- [[Revisión de código]]
+- [[Integración continua y calidad automatizada]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[AWS Well-Architected - Reliability Pillar]]
