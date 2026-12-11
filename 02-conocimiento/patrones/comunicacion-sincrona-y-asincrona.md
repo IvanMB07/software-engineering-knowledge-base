@@ -111,10 +111,10 @@ Si generar un informe tarda pocos milisegundos y el usuario necesita descargarlo
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[API y contratos]]
-- [[Estado y concurrencia]]
-- [[Manejo de errores]]
-- [[Eventos y mensajería]]
+- [[api-y-contratos|API y contratos]]
+- [[estado-y-concurrencia|Estado y concurrencia]]
+- [[manejo-de-errores|Manejo de errores]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
 - [[Microservicios]]
-- [[Resiliencia y tolerancia a fallos]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
 - [[RFC 9110 - HTTP Semantics]]
