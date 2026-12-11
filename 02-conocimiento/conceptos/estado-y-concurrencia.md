@@ -318,3 +318,8 @@ from(orderIds).pipe(
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Brooks 1986 - No Silver Bullet]]
+
+## Enlaces
+
+- [[Comunicación síncrona y asíncrona]]
+- [[Resiliencia y tolerancia a fallos]]
