@@ -5,7 +5,7 @@ ambitos:
   - diseño
 estado: draft
 fuentes:
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
@@ -331,7 +331,7 @@ El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**.
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Calidad y Testing]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
