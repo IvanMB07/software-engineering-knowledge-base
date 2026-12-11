@@ -87,6 +87,6 @@ estado: draft
 - [[Requisitos funcionales y no funcionales]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
 - [[Atributos de calidad y restricciones]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
