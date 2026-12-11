@@ -300,6 +300,7 @@ class EmailNotificationService implements NotificationService { ... }
 **Abstracción, modularidad y separación de responsabilidades no son "buenas prácticas" opcionales: son la ingeniería misma.** Sin ellas, el software escala en líneas de código pero colapsa en complejidad cognitiva. Con ellas, cada pieza cabe en la cabeza de un desarrollador, se prueba en aislamiento, evoluciona sin romper el resto, y permite que equipos crezcan sin colisionar. El costo inicial de diseñar buenas abstracciones y fronteras se paga exponencialmente en mantenibilidad, testabilidad y capacidad de cambio durante toda la vida del sistema.
 
 ## Enlaces
+- [[Límites, módulos y dependencias]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
