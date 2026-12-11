@@ -82,7 +82,7 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[Qué es arquitectura y qué decisiones incluye]] |
+| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]] |
 | Atributos de calidad y trade-offs | concept | ✅ | [[Atributos de calidad y trade-offs]] |
 | Límites, módulos y dependencias | concept | ✅ | [[Límites, módulos y dependencias]] |
 | Arquitecturas en capas, hexagonal y limpia | architecture | ✅ | [[Arquitecturas en capas, hexagonal y limpia]] |
