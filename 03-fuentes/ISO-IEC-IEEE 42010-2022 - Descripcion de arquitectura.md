@@ -7,7 +7,7 @@ estado: draft
 autor: ISO/IEC/IEEE
 titulo: "ISO/IEC/IEEE 42010:2022 — Software, systems and enterprise — Architecture description"
 url: https://www.iso.org/standard/74393.html
-fecha_publicacion: 2022-11
+fecha_publicacion: 2022-11-07
 fecha_consulta: 2026-12-11
 tipo_fuente: standard
 ---
