@@ -103,11 +103,11 @@ La decisión debe apoyarse en escenarios de calidad, coste de cambio y complejid
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[Límites, módulos y dependencias]]
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[API y contratos]]
-- [[Principios de diseño]]
-- [[Patrones de diseño]]
-- [[Manejo de errores]]
+- [[api-y-contratos|API y contratos]]
+- [[principios-de-diseno|Principios de diseño]]
+- [[patrones-de-diseno|Patrones de diseño]]
+- [[manejo-de-errores|Manejo de errores]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
