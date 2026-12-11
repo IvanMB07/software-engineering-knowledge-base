@@ -400,14 +400,13 @@ Los patrones de diseño son **vocabulario de diseño**, no recetas. Su valor est
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Arquitectura]]
-- [[MOC - Patrones]]
 - [[Cohesión y acoplamiento]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[principios-de-diseno|Principios de diseño]]
 - [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-- [[Microservicios]]
-- [[Domain-Driven Design (DDD)]]
+- [[microservicios|Microservicios]]
+- Domain-Driven Design (DDD) (relación conceptual; sin nota específica en la biblioteca)
 - [[refactorizacion|Refactorización]]
 - [[Deuda técnica]]
 - [[Yourdon y Constantine - Structured Design (1979)]]

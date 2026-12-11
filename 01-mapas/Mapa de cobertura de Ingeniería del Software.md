@@ -64,14 +64,14 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
 | Modelado y diseño de software | concept | ✅ | [[modelado-y-diseno-de-software|Modelado y diseño de software]] |
-| Diseño orientado a objetos y otros paradigmas | concept | ✅ | [[Diseño orientado a objetos y otros paradigmas]] |
+| Diseño orientado a objetos y otros paradigmas | concept | ✅ | [[diseno-orientado-a-objetos-y-otros-paradigmas|Diseño orientado a objetos y otros paradigmas]] |
 | API y contratos | concept | ✅ | [[api-y-contratos|API y contratos]] |
 | Manejo de errores | practice | ✅ | [[manejo-de-errores|Manejo de errores]] |
 | Estado y concurrencia | concept | ✅ | [[estado-y-concurrencia|Estado y concurrencia]] |
 | Inmutabilidad | principle | ✅ | [[Inmutabilidad]] |
 | Patrones de diseño | pattern | ✅ | [[patrones-de-diseno|Patrones de diseño]] |
 | Principios de diseño | principle | ✅ | [[principios-de-diseno|Principios de diseño]] |
-| Legibilidad y mantenibilidad del código | practice | ✅ | [[Legibilidad y mantenibilidad del código]] |
+| Legibilidad y mantenibilidad del código | practice | ✅ | [[legibilidad-y-mantenibilidad-del-codigo|Legibilidad y mantenibilidad del código]] |
 | Refactorización | practice | ✅ | [[refactorizacion|Refactorización]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Diseño y Construcción]]

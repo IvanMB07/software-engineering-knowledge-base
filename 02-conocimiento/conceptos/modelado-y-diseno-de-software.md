@@ -215,7 +215,7 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[Cohesión y acoplamiento]]
 - [[Inmutabilidad]]
 - [[Sistemas, componentes e interfaces]]
-- [[Qué es arquitectura y qué decisiones incluye]]
+- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Complejidad y gestión de la complejidad]]
 - *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
 - *Principios de diseño* (pendiente en MOC Diseño y Construcción)
@@ -227,4 +227,4 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 
-> **Nota**: Los enlaces marcados como "pendiente" corresponden a notas planificadas en los MOCs correspondientes (⬜). Se activarán como wikilinks `[[...]]` cuando esas notas se desarrollen e integren.
+> **Nota**: Los temas indicados como pendientes se mantienen como texto; no se representan como wikilinks hasta que exista una nota específica integrada en los MOCs correspondientes.

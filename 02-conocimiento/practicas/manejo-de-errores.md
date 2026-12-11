@@ -122,7 +122,7 @@ async def retry_with_backoff(fn, max_attempts=3, base_delay=0.1, max_delay=5.0):
 
 | Métrica | Objetivo | Fuente |
 |---------|----------|--------|
-| **MTTR** (Mean Time To Recovery) | < 30 min (crítico), < 4h (standard) | [[ISO-IEC 14764]], DORA |
+| **MTTR** (Mean Time To Recovery) | < 30 min (crítico), < 4h (standard) | [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software|ISO/IEC 14764]], DORA |
 | **Change Failure Rate** | < 15% (elite), < 30% (alto) | DORA / Accelerate |
 | **Error rate** (5xx / requests) | < 0.1% (core), < 1% (no crítico) | SLO/SLI |
 | **Retry rate** | < 5% de llamadas | Indica inestabilidad downstream |

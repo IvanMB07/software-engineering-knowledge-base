@@ -272,16 +272,16 @@ Como principio SEKB: **"Hazlo inmutable a menos que la razón de rendimiento te 
 
 ### Enlaces cruzados desde esta nota
 
-- [[Modelado y diseño de software]]
+- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[Estado y concurrencia]]
-- [[Manejo de errores]]
+- [[estado-y-concurrencia|Estado y concurrencia]]
+- [[manejo-de-errores|Manejo de errores]]
 - [[MOC - Diseño y Construcción]]
 
 ### Enlaces recíprocos (añadir en las notas existentes)
 
-- En [[Modelado y diseño de software]]: añadir `[[Inmutabilidad]]`
+- En [[modelado-y-diseno-de-software|Modelado y diseño de software]]: añadir `[[Inmutabilidad]]`
 - En [[Abstracción, modularidad y separación de responsabilidades]]: añadir `[[Inmutabilidad]]`
 - En [[Cohesión y acoplamiento]]: añadir `[[Inmutabilidad]]`
 
