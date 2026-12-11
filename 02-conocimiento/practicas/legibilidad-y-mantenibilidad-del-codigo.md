@@ -33,7 +33,7 @@ La idea central es que **el código se lee mucho más de lo que se escribe**. In
 - Evitar abreviaturas obscuras y single-letter names (excepto en scopes muy limitados)
 - Usar nombres que respondan a las preguntas más frecuentes sobre el código
 
-### 2. Funciones pequeñas y focadas
+### 2. Funciones pequeñas y enfocadas
 - Cada función debe hacer **una sola cosa** (SRP a nivel de implementación)
 - Extraer lógica compleja en funciones bien nombradas
 - límite sugerido: 10-20 líneas por función, pero priorizar intención clara sobre conteo de líneas
