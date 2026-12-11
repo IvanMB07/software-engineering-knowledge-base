@@ -35,5 +35,5 @@ Al citar el modelo debe indicarse la edición utilizada. Las métricas y umbrale
 ## Enlaces
 
 - [[Atributos de calidad y restricciones]]
-- [[Atributos de calidad y trade-offs]]
+- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]]
 - [[Qué es arquitectura y qué decisiones incluye]]
