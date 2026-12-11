@@ -19,9 +19,9 @@ function Assert-NotContains {
 
 # Coverage is presence/integration, not editorial approval.
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 |'
-Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **4** | Arquitectura de software | 🔄 En progreso | 1/10 |'
-Assert-Contains 'README.md' 'all 10 of 10 topics integrated'
-Assert-Contains 'README.es.md' 'tiene integrados sus 10 subtemas'
+Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **4** | Arquitectura de software | 🔄 En progreso | 10/10 |'
+Assert-Contains 'README.md' 'Block 4 (Software architecture) has all 10 of 10 topics documented and linked'
+Assert-Contains 'README.es.md' 'tiene documentados y enlazados sus 10 subtemas'
 
 # All versioned OpenCode agent definitions must be valid JSON.
 $agentFiles = Get-ChildItem (Join-Path $root '.opencode/agents') -Filter '*.json' -File
@@ -155,5 +155,118 @@ finally {
     finally {
         Remove-Item -LiteralPath $manifestFixture -Recurse -Force -ErrorAction SilentlyContinue
     }
+
+
+# Block 4 completeness, classification and navigation.
+$block4Notes = [ordered]@{
+    '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md' = 'concept'
+    '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md' = 'concept'
+    '02-conocimiento/conceptos/limites-modulos-dependencias.md' = 'concept'
+    '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md' = 'architecture'
+    '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md' = 'architecture'
+    '02-conocimiento/arquitecturas/microservicios.md' = 'architecture'
+    '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md' = 'pattern'
+    '02-conocimiento/patrones/eventos-y-mensajeria.md' = 'pattern'
+    '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md' = 'architecture'
+    '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md' = 'concept'
+}
+$mocPath = '01-mapas/MOC - Arquitectura.md'
+$coveragePath = '01-mapas/Mapa de cobertura de Ingeniería del Software.md'
+$mocContent = Get-Content -LiteralPath (Join-Path $root $mocPath) -Raw
+$coverageContent = Get-Content -LiteralPath (Join-Path $root $coveragePath) -Raw
+$linkCheckPaths = @($mocPath, $coveragePath)
+foreach ($entry in $block4Notes.GetEnumerator()) {
+    $fullPath = Join-Path $root $entry.Key
+    if (-not (Test-Path -LiteralPath $fullPath)) {
+        throw "Block 4 note is missing: $($entry.Key)"
+    }
+    $note = Get-Content -LiteralPath $fullPath -Raw
+    if ($note -notmatch ('(?m)^tipo:\s*' + [regex]::Escape($entry.Value) + '\s*
+)) {
+        throw "Unexpected note type for $($entry.Key); expected $($entry.Value)"
+    }
+    if ($note -notmatch '(?m)^estado:\s*draft\s*
+) {
+        throw "New Block 4 notes must remain draft until editorial validation: $($entry.Key)"
+    }
+    if ($entry.Value -in @('architecture', 'pattern') -and $note -notmatch '(?m)^fuentes:\s*\r?\n\s+-') {
+        throw "Versionable Block 4 note has no source references: $($entry.Key)"
+    }
+    if ($note -notmatch '(?m)^# (.+)
+) {
+        throw "Block 4 note has no H1 title: $($entry.Key)"
+    }
+    $title = $matches[1].Trim()
+    if (-not $mocContent.Contains("[[$title]]")) {
+        throw "Architecture MOC does not link Block 4 note: $title"
+    }
+    if (-not $coverageContent.Contains("[[$title]]")) {
+        throw "Coverage map does not link Block 4 note: $title"
+    }
+    $linkCheckPaths += $entry.Key
+}
+
+# Check internal wikilinks in Block 4 notes, source records and the cross-block
+# notes/MOCs updated for this release. Anchors are checked at file level here.
+$sourcePaths = @(
+    '03-fuentes/ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura.md',
+    '03-fuentes/ISO-IEC 25010-2023 - Modelo de calidad del producto.md',
+    '03-fuentes/Microsoft Learn - Architecture styles.md',
+    '03-fuentes/Cockburn - Hexagonal Architecture.md',
+    '03-fuentes/Martin - The Clean Architecture.md',
+    '03-fuentes/Microsoft Learn - Microservices architecture.md',
+    '03-fuentes/Microsoft Learn - Asynchronous messaging options.md',
+    '03-fuentes/RFC 9110 - HTTP Semantics.md',
+    '03-fuentes/AWS Well-Architected - Reliability Pillar.md',
+    '03-fuentes/Nygard - Documenting Architecture Decisions.md'
+)
+$linkCheckPaths += $sourcePaths
+$linkCheckPaths += @(
+    '02-conocimiento/conceptos/Atributos de calidad y restricciones.md',
+    '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md',
+    '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md',
+    '02-conocimiento/conceptos/Cohesión y acoplamiento.md',
+    '02-conocimiento/conceptos/api-y-contratos.md',
+    '02-conocimiento/conceptos/estado-y-concurrencia.md',
+    '02-conocimiento/practicas/manejo-de-errores.md',
+    '02-conocimiento/practicas/refactorizacion.md',
+    '02-conocimiento/conceptos/Deuda técnica.md',
+    '02-conocimiento/conceptos/Evolución y mantenimiento del software.md',
+    '02-conocimiento/conceptos/principios-de-diseno.md',
+    '01-mapas/MOC - Requisitos.md',
+    '01-mapas/MOC - Fundamentos.md',
+    '01-mapas/MOC - Diseño y Construcción.md'
+)
+$allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
+    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
+foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
+    $sourcePath = Join-Path $root $relativePath
+    if (-not (Test-Path -LiteralPath $sourcePath)) {
+        throw "Link-check source file is missing: $relativePath"
+    }
+    $text = Get-Content -LiteralPath $sourcePath -Raw
+    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
+        $target = ($match.Groups[1].Value -split '\|')[0].Trim()
+        $target = ($target -split '#')[0].Trim()
+        if ([string]::IsNullOrWhiteSpace($target)) { continue }
+        $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
+        if ($candidate -notmatch '(?i)\.md
+) { $candidate += '.md' }
+        $candidatePath = Join-Path $root $candidate
+        if (Test-Path -LiteralPath $candidatePath) { continue }
+        $baseName = [System.IO.Path]::GetFileName($candidate)
+        $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
+        if ($matchesByName.Count -eq 0) {
+            throw "Broken wikilink in $relativePath : [[$target]]"
+        }
+        if ($matchesByName.Count -gt 1) {
+            throw "Ambiguous wikilink in $relativePath : [[$target]]"
+        }
+    }
+}
+
+# The 2011 product quality model is historical; the current source is 2023.
+Assert-Contains '03-fuentes/ISO-IEC 25010-2023 - Modelo de calidad del producto.md' 'nueve características'
+Assert-Contains '03-fuentes/ISO-IEC 25010 - Calidad de sistemas y software.md' 'figura como retirada'
 
 Write-Output 'PASS: SEKB repository consistency checks'
