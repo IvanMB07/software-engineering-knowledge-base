@@ -2,131 +2,136 @@
 .SYNOPSIS
     Report Generator for SEKB Multi-Agent Orchestrator
 .DESCRIPTION
-    Generates detailed execution reports from run manifests.
+    Generates a report from a run manifest.json and its evidence files.
 .NOTES
-    Part of SEKB Multi-Agent Orchestrator
+    Part of the legacy PowerShell compatibility runner.
 #>
 
 param(
-    [Parameter(Mandatory=$true)]
+    [Parameter(Mandatory = $true)]
     [string]$RunId,
-    
-    [string]$WorkDir = ".\.sekb-work",
-    
+
+    [string]$WorkDir = ".\\.sekb-work",
+
     [string]$OutputPath
 )
 
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = 'Stop'
 
-$runDir = Join-Path $WorkDir "runs" $RunId
-$manifestPath = Join-Path $runDir "manifest.json"
+$runDir = Join-Path (Join-Path $WorkDir 'runs') $RunId
+$manifestPath = Join-Path $runDir 'manifest.json'
 
-if (-not (Test-Path $manifestPath)) {
+if (-not (Test-Path -LiteralPath $manifestPath)) {
     throw "Manifest JSON not found: $manifestPath"
 }
 
-$manifest = (Get-Content $manifestPath -Raw) | ConvertFrom-Json
-
+$manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
 if (-not $OutputPath) {
-    $OutputPath = Join-Path $runDir "report.md"
+    $OutputPath = Join-Path $runDir 'report.md'
 }
 
 $startTime = [DateTime]::Parse($manifest.timestamp)
 $endTime = Get-Date
 $duration = New-TimeSpan -Start $startTime -End $endTime
 
-$total = $manifest.concepts.Count
-$done = ($manifest.concepts | Where-Object { $_.status -eq "done" }).Count
-$failed = ($manifest.concepts | Where-Object { $_.status -eq "failed" }).Count
-$inProgress = ($manifest.concepts | Where-Object { $_.status -notin @("pending", "done", "failed") }).Count
-
-$executionStatus = if ($failed -eq 0 -and $inProgress -eq 0) { "COMPLETADO" } elseif ($failed -gt 0) { "COMPLETADO CON ERRORES" } else { "EN PROGRESO" }
-$endTimeText = $endTime.ToString("o")
-$durationText = $duration.ToString("hh\:mm\:ss")
+$concepts = @($manifest.concepts)
+$total = $concepts.Count
+$done = @($concepts | Where-Object { $_.status -eq 'done' }).Count
+$failed = @($concepts | Where-Object { $_.status -eq 'failed' }).Count
+$inProgress = @($concepts | Where-Object { $_.status -notin @('pending', 'done', 'failed') }).Count
 $pending = $total - $done - $failed - $inProgress
 
-$report = @(
-    "# SEKB — INFORME DE EJECUCIÓN",
-    "",
-    "**Bloque:** $($manifest.block_name)",
-    "**Run ID:** $($manifest.run_id)",
-    "**Estado:** $executionStatus",
-    "**Inicio:** $($manifest.timestamp)",
-    "**Fin:** $endTimeText",
-    "**Duración:** $durationText",
-    "",
-    "## Resumen Ejecutivo",
-    "",
-    "| Métrica | Valor |",
-    "|---------|-------|",
-    "| Conceptos detectados | $total |",
-    "| Conceptos completados | $done |",
-    "| Conceptos fallidos | $failed |",
-    "| Conceptos en progreso | $inProgress |",
-    "| Conceptos pendientes | $pending |",
-    "",
-    "## Detalle por Concepto",
-    "",
-    "| Concepto | Tipo | Estado | Review Score | Audit | Ciclos Corrección |",
-    "|----------|------|--------|--------------|-------|-------------------|"
-) -join [Environment]::NewLine
-
-foreach ($c in $manifest.concepts) {
-    $statusIcon = switch ($c.status) {
-        "done" { "✅ Completado" }
-        "failed" { "❌ Fallido" }
-        "pending" { "⏳ Pendiente" }
-        default { "🔄 $($c.status)" }
-    }
-    
-    $score = "—"
-    $audit = "—"
-    $cycles = 0
-    
-    $reviewPath = Join-Path $runDir "tasks" $c.id "review.md"
-    if (Test-Path $reviewPath) {
-        $rc = Get-Content $reviewPath -Raw
-        if ($rc -match "Puntuación global:\s*(\d+)") { $score = $matches[1] }
-    }
-    
-    $auditPath = Join-Path $runDir "tasks" $c.id "audit.md"
-    if (Test-Path $auditPath) {
-        $ac = Get-Content $auditPath -Raw
-        $audit = if ($ac -match "PASS") { "✅ PASS" } else { "❌ FAIL" }
-    }
-    
-    $report += "| $($c.title) | $($c.type) | $statusIcon | $score | $audit | $cycles |`n"
+$executionStatus = if ($failed -eq 0 -and $inProgress -eq 0 -and $pending -eq 0) {
+    'COMPLETADO'
+} elseif ($failed -gt 0) {
+    'COMPLETADO CON ERRORES'
+} else {
+    'EN PROGRESO'
 }
 
-$report += [Environment]::NewLine + [Environment]::NewLine + "## MOCs Actualizados" + [Environment]::NewLine
+$lines = [System.Collections.Generic.List[string]]::new()
+$lines.Add('# SEKB — INFORME DE EJECUCIÓN')
+$lines.Add('')
+$lines.Add("**Bloque:** $($manifest.block_name)")
+$lines.Add("**Run ID:** $($manifest.run_id)")
+$lines.Add("**Estado:** $executionStatus")
+$lines.Add("**Inicio:** $($manifest.timestamp)")
+$lines.Add("**Fin:** $($endTime.ToString('o'))")
+$lines.Add("**Duración:** $($duration.ToString('hh\\:mm\\:ss'))")
+$lines.Add('')
+$lines.Add('## Resumen Ejecutivo')
+$lines.Add('')
+$lines.Add('| Métrica | Valor |')
+$lines.Add('|---------|-------|')
+$lines.Add("| Conceptos detectados | $total |")
+$lines.Add("| Conceptos completados | $done |")
+$lines.Add("| Conceptos fallidos | $failed |")
+$lines.Add("| Conceptos en progreso | $inProgress |")
+$lines.Add("| Conceptos pendientes | $pending |")
+$lines.Add('')
+$lines.Add('## Detalle por Concepto')
+$lines.Add('')
+$lines.Add('| Concepto | Tipo | Estado | Review Score | Audit | Ciclos Corrección |')
+$lines.Add('|----------|------|--------|--------------|-------|-------------------|')
 
-# Check which MOCs were modified (would need git diff or tracking)
-$mocDir = ".\01-mapas"
-$mocFiles = Get-ChildItem $mocDir -Filter "MOC-*.md" -ErrorAction SilentlyContinue
+foreach ($concept in $concepts) {
+    $statusLabel = switch ($concept.status) {
+        'done' { 'Completado' }
+        'failed' { 'Fallido' }
+        'pending' { 'Pendiente' }
+        default { [string]$concept.status }
+    }
+
+    $score = '—'
+    $audit = '—'
+    $taskDir = Join-Path (Join-Path $runDir 'tasks') $concept.id
+    $reviewPath = Join-Path $taskDir 'review.md'
+    $auditPath = Join-Path $taskDir 'audit.md'
+
+    if (Test-Path -LiteralPath $reviewPath) {
+        $reviewContent = Get-Content -LiteralPath $reviewPath -Raw
+        if ($reviewContent -match 'Puntuación global:\\s*(\\d+)') {
+            $score = $matches[1]
+        }
+    }
+
+    if (Test-Path -LiteralPath $auditPath) {
+        $auditContent = Get-Content -LiteralPath $auditPath -Raw
+        $audit = if ($auditContent -match '(?im)^\\s*PASS\\b') { 'PASS' } else { 'FAIL' }
+    }
+
+    $lines.Add("| $($concept.title) | $($concept.type) | $statusLabel | $score | $audit | 0 |")
+}
+
+$lines.Add('')
+$lines.Add('## MOCs Actualizados')
+$repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
+$mocDir = Join-Path $repoRoot '01-mapas'
+$mocFiles = Get-ChildItem -LiteralPath $mocDir -Filter 'MOC - *.md' -File -ErrorAction SilentlyContinue
 if ($mocFiles) {
     foreach ($moc in $mocFiles) {
-        $report += "- $($moc.Name)`n"
+        $lines.Add("- $($moc.Name)")
     }
 } else {
-    $report += "_Por determinar (ejecutar git diff para ver cambios)_`n"
+    $lines.Add('_No se han identificado MOCs modificados en esta ejecución._')
 }
 
-$coverageSummary = if ($done -gt 0) { "$done conceptos marcados como ✅" } else { "Sin cambios" }
-$report += [Environment]::NewLine + [Environment]::NewLine + "## Cobertura Actualizada" + [Environment]::NewLine
-$report += "- Mapa de cobertura de Ingeniería del Software.md: $coverageSummary" + [Environment]::NewLine
-$report += [Environment]::NewLine + "## Fuentes Utilizadas" + [Environment]::NewLine
+$coverageSummary = if ($done -gt 0) { "$done conceptos marcados como completados" } else { 'Sin cambios registrados' }
+$lines.Add('')
+$lines.Add('## Cobertura Actualizada')
+$lines.Add("- Mapa de cobertura: $coverageSummary")
 
-# Collect unique sources from all research files
+$lines.Add('')
+$lines.Add('## Fuentes Utilizadas')
 $sources = @()
-foreach ($c in $manifest.concepts) {
-    $researchPath = Join-Path $runDir "tasks" $c.id "research.md"
-    if (Test-Path $researchPath) {
-        $rc = Get-Content $researchPath -Raw
-        if ($rc -match '(?s)## Fuentes consultadas\s*\n\|.*?\n((?:\|.*?\n)+)') {
-            $table = $matches[1]
-            $rows = $table -split "`n" | Where-Object { $_ -match '^\|' -and $_ -notmatch '^\|[-:\s]+\|' }
+foreach ($concept in $concepts) {
+    $researchPath = Join-Path (Join-Path (Join-Path $runDir 'tasks') $concept.id) 'research.md'
+    if (Test-Path -LiteralPath $researchPath) {
+        $researchContent = Get-Content -LiteralPath $researchPath -Raw
+        if ($researchContent -match '(?s)## Fuentes consultadas\\s*\\n\\|.*?\\n((?:\\|.*?\\n)+)') {
+            $rows = $matches[1] -split '\\r?\\n' | Where-Object { $_ -match '^\\|' -and $_ -notmatch '^\\|[-:\\s]+\\|' }
             foreach ($row in $rows) {
-                $cells = $row -split '\|' | Where-Object { $_ -ne '' } | ForEach-Object { $_.Trim() }
+                $cells = $row -split '\\|' | Where-Object { $_ -ne '' } | ForEach-Object { $_.Trim() }
                 if ($cells.Count -ge 3) {
                     $sources += "$($cells[0]) ($($cells[1])) - $($cells[2])"
                 }
@@ -134,66 +139,69 @@ foreach ($c in $manifest.concepts) {
         }
     }
 }
-$sources = $sources | Sort-Object -Unique
-foreach ($s in $sources) { $report += "- $s`n" }
-if ($sources.Count -eq 0) { $report += "_No hay fuentes registradas_`n" }
+$sources = @($sources | Sort-Object -Unique)
+if ($sources.Count -gt 0) {
+    foreach ($source in $sources) {
+        $lines.Add("- $source")
+    }
+} else {
+    $lines.Add('_No hay fuentes registradas en los artefactos de research._')
+}
 
-$report += [Environment]::NewLine + [Environment]::NewLine + "## Problemas Encontrados" + [Environment]::NewLine
-
+$lines.Add('')
+$lines.Add('## Problemas Encontrados')
 $issues = @()
-foreach ($c in $manifest.concepts) {
-    if ($c.status -eq "failed") {
-        $taskPath = Join-Path $runDir "tasks" $c.id
-        $tasks = Get-ChildItem $taskPath -Filter "*.md" -ErrorAction SilentlyContinue
-        foreach ($t in $tasks) {
-            $tc = Get-Content $t.FullName -Raw
-            if ($tc -match "ERROR|FAIL|FAILURE|FAILED") {
-                $issues += "$($c.title): $($t.Name) - Ver archivo para detalles"
+foreach ($concept in $concepts | Where-Object { $_.status -eq 'failed' }) {
+    $taskDir = Join-Path (Join-Path $runDir 'tasks') $concept.id
+    if (Test-Path -LiteralPath $taskDir) {
+        foreach ($taskFile in Get-ChildItem -LiteralPath $taskDir -Filter '*.md' -File) {
+            $taskContent = Get-Content -LiteralPath $taskFile.FullName -Raw
+            if ($taskContent -match 'ERROR|FAIL|FAILURE|FAILED') {
+                $issues += "$($concept.title): $($taskFile.Name) - revisar evidencia"
             }
         }
     }
 }
 if ($issues.Count -gt 0) {
-    foreach ($i in $issues) { $report += "- $i`n" }
+    foreach ($issue in $issues) {
+        $lines.Add("- $issue")
+    }
 } else {
-    $report += "_Ninguno reportado_`n"
+    $lines.Add('_Ninguno reportado en el manifiesto._')
 }
 
-# Rate limit stats
-$rlPath = Join-Path $WorkDir "state" "rate-limit.json"
-$rlStats = ""
-if (Test-Path $rlPath) {
-    $rl = Get-Content $rlPath -Raw | ConvertFrom-Json
-    $rlStats = @(
-        "## Consumo Aproximado de Cuota NVIDIA"
-        "- Solicitudes totales: $($rl.stats.total_requests)"
-        "- Errores 429: $($rl.stats.total_429_errors)"
-        "- Reintentos: $($rl.stats.total_retries)"
-        "- Backoff actual: $($rl.stats.current_backoff)s"
-        "- Concurrencia final: $($rl.concurrency.current)/$($rl.concurrency.max)"
-    ) -join [Environment]::NewLine
+$rateLimitPath = Join-Path (Join-Path $WorkDir 'state') 'rate-limit.json'
+if (Test-Path -LiteralPath $rateLimitPath) {
+    $rateLimit = Get-Content -LiteralPath $rateLimitPath -Raw | ConvertFrom-Json
+    $lines.Add('')
+    $lines.Add('## Consumo Aproximado de Cuota NVIDIA')
+    $lines.Add("- Solicitudes totales: $($rateLimit.stats.total_requests)")
+    $lines.Add("- Errores 429: $($rateLimit.stats.total_429_errors)")
+    $lines.Add("- Reintentos: $($rateLimit.stats.total_retries)")
+    $lines.Add("- Backoff actual: $($rateLimit.stats.current_backoff)s")
+    $lines.Add("- Concurrencia final: $($rateLimit.concurrency.current)/$($rateLimit.concurrency.max)")
 }
 
-$report += [Environment]::NewLine + $rlStats + [Environment]::NewLine + [Environment]::NewLine + "## Próximos Pasos Recomendados" + [Environment]::NewLine
-
+$lines.Add('')
+$lines.Add('## Próximos Pasos Recomendados')
 if ($failed -gt 0) {
-    $report += "- Revisar y resolver los $failed conceptos fallidos`n"
-    $report += "- Re-ejecutar con `-Resume -RunId $($manifest.run_id)` tras correcciones`n"
+    $lines.Add("- Revisar y resolver los $failed conceptos fallidos")
+    $lines.Add("- Reanudar con -Resume -RunId $($manifest.run_id) después de corregirlos")
 }
-if ($inProgress -gt 0) {
-    $report += "- Continuar ejecución de $inProgress conceptos en progreso`n"
+if ($inProgress -gt 0 -or $pending -gt 0) {
+    $lines.Add("- Continuar la ejecución: $inProgress conceptos en progreso y $pending pendientes")
 }
 if ($done -eq $total -and $failed -eq 0) {
-    $report += "- Bloque completado. Revisar notas integradas y autorizar PR`n"
-    $report += "- Considerar ampliar con case-studies o decisions relacionadas`n"
+    $lines.Add('- Revisar las notas integradas y autorizar la PR correspondiente')
 }
-$report += "- Verificar enlaces en MOCs actualizados`n"
-$report += "- Ejecutar auditoría completa: `.\07-auditoria\audit.ps1`"
+$lines.Add('- Verificar los enlaces de los MOCs actualizados')
+$lines.Add('- Ejecutar la auditoría completa: .\\07-auditoria\\audit.ps1')
+$lines.Add('')
+$lines.Add('---')
+$lines.Add('*Generado automáticamente por SEKB Multi-Agent Orchestrator*')
+$lines.Add("*Run ID: $($manifest.run_id) | $($endTime.ToString('yyyy-MM-dd HH:mm:ss'))*")
 
-$report += [Environment]::NewLine + "---" + [Environment]::NewLine
-$report += "*Generado automáticamente por SEKB Multi-Agent Orchestrator v1.0*" + [Environment]::NewLine
-$report += "*Run ID: $($manifest.run_id) | $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')*"
-
-Set-Content $OutputPath $report -Encoding UTF8
+$report = $lines -join [Environment]::NewLine
+Set-Content -LiteralPath $OutputPath -Value $report -Encoding UTF8
 Write-Host "Report generated: $OutputPath"
-Get-Content $OutputPath | Write-Host
+Get-Content -LiteralPath $OutputPath | Write-Host
