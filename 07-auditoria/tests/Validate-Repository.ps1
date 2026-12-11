@@ -60,7 +60,7 @@ $markdownFiles = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
 foreach ($markdownFile in $markdownFiles) {
     $markdown = Get-Content -LiteralPath $markdownFile.FullName -Raw
-    if ($markdown -match '\\[\\[ISO/IEC (?:25010|12207|14764)') {
+    if ($markdown -match '\[\[ISO/IEC (?:25010|12207|14764)') {
         $relative = $markdownFile.FullName.Substring($root.Length + 1)
         throw "Broken ISO wikilink prefix found in $relative"
     }
@@ -91,7 +91,7 @@ fuentes: []
     if ($auditExitCode -ne 0) {
         throw "Staging audit smoke test failed (exit $auditExitCode): $auditOutput"
     }
-    if ($auditOutput -notmatch 'Notas:\\s*1') {
+    if ($auditOutput -notmatch 'Notas:\s*1') {
         throw "Staging audit did not process the root-level fixture note: $auditOutput"
     }
 }
