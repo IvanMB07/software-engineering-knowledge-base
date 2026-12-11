@@ -2,7 +2,8 @@
 tipo: procedure
 ambitos: [gestion, calidad, ia]
 estado: draft
-fuentes: []
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
 # Trazabilidad de ejecuciones del orquestador SEKB
