@@ -27,7 +27,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrato
 
 # O con modelo personalizado
 $env:SEKB_MODEL = "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
-powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4" -Concurrency 3
+powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4"
 ```
 
 ### Parámetros principales
@@ -68,7 +68,7 @@ powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrato
 
 ### 5. Ajustar concurrencia (si cuota NVIDIA es baja)
 ```powershell
-powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4" -Concurrency 1
+powershell -File .\05-gobierno\SEKB-Multi-Agent-Orchestrator\scripts\orchestrator.ps1 -Block "4"
 ```
 
 ## Flujo de ejecución heredado
@@ -147,7 +147,7 @@ El `report.md` incluye:
 ### Error: "Rate limited" / HTTP 429
 ```powershell
 # Reducir concurrencia
-powershell -File ...\orchestrator.ps1 -Block "4" -Concurrency 1
+powershell -File ...\orchestrator.ps1 -Block "4"
 
 # Ver estado rate limit
 powershell -File ...\rate-limiter.ps1 -ReportStats
