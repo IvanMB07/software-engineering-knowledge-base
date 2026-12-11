@@ -1,3 +1,4 @@
+# Legacy PowerShell orchestrator configuration (not the native OpenCode agent source of truth)
 # SEKB Multi-Agent Orchestrator - Configuration
 # All settings can be overridden via environment variables or CLI args
 
@@ -36,7 +37,7 @@ rate_limit:
   min_concurrency: 1
 
 paths:
-  staging: ".sekb-work/runs/{run_id}/staging"
+  staging: ".sekb-work/staging"
   runs: ".sekb-work/runs"
   templates: "04-plantillas"
   knowledge_base: "02-conocimiento"
