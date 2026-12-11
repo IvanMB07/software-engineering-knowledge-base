@@ -183,7 +183,7 @@ $report += @"
 $rlStats
 
 ## Próximos Pasos Recomendados
-"
+"@
 
 if ($failed -gt 0) {
     $report += "- Revisar y resolver los $failed conceptos fallidos`n"
