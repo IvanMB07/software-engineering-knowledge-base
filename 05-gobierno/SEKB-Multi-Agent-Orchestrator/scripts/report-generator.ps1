@@ -11,7 +11,7 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$RunId,
 
-    [string]$WorkDir = ".\\.sekb-work",
+    [string]$WorkDir = ".\.sekb-work",
 
     [string]$OutputPath
 )
