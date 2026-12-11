@@ -300,13 +300,13 @@ from(orderIds).pipe(
 
 ## Enlaces
 
-- [[Modelado y diseño de software]]
+- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Complejidad y gestión de la complejidad]]
 - [[Cohesión y acoplamiento]]
-- [[Patrones de diseño]]
-- [[Manejo de errores]]
-- [[Principios de diseño]]
+- [[patrones-de-diseno|Patrones de diseño]]
+- [[manejo-de-errores|Manejo de errores]]
+- [[principios-de-diseno|Principios de diseño]]
 - [[Atributos de calidad y restricciones]]
 - *Resiliencia y tolerancia a fallos* (pendiente en MOC Arquitectura)
 - *Comunicación síncrona y asíncrona* (pendiente en MOC Arquitectura)
@@ -321,5 +321,5 @@ from(orderIds).pipe(
 
 ## Enlaces
 
-- [[Comunicación síncrona y asíncrona]]
-- [[Resiliencia y tolerancia a fallos]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
