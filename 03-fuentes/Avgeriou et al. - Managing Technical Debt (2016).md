@@ -96,7 +96,7 @@ flowchart LR
 | **% Capacidad dedicada** | Regla organizativa: 15–25% de capacidad de sprint a *debt reduction + improvement* (no solo features). |
 | **Architecture Decision Records (ADR)** | Decisiones irreversibles documentadas con contexto, decisión, consecuencias, alternativas. Evita deuda de diseño inadvertida. |
 | **Tech Radar organizativo** | *Adopt / Trial / Assess / Hold* para tecnologías, patrones, herramientas. Previene deuda por obsolescencia. |
-| **Technical Debt Retrospectives** | Retrospectivas enfocadas *solo* en deuda (trimestrales): ¿Qué deuda apareció? ¿Qué pagamos? ¿Qué duele más? ¿Qué prevenimos? |
+| **Technical Debt Retrospectives** | Retrospectivas enenfocadas *solo* en deuda (trimestrales): ¿Qué deuda apareció? ¿Qué pagamos? ¿Qué duele más? ¿Qué prevenimos? |
 
 ### 6. Agenda de investigación (extracto relevante para practicantes)
 
