@@ -404,7 +404,7 @@ Los patrones de diseño son **vocabulario de diseño**, no recetas. Su valor est
 - [[Cohesión y acoplamiento]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Principios de diseño]]
-- [[Qué es arquitectura y qué decisiones incluye]]
+- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Microservicios]]
 - [[Domain-Driven Design (DDD)]]
