@@ -6,7 +6,7 @@ param(
 $types=@('concept','principle','pattern','practice','methodology','architecture','technology','tool','standard','procedure','configuration','case-study','decision','map','source')
 
 $vaultFullPath = [System.IO.Path]::GetFullPath($VaultPath)
-$vaultIsOperational = $vaultFullPath -match '(?i)[\\/]\.sekb-work(?:[\\/]|$)'
+$vaultIsOperational = @($vaultFullPath -split '[\\/]') -contains '.sekb-work'
 $files = Get-ChildItem $vaultFullPath -Recurse -Filter *.md -File -Force |
     Where-Object {
         $relativePath = [System.IO.Path]::GetRelativePath($vaultFullPath, $_.FullName)
