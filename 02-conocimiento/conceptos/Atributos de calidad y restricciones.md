@@ -6,7 +6,7 @@ ambitos:
   - arquitectura
 estado: draft
 fuentes:
-  - "[[ISO/IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
 ---
@@ -266,8 +266,8 @@ flowchart TB
 - [[Complejidad y gestión de la complejidad]]
 - [[Cohesión y acoplamiento]]
 - [[Deuda técnica]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
-- [[ISO/IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
 - [[Arquitectura evolutiva y fitness functions]]
