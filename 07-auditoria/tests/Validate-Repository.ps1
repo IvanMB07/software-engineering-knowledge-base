@@ -99,4 +99,38 @@ finally {
     Remove-Item -LiteralPath $fixture -Recurse -Force -ErrorAction SilentlyContinue
 }
 
+
+    # Exercise the PowerShell manifest writer and the independent report generator.
+    $workDir = Join-Path $fixture 'manifest-smoke-work'
+    $conceptsJson = '[{"id":"ci-concept","title":"CI smoke test","type":"concept","scopes":["fundamentos"],"dependencies":[]}]'
+    $stateManagerScript = Join-Path $root '05-gobierno/SEKB-Multi-Agent-Orchestrator/scripts/state-manager.ps1'
+    $initOutput = & pwsh -NoProfile -File $stateManagerScript -Action init -Block '99' -BlockName 'CI Smoke' -ConceptsJson $conceptsJson -WorkDir $workDir 2>&1 | Out-String
+    $initExitCode = $LASTEXITCODE
+    if ($initExitCode -ne 0) {
+        throw "PowerShell state manager smoke test failed (exit $initExitCode): $initOutput"
+    }
+    $runId = ($initOutput -split "\\r?\\n" | Where-Object { $_ -match '^RUN-' } | Select-Object -Last 1).Trim()
+    if ([string]::IsNullOrWhiteSpace($runId)) {
+        throw "State manager did not return a run identifier: $initOutput"
+    }
+    $runDir = Join-Path (Join-Path $workDir 'runs') $runId
+    $manifestPath = Join-Path $runDir 'manifest.json'
+    if (-not (Test-Path -LiteralPath $manifestPath)) {
+        throw "State manager did not create manifest.json at $manifestPath"
+    }
+    $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+    if ($manifest.run_id -ne $runId -or $manifest.concepts.Count -ne 1) {
+        throw 'Generated manifest.json does not contain the expected run and concept.'
+    }
+
+    $reportGeneratorScript = Join-Path $root '05-gobierno/SEKB-Multi-Agent-Orchestrator/scripts/report-generator.ps1'
+    $reportOutput = & pwsh -NoProfile -File $reportGeneratorScript -RunId $runId -WorkDir $workDir 2>&1 | Out-String
+    $reportExitCode = $LASTEXITCODE
+    if ($reportExitCode -ne 0) {
+        throw "Independent report generator smoke test failed (exit $reportExitCode): $reportOutput"
+    }
+    if (-not (Test-Path -LiteralPath (Join-Path $runDir 'report.md'))) {
+        throw 'Report generator did not create report.md from manifest.json.'
+    }
+
 Write-Output 'PASS: SEKB repository consistency checks'
