@@ -168,22 +168,17 @@ $rlPath = Join-Path $WorkDir "state" "rate-limit.json"
 $rlStats = ""
 if (Test-Path $rlPath) {
     $rl = Get-Content $rlPath -Raw | ConvertFrom-Json
-    $rlStats = @"
-## Consumo Aproximado de Cuota NVIDIA
-- Solicitudes totales: $($rl.stats.total_requests)
-- Errores 429: $($rl.stats.total_429_errors)
-- Reintentos: $($rl.stats.total_retries)
-- Backoff actual: $($rl.stats.current_backoff)s
-- Concurrencia final: $($rl.concurrency.current)/$($rl.concurrency.max)
-"@
+    $rlStats = @(
+        "## Consumo Aproximado de Cuota NVIDIA"
+        "- Solicitudes totales: $($rl.stats.total_requests)"
+        "- Errores 429: $($rl.stats.total_429_errors)"
+        "- Reintentos: $($rl.stats.total_retries)"
+        "- Backoff actual: $($rl.stats.current_backoff)s"
+        "- Concurrencia final: $($rl.concurrency.current)/$($rl.concurrency.max)"
+    ) -join "\`n"
 }
 
-$report += @"
-
-$rlStats
-
-## Próximos Pasos Recomendados
-"@
+$report += "\`n$rlStats\`n\`n## Próximos Pasos Recomendados\`n"
 
 if ($failed -gt 0) {
     $report += "- Revisar y resolver los $failed conceptos fallidos`n"
