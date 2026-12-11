@@ -6,13 +6,17 @@ param(
 $types=@('concept','principle','pattern','practice','methodology','architecture','technology','tool','standard','procedure','configuration','case-study','decision','map','source')
 
 $vaultFullPath = [System.IO.Path]::GetFullPath($VaultPath)
-$vaultIsOperational = $vaultFullPath -match '(?i)[\\/]\.sekb-work(?:[\\/]|$)'
 $files = Get-ChildItem $vaultFullPath -Recurse -Filter *.md -File -Force |
     Where-Object {
         $relativePath = [System.IO.Path]::GetRelativePath($vaultFullPath, $_.FullName)
-        $relativePath -notmatch '(?i)(^|[\\/])(?:\.git|\.obsidian|\.github|node_modules)(?:[\\/]|$)' -and
-        ($vaultIsOperational -or $relativePath -notmatch '(?i)(^|[\\/])\.sekb-work(?:[\\/]|$)') -and
-        ($vaultIsOperational -or $_.DirectoryName -ne $vaultFullPath)
+        $isExcludedPath = $relativePath -match '(?i)(^|[\\/])(?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+        $isVaultRootFile = $_.DirectoryName -eq $vaultFullPath
+        $hasTypeMetadata = $false
+        if ($isVaultRootFile) {
+            $head = Get-Content -LiteralPath $_.FullName -TotalCount 20
+            $hasTypeMetadata = ($head -match '(?m)^tipo:\s*')
+        }
+        (-not $isExcludedPath) -and ((-not $isVaultRootFile) -or $hasTypeMetadata)
     }
 Write-Output "Notas: $($files.Count)"
 

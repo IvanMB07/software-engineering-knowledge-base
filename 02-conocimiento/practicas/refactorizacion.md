@@ -182,14 +182,17 @@ public class DescuentoAplicador {
 ---
 
 ## Enlaces
+- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
 
-- [[Modelado y diseño de software]]
+- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Complejidad y gestión de la complejidad]]
 - [[Deuda técnica]]
-- [[Patrones de diseño]]
-- [[Manejo de errores]]
+- [[patrones-de-diseno|Patrones de diseño]]
+- [[manejo-de-errores|Manejo de errores]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]

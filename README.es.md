@@ -66,7 +66,7 @@ El mapa de cobertura organiza la biblioteca prevista en diez áreas centrales de
 
 El MOC de IA recoge aplicaciones prácticas en requisitos, diseño, arquitectura, desarrollo, pruebas, seguridad, datos, operaciones, gestión y mantenimiento. No duplica los fundamentos de la IA ni sustituye los mapas especializados: conecta casos de uso y prácticas con las áreas de ingeniería en las que se aplican.
 
-Los dos primeros bloques están completados. El Bloque 3 (Diseño y construcción de software) tiene integrados sus 10 subtemas; la validación de contenido sigue en curso. El Bloque 4 (Arquitectura de software) cuenta con 1 de sus 10 subtemas documentado. El [mapa de cobertura](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) es la fuente detallada de estado; el [plan de trabajo](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) resume el progreso.
+Los dos primeros bloques están completados. El Bloque 3 (Diseño y construcción de software) tiene integrados sus 10 subtemas; la validación de contenido sigue en curso. El Bloque 4 (Arquitectura de software) tiene documentados y enlazados sus 10 subtemas; la revisión editorial independiente sigue pendiente, por lo que las notas nuevas permanecen en `draft`. El [mapa de cobertura](01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) es la fuente detallada de estado; el [plan de trabajo](00-inicio/Plan%20de%20trabajo%20y%20seguimiento.md) resume el progreso.
 
 ## Flujo de conocimiento asistido por IA
 

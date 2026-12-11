@@ -63,16 +63,16 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Modelado y diseño de software | concept | ✅ | [[Modelado y diseño de software]] |
+| Modelado y diseño de software | concept | ✅ | [[modelado-y-diseno-de-software|Modelado y diseño de software]] |
 | Diseño orientado a objetos y otros paradigmas | concept | ✅ | [[Diseño orientado a objetos y otros paradigmas]] |
-| API y contratos | concept | ✅ | [[API y contratos]] |
-| Manejo de errores | practice | ✅ | [[Manejo de errores]] |
-| Estado y concurrencia | concept | ✅ | [[Estado y concurrencia]] |
+| API y contratos | concept | ✅ | [[api-y-contratos|API y contratos]] |
+| Manejo de errores | practice | ✅ | [[manejo-de-errores|Manejo de errores]] |
+| Estado y concurrencia | concept | ✅ | [[estado-y-concurrencia|Estado y concurrencia]] |
 | Inmutabilidad | principle | ✅ | [[Inmutabilidad]] |
-| Patrones de diseño | pattern | ✅ | [[Patrones de diseño]] |
-| Principios de diseño | principle | ✅ | [[Principios de diseño]] |
+| Patrones de diseño | pattern | ✅ | [[patrones-de-diseno|Patrones de diseño]] |
+| Principios de diseño | principle | ✅ | [[principios-de-diseno|Principios de diseño]] |
 | Legibilidad y mantenibilidad del código | practice | ✅ | [[Legibilidad y mantenibilidad del código]] |
-| Refactorización | practice | ✅ | [[Refactorización]] |
+| Refactorización | practice | ✅ | [[refactorizacion|Refactorización]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Diseño y Construcción]]
 
@@ -82,18 +82,20 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
-| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[Qué es arquitectura y qué decisiones incluye]] |
-| Atributos de calidad y trade-offs | concept | ⬜ | |
-| Límites, módulos y dependencias | concept | ⬜ | |
-| Arquitecturas en capas, hexagonal y limpia | architecture | ⬜ | |
-| Monolitos y sistemas distribuidos | architecture | ⬜ | |
-| Microservicios | architecture | ⬜ | |
-| Comunicación síncrona y asíncrona | pattern | ⬜ | |
-| Eventos y mensajería | pattern | ⬜ | |
-| Resiliencia y tolerancia a fallos | architecture | ⬜ | |
-| Decisiones arquitectónicas y ADR | decision | ⬜ | |
+| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]] |
+| Atributos de calidad y trade-offs | concept | ✅ | [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]] |
+| Límites, módulos y dependencias | concept | ✅ | [[limites-modulos-dependencias|Límites, módulos y dependencias]] |
+| Arquitecturas en capas, hexagonal y limpia | architecture | ✅ | [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]] |
+| Monolitos y sistemas distribuidos | architecture | ✅ | [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]] |
+| Microservicios | architecture | ✅ | [[Microservicios]] |
+| Comunicación síncrona y asíncrona | pattern | ✅ | [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]] |
+| Eventos y mensajería | pattern | ✅ | [[eventos-y-mensajeria|Eventos y mensajería]] |
+| Resiliencia y tolerancia a fallos | architecture | ✅ | [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]] |
+| Decisiones arquitectónicas y ADR | concept | ✅ | [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Arquitectura]]
+
+**Estado del bloque:** los diez subtemas tienen nota enlazada. La cobertura indica presencia e integración, no aprobación editorial; las notas nuevas permanecen en estado `draft` hasta su revisión.
 
 ---
 
