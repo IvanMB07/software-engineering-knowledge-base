@@ -194,12 +194,9 @@ if ($done -eq $total -and $failed -eq 0) {
 $report += "- Verificar enlaces en MOCs actualizados`n"
 $report += "- Ejecutar auditoría completa: `.\07-auditoria\audit.ps1`"
 
-$report += @"
-
----
-*Generado automáticamente por SEKB Multi-Agent Orchestrator v1.0*
-*Run ID: $($manifest.run_id) | $(Get-Date -Format "yyyy-MM-dd HH:mm:ss")*
-"@
+$report += [Environment]::NewLine + "---" + [Environment]::NewLine
+$report += "*Generado automáticamente por SEKB Multi-Agent Orchestrator v1.0*" + [Environment]::NewLine
+$report += "*Run ID: $($manifest.run_id) | $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')*"
 
 Set-Content $OutputPath $report -Encoding UTF8
 Write-Host "Report generated: $OutputPath"
