@@ -240,10 +240,10 @@ foreach ($entry in $block4Notes.GetEnumerator()) {
         throw "Block 4 note has no H1 title: $($entry.Key)"
     }
     $title = $matches[1].Trim()
-    if (-not $mocContent.Contains("[[$title]]")) {
+    if (-not ($mocContent.Contains("[[$title]]") -or $mocContent.Contains("|$title]]"))) {
         throw "Architecture MOC does not link Block 4 note: $title"
     }
-    if (-not $coverageContent.Contains("[[$title]]")) {
+    if (-not ($coverageContent.Contains("[[$title]]") -or $coverageContent.Contains("|$title]]"))) {
         throw "Coverage map does not link Block 4 note: $title"
     }
     $linkCheckPaths += $entry.Key
