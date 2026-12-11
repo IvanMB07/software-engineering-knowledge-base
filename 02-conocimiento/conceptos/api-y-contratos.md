@@ -102,7 +102,7 @@ La idea central es que **la interfaz es el punto de contacto** entre un componen
 1. **Ocultamiento de información (Parnas)**: Exponer *qué*, no *cómo*. No filtrar IDs de BD, estructura de tablas, nombres de colas, tecnologías internas.
 2. **Cohesión funcional**: Cada endpoint/operación sirve un caso de uso cohesivo. Evitar "god endpoints" con flags de control.
 3. **Acoplamiento por datos/mensaje**: Intercambiar DTOs/eventos inmutables, no objetos de dominio ni referencias internas.
-4. **Principio de menor sorpresa**: Convenciones consistentes (naming, paginación, errores, versionado). [[Manejo de errores]] define taxonomía y códigos HTTP mapeados.
+4. **Principio de menor sorpresa**: Convenciones consistentes (naming, paginación, errores, versionado). [[manejo-de-errores|Manejo de errores]] define taxonomía y códigos HTTP mapeados.
 5. **Idempotencia en mutaciones**: `POST` con `Idempotency-Key` para retry seguro. `PUT`/`DELETE` idempotentes por definición.
 6. **Paginación consistente**: Cursor-based (opaco, estable) vs offset/limit (simple, pero inestable en datos mutables).
 7. **Filtering, sorting, field selection**: `?fields=id,name,price&filter[status]=active&sort=-createdAt` — estándar de facto (JSON:API, Google API Improvement Proposals).
@@ -688,19 +688,19 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 ---
 
 ## Enlaces
-- [[Arquitecturas en capas, hexagonal y limpia]]
-- [[Comunicación síncrona y asíncrona]]
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
 - [[Microservicios]]
 
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[Manejo de errores]]
+- [[manejo-de-errores|Manejo de errores]]
 - [[MOC - Arquitectura]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Seguridad]]
-- [[Patrones de diseño]]
-- [[Principios de diseño]]
+- [[patrones-de-diseno|Patrones de diseño]]
+- [[principios-de-diseno|Principios de diseño]]
 - *Decisiones arquitectónicas y ADR* (pendiente en MOC Arquitectura)
 - *Microservicios* (pendiente en MOC Arquitectura)
 - [[IEEE 1471 - Arquitectura de sistemas]]
