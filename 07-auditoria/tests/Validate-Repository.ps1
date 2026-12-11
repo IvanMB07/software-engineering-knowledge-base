@@ -121,7 +121,8 @@ $block4Run = Join-Path (Join-Path $root '.sekb-work/runs') ('ci-block4-' + [guid
 $block4Staging = Join-Path $block4Run 'staging'
 New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
 try {
-    foreach ($relativeNote in $block4Notes.Keys) {
+    foreach ($block4Entry in $block4Notes.GetEnumerator()) {
+        $relativeNote = $block4Entry.Key
         $sourceNote = Join-Path $root $relativeNote
         $stagedNote = Join-Path $block4Staging ([System.IO.Path]::GetFileName($relativeNote))
         Copy-Item -LiteralPath $sourceNote -Destination $stagedNote -Force
