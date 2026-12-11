@@ -64,7 +64,7 @@ El estado propuesto evita presentar una alternativa de ejemplo como una decisió
 
 ## Ciclo de vida de un ADR
 
-~~~mermaid
+```mermaid
 flowchart TD
     NEED[Necesidad de decision] --> DRAFT[Borrador con contexto y opciones]
     DRAFT --> REVIEW[Revision por responsables]
@@ -74,7 +74,7 @@ flowchart TD
     CHANGE -->|No| KEEP[Mantener registro]
     CHANGE -->|Si| NEW[Nuevo ADR que sustituye o complementa]
     NEW --> SUPERSEDED[Superseded]
-~~~
+```
 
 Un ADR aceptado no debe editarse para ocultar el razonamiento histórico. Si la decisión cambia, se crea otro registro y se enlaza el anterior como sustituido o relacionado. Las correcciones editoriales pueden hacerse conservando la trazabilidad.
 
