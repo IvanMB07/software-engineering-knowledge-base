@@ -20,12 +20,12 @@ La elección debe responder a los atributos de calidad y a la complejidad del do
 
 Divide el sistema en niveles con responsabilidades diferenciadas. Una organización frecuente separa presentación, aplicación o negocio y acceso a datos. La forma exacta depende del sistema: algunas arquitecturas distinguen dominio y aplicación; otras utilizan capas horizontales de infraestructura o integración.
 
-~~~mermaid
+```mermaid
 flowchart TD
     UI[Presentacion] --> BUSINESS[Logica de negocio]
     BUSINESS --> DATA[Acceso a datos]
     DATA --> DB[(Base de datos)]
-~~~
+```
 
 El diagrama representa una posible organización, no una regla universal. En una arquitectura estricta, cada capa solo utiliza las capas permitidas; en una arquitectura relajada pueden existir accesos directos. Si las capas se convierten en simples carpetas y todas pueden acceder a todas, la separación pierde fuerza.
 
@@ -43,7 +43,7 @@ El diagrama representa una posible organización, no una regla universal. En una
 
 Alistair Cockburn propone situar la aplicación en el centro y tratar las tecnologías externas como elementos conectados mediante puertos y adaptadores. Un **puerto** expresa una interacción con propósito que necesita o proporciona la aplicación. Un **adaptador** traduce esa interacción a un mecanismo concreto, como HTTP, una interfaz gráfica, una base de datos o una prueba automatizada.
 
-~~~mermaid
+```mermaid
 flowchart LR
     CLIENT[Cliente web] --> HTTP[Adaptador HTTP]
     HTTP --> IN[Puerto de entrada]
@@ -52,7 +52,7 @@ flowchart LR
     OUT --> DBADAPTER[Adaptador de persistencia]
     DBADAPTER --> DB[(Base de datos)]
     TEST[Prueba automatizada] --> IN
-~~~
+```
 
 La aplicación no necesita conocer la tecnología concreta del adaptador. El contrato del puerto se define desde la necesidad de la aplicación y los adaptadores traducen los detalles externos. El hexágono es una metáfora visual para representar múltiples lados de interacción; no exige seis puertos.
 
