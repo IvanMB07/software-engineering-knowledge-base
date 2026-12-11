@@ -1,0 +1,292 @@
+{
+  "run_id": "run-20261211-block4-001",
+  "created_at": "2026-12-11T20:30:00+01:00",
+  "branch": "feature/bloque-4-arquitectura",
+  "block": 4,
+  "block_name": "Arquitectura de software",
+  "objective": "Completar los diez subtemas del Bloque 4, respetando la taxonomía, plantillas, estilo, fuentes, navegación y validación del repositorio.",
+  "execution_mode": "manual-github-connector",
+  "status": "awaiting_independent_review_and_merge",
+  "phases": {
+    "research": {
+      "status": "completed",
+      "executor": "manual-source-research",
+      "evidence": "tasks/*/research.md"
+    },
+    "write": {
+      "status": "completed",
+      "executor": "assistant-authoring",
+      "evidence": "concepts[].final_path"
+    },
+    "audit": {
+      "status": "structural_pass",
+      "executor": "GitHub Actions",
+      "evidence": "audit.md",
+      "workflow_run_id": 48869473900
+    },
+    "review": {
+      "status": "not_executed",
+      "executor": null,
+      "evidence": null,
+      "reason": "No se expusieron herramientas de delegación nativa de OpenCode en esta sesión."
+    },
+    "correction": {
+      "status": "not_assessed",
+      "executor": null,
+      "evidence": null,
+      "reason": "No hay resultados de revisión independiente que permitan registrar ciclos de corrección."
+    },
+    "final_audit": {
+      "status": "not_executed",
+      "executor": null,
+      "evidence": null,
+      "reason": "Pendiente de revisión independiente y correcciones."
+    },
+    "integration": {
+      "status": "pending_pr_merge",
+      "executor": "assistant",
+      "target_branch": "main",
+      "pull_request": 12
+    }
+  },
+  "ci": {
+    "status": "success",
+    "workflow_run_id": 48869473900,
+    "validated_commit": "1b135fd17f648ffd68e1063b2d62516519a830a2",
+    "markdown_files": 122,
+    "mermaid_diagrams": 36,
+    "block4_staging_notes": 10
+  },
+  "concepts": [
+    {
+      "id": "architecture-001",
+      "title": "Qué es arquitectura y qué decisiones incluye",
+      "type": "concept",
+      "ambitos": [
+        "arquitectura",
+        "fundamentos"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-001/research.md",
+      "draft_path": "02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md",
+      "final_path": "02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-002",
+      "title": "Atributos de calidad y trade-offs",
+      "type": "concept",
+      "ambitos": [
+        "arquitectura",
+        "calidad",
+        "requisitos"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-002/research.md",
+      "draft_path": "02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md",
+      "final_path": "02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-003",
+      "title": "Límites, módulos y dependencias",
+      "type": "concept",
+      "ambitos": [
+        "arquitectura",
+        "diseno",
+        "programacion"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-003/research.md",
+      "draft_path": "02-conocimiento/conceptos/limites-modulos-dependencias.md",
+      "final_path": "02-conocimiento/conceptos/limites-modulos-dependencias.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-004",
+      "title": "Arquitecturas en capas, hexagonal y limpia",
+      "type": "architecture",
+      "ambitos": [
+        "arquitectura",
+        "diseno",
+        "testing"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-004/research.md",
+      "draft_path": "02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md",
+      "final_path": "02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-005",
+      "title": "Monolitos y sistemas distribuidos",
+      "type": "architecture",
+      "ambitos": [
+        "arquitectura",
+        "distribuidos",
+        "evolucion"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-005/research.md",
+      "draft_path": "02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md",
+      "final_path": "02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-006",
+      "title": "Microservicios",
+      "type": "architecture",
+      "ambitos": [
+        "arquitectura",
+        "distribuidos",
+        "cloud"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-006/research.md",
+      "draft_path": "02-conocimiento/arquitecturas/microservicios.md",
+      "final_path": "02-conocimiento/arquitecturas/microservicios.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-007",
+      "title": "Comunicación síncrona y asíncrona",
+      "type": "pattern",
+      "ambitos": [
+        "arquitectura",
+        "integracion",
+        "distribuidos"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-007/research.md",
+      "draft_path": "02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md",
+      "final_path": "02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-008",
+      "title": "Eventos y mensajería",
+      "type": "pattern",
+      "ambitos": [
+        "arquitectura",
+        "integracion",
+        "distribuidos"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-008/research.md",
+      "draft_path": "02-conocimiento/patrones/eventos-y-mensajeria.md",
+      "final_path": "02-conocimiento/patrones/eventos-y-mensajeria.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-009",
+      "title": "Resiliencia y tolerancia a fallos",
+      "type": "architecture",
+      "ambitos": [
+        "arquitectura",
+        "distribuidos",
+        "observabilidad",
+        "devops"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-009/research.md",
+      "draft_path": "02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md",
+      "final_path": "02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    },
+    {
+      "id": "architecture-010",
+      "title": "Decisiones arquitectónicas y ADR",
+      "type": "concept",
+      "ambitos": [
+        "arquitectura",
+        "documentacion",
+        "evolucion"
+      ],
+      "estado": "draft",
+      "status": "drafted",
+      "dependencies": [],
+      "research_path": ".sekb-work/runs/run-20261211-block4-001/tasks/architecture-010/research.md",
+      "draft_path": "02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md",
+      "final_path": "02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md",
+      "audit_path": ".sekb-work/runs/run-20261211-block4-001/audit.md",
+      "review_path": null,
+      "final_audit_path": null,
+      "review_status": "not_executed",
+      "final_audit_status": "not_executed",
+      "correction_cycles": 0,
+      "max_corrections": 3
+    }
+  ]
+}
