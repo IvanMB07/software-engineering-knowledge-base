@@ -111,7 +111,7 @@ finally {
     if ($initExitCode -ne 0) {
         throw "PowerShell state manager smoke test failed (exit $initExitCode): $initOutput"
     }
-    $runId = ($initOutput -split "\r?\n" | Where-Object { $_ -match '^RUN-' } | Select-Object -Last 1).Trim()
+    $runId = ($initOutput -split "\r?\n" | Where-Object { $_ -match '^RUN-' } | Select-Object -Last 1).Trim().Split(' ')[0]
     if ([string]::IsNullOrWhiteSpace($runId)) {
         throw "State manager did not return a run identifier: $initOutput"
     }
