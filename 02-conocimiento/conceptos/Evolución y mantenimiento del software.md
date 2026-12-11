@@ -159,6 +159,9 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 **El software vive en la evolución.** Un sistema que no evoluciona muere (se vuelve irrelevante, inseguro, inoperable). La ingeniería de software excelente no es la que construye "bien a la primera", sino la que **diseña para el cambio**: abstracciones estables, módulos reemplazables, tests automatizados, observabilidad profunda, cultura de *continuous delivery*, y gobernanza que hace visible el coste de no evolucionar. El mantenimiento no es un coste inevitable; es la **inversión que protege el valor del activo software** durante toda su vida útil.
 
 ## Enlaces
+- [[Decisiones arquitectónicas y ADR]]
+- [[Monolitos y sistemas distribuidos]]
+- [[Microservicios]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
