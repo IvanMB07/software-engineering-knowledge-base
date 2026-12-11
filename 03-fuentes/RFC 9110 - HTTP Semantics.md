@@ -8,7 +8,6 @@ estado: draft
 autor: IETF
 titulo: RFC 9110 — HTTP Semantics
 url: https://www.rfc-editor.org/rfc/rfc9110.html
-fecha_publicacion: 2022-06
 fecha_consulta: 2026-12-11
 tipo_fuente: standard
 ---
