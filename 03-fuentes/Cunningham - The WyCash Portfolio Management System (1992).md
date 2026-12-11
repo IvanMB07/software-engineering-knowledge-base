@@ -89,7 +89,7 @@ estado: draft
 - [[Deuda técnica]]
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Refactoring]]
 - [[Definition of Done y Quality Gates]]
 - [[Métricas de calidad de código]]
