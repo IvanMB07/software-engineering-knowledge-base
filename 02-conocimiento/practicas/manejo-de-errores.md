@@ -328,6 +328,9 @@ func (h *Handler) GetUser(w http.ResponseWriter, r *http.Request) {
 El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**. Una política coherente clasifica, propaga con contexto, recupera selectivamente y registra estructuralmente. El principio rector (Parnas): **la interfaz expone qué errores pueden ocurrir, no cómo se generan internamente**. Sin estrategia, los errores son sorpresas; con ella, son casos contemplados.
 
 ## Enlaces
+- [[Resiliencia y tolerancia a fallos]]
+- [[Comunicación síncrona y asíncrona]]
+- [[Eventos y mensajería]]
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Calidad y Testing]]
