@@ -35,6 +35,6 @@ Es una guía de AWS y sus recomendaciones pueden incluir servicios o prácticas 
 
 ## Enlaces
 
-- [[Resiliencia y tolerancia a fallos]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
 - [[Microservicios]]
-- [[Eventos y mensajería]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
