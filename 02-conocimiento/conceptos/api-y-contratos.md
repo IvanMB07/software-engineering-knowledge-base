@@ -91,7 +91,7 @@ La idea central es que **la interfaz es el punto de contacto** entre un componen
 
 | Patrón | Descripción | Ventajas | Trade-offs |
 |--------|-------------|----------|------------|
-| **Resource-oriented (REST)** | Sustantivos (recursos) + verbos HTTP (GET, POST, PUT, PATCH, DELETE). Subrecursos anidados (`/orders/{id}/items`). HATEOPS opcional para descubribilidad. | Intuitivo, cacheable (GET), estándar web, tooling universal | Over-fetching/under-fetching, n+1 requests, verbos limitados para operaciones complejas |
+| **Resource-oriented (REST)** | Sustantivos (recursos) + verbos HTTP (GET, POST, PUT, PATCH, DELETE). Subrecursos anidados (`/orders/{id}/items`). HATEOAS opcional para descubribilidad. | Intuitivo, cacheable (GET), estándar web, tooling universal | Over-fetching/under-fetching, n+1 requests, verbos limitados para operaciones complejas |
 | **RPC / Action-oriented** | Verbos en URL o cuerpo (`/orders/{id}/cancel`, `POST /rpc { "method": "cancelOrder" }`). gRPC natural. | Expresivo para comandos no-CRUD, semántica de negocio clara | Menos cacheable, acoplamiento a operaciones, descubribilidad menor |
 | **CQRS (Command Query Responsibility Segregation)** | Separar modelo de escritura (Commands) y lectura (Queries). Commands → eventos → proyecciones → Queries. | Escalado independiente, modelos optimizados, auditoría natural (event log) | Complejidad (eventual consistency), duplicación, debugging distribuido |
 | **Event-driven / AsyncAPI** | Comandos y eventos en topics/colas. Contratos en AsyncAPI + Avro/Protobuf. Schema registry obligatorio. | Desacoplamiento temporal, resiliencia, replay, auditoría, polyglot | Eventual consistency, idempotencia obligatoria, ordering complejo, tooling menos maduro que REST |
