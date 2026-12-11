@@ -33,7 +33,7 @@ Es una guía técnica de Microsoft, no una norma independiente ni una prescripci
 
 ## Enlaces
 
-- [[Arquitecturas en capas, hexagonal y limpia]]
-- [[Monolitos y sistemas distribuidos]]
+- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
-- [[Eventos y mensajería]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
