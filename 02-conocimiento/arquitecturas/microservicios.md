@@ -19,7 +19,7 @@ Su objetivo no es dividir el código en procesos diminutos, sino conseguir lími
 
 Un servicio debe ofrecer una capacidad reconocible y mantener control sobre su implementación. Sus consumidores utilizan APIs o mensajes públicos; no deberían depender de sus tablas, clases o estructuras internas.
 
-~~~mermaid
+```mermaid
 flowchart LR
     CLIENT[Canal de usuario] --> API[API o gateway]
     API --> ORD[Servicio de pedidos]
@@ -30,7 +30,7 @@ flowchart LR
     ORD --> DB1[(Datos de pedidos)]
     CAT --> DB2[(Datos de catalogo)]
     PAY --> DB3[(Datos de pagos)]
-~~~
+```
 
 El esquema es ilustrativo: un API gateway no es obligatorio y no todas las interacciones deben atravesarlo. Cada servicio mantiene la propiedad lógica de sus datos, aunque la tecnología de almacenamiento pueda variar.
 
