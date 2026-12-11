@@ -16,7 +16,7 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 - [[Stakeholders y usuarios]] ✅
 - [[Requisitos funcionales y no funcionales]] ✅
 - [[Atributos de calidad y restricciones]] ✅
-- [[Atributos de calidad y trade-offs]] → desarrollo arquitectónico en [[MOC - Arquitectura]]
+- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]] → desarrollo arquitectónico en [[MOC - Arquitectura]]
 - [[Descubrimiento, análisis y especificación de requisitos]] ✅
 - [[Priorización y trazabilidad]] ✅
 - [[Historias de usuario y casos de uso]] ✅
