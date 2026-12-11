@@ -29,6 +29,13 @@ Assert-Contains '01-mapas/MOC - Arquitectura.md' '[[Qué es arquitectura y qué 
 Assert-Contains 'README.md' 'versioned OpenCode agent definitions'
 Assert-Contains 'README.es.md' 'configuraciones versionadas de agentes OpenCode'
 
+# OpenCode primary agent configuration must remain valid JSON.
+$agentConfigPath = Join-Path $root '.opencode/agents/sekb-orchestrator.json'
+$agentConfig = Get-Content -LiteralPath $agentConfigPath -Raw | ConvertFrom-Json
+if ($agentConfig.name -ne 'sekb-orchestrator') {
+    throw 'OpenCode orchestrator configuration has an unexpected agent name.'
+}
+
 # The PowerShell implementation must use one manifest format and a valid audit path.
 Assert-Contains '05-gobierno/SEKB-Multi-Agent-Orchestrator/config/orchestrator.yaml' 'audit_script: "07-auditoria/audit.ps1"'
 Assert-NotContains '05-gobierno/SEKB-Multi-Agent-Orchestrator/config/orchestrator.yaml' 'audit.psi'
