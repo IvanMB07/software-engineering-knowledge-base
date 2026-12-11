@@ -19,10 +19,10 @@ param(
 $ErrorActionPreference = "Stop"
 
 $runDir = Join-Path $WorkDir "runs" $RunId
-$manifestPath = Join-Path $runDir "manifest.yaml"
+$manifestPath = Join-Path $runDir "manifest.json"
 
 if (-not (Test-Path $manifestPath)) {
-    throw "Manifest not found: $manifestPath"
+    throw "Manifest JSON not found: $manifestPath"
 }
 
 $manifest = (Get-Content $manifestPath -Raw) | ConvertFrom-Json
