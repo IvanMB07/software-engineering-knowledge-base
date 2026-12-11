@@ -5,7 +5,7 @@ function Assert-Contains {
     param([string]$Path, [string]$Expected)
     $content = Get-Content -LiteralPath (Join-Path $root $Path) -Raw
     if (-not $content.Contains($Expected)) {
-        throw "Expected text not found in $Path: $Expected"
+        throw "Expected text not found in ${Path}: $Expected"
     }
 }
 
@@ -13,7 +13,7 @@ function Assert-NotContains {
     param([string]$Path, [string]$Unexpected)
     $content = Get-Content -LiteralPath (Join-Path $root $Path) -Raw
     if ($content.Contains($Unexpected)) {
-        throw "Unexpected text found in $Path: $Unexpected"
+        throw "Unexpected text found in ${Path}: $Unexpected"
     }
 }
 
