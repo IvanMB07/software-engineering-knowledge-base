@@ -7,7 +7,6 @@ estado: draft
 fuentes:
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
-  - "[[Fowler - Refactoring (1990)]]"
 ---
 
 # Legibilidad y mantenibilidad del código
@@ -192,14 +191,13 @@ for (let index = 0; index < customerTransactions.length; index++) {
 
 ## Enlaces
 
-- [[Modelado y diseño de software]]
+- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Complejidad y gestión de la complejidad]]
-- [[Manejo de errores]]
-- [[Principios de diseño]]
+- [[manejo-de-errores|Manejo de errores]]
+- [[principios-de-diseno|Principios de diseño]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
-- [[Fowler - Refactoring (1990)]]
