@@ -35,7 +35,7 @@ Las garantías concretas varían entre brokers y configuraciones. No deben atrib
 
 ## Enlaces
 
-- [[Comunicación síncrona y asíncrona]]
-- [[Eventos y mensajería]]
+- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
+- [[eventos-y-mensajeria|Eventos y mensajería]]
 - [[Microservicios]]
-- [[Resiliencia y tolerancia a fallos]]
+- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
