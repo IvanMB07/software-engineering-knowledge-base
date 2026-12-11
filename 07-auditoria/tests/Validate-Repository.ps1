@@ -122,7 +122,9 @@ $block4Staging = Join-Path $block4Run 'staging'
 New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
 try {
     foreach ($relativeNote in $block4Notes.Keys) {
-        Copy-Item -LiteralPath (Join-Path $root $relativeNote) -Destination $block4Staging
+        $sourceNote = Join-Path $root $relativeNote
+        $stagedNote = Join-Path $block4Staging ([System.IO.Path]::GetFileName($relativeNote))
+        Copy-Item -LiteralPath $sourceNote -Destination $stagedNote -Force
     }
     $stagedBlock4Files = @(Get-ChildItem -LiteralPath $block4Staging -Filter '*.md' -File)
     if ($stagedBlock4Files.Count -ne 10) {
