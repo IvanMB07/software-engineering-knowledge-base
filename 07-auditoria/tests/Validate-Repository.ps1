@@ -181,19 +181,16 @@ foreach ($entry in $block4Notes.GetEnumerator()) {
         throw "Block 4 note is missing: $($entry.Key)"
     }
     $note = Get-Content -LiteralPath $fullPath -Raw
-    if ($note -notmatch ('(?m)^tipo:\s*' + [regex]::Escape($entry.Value) + '\s*
-)) {
+    if ($note -notmatch ('(?m)^tipo:\s*' + [regex]::Escape($entry.Value) + '\s*$')) {
         throw "Unexpected note type for $($entry.Key); expected $($entry.Value)"
     }
-    if ($note -notmatch '(?m)^estado:\s*draft\s*
-) {
+    if ($note -notmatch '(?m)^estado:\s*draft\s*$') {
         throw "New Block 4 notes must remain draft until editorial validation: $($entry.Key)"
     }
     if ($entry.Value -in @('architecture', 'pattern') -and $note -notmatch '(?m)^fuentes:\s*\r?\n\s+-') {
         throw "Versionable Block 4 note has no source references: $($entry.Key)"
     }
-    if ($note -notmatch '(?m)^# (.+)
-) {
+    if ($note -notmatch '(?m)^# (.+)$') {
         throw "Block 4 note has no H1 title: $($entry.Key)"
     }
     $title = $matches[1].Trim()
@@ -250,8 +247,7 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $target = ($target -split '#')[0].Trim()
         if ([string]::IsNullOrWhiteSpace($target)) { continue }
         $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
-        if ($candidate -notmatch '(?i)\.md
-) { $candidate += '.md' }
+        if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
         $candidatePath = Join-Path $root $candidate
         if (Test-Path -LiteralPath $candidatePath) { continue }
         $baseName = [System.IO.Path]::GetFileName($candidate)
