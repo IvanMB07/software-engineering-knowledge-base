@@ -5,7 +5,9 @@ param(
 
 $types=@('concept','principle','pattern','practice','methodology','architecture','technology','tool','standard','procedure','configuration','case-study','decision','map','source')
 
-$files=Get-ChildItem $VaultPath -Recurse -Filter *.md
+$excludedPathPattern = '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+$files=Get-ChildItem $VaultPath -Recurse -Filter *.md -File -Force |
+    Where-Object { $_.FullName -notmatch $excludedPathPattern -and $_.DirectoryName -ne $VaultPath }
 Write-Output "Notas: $($files.Count)"
 
 $issues = @()
@@ -230,3 +232,8 @@ if($issues.Count -gt 0){
 if($Fix){
     Write-Host "=== Correcciones aplicadas: $fixed ==="
 }
+
+if($issues.Count -gt 0){
+    exit 1
+}
+exit 0
