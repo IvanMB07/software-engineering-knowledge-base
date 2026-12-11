@@ -6,6 +6,11 @@ estado: draft
 
 # Validación Final Pre-Piloto - SEKB Multi-Agent Orchestrator
 
+> **Alcance histórico:** este documento registra la validación de la implementación PowerShell v1 en el momento de su elaboración. Sus referencias a invocación mediante CLI externa, ejecución secuencial y rutas antiguas describen esa implementación; no describen el flujo actual de delegación nativa de OpenCode. Tampoco constituyen evidencia de que el entorno local actual esté instalado o autenticado.
+
+> **Configuración actual del repositorio:** los agentes nativos están definidos en `.opencode/agents/`; el orquestador debe delegar mediante la herramienta nativa de subagentes. Las ejecuciones nuevas utilizan directorios independientes bajo `.sekb-work/runs/{run_id}/` y manifiestos JSON. La implementación PowerShell de este directorio se conserva como componente separado/legacy.
+
+
 ## Resumen de correcciones aplicadas
 
 ### ✅ 2.1 Integración de conceptos - CORREGIDO
