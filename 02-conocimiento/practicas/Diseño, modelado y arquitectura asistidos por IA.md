@@ -59,7 +59,7 @@ No aplicar esta práctica para dejar que la IA imponga la arquitectura final, ni
 3. **Selección y ADR:** el arquitecto elige la opción más adecuada y documenta la decisión como ADR, con el razonamiento y los trade-offs aceptados.
 4. **Generación de diagramas:** pedir a la IA un diagrama C4 (contexto, contenedores, componentes) en Mermaid basado en la arquitectura elegida.
 5. **Modelado de dominio:** extraer entidades (Factura, Cliente, Impuesto, Pago), agregados y reglas de negocio desde los requisitos.
-6. **Revisión técnica:** el equipo valida el diseño, ajusta los diagramas y confirma que cubre todos los requisitos.
+6. **Revisión técnica:** el equipo contrasta el diseño con los requisitos y restricciones identificados, revisa los supuestos y registra las brechas o decisiones pendientes.
 7. **Sincronización con código:** al implementar, comparar la estructura de paquetes y módulos contra el diagrama generado y corregir desviaciones.
 
 ### Mejores prácticas operativas
