@@ -5,6 +5,8 @@ estado: draft
 autor: "Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides"
 titulo: "Design Patterns: Elements of Reusable Object-Oriented Software"
 tipo_fuente: book
+aliases:
+  - "Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software"
 ---
 
 # Design Patterns: Elements of Reusable Object-Oriented Software
