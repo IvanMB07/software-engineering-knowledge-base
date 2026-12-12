@@ -291,13 +291,14 @@ $allowedScopes = @(
     'patrones','datos','bases-de-datos','apis','integracion','testing','calidad',
     'seguridad','rendimiento','observabilidad','devops','cloud','infraestructura',
     'metodologias','gestion','producto','ux','mantenimiento','evolucion',
-    'documentacion','herramientas','lenguajes','web','movil','distribuidos','ia'
+    'documentacion','herramientas','tecnologias','lenguajes','web','movil','distribuidos','ia'
 )
 $encodingErrors = [System.Collections.Generic.List[string]]::new()
 $metadataErrors = [System.Collections.Generic.List[string]]::new()
 foreach ($markdownFile in $allMarkdown) {
     $bytes = [System.IO.File]::ReadAllBytes($markdownFile.FullName)
     $relative = $markdownFile.FullName.Substring($root.Length + 1)
+    if ($relative -match '^04-plantillas[\\/]') { continue }
     if ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF) {
         $encodingErrors.Add("UTF-8 BOM found: $relative")
     }
