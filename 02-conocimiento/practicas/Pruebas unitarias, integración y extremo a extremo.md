@@ -104,7 +104,8 @@ test('usuario completa una compra con cupón de descuento', async ({ page }) => 
   await page.getByRole('link', { name: 'Ver carrito' }).click();
   await page.getByLabel('Cupón').fill('DESCUENTO20');
   await page.getByRole('button', { name: 'Aplicar cupón' }).click();
-  await expect(page.getByTestId('total')).toContainText('80');
+  // Fixture: subtotal de 100,00 €, descuento del 20 % y locale es-ES.
+  await expect(page.getByTestId('total')).toHaveText('80,00 €');
   await page.getByRole('button', { name: 'Finalizar compra' }).click();
   await expect(page.getByTestId('confirmacion')).toBeVisible();
 });
