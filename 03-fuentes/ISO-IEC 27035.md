@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [seguridad, operaciones, gestion]
+ambitos: [seguridad, devops, gestion]
 estado: draft
 autor: ISO/IEC
 titulo: "ISO/IEC 27035-1:2016 — Information technology — Security techniques — Information security incident management"
