@@ -32,14 +32,14 @@ Sus propiedades canónicas se resumen en ACID, desarrolladas en la literatura de
 
 SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TRANSACTION / BEGIN, COMMIT y ROLLBACK. El estándar define niveles de aislamiento y fenómenos de concurrencia; el comportamiento observable debe contrastarse con el motor y su implementación:
 
-| Nivel de aislamiento | Lectura sucia | Lectura no repetible | Lectura fantasma |
+| Nivel de aislamiento (mínimos del estándar SQL) | Lectura sucia | Lectura no repetible | Lectura fantasma |
 |---|---|---|---|
 | Read Uncommitted | posible | posible | posible |
 | Read Committed | prevenida | posible | posible |
 | Repeatable Read | prevenida | prevenida | posible |
 | Serializable | prevenida | prevenida | prevenida |
 
-Mayor aislamiento reduce la concurrencia y puede aumentar deadlocks y el tiempo de retención de bloqueos (bloqueos o versiones, MVCC).
+La tabla resume los fenómenos que el estándar permite o exige evitar; un motor puede ofrecer garantías más fuertes en un nivel nominal determinado. Por ejemplo, PostgreSQL implementa `Read Uncommitted` como `Read Committed` y su `Repeatable Read` evita lecturas fantasma. Mayor aislamiento puede aumentar abortos por serialización, deadlocks o costes de coordinación, según el motor y la carga.
 
 La consistencia en ACID se refiere a preservar las restricciones e invariantes definidas por el esquema y la aplicación; no equivale por sí sola a un modelo de consistencia fuerte distribuida. En sistemas distribuidos, los modelos de consistencia describen qué valores pueden observar los clientes y en qué orden. CAP no significa que se elijan libremente dos de tres propiedades: durante una partición de red, las operaciones afectadas deben priorizar consistencia fuerte o disponibilidad de respuestas, según el diseño. BASE describe diseños que aceptan estados temporales y convergencia eventual para operaciones donde el dominio lo permite; no es una propiedad universal de NoSQL ni un sustituto general de ACID.
 
@@ -70,7 +70,7 @@ COMMIT;
 
 El ejemplo omite el tratamiento de errores propio del lenguaje o driver utilizado. La comprobación del número de filas afectadas es necesaria: sin ella, una cuenta de origen inexistente o con saldo insuficiente podría no generar el débito y aun así permitir el crédito.
 
-La restricción `saldo >= 100.00` es la regla de integridad que la transacción debe preservar.
+La restricción `saldo >= 100.00` representa una regla de integridad que debe hacerse cumplir en la base de datos o en la lógica transaccional; para evitar carreras entre transferencias concurrentes, el diseño también debe controlar el aislamiento o bloquear/actualizar las filas de forma segura.
 
 **Nivel de aislamiento Read Committed evita lecturas sucias:** una transacción no ve cambios no confirmados de otra transacción.
 
