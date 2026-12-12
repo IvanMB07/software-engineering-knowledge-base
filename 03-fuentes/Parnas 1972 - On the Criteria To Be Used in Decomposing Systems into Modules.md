@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [fundamentos, arquitectura, diseño]
+ambitos: [fundamentos, arquitectura, diseno]
 estado: draft
 ---
 
