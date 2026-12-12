@@ -7,6 +7,7 @@ fuentes:
   - "[[ISO-IEC-IEEE 14764-2022]]"
   - "[[Ambler y Sadalage - Refactoring Databases]]"
   - "[[Continuous Delivery]]"
+  - "[[Redgate Flyway Documentation]]"
 ---
 
 
@@ -32,7 +33,7 @@ Pasos
 4. Si la migración afecta a datos existentes, planear el backfill, la conversión de tipos y el manejo de valores nulos, sin perder datos en entornos productivos.
 5. Someter la migración a revisión por pares antes de mezclarla en la rama principal.
 6. Probar la migración en el entorno aislado (staging) midiendo tiempo de ejecución e impacto; verificar que el esquema destino coincide con el estado esperado.
-7. Realizar una copia de seguridad de la base de datos destino inmediatamente antes de aplicar la migración en producción.
+7. Para migraciones destructivas o transformaciones de datos, realizar una copia de seguridad verificada o snapshot recuperable antes de producción. Para otros cambios, comprobar que existe una estrategia de recuperación probada y proporcional al riesgo.
 8. Aplicar las migraciones en la secuencia estricta registrada en la tabla de historial de esquemas (`schema_version`, `flyway_schema_history`, `django_migrations`, `__EFMigrationsHistory`, etc.) para evitar repeticiones u omisiones en cada entorno.
 9. Usar transacciones para agrupar los cambios cuando el motor y las operaciones DDL lo permitan. Aplicar el mecanismo de exclusión o bloqueo de migraciones que ofrezca la herramienta o plataforma; su implementación y alcance dependen del motor.
 10. Monitorizar durante y después de la aplicación (errores, latencia, bloqueos) y comunicar la migración aplicada a operaciones.
@@ -49,8 +50,8 @@ Recuperación ante errores
 
 - Si una migración falla a mitad, revisar la tabla de historial y los logs para identificar qué versión falló.
 - Ejecutar el paso `down`/`rollback` si está definido y es seguro; de lo contrario, restaurar desde la copia de seguridad previa.
-- En Flyway Community (sin `undo` soportado), planear una migración `down` manual o restaurar desde respaldo en lugar de confiar en una reversión automática.
-- Usar `flyway repair`/`validate` (o el equivalente de la herramienta) para detectar migraciones no aplicadas o checksums alterados antes de volver a ejecutar.
+- En Flyway Community no se puede ejecutar el comando `undo` (disponible en Teams/Enterprise). Planear una corrección hacia delante o restaurar desde una copia verificada cuando sea apropiado; incluso en ediciones con `undo`, las transformaciones de datos y los cambios destructivos pueden no ser reversibles.
+- Usar `flyway validate` para detectar discrepancias entre scripts e historial. Ejecutar `flyway repair` solo después de revisar el estado real de la base de datos y comprender el efecto: modifica metadatos del historial, no revierte DDL ni repara por sí mismo los datos o el esquema.
 - No modificar una migración que ya se haya aplicado en algún entorno compartido; crear una nueva migración que corrija el estado y mantenga el historial reproducible.
 
 ## Enlaces
