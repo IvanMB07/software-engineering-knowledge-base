@@ -13,7 +13,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 | 5 — Datos y persistencia | 8/8 | Revisión técnica y editorial cerrada; ejemplos, fuentes y enlaces contrastados | **Validado (8/8)** |
 | 6 — Verificación, pruebas y calidad | 10/10 | Revisión técnica y editorial cerrada; normas, ejemplos, métricas, diagramas y enlaces contrastados | **Validado (10/10)** |
 | 7 — Seguridad, privacidad y confianza | 8/8 | Revisión técnica y editorial cerrada; estándares, ejemplos, referencias legales y controles de seguridad contrastados | **Validado (8/8)** |
-| 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
+| 8 — Entrega, operación y evolución | 9/9 | Revisión técnica y editorial cerrada; ejemplos de pipeline, observabilidad, IaC, fiabilidad, releases e incidentes contrastados | **Validado (9/9)** |
 | 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
 | 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
 | 11 — IA aplicada a la Ingeniería del Software | 9/9 | Requisitos, diseño, desarrollo, testing, seguridad, datos/documentación, DevOps, gestión y mantenimiento | Pendiente |
@@ -66,13 +66,13 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
-### Pendiente para las 32 notas restantes (bloques 8-11)
+### Pendiente para las 23 notas restantes (bloques 9-11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las notas de los bloques 5, 6 y 7 (26 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 32 notas de los bloques 8-11 siguen en `draft` hasta completar esos mismos criterios.
+Las notas de los bloques 5-8 (35 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 23 notas de los bloques 9-11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -160,17 +160,39 @@ Las notas de los bloques 5, 6 y 7 (26 en total) han completado el contraste de f
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 7. No declara validados los bloques 8-11 ni sustituye la revisión global del repositorio.
 
-## Bloque 8 — Entrega, operación y evolución
+## Bloque 8 — Entrega, operación y evolución (cerrado el 2026-12-12)
 
-- [ ] **Control de versiones y colaboración** — 02-conocimiento/practicas/Control de versiones y colaboración.md
-- [ ] **Estrategias de branching y revisión** — 02-conocimiento/practicas/Estrategias de branching y revisión.md
-- [ ] **Build, integración y despliegue continuos** — 02-conocimiento/procedimientos/Build, integración y despliegue continuos.md
-- [ ] **Entornos y configuración** — 02-conocimiento/configuracion/Entornos y configuración.md
-- [ ] **Contenedores e infraestructura como código** — 02-conocimiento/tecnologias/Contenedores e infraestructura como código.md
-- [ ] **Observabilidad logs, métricas y trazas** — 02-conocimiento/practicas/Observabilidad logs, métricas y trazas.md
-- [ ] **Fiabilidad, disponibilidad y recuperación** — 02-conocimiento/arquitecturas/Fiabilidad, disponibilidad y recuperación.md
-- [ ] **Gestión de cambios y releases** — 02-conocimiento/procedimientos/Gestión de cambios y releases.md
-- [ ] **Incidentes y aprendizaje operativo** — 02-conocimiento/practicas/Incidentes y aprendizaje operativo.md
+- [x] **Control de versiones y colaboración** — 02-conocimiento/practicas/Control de versiones y colaboración.md
+- [x] **Estrategias de branching y revisión** — 02-conocimiento/practicas/Estrategias de branching y revisión.md
+- [x] **Build, integración y despliegue continuos** — 02-conocimiento/procedimientos/Build, integración y despliegue continuos.md
+- [x] **Entornos y configuración** — 02-conocimiento/configuracion/Entornos y configuración.md
+- [x] **Contenedores e infraestructura como código** — 02-conocimiento/tecnologias/Contenedores e infraestructura como código.md
+- [x] **Observabilidad logs, métricas y trazas** — 02-conocimiento/practicas/Observabilidad logs, métricas y trazas.md
+- [x] **Fiabilidad, disponibilidad y recuperación** — 02-conocimiento/arquitecturas/Fiabilidad, disponibilidad y recuperación.md
+- [x] **Gestión de cambios y releases** — 02-conocimiento/procedimientos/Gestión de cambios y releases.md
+- [x] **Incidentes y aprendizaje operativo** — 02-conocimiento/practicas/Incidentes y aprendizaje operativo.md
+
+### Cierre editorial — Bloque 8
+
+**Resultado:** validado; 9/9 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Se corrigió la descripción del modelo de objetos Git y se enlazó la documentación oficial de transición SHA-1/SHA-256; se aclaró cuándo reescribir historial y cómo tratar ramas compartidas.
+- Se precisó GitHub Flow, GitFlow, trunk-based development y la distinción entre Continuous Delivery y Continuous Deployment.
+- Se revisó el pipeline de GitHub Actions: SHA completos, permisos, build, publicación de imagen y despliegue a staging; se dejó explícito que la promoción a producción requiere un job/entorno separado y que el ejemplo no incluye autenticación específica del proveedor.
+- Se aclararon los límites de los entornos y la gestión de configuración; producción admite procedimientos de emergencia controlados además del pipeline ordinario.
+- Se corrigió la diferencia entre Docker HEALTHCHECK y las probes de Kubernetes; se añadieron controles de estado Terraform, cifrado, locking, permisos y protección del state.
+- Se revisó la instrumentación OpenTelemetry: import correcto de ConsoleSpanExporter, apagado ordenado del SDK y minimización de atributos y logs; se evitó registrar identificadores directos y stack traces en logs generales.
+- Se ajustó el uso de escalado stateless y la hipótesis de Chaos Engineering a objetivos de estado estable y recuperación medibles.
+- Se matizaron blue-green, rollback y cadencias de release; se añadió un proceso de hotfix con validación mínima y reconciliación de ramas.
+- Se corrigió la duración del ejemplo de incidente (22 minutos) y se matizaron umbrales de alertas, bloqueo de orígenes y contención.
+- Se renombró la ficha DORA para reflejar las cinco métricas actuales y se actualizaron sus enlaces en los bloques 8, 9 y 11.
+
+**Fuentes contrastadas:** Git documentation (hash transition), GitHub Flow, DORA, OpenTelemetry, Prometheus, Docker, Kubernetes, Terraform, Argo CD, Google SRE, AWS Well-Architected, Chaos Engineering Principles, Semantic Versioning, NIST SP 800-61 Rev. 3 e ISO/IEC 27035.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49008561352, resultado `success` sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las nueve notas de conocimiento del bloque 8. No declara validados los bloques 9-11 ni sustituye la revisión global del repositorio.
 
 ## Bloque 9 — Procesos, equipo y gestión
 
