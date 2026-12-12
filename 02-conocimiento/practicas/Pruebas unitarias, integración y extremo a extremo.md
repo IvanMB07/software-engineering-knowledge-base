@@ -39,7 +39,7 @@ Una prueba unitaria verifica una unidad de código aislada de sus dependencias.
 **Ejemplo (JavaScript/TypeScript):**
 
 ```javascript
-// Unidad bajo prueba
+// Ejemplo simplificado con Number; para importes monetarios reales, usar unidades menores enteras o una biblioteca decimal.
 function calcularTotalConImpuesto(subtotal, tasaImpuesto) {
   if (subtotal < 0) throw new Error('Subtotal inválido');
   return subtotal * (1 + tasaImpuesto);
@@ -48,7 +48,7 @@ function calcularTotalConImpuesto(subtotal, tasaImpuesto) {
 // Prueba unitaria
 test('calcula el total con impuesto correctamente', () => {
   const resultado = calcularTotalConImpuesto(100, 0.21);
-  expect(resultado).toBe(121);
+  expect(resultado).toBeCloseTo(121, 2);
 });
 
 test('lanza error si el subtotal es negativo', () => {
@@ -69,6 +69,8 @@ Una prueba de integración verifica que dos o más componentes colaboran correct
 **Ejemplo (JavaScript/TypeScript con base de datos real en contenedor):**
 
 ```javascript
+// Se presupone que los fixtures crean cliente 1 y producto 42 antes del test,
+// y que la base de datos de prueba se limpia entre casos.
 test('guarda un pedido y lo recupera de la base de datos', async () => {
   const pedido = { clienteId: 1, items: [{ productoId: 42, cantidad: 2 }] };
   const pedidoId = await repositorioPedidos.guardar(pedido);
@@ -110,11 +112,11 @@ test('usuario completa una compra con cupón de descuento', async ({ page }) => 
 
 ### Estrategia combinada (pirámide de pruebas)
 
-| Capa | Cantidad | Velocidad | Confianza | Mantenimiento |
-|------|----------|-----------|-----------|---------------|
-| Unitarias | Muchas | Muy rápida | Media (isolada) | Bajo |
-| Integración | Medianas | Rápida | Alta (interfaces) | Medio |
-| E2E | Pocas | Lenta | Muy alta (flujo real) | Alto |
+| Capa | Cantidad orientativa | Velocidad relativa | Evidencia principal | Mantenimiento |
+|------|----------------------|--------------------|--------------------|---------------|
+| Unitarias | Muchas | Muy rápida | Comportamiento de unidades aisladas | Bajo |
+| Integración | Intermedia | Intermedia | Contratos e interacción entre componentes seleccionados | Medio |
+| E2E | Pocas | Lenta | Flujos completos en el entorno probado | Alto |
 
 Regla práctica: escribir muchas pruebas unitarias para lógica interna, suficientes pruebas de integración para verificar contratos entre componentes, y pocas pruebas E2E solo para flujos críticos de negocio.
 
