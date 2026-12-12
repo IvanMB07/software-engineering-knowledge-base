@@ -19,20 +19,20 @@ fuentes: []
 | **4** | Arquitectura de software | 🔄 En progreso | 10/10 | Los diez subtemas tienen nota y enlace en el MOC y el mapa. Las notas nuevas permanecen en `draft` hasta completar revisión editorial independiente. |
 | **5** | Datos y persistencia | ✅ Validado | 8/8 | Revisión editorial y técnica cerrada el 2026-12-12; 8 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **6** | Verificación, pruebas y calidad | ✅ Validado | 10/10 | Revisión técnica y editorial cerrada el 2026-12-12; 10 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
-| **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; contrastar afirmaciones de seguridad, privacidad y estándares con fuentes primarias. |
+| **7** | Seguridad, privacidad y confianza | ✅ Validado | 8/8 | Revisión técnica y editorial cerrada el 2026-12-12; 8 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **8** | Entrega, operación y evolución | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente contraste de fuentes, ejemplos operativos y criterios de recuperación. |
 | **9** | Procesos, equipo y gestión | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; pendiente validar modelos, métricas y prácticas de gestión con sus fuentes. |
 | **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Primera lectura editorial 6/6; pendiente revisar versiones, compatibilidad y vigencia de herramientas. |
 | **11** | IA aplicada a la Ingeniería del Software (transversal) | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente validar afirmaciones sobre IA, privacidad, seguridad y herramientas. |
 
-**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Los bloques 5 y 6 están validados editorialmente (18/18); los bloques 7-11 (40 notas) siguen en revisión y permanecen en `draft`.
+**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Los bloques 5, 6 y 7 están validados editorialmente (26/26); los bloques 8-11 (32 notas) siguen en revisión y permanecen en `draft`.
 
 **Fuente de verdad del progreso:** el [Mapa de cobertura de Ingeniería del Software](../01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) y los MOCs asociados. Este plan resume su estado; no debe mantener cifras independientes.
 
 ## Siguiente paso
 
-1. Completar el contraste afirmación-fuente de las 40 notas pendientes de los bloques 7-11, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
-2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces de esas 40 notas; registrar evidencia y decisión editorial por nota.
+1. Completar el contraste afirmación-fuente de las 32 notas pendientes de los bloques 8-11, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
+2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces de esas 32 notas; registrar evidencia y decisión editorial por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
 4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
 5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
@@ -56,6 +56,7 @@ fuentes: []
 | 2026-12-12 | Se completó la primera lectura editorial de las 58 notas. Se cerró la revisión técnica y editorial del bloque 5 (8/8 notas validadas); los bloques 6-11 (50 notas) siguen pendientes de contraste y aprobación. |
 | 2026-12-12 | CI #49005897075 pasó sobre el commit `19891560e0c2f5b5e26750c332b1fd48e40a5778`: 288 frontmatter YAML, 95 notas de conocimiento, 498 referencias de fuentes, consistencia del repositorio y auditoría estructural (303 notas y 37 diagramas Mermaid). |
 | 2026-12-12 | Se cerró la revisión editorial del bloque 6 (10/10 notas validadas). Los bloques 5 y 6 suman 18 notas validadas; quedan 40 notas en revisión (bloques 7-11). |
+| 2026-12-12 | Se cerró la revisión editorial del bloque 7 (8/8 notas validadas). Los bloques 5-7 suman 26 notas validadas; quedan 32 notas en revisión (bloques 8-11). |
 
 ---
 
