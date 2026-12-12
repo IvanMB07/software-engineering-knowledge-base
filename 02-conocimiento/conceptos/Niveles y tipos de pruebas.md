@@ -42,11 +42,14 @@ Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independi
 | **No funcional** | Cómo lo hace (rendimiento, seguridad, usabilidad, fiabilidad) | "La página carga en menos de 2 segundos" |
 | **Regresión** | Comprobar que un cambio no altera comportamientos existentes de forma no deseada | Ejecutar pruebas relevantes tras cambios y en los puntos del pipeline definidos por el riesgo |
 | **Humo (smoke)** | Funcionalidad crítica tras un nuevo build | "El sistema arranca y el login funciona" |
-| **Exploratoria** | Diseñar, ejecutar y adaptar pruebas mientras se aprende sobre el producto | Sesión guiada por una misión o *charter*, registrando observaciones y hallazgos |
 | **Rendimiento** | Comportamiento bajo carga | "El sistema soporta 1000 usuarios concurrentes" |
 | **Seguridad** | Protección frente a amenazas y vulnerabilidades | "No es posible acceder a datos de otro usuario" |
 | **Usabilidad** | Facilidad de uso para el usuario final | "Un usuario nuevo completa la compra en menos de 3 minutos" |
 | **Compatibilidad** | Comportamiento en diferentes entornos | "La aplicación funciona en Chrome, Firefox y Safari" |
+
+### Enfoques de prueba
+
+La **prueba exploratoria** es un enfoque en el que aprendizaje, diseño y ejecución de pruebas se realizan de forma simultánea. No equivale a navegar sin objetivo: conviene delimitar una misión o *charter*, registrar observaciones y hallazgos, y adaptar las siguientes pruebas a la evidencia obtenida.
 
 ### Pirámide de pruebas
 
@@ -91,7 +94,7 @@ Los tipos aplicados en este ejemplo incluyen funcional (el cupón se aplica), no
 
 - **Nivel ≠ Tipo**: el nivel define el alcance (qué componentes), el tipo define la propiedad evaluada (qué característica). Una prueba unitaria puede ser funcional o no funcional.
 - **Más pruebas ≠ mejor calidad**: cientos de pruebas unitarias que no cubren rutas críticas aportan poco valor. La calidad depende de qué se prueba y con qué criterio de aceptación.
-- **Pruebas de sistema sustituyen a pruebas unitarias**: falso. Las pruebas de sistema verifican el comportamiento integrado, pero no aíslan unidades ni suelen localizar con la misma precisión los defectos internos de una función o componente.
+- **Pruebas de sistema sustituyen a pruebas unitarias**: falso. Las pruebas de sistema verifican el comportamiento integrado, pero no aíslan unidades y pueden dificultar la localización de defectos internos de una función o componente.
 - **La pirámide es una regla rígida**: es una guía, no una ley. Algunos sistemas (APIs sin UI, sistemas embebidos) pueden invertir la forma de la pirámide.
 
 ## Visualización
