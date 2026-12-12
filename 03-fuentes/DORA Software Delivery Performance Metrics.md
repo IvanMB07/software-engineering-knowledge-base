@@ -6,9 +6,7 @@ autor: "DORA / Google Cloud"
 titulo: "DORA Software Delivery Performance Metrics"
 url: https://dora.dev/guides/dora-metrics/
 fecha_consulta: 2026-12-12
-aliases:
-  - "DORA Software Delivery Performance Metrics"
-tipo_fuente: research
+tipo_fuente: guide
 ---
 
 # DORA Software Delivery Performance Metrics
