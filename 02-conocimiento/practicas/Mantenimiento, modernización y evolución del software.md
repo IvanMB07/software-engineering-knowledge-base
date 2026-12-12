@@ -39,7 +39,7 @@ Aplicar esta práctica cuando:
 - La deuda técnica acumulada encarezca el cambio y aumente el riesgo de seguridad y cumplimiento.
 - Se quiera reducir el coste de entender y evolucionar código existente mediante IA.
 
-No refactorizar sin una red de seguridad de tests que verifique el comportamiento actual, ni aplicar migraciones de lenguajes/frameworks sugeridas por IA sin revisión humana obligatoria.
+No refactorizar sin pruebas de caracterización u otra estrategia de validación adecuada al riesgo. Las migraciones de lenguaje o framework sugeridas por IA requieren revisión técnica, evaluación de compatibilidad y un plan de transición y recuperación.
 
 ## Cómo aplicarla
 
@@ -47,7 +47,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 
 1. **Preservar el comportamiento externo en refactorización:** la refactorización reorganiza el código sin cambiar lo que hace; no es optimización de rendimiento ni añadir funcionalidad.
 2. **Refactoriza continuamente, en pasos pequeños:** higiene diaria, no "big bang" al final; cada cambio pequeño debe contar con tests que lo respalden.
-3. **Reduce el riesgo antes de cambiar código:** comprueba qué pruebas existen y, si la cobertura es insuficiente, añade pruebas de caracterización u otra estrategia de validación adecuada al riesgo antes de refactorizar.
+3. **Reduce el riesgo antes de cambiar código:** comprueba qué pruebas existen y, si la cobertura es insuficiente, añade pruebas de caracterización u otra estrategia de validación adecuada al riesgo. Las pruebas aportan evidencia, pero no garantizan por sí solas que todos los comportamientos se preserven.
 4. **Registra y prioriza la deuda técnica:** déjala explícita en el backlog con coste de cambio e interés estimado; decide cuándo pagarla.
 5. **Mantén la documentación actualizada:** README, diagramas de arquitectura, ADR, runbooks y comentarios que expliquen el "por qué", no el "qué".
 6. **Mide la mantenibilidad:** complejidad ciclomática, duplicación, acoplamiento, cohesión, cobertura de tests, índice de defectos, tiempo de ciclo de cambio.
@@ -69,7 +69,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 - **Pruebas de regresión antes y después:** aporta evidencia para detectar regresiones y comprobar que el comportamiento de negocio esperado se mantiene durante la migración.
 - **Despliegue paralelo y *canary* / *blue-green*:** valida el nuevo sistema con tráfico real reducido antes del corte total.
 - **Datos y migración:** plan de migración de datos, validación de integridad, retroceso (*rollback*) definido.
-- **Parcheo de vulnerabilidades:** mantén dependencias y runtime actualizados; monitoriza CVEs (NIST SP 800-61; OWASP).
+- **Parcheo de vulnerabilidades:** mantén dependencias y runtime dentro de versiones soportadas; monitoriza avisos y CVE, evalúa exposición y prioriza correcciones (OWASP Dependency-Check, NIST SP 800-53). NIST SP 800-61 se centra en respuesta a incidentes, no es la referencia principal para gestión de dependencias vulnerables.
 
 ### Enfoques de IA
 
@@ -85,8 +85,8 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 ### Herramientas
 
 - **Comprensión y refactorización con IA:** GitHub Copilot, Cursor, GitLab Duo, Amazon Q Developer, Tabnine, Sourcegraph Cody, Replit Agent, SWE-bench agentes.
-- **Análisis estático y deuda técnica:** SonarQube, SonarCloud, CodeClimate, ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
-- **Testing generado por IA:** Diffblue Cover, Codium (now Windsurf), GitHub Copilot for tests, Pythagora, Keploy (captura de tráfico para tests de caracterización).
+- **Análisis estático y deuda técnica:** SonarQube, SonarQube Cloud, CodeClimate, ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
+- **Testing generado por IA:** Diffblue Cover, Qodo, GitHub Copilot for tests, Pythagora, Keploy (captura de tráfico para tests de caracterización).
 - **Modernización y migración:** AWS Application Migration Service (MGN), Azure Migrate, Google Cloud Migration Center, Micro Focus (COBOL/Java), Lattix, Structure101, vFunction, CAST Highlight.
 - **Documentación y diagramas:** DocuWriter.ai, Graphviz, Mermaid, PlantUML, Archimate, IA para generación de diagramas.
 - **Control de calidad y CI:** GitHub Actions, GitLab CI/CD, Jenkins, Azure DevOps, Sonar en el pipeline.
