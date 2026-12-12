@@ -8,6 +8,8 @@ url: https://12factor.net/
 fecha_publicacion: 2011-01
 fecha_consulta: 2026-12-12
 tipo_fuente: methodology
+aliases:
+  - "12-Factor App - Config"
 ---
 
 # The Twelve-Factor App
