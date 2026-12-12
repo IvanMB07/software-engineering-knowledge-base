@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: [datos, bases-de-datos, rendimiento]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
