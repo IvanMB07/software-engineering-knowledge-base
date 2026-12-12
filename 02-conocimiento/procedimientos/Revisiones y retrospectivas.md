@@ -16,7 +16,7 @@ fuentes:
 
 ## Objetivo
 
-Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar defectos, validar conformidad y asegurar calidad, convirtiendo la experiencia en mejoras concretas (inspección y adaptación) sin asignar culpas a las personas.
+Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar defectos, evaluar la conformidad y contribuir a la calidad, convirtiendo la experiencia en mejoras concretas (inspección y adaptación) sin asignar culpas a las personas.
 
 ## Prerequisitos
 
@@ -41,7 +41,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 
 1. **Fija una cadencia.** Al final de cada sprint en Scrum, o cada 1-2 semanas en Kanban/operaciones.
 2. **Aplica el marco de 5 fases (Derby & Larsen).** 1) Preparar el escenario, 2) Recopilar datos, 3) Generar ideas, 4) Decidir qué hacer, 5) Cerrar la retrospectiva.
-3. **Limita las acciones.** Máximo 3 acciones de mejora por retrospectiva, con propietario asignado.
+3. **Limita las acciones.** Como heurística, limitar el número de acciones simultáneas (por ejemplo, una a tres) y asignar un propietario a cada una.
 4. **Haz un post-mortem blameless tras incidentes severos.** Cronología, causa raíz, factores contribuyentes, acciones.
 5. **Rota el facilitador.** Evita dependencia de una sola persona.
 6. **Separa revisión del producto de retrospectiva del proceso.** La revisión valida el *qué* (artefacto); la retrospectiva valida el *cómo* (equipo y proceso).
