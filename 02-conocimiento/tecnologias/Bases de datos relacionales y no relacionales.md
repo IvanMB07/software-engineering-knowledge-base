@@ -5,7 +5,7 @@ estado: draft
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]
-  - [[ISO-IEC 9075-1 2023 - SQL Framework]]
+  - [[ISO-IEC 9075-2 2023 - SQL Foundation]]
   - [[Kleppmann - Designing Data-Intensive Applications]]
   - [[DeCandia et al 2007 - Dynamo]]
   - [[Corbett et al 2012 - Spanner]]
