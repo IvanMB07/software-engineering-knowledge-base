@@ -2,14 +2,14 @@
 tipo: source
 ambitos: [herramientas, metodologias]
 estado: draft
-autor: "Driessen, V."
+autor: "Vincent Driessen"
 titulo: "A successful Git branching model (GitFlow)"
 url: https://nvie.com/posts/a-successful-git-branching-model/
-fecha_publicacion: 2010-01
+fecha_publicacion: 2010-01-05
 fecha_consulta: 2026-12-12
 tipo_fuente: publication
 ---
 
-# GitFlow
+# A successful Git branching model (GitFlow)
 
-Modelo de ramificación Git con ramas de larga duración (main, develop) y ramas de soporte (feature, release, hotfix) para proyectos con versiones lanzadas.
+Artículo de Vincent Driessen publicado el 5 de enero de 2010. Describe un modelo de ramificación con ramas principales de larga duración y ramas de soporte para funcionalidades, releases y hotfixes. En su nota de reflexión de 2020, el autor advierte que no debe tratarse como solución universal y sugiere flujos más simples para productos con entrega continua.
