@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [metodologias, gestion, procesos]
+ambitos: [metodologias, gestion]
 estado: draft
 autor: "John Coleman, Daniel Vacanti, Colleen Johnson et al."
 titulo: "The Kanban Guide — May 2025"
