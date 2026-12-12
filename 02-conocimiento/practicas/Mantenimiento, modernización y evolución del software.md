@@ -3,7 +3,7 @@ tipo: practice
 ambitos: [ia, evolucion]
 estado: draft
 fuentes:
-  - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
+  - "[[ISO-IEC-IEEE 14764-2022]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
@@ -15,6 +15,8 @@ fuentes:
   - "[[NIST AI 600-1 - Generative AI Profile]]"
   - "[[OWASP GenAI LLM Top 10 2026]]"
   - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
+  - "[[Qlty Software Documentation]]"
+  - "[[SWE-agent - mini-SWE-agent]]"
 aliases:
   - "Arquitectura evolutiva y fitness functions"
   - "Estrategias de migración: Strangler Fig, Expand-Contract"
@@ -86,8 +88,8 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 
 ### Herramientas
 
-- **Comprensión y refactorización con IA:** GitHub Copilot, Cursor, GitLab Duo, Amazon Q Developer, Tabnine, Sourcegraph Cody, Replit Agent, SWE-agent (agente de ingeniería de software; evaluar sus resultados con benchmarks como SWE-bench).
-- **Análisis estático y deuda técnica:** SonarQube, SonarQube Cloud, Qlty (antes Code Climate Quality), ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
+- **Comprensión y refactorización con IA:** GitHub Copilot, Cursor, GitLab Duo, Amazon Q Developer, Tabnine, Sourcegraph Cody, Replit Agent, mini-SWE-agent (agente ligero; evaluar sus resultados con benchmarks como SWE-bench).
+- **Análisis estático y deuda técnica:** SonarQube, SonarQube Cloud, [[Qlty Software Documentation|Qlty]] (antes Code Climate Quality), ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
 - **Testing generado por IA:** Diffblue Cover, Qodo, GitHub Copilot for tests, Pythagora, Keploy (captura de tráfico para tests de caracterización).
 - **Modernización y migración:** AWS Application Migration Service (MGN), Azure Migrate, Google Cloud Migration Center, Micro Focus (COBOL/Java), Lattix, Structure101, vFunction, CAST Highlight.
 - **Documentación y diagramas:** DocuWriter.ai, Graphviz, Mermaid, PlantUML, Archimate, IA para generación de diagramas.
@@ -117,7 +119,11 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 
 ## Enlaces
 
-- [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]
+- [[Qlty Software Documentation]]
+- [[SWE-agent - mini-SWE-agent]]
+- [[ISO-IEC-IEEE 14764-2022]]
+
+- [[ISO-IEC-IEEE 14764-2022]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
