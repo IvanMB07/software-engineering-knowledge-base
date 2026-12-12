@@ -54,6 +54,8 @@ Datos numéricos agregados a lo largo del tiempo que representan el estado del s
 3. **Histogramas**: Distribución de valores (tiempo de respuesta, tamaño de payload)
 4. **Resúmenes**: Percentiles calculados (p50, p95, p99 de latencia)
 
+En Prometheus, suele ser preferible almacenar contadores e histogramas y calcular tasas o percentiles mediante consultas. Mantener la cardinalidad de etiquetas bajo control: no usar identificadores de usuario, pedido o sesión como labels y no incluir datos personales.
+
 **Métricas clave (Four Golden Signals de Google SRE)**:
 - Latencia: tiempo de respuesta del sistema.
 - Tráfico: demanda sobre el sistema (por ejemplo, solicitudes por segundo).
