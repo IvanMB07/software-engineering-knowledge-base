@@ -36,6 +36,18 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 - **Tecnologías y herramientas:** se retiró HTML de la lista de lenguajes de programación, se precisaron los límites de observabilidad y cardinalidad, y se actualizaron nombres de herramientas y ejemplos de pipeline.
 - **IA aplicada:** se actualizaron estándares de requisitos y calidad, se añadieron controles de privacidad y procedencia, se aclaró que la confianza declarada por un modelo no está calibrada y se reforzó la revisión de pruebas, código, documentación y decisiones asistidas por IA.
 
+### Segunda pasada de precisión técnica — 2026-12-12
+
+Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor riesgo. No sustituye el contraste completo de cada nota con todas sus fuentes.
+
+- **Datos:** se completó el DDL de pedido/producto/línea de pedido; se corrigieron la configuración de búsqueda de texto de PostgreSQL, el ejemplo de bloqueo Redis, el alcance de borrado y pseudonimización y los límites de backup/recuperación.
+- **Calidad y pruebas:** se alineó el modelo de calidad en uso de ISO/IEC 25019:2023 con sus tres características; se corrigió el ejemplo de prueba de integración, se acotaron umbrales de CI y se aclaró el uso de EXPLAIN ANALYZE.
+- **Seguridad:** se corrigió el ejemplo de Vault GitHub Action y su autenticación OIDC, se matizó la biometría y las preguntas de seguridad, y se reforzaron los límites de logging de datos personales y financieros.
+- **Operación:** se separaron los Four Golden Signals de Google SRE de las cinco métricas DORA; se actualizó la inicialización de OpenTelemetry JS, se separaron liveness/readiness y se corrigieron SemVer y el ejemplo de publicación/despliegue CI/CD.
+- **Procesos:** se corrigió la composición del Cost of Delay en WSJF, se eliminó el doble cómputo de una historia en el plan de sprint y se matizó la trazabilidad bidireccional como requisito dependiente del riesgo y del contrato.
+- **Tecnologías:** se corrigieron distinciones de paradigmas y frameworks, se actualizó el nombre SonarQube Cloud y se aclaró la reproducibilidad de imágenes Docker y fragmentos Terraform.
+- **IA:** se actualizaron referencias de arquitectura, incidentes, requisitos, gestión y mantenimiento, y se reforzó la revisión humana de resultados y la gobernanza de datos.
+
 ### Pendiente para las 58 notas leídas
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
