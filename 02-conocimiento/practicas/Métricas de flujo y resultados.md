@@ -77,7 +77,7 @@ Contexto: equipo de producto con tablero Kanban (Backlog → Análisis → Desar
 
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Revisiones y retrospectivas]]
 - [[Observabilidad logs, métricas y trazas]]
 - [[Cobertura y límites de las métricas]]
