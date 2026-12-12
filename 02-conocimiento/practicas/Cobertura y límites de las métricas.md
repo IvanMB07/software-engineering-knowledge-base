@@ -14,7 +14,7 @@ fuentes:
 
 ## Objetivo
 
-Definir qué medir en la calidad del software mediante métricas de cobertura de pruebas y otras métricas de producto y proceso, estableciendo sus límites para evitar que una métrica se convierta en un fin en sí misma (ley de Goodhart: "cuando una medida se convierte en un objetivo, deja de ser una buena medida"). La cobertura mide cuánto del código es ejercido por las pruebas, pero no garantiza que las pruebas sean adecuadas ni que el software sea correcto.
+Definir qué medir en la calidad del software mediante métricas de cobertura de pruebas y otras métricas de producto y proceso, estableciendo sus límites para evitar que una métrica se convierta en un fin en sí misma (riesgo asociado a la ley de Goodhart). La cobertura mide cuánto del código es ejercido por las pruebas, pero no garantiza que las pruebas sean adecuadas ni que el software sea correcto.
 
 ## Cuándo aplicarla
 
@@ -24,11 +24,11 @@ También debe aplicarse cuando se observe que el equipo empieza a "jugar" con la
 
 ## Cómo aplicarla
 
-1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; defectos por mil líneas de código; tiempo de detección y recuperación, con eventos de inicio y fin definidos; MTTR se utiliza con significados distintos (repair, resolve, recover); tiempo de ejecución de la suite de pruebas.
+1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; densidad de defectos por mil líneas de código (solo como tendencia dentro de contextos comparables, no para comparar lenguajes o equipos); tiempo de detección y recuperación, con eventos de inicio y fin definidos; MTTR se utiliza con significados distintos (repair, resolve, recover); tiempo de ejecución de la suite de pruebas.
 
 2. **Establecer líneas base y umbrales realistas:** no perseguir una cobertura del 100 % de forma ciega. Definir umbrales mínimos por módulo o componente según criticidad, y aceptar zonas de menor cobertura en código de bajo riesgo o difícil de probar (interfaz de usuario, configuración, código generado).
 
-3. **Automatizar la medición en el pipeline de CI:** ejecutar herramientas de cobertura (JaCoCo, Istanbul/nyc, Coverage.py, OpenCover) en cada build y publicar el informe como artefacto.
+3. **Automatizar la medición en el pipeline de CI:** ejecutar herramientas de cobertura (JaCoCo, Istanbul/nyc, Coverage.py y Coverlet para .NET (OpenCover como alternativa heredada)) en cada build y publicar el informe como artefacto.
 
 4. **Usar las métricas como indicadores, no como objetivos de rendimiento individual:** no premiar ni sancionar a personas por subir o bajar la cobertura. El objetivo es mejorar el sistema, no el número.
 
