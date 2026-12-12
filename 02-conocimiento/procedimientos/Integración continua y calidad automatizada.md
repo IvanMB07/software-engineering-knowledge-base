@@ -23,7 +23,7 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 | **Control de versiones** | Repositorio Git con estrategia de branching definida (trunk-based, GitFlow o similar) |
 | **Pipeline de CI** | Plataforma configurada (GitHub Actions, GitLab CI, Azure DevOps, Jenkins) con capacidad de ejecutar jobs en cada push y pull request |
 | **Suite de pruebas automatizadas** | Pruebas unitarias y de integración escritas y ejecutables sin intervención manual |
-| **Definición de hecho (*Definition of Done*)** | Incluye pruebas aprobadas, análisis estático aprobado y cobertura dentro del umbral |
+| **Definición de hecho (*Definition of Done*)** | Puede incluir pruebas aprobadas, análisis estático y objetivos de cobertura acordados para el producto |
 | **Entorno de compilación aislado** | Agentes o contenedores de CI con dependencias declaradas y reproducibles |
 | **Quality gates definidos** | Umbrales de cobertura, complejidad, seguridad y errores permitidos documentados y acordados por el equipo |
 
@@ -31,7 +31,7 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 
 ### Fase 1: Configuración del pipeline de CI
 
-1. **Configurar desencadenadores:** ejecutar el pipeline en cada push a cualquier rama y en cada pull request hacia la rama principal.
+1. **Configurar desencadenadores:** ejecutar el pipeline en los pushes y pull requests relevantes según la estrategia de ramas, el coste de ejecución y el riesgo del cambio. En ramas protegidas, configurar los checks necesarios como condición de integración.
 2. **Definir etapas del pipeline:** checkout, instalación de dependencias, compilación, pruebas, análisis estático, publicación de artefactos.
 3. **Cachear dependencias:** acelerar builds cacheando módulos, paquetes y contenedores entre ejecuciones.
 4. **Aislar entornos:** ejecutar cada build en un entorno efímero y limpio para evitar efectos secundarios entre ejecuciones.
@@ -65,8 +65,8 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 
 | Criterio de verificación | Cómo comprobar | Umbral de éxito |
 |--------------------------|----------------|-----------------|
-| **Build verde en rama principal** | Dashboard de CI, historial de builds | 100 % de builds en `main` pasando |
-| **Ningún PR se fusiona con fallos** | Revisar PRs fusionados y checks asociados | 0 fusiones con pruebas o análisis fallando |
+| **Estado de la rama principal** | Dashboard de CI e historial de builds | La rama debe mantenerse en estado integrable; investigar y resolver con prioridad los fallos, incluidos los causados por infraestructura |
+| **Política de integración** | Reglas de protección y checks asociados a PR | Los checks obligatorios deben pasar antes de integrar; las excepciones operativas deben quedar autorizadas y registradas |
 | **Tiempo de retroalimentación** | Medir desde push hasta resultado del pipeline | < 10 minutos para el 90 % de los builds |
 | **Cobertura de pruebas** | Informe de cobertura publicado en CI | Cumple umbral definido por el equipo |
 | **Vulnerabilidades críticas resueltas** | Informe de análisis de seguridad | 0 críticas abiertas en la rama principal |
