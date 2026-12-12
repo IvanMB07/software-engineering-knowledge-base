@@ -11,6 +11,8 @@ fuentes:
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
 ---
 
 # Descubrimiento y análisis de requisitos
