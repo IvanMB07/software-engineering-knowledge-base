@@ -33,8 +33,8 @@ Crear, aprovisionar y administrar los diferentes entornos donde se ejecuta el so
 
 ### Producción (Production)
 - Entorno donde los usuarios finales interactúan con el sistema
-- Datos reales, seguridad máxima, monitoreo activo
-- Cambios solo a través del pipeline CI/CD aprobado
+- Datos reales, controles de seguridad y acceso proporcionales al riesgo, monitorización activa y procedimientos de recuperación
+- Cambios mediante el pipeline CI/CD aprobado o un procedimiento de emergencia controlado y registrado.
 
 ## Gestión de Configuración
 
