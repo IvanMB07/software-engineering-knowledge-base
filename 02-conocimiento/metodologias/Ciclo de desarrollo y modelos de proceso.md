@@ -10,7 +10,7 @@ fuentes:
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
-  - "[[PMBOK Guide Eighth Edition - PMI]]"
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
 
 # Ciclo de desarrollo y modelos de proceso
