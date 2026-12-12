@@ -25,7 +25,7 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 
 #### Autenticación basada en conocimiento
 - **Contraseñas/PINs**: El método más común, vulnerable a phishing, reuse y fuerza bruta
-- **Patrones y respuestas de seguridad**: Menos seguras, a menudo como factor secundario
+- **Preguntas y respuestas de seguridad (KBA):** no utilizarlas como factor de autenticación; las respuestas suelen ser adivinables o investigables. La recuperación de cuenta requiere un proceso independiente y robusto.
 
 #### Autenticación basada en posesión
 - **Autenticadores físicos**: tarjetas inteligentes y llaves de seguridad, por ejemplo FIDO2.
@@ -33,8 +33,9 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 - **SMS/PSTN**: canal restringido y menos resistente a phishing y ataques de redirección; no debe tratarse como equivalente a una llave de seguridad o a un autenticador criptográfico resistente al phishing.
 
 #### Autenticación basada en inherencia
-- **Biometría física**: huellas dactilares, reconocimiento facial o iris.
-- **Biometría comportamental**: patrones de escritura, dinámica de interacción u otras características de comportamiento, cuando se evalúen con controles apropiados.
+- **Biometría física:** huellas dactilares, reconocimiento facial o iris.
+- **Biometría comportamental:** patrones de escritura u otras características de comportamiento, cuando se evalúen con controles apropiados.
+- La biometría no debe tratarse como secreto compartido ni como único autenticador remoto; en los perfiles NIST se combina con un autenticador físico y debe existir una alternativa adecuada.
 
 #### Señales contextuales
 - Ubicación aproximada, dispositivo y patrones de uso pueden alimentar una evaluación de riesgo adaptativa; por sí solos no constituyen un factor de autenticación independiente.
@@ -42,10 +43,10 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 ### Mejores Prácticas
 
 1. **Almacenamiento de contraseñas**: utilizar una función de derivación/hash específica para contraseñas, con sal única y parámetros de coste adecuados (por ejemplo, Argon2id, scrypt o bcrypt); no almacenar contraseñas en texto plano ni usar hashes rápidos genéricos.
-2. **Multi-Factor Authentication (MFA)**: Combinar al menos dos factores de categorías diferentes
+2. **Multi-Factor Authentication (MFA):** combinar factores de categorías diferentes y priorizar autenticadores resistentes al phishing para accesos de alto riesgo.
 3. **Protección contra intentos automatizados**: rate limiting, demoras progresivas, detección de patrones y recuperación segura; evitar bloqueos permanentes que faciliten denegación de servicio.
 4. **Session Management**: IDs de sesión seguros, rotación, invalidación al logout
-5. **Política de contraseñas**: longitud adecuada, comparación con listas de contraseñas comprometidas y ausencia de reglas de composición arbitrarias; aplicar cambios forzados cuando exista evidencia de compromiso o lo exija la política.
+5. **Política de contraseñas:** longitud adecuada, comparación con listas de contraseñas comprometidas y ausencia de reglas de composición arbitrarias; no exigir cambios periódicos sin evidencia de compromiso, salvo obligación específica aplicable.
 6. **Mitigación de automatización**: rate limiting, monitorización y controles adaptativos; CAPTCHA puede añadirse como señal o barrera complementaria.
 
 ### Errores Comunes
