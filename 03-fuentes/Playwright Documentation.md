@@ -7,6 +7,8 @@ titulo: "Playwright Documentation"
 url: https://playwright.dev/docs/intro
 fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
+aliases:
+  - "Playwright"
 ---
 
 # Playwright Documentation
