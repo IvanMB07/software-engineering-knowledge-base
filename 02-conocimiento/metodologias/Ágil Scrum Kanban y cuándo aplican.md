@@ -8,9 +8,9 @@ fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Manifesto for Agile Software Development]]"
   - "[[Scrum Guide 2020]]"
   - "[[Kanban Guide May 2025]]"
@@ -139,7 +139,7 @@ Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders di
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[Ciclo de desarrollo y modelos de proceso]]
