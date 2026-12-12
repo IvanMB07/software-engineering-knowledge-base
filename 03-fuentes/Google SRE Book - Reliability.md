@@ -1,15 +1,15 @@
 ---
 tipo: source
-ambitos: [arquitectura, devops, devops]
+ambitos: [arquitectura, devops]
 estado: draft
-autor: "Beyer, B., Jones, C., Petoff, J., Murphy, N."
-titulo: "Site Reliability Engineering: How Google Runs Production Systems — Chapter: Embracing Risk"
+autor: "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)"
+titulo: "Site Reliability Engineering — Chapter: Embracing Risk"
 url: https://sre.google/sre-book/embracing-risk/
-fecha_publicacion: 2016-03
+anio_publicacion: 2016
 fecha_consulta: 2026-12-12
-tipo_fuente: book
+tipo_fuente: libro
 ---
 
-# Google SRE Book - Reliability
+# Google SRE Book — Embracing Risk
 
-Capítulo sobre fiabilidad: objetivos de nivel de servicio (SLO), presupuestos de error, y equilibrio entre fiabilidad y velocidad de desarrollo.
+Capítulo de *Site Reliability Engineering: How Google Runs Production Systems* sobre el equilibrio entre fiabilidad e innovación. Introduce objetivos de nivel de servicio (SLO) y presupuestos de error como mecanismos para gestionar el riesgo de fiabilidad y decidir el ritmo de cambio.
