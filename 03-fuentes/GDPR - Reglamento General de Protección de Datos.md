@@ -8,6 +8,8 @@ url: https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32016R0679
 fecha_publicacion: 2016-04-27
 fecha_consulta: 2026-12-12
 tipo_fuente: regulation
+aliases:
+  - "GDPR Article 33 - Breach Notification"
 ---
 
 # GDPR - Reglamento General de Protección de Datos
