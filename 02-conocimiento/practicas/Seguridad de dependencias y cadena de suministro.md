@@ -30,7 +30,7 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 ### Riesgos Principales
 
 1. **Componentes comprometidos**: Dependencias con código malicioso insertado
-2. **Vulnerabilidades no parcheadas**: Dependencias con CVE's conocidas sin actualizar
+2. **Vulnerabilidades no parcheadas**: Dependencias con CVE conocidas sin actualizar
 3. **Dependencias abandonadas**: Proyectos sin mantenimiento activo
 4. **Licencias incompatibles**: Riesgos legales y de seguridad por uso indebido
 5. **Ataques de tipo dependency confusion**: resolución de un paquete desde un registro no confiable debido a colisiones o ambigüedades de nombres y prioridades de registro.
@@ -48,7 +48,7 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 
 ### 2. Monitoreo de Vulnerabilidades
 
-- **Scanning automatizado**: Herramientas que detectan CVE's en dependencias
+- **Scanning automatizado**: Herramientas que detectan CVE en dependencias
 - **Alertas de seguridad**: Suscribirse a notificadores de vulnerabilidades de los mantenedores
 - **Bases de datos de vulnerabilidades**: NVD, GitHub Advisory Database, OSV.dev
 - **Integración CI**: Aplicar políticas de bloqueo según severidad, explotabilidad, exposición y disponibilidad de mitigaciones; no todas las alertas justifican el mismo tratamiento.
@@ -158,7 +158,7 @@ Para una aplicación Node.js con múltiples dependencias:
   "version": "1.0.0",
   "dependencies": {
     "express": "^4.18.2",
-    "mongoose": ">=6.0.0 <8.0.0",
+    "mongoose": "<rango-de-versiones-definido-por-la-politica-del-proyecto>",
     "react": "^18.2.0"
   },
   "devDependencies": {
@@ -170,7 +170,7 @@ Para una aplicación Node.js con múltiples dependencias:
 ### Flujo de trabajo con Dependabot
 1. Dependabot analiza package.json y lock file
 2. Detecta un aviso de seguridad aplicable a la versión instalada de una dependencia (identificador y severidad obtenidos del advisory real; no utilizar identificadores de ejemplo como si fueran CVE publicados).
-3. Abre PR con mongoose actualizado a 6.7.0
+3. Abre un PR con una versión corregida y soportada, determinada a partir del advisory y de la política de actualización del proyecto
 4. CI ejecuta tests para verificar compatibilidad
 5. Después de approval, merge actualiza producción
 6. Dependabot continúa monitoreando nuevas vulnerabilidades
@@ -215,4 +215,4 @@ jobs:
 - Documentación clara
 - Uso amplio en la comunidad
 - Políticas de seguridad definidas
-- Respuesta a CVE's y vulnerabilidades
+- Respuesta a CVE y vulnerabilidades
