@@ -3,10 +3,10 @@ tipo: concept
 ambitos: [datos, fundamentos]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]
-  - [[Kleppmann - Designing Data-Intensive Applications]]
-  - [[ISO-IEC 9075-2 2023 - SQL Foundation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
 ---
 
 # Modelado de datos
