@@ -23,11 +23,11 @@ Mapa temático para notas enlazadas de Diseño y Construcción de Software.
 
 ## Relaciones con Arquitectura
 
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
-- [[eventos-y-mensajeria|Eventos y mensajería]]
-- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[Límites, módulos y dependencias]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[Comunicación síncrona y asíncrona]]
+- [[Eventos y mensajería]]
+- [[Resiliencia y tolerancia a fallos]]
 
 ## Véase también
 
