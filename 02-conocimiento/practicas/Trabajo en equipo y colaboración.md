@@ -9,13 +9,13 @@ fuentes:
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
   - "[[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
+  - "[[Team Topologies - Skelton and Pais]]"
 aliases:
   - "SAFe"
   - "SAFe - Scaled Agile Framework"
   - "Google - Proyecto Aristóteles / seguridad psicológica"
   - "Edmondson - Teaming (1999/2012)"
   - "Tuckman - etapas de desarrollo de equipos (1965)"
-  - "Skelton & Pais - Team Topologies (2019)"
   - "Tuckman - etapas de desarrollo de equipos"
   - "Lencioni - Las cinco disfunciones de un equipo"
 ---
@@ -25,7 +25,7 @@ aliases:
 
 ## Objetivo
 
-Permitir que un grupo de personas con roles y habilidades complementarias se coordine, comparta conocimiento y tome decisiones conjuntas para entregar software que aporte valor. El objetivo es que la productividad, la calidad y el *time-to-market* dependan de la interacción del equipo y no solo del desempeño individual, evitando silos de conocimiento y reduciendo el *bus factor*.
+Permitir que un grupo de personas con roles y habilidades complementarias se coordine, comparta conocimiento y tome decisiones conjuntas para entregar software que aporte valor. El objetivo es que la entrega de valor dependa menos de esfuerzos individuales aislados y más de la coordinación, el aprendizaje compartido y la responsabilidad colectiva, reduciendo silos de conocimiento y riesgos de concentración.
 
 ## Cuándo aplicarla
 
@@ -37,11 +37,11 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 
 ## Cómo aplicarla
 
-1. **Constitúa un equipo autoorganizado y multifuncional.** El equipo decide cómo organizar su trabajo y cuenta con todas las habilidades necesarias para entregar el incremento sin depender de fuera.
+1. **Constituye un equipo con autonomía y capacidades adecuadas.** El equipo decide cómo organizar su trabajo, reúne las habilidades necesarias en la medida viable y gestiona explícitamente las dependencias externas.
 2. **Fomenta la seguridad psicológica.** Los miembros pueden expresar dudas, errores y desacuerdos sin miedo a represalias (Proyecto Aristóteles de Google; Edmondson).
 3. **Define un team charter / working agreements.** Reglas explícitas de trabajo: horas core, canales de comunicación, definición de *done*, resolución de conflictos y cómo se toman las decisiones.
-4. **Utiliza el modelo de Tuckman como heurística de observación ([[Tuckman 1965 - Developmental Sequence in Small Groups]])** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
-5. **Usa pair / mob programming.** Dos o más personas trabajan juntas en el mismo código para difundir conocimiento y mejorar la calidad.
+4. **Utiliza el modelo de Tuckman como heurística de observación ([[Tuckman 1965 - Developmental Sequence in Small Groups]]; [[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]])** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
+5. **Usa pair / mob programming.** Dos o más personas trabajan juntas en el mismo código para difundir conocimiento y pueden mejorar la calidad mediante revisión continua.
 6. **Realiza code review colectivo.** Revisión de cambios por pares antes de fusionar; conocimiento compartido y detección temprana de defectos.
 7. **Mantén comunicación con propósito.** Reuniones breves y con objetivo (daily, refinamiento, revisión, retrospectiva); documentación de decisiones para evitar repetir debates.
 8. **Desarrolla habilidades en T.** Profundidad en una especialidad más amplitud para colaborar en otras áreas.
@@ -54,7 +54,7 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 - **Kanban:** tablero visual con límites de WIP; colaboración explícita sobre el flujo de trabajo.
 - **Extreme Programming:** pair programming, programación en mob, propiedad colectiva del código, integración continua.
 - **SAFe / LeSS:** escalado ágil con trenes de equipos y sincronización entre equipos (PI Planning, Scrum of Scrums).
-- **Team Topologies (Skelton & Pais, 2019):** tipos de equipo (stream-aligned, enabling, complicated-subsystem, platform) y límites de carga cognitiva.
+- **Team Topologies (Skelton & Pais, 2019; segunda edición 2025):** tipos de equipo (stream-aligned, enabling, complicated-subsystem y platform) y patrones de interacción; utilizar el modelo considerando flujo de valor y carga cognitiva.
 - **Lencioni, *Las cinco disfunciones de un equipo* (2002):** ausencia de confianza, miedo al conflicto, falta de compromiso, evitación de rendición de cuentas, desatención a los resultados.
 - **Modelo GRPI (Rubin):** Goals, Roles, Processes, Interpersonal relationships como diagnóstico de equipo.
 
@@ -74,7 +74,7 @@ Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints
 - La política de revisión se aplica de forma consistente y exige revisores adicionales cuando la criticidad o el riesgo lo justifican.
 - Las decisiones quedan documentadas y no se repiten debates previos.
 - La incorporación de un nuevo miembro se acelera (p. ej. de 4 semanas a 2).
-- Los defectos detectados en code review se reducen antes de llegar a producción.
+- Aumenta la detección de defectos antes de integrar cambios; medir la tendencia y los defectos escapados.
 - El equipo acuerda y cierra mejoras concretas en cada retrospectiva.
 
 ## Enlaces
