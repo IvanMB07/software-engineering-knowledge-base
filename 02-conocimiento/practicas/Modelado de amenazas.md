@@ -8,6 +8,8 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 27001]]"
   - "[[NIST SP 800-30]]"
+  - "[[OWASP Threat Modeling Cheat Sheet]]"
+  - "[[UcedaVelez y Morana 2015 - Risk Centric Threat Modeling]]"
 ---
 
 
@@ -23,7 +25,6 @@ El modelado de amenazas es un proceso estructurado para identificar y analizar a
 
 - **STRIDE**: Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege
 - **PASTA**: *Process for Attack Simulation and Threat Analysis*, enfoque de modelado orientado al riesgo que analiza objetivos de negocio, alcance técnico, descomposición de la aplicación, amenazas, vulnerabilidades, escenarios de ataque e impacto/riesgo.
-- **Trike**: marco de modelado de amenazas orientado al riesgo que relaciona requisitos de seguridad, actores, activos y amenazas; su aplicación concreta depende de la versión y del método utilizado.
 
 ### Principios Fundamentales
 
@@ -37,7 +38,7 @@ El modelado de amenazas es un proceso estructurado para identificar y analizar a
 
 1. **Involucrar partes interesadas**: Desarrolladores, arquitectos, equipos de operaciones y personal de seguridad
 2. **Early start**: Comenzar en fases de arquitectura/diseño
-3. **Usar plantillas**: Aplicar marcos establecidos (STRIDE, PASTA, Trike)
+3. **Usar plantillas**: aplicar marcos establecidos como STRIDE para clasificar amenazas y PASTA para un análisis orientado al riesgo.
 4. **Enfocarse en activos críticos**: Priorizar protección de los más valiosos
 5. **Documentar hallazgos**: registrar amenazas, escenarios, mitigaciones, responsables, riesgo residual y decisiones de aceptación
 6. **Revisar periódicamente**: Actualizar cuando hay cambios significativos
@@ -54,4 +55,4 @@ El modelado de amenazas es un proceso estructurado para identificar y analizar a
 
 Para una aplicación web de comercio electrónico:
 - Amenazas identificadas: spoofing en autenticación, tampering en datos de pedidos, information disclosure en detalles de tarjetas
-- Mitigaciones: MFA, integridad/autenticidad de mensajes donde corresponda, cifrado en tránsito, límites de tasa y mínimo privilegio
+- Mitigaciones: MFA, autorización por recurso, controles de integridad, tokenización/minimización de datos sensibles, cifrado cuando corresponda, límites de tasa y mínimo privilegio
