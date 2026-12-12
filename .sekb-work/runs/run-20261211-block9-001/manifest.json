@@ -49,7 +49,10 @@
       "id": "proc-001",
       "title": "Ciclo de desarrollo y modelos de proceso",
       "type": "methodology",
-      "ambitos": ["gestion", "metodologias"],
+      "ambitos": [
+        "gestion",
+        "metodologias"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -66,10 +69,15 @@
       "id": "proc-002",
       "title": "Ágil, Scrum, Kanban y cuándo aplican",
       "type": "methodology",
-      "ambitos": ["gestion", "metodologias"],
+      "ambitos": [
+        "gestion",
+        "metodologias"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["proc-001"],
+      "dependencies": [
+        "proc-001"
+      ],
       "research_path": ".sekb-work/runs/run-20261211-block9-001/tasks/proc-002/research.md",
       "draft_path": "02-conocimiento/metodologias/Ágil Scrum Kanban y cuándo aplican.md",
       "final_path": "02-conocimiento/metodologias/Ágil Scrum Kanban y cuándo aplican.md",
@@ -83,7 +91,9 @@
       "id": "proc-003",
       "title": "Estimación, planificación y priorización",
       "type": "practice",
-      "ambitos": ["gestion"],
+      "ambitos": [
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -100,7 +110,9 @@
       "id": "proc-004",
       "title": "Trabajo en equipo y colaboración",
       "type": "practice",
-      "ambitos": ["gestion"],
+      "ambitos": [
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -117,7 +129,9 @@
       "id": "proc-005",
       "title": "Gestión de riesgos",
       "type": "practice",
-      "ambitos": ["gestion"],
+      "ambitos": [
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -134,7 +148,9 @@
       "id": "proc-006",
       "title": "Documentación técnica",
       "type": "practice",
-      "ambitos": ["gestion"],
+      "ambitos": [
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -151,7 +167,10 @@
       "id": "proc-007",
       "title": "Revisiones y retrospectivas",
       "type": "procedure",
-      "ambitos": ["operaciones", "gestion"],
+      "ambitos": [
+        "operaciones",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -168,7 +187,9 @@
       "id": "proc-008",
       "title": "Métricas de flujo y resultados",
       "type": "practice",
-      "ambitos": ["gestion"],
+      "ambitos": [
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -181,5 +202,19 @@
       "correction_cycles": 1,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json",
+      "report.md"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses and any review scores are preserved as recorded, but the referenced execution artifacts are not present in the repository tree. The historical research, audit and review results therefore cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }
