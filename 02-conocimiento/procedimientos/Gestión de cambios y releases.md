@@ -30,9 +30,9 @@ Planificar, aprobar, implementar y revisar cambios en el software y su infraestr
 - ¿Cuál es el plan de reversión si algo sale mal?
 
 ### 3. Aprobación
-- Cambios menores: Aprobación del lead técnico o team lead
-- Cambios mayores: Aprobación del Change Advisory Board (CAB)
-- Cambios de emergencia: Aprobación rápida (emergency change), revisión post-implementación
+- Definir una autoridad de cambio y criterios proporcionales al riesgo, impacto, urgencia y reversibilidad.
+- Un CAB puede intervenir en cambios de alto riesgo o en organizaciones que lo requieran; no es una aprobación obligatoria para todo cambio.
+- Los cambios de emergencia pueden seguir un proceso acelerado con registro de la decisión y revisión posterior.
 
 ### 4. Implementación
 - Desarrollo en rama de feature
@@ -59,13 +59,13 @@ Planificar, aprobar, implementar y revisar cambios en el software y su infraestr
 | Major | X.0.0 | Cambios significativos, posibles breaking changes | 2.0.0 → 3.0.0 |
 | Minor | 0.X.0 | Nuevas funcionalidades compatibles hacia atrás | 2.1.0 → 2.2.0 |
 | Patch | 0.0.X | Correcciones de errores, parches de seguridad | 2.1.1 → 2.1.2 |
-| Hotfix | - | Corrección urgente de error crítico en producción | Despliegue fuera de ciclo |
+| Hotfix | No es una categoría SemVer | Corrección urgente de un problema que requiere un flujo acelerado | Despliegue fuera del ciclo habitual |
 
 ## Versionado Semántico (SemVer)
 
 Formato: `MAJOR.MINOR.PATCH`
 
-- **MAJOR**: Cambios incompatibles con la versión anterior
+- **MAJOR**: cambios incompatibles con la API pública de la versión anterior; antes de `1.0.0`, el contrato todavía está en desarrollo y puede cambiar sin las garantías de compatibilidad de una versión estable.
 - **MINOR**: Funcionalidad nueva compatible hacia atrás
 - **PATCH**: Correcciones de errores compatibles hacia atrás
 
@@ -83,10 +83,10 @@ Ejemplo: `2.4.1` → Mayor 2, Menor 4, Parche 1
 - Menos predecible en fecha
 - Mayor flexibilidad para equipos de desarrollo
 
-### Release Continua (Continuous Release)
-- Cada cambio aprobado se despliega a producción inmediatamente
-- Requiere CI/CD maduro y alta confianza en pruebas automatizadas
-- Común en SaaS y aplicaciones web
+### Despliegue continuo (Continuous Deployment)
+- Cada cambio que supera los controles acordados se despliega automáticamente a producción.
+- Es distinto de Continuous Delivery, donde el cambio queda listo para desplegarse, pero puede requerir una aprobación o acción manual.
+- Requiere automatización, observabilidad, controles de despliegue y capacidad de recuperación adecuados al riesgo.
 
 ### Release Canary
 - Desplegar nueva versión a un subconjunto de usuarios
@@ -97,7 +97,7 @@ Ejemplo: `2.4.1` → Mayor 2, Menor 4, Parche 1
 - Dos entornos idénticos (blue y green)
 - Desplegar nueva versión en green
 - Cambiar tráfico de blue a green cuando esté validado
-- Rollback instantáneo cambiando tráfico de vuelta
+- El cambio de tráfico puede ser rápido, pero la reversión no siempre es inmediata: migraciones de datos, efectos secundarios y compatibilidad entre versiones deben diseñarse para permitir rollback seguro.
 
 ## Gestión de Versiones en Repositorios
 
