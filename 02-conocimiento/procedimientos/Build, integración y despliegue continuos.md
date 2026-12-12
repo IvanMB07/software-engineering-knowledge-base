@@ -1,11 +1,16 @@
 ---
 tipo: procedure
-ambitos: ["operaciones", "devops"]
+ambitos:
+  - calidad
+  - devops
+  - infraestructura
 estado: draft
 fuentes:
   - "[[Continuous Integration - Martin Fowler]]"
   - "[[The State of DevOps Report (DORA)]]"
   - "[[12-Factor App]]"
+aliases:
+  - "Build, integración y despliegue continuos"
 ---
 
 # Build, Integración y Despliegue Continuos (CI/CD)
@@ -27,7 +32,7 @@ Fusionar cambios de código frecuentemente en una rama compartida, verificando c
 
 - **Commit frecuente**: Al menos una vez al día por desarrollador
 - **Build rápido**: El pipeline debe completarse en menos de 10 minutos
-- **Siempre verde**: Main debe estar siempre en estado desplegable
+- **Rama principal desplegable**: mantener main en un estado desplegable como objetivo operativo; bloquear integraciones cuando fallen las comprobaciones críticas.
 - **Fallo rápido**: Si falla el build, parar y corregir antes de continuar
 - **Paralelismo**: Ejecutar pruebas independientes en paralelo para reducir tiempo
 
@@ -67,7 +72,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-node@v3
@@ -79,7 +84,7 @@ jobs:
 
   build:
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v3
       - run: docker build -t app:${{ github.sha }} .
@@ -87,7 +92,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
     steps:
       - run: kubectl set image deployment/app app=mi-registro/app:${{ github.sha }}
@@ -118,7 +123,7 @@ Equipo de desarrollo de microservicios:
 4. Pipeline de `main` construye imagen Docker, la push al registro
 5. Despliega automáticamente a staging, ejecuta tests de integración
 6. Si staging pasa, despliega a producción con estrategia canary (10% tráfico)
-7. Monitorea métricas durante 30 min, expande al 100% si todo estable
+7. Monitorea las métricas y los indicadores de salud durante una ventana definida por el riesgo; amplía el despliegue por etapas si los criterios de éxito se cumplen y conserva una ruta de rollback.
 
 ## Enlaces
 

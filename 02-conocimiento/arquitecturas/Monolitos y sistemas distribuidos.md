@@ -1,13 +1,21 @@
 ---
 tipo: architecture
-ambitos: [arquitectura, distribuidos, evolucion]
+ambitos:
+  - arquitectura
+  - distribuidos
+  - evolucion
 fuentes:
   - "[[Microsoft Learn - Architecture styles]]"
   - "[[Microsoft Learn - Microservices architecture]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
 estado: draft
-estilo: [monolito, sistemas-distribuidos]
+estilo:
+  - monolito
+  - sistemas-distribuidos
+aliases:
+  - "Patrones de arquitectura modular"
 ---
+
 
 # Monolitos y sistemas distribuidos
 

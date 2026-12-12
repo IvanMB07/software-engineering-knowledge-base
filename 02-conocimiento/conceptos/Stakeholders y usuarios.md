@@ -10,6 +10,7 @@ fuentes:
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
 ---
 
+
 # Stakeholders y usuarios
 
 Un **stakeholder** es cualquier individuo, grupo u organización que afecta o es afectado por el sistema de software. El **usuario** es el stakeholder que interactúa directamente con el sistema para alcanzar sus objetivos.

@@ -2,17 +2,24 @@
 tipo: practice
 ambitos: [calidad, testing]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISTQB Foundation Level]]"
+  - "[[Jest Documentation]]"
+  - "[[Playwright Documentation]]"
 ---
+
 
 # Pruebas unitarias, integración y extremo a extremo
 
 ## Objetivo
 
-Verificar que el software funciona correctamente en tres escalas de granularidad: unidad individual (función o clase), colaboración entre componentes y flujo completo de usuario. El objetivo es detectar defectos temprano, garantizar que los cambios no introduzcan regresiones y proporcionar confianza para desplegar con frecuencia.
+Verificar que el software funciona correctamente en tres escalas de granularidad: unidad individual (función o clase), colaboración entre componentes y flujo completo de usuario. El objetivo es detectar defectos pronto, reducir el riesgo de regresiones y aportar evidencia para desplegar con confianza.
 
 ## Cuándo aplicarla
 
-- **Pruebas unitarias**: siempre que se escribe o modifica lógica compleja, reglas de negocio, cálculos o transformaciones de datos. Son la primera línea de defensa y deben ejecutarse en cada commit.
+- **Pruebas unitarias**: cuando se escribe o modifica lógica de negocio, cálculos o transformaciones con riesgo de defecto. Conviene ejecutarlas con frecuencia y automatizarlas en el flujo de integración.
 - **Pruebas de integración**: cuando dos o más componentes, módulos o servicios deben colaborar (base de datos, API externa, colas de mensajes, microservicios). Aplicar antes de probar el sistema completo.
 - **Pruebas de extremo a extremo (E2E)**: para validar flujos críticos de usuario que cruzan múltiples subsistemas (registro, compra, pago, envío). Reservar a los caminos más importantes por su coste y lentitud.
 
@@ -24,9 +31,9 @@ Una prueba unitaria verifica una unidad de código aislada de sus dependencias.
 
 **Características:**
 - Ejecuta en milisegundos.
-- No toca red, sistema de archivos ni base de datos reales.
+- Evita dependencias externas no controladas; cuando necesita interactuar con infraestructura, utiliza dobles o recursos aislados y reproducibles.
 - Usa dobles de prueba (stubs, mocks, fakes) para reemplazar dependencias externas.
-- Una prueba = un comportamiento, una afirmación clara.
+- Cada prueba debe expresar un comportamiento o escenario identificable y contener aserciones relevantes; pueden agruparse varias comprobaciones cuando forman parte de un mismo contrato.
 - Independiente: el orden de ejecución no afecta el resultado.
 
 **Ejemplo (JavaScript/TypeScript):**

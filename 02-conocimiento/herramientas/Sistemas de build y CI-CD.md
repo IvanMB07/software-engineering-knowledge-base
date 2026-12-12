@@ -1,21 +1,20 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "devops"]
+ambitos: [herramientas, devops]
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría de múltiples herramientas de build/CI/CD
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[IEEE 1074 - Procesos de ciclo de vida del software]]
-  - [[GitHub Actions Documentation]]
-  - [[GitLab CI/CD Documentation]]
-  - [[Jenkins Documentation]]
-  - [[Docker Documentation]]
-  - [[Kubernetes Documentation]]
-  - [[Continuous Delivery - Jez Humble y David Farley]]
-  - [[The DevOps Handbook]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+  - "[[GitHub Actions Documentation]]"
+  - "[[GitLab CI-CD Documentation]]"
+  - "[[Jenkins Documentation]]"
+  - "[[Docker Documentation]]"
+  - "[[Kubernetes Documentation]]"
+  - "[[Continuous Delivery]]"
+  - "[[The DevOps Handbook]]"
 ---
+
 
 # Sistemas de build y CI/CD
 
@@ -28,7 +27,7 @@ Un **sistema de build** automatiza la compilación del código fuente, la resolu
 Son importantes porque:
 
 - Detectan defectos temprano: cada cambio se compila y prueba automáticamente al integrarse, reduciendo el coste de corregir errores.
-- Garantizan reproducibilidad: el mismo código fuente produce el mismo artefacto en cualquier entorno, eliminando el "en mi máquina funciona".
+- Favorecen la reproducibilidad: lockfiles, toolchains controladas, entornos declarativos y builds deterministas reducen diferencias entre entornos. La reproducibilidad exacta depende de las herramientas, dependencias, configuración y fuentes externas.
 - Aceleran la entrega: el despliegue a producción pasa de semanas o días a horas o minutos, con aprobaciones controladas.
 - Reducen el error humano: eliminan pasos manuales propensos a fallo (copiado de archivos, configuración a mano, olvidar ejecutar pruebas).
 - Proporcionan trazabilidad: cada despliegue queda vinculado al commit, al artefacto y a los resultados de prueba.
@@ -38,8 +37,8 @@ Son importantes porque:
 | Concepto | Significado |
 |----------|-------------|
 | **CI (Integración Continua)** | Los desarrolladores integran cambios frecuentemente en la rama principal; cada integración desencadena build y pruebas automáticas. |
-| **CD (Entrega Continua)** | El software está siempre listo para desplegarse; el despliegue a producción requiere aprobación manual. |
-| **CD (Despliegue Continuo)** | Cada cambio que pasa todas las pruebas se despliega automáticamente a producción, sin intervención manual. |
+| **CD (Entrega Continua)** | Cada cambio que supera los controles queda preparado para desplegarse; la promoción a producción puede estar sujeta a aprobación o automatizarse según la política. |
+| **CD (Despliegue Continuo)** | Los cambios que superan los controles se despliegan automáticamente a producción, sin una aprobación manual por cambio. |
 
 ## Uso habitual
 
@@ -70,9 +69,9 @@ env:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7 # En el workflow real, fijar también el SHA completo verificado.
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -83,10 +82,10 @@ jobs:
 
   build:
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: docker/setup-buildx-action@v3
       - uses: docker/login-action@v3
         with:
@@ -101,10 +100,10 @@ jobs:
 
   deploy-staging:
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: azure/k8s-deploy@v4
         with:
           namespace: staging
@@ -117,7 +116,7 @@ jobs:
 Flujo típico:
 
 1. Un desarrollador push una rama y abre un pull request.
-2. Se ejecuta el job `test`: instala dependencias, ejecuta linter y pruebas unitarias con cobertura. Si falla, el PR no se puede mezclar.
+2. Se ejecuta el job `test`: instala dependencias, ejecuta linter y pruebas unitarias con cobertura. Si falla, la política de protección de rama puede impedir la fusión cuando ese check esté configurado como obligatorio.
 3. Al fusionar en `main`, se ejecuta `test`, luego `build` construye la imagen Docker y la pushe al registro de contenedores con el tag del commit SHA.
 4. Se ejecuta `deploy-staging`: despliega la nueva imagen al entorno de staging en Kubernetes.
 5. El equipo valida en staging. Para producción, se añade un job `deploy-production` con una aprobación manual requerida (entrega continua) o despliegue automático tras validación en staging (despliegue continuo).

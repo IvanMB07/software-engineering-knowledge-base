@@ -13,7 +13,12 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[Cohn - User Stories Applied (2004)]]"
+aliases:
+  - "Definition of Done y Quality Gates"
+  - "Definition of Ready"
+  - "BDD y Specification by Example"
 ---
+
 
 # Validación de requisitos
 
@@ -135,4 +140,4 @@ La idea central es que **validar temprano y continuamente** (shift-left validati
 - [[Definition of Done y Quality Gates]]
 - [[Definition of Ready]]
 - [[BDD y Specification by Example]]
-- [[Gestión de riesgos en proyectos de software]]
+- [[Gestión de riesgos]]

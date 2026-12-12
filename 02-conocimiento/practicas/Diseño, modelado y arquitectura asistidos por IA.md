@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - arquitectura
+ambitos: [ia, arquitectura]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
@@ -19,6 +16,9 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
   - "[[Brooks 1986 - No Silver Bullet]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Diseño, modelado y arquitectura asistidos por IA
@@ -59,7 +59,7 @@ No aplicar esta práctica para dejar que la IA imponga la arquitectura final, ni
 3. **Selección y ADR:** el arquitecto elige la opción más adecuada y documenta la decisión como ADR, con el razonamiento y los trade-offs aceptados.
 4. **Generación de diagramas:** pedir a la IA un diagrama C4 (contexto, contenedores, componentes) en Mermaid basado en la arquitectura elegida.
 5. **Modelado de dominio:** extraer entidades (Factura, Cliente, Impuesto, Pago), agregados y reglas de negocio desde los requisitos.
-6. **Revisión técnica:** el equipo valida el diseño, ajusta los diagramas y confirma que cubre todos los requisitos.
+6. **Revisión técnica:** el equipo contrasta el diseño con los requisitos y restricciones identificados, revisa los supuestos y registra las brechas o decisiones pendientes.
 7. **Sincronización con código:** al implementar, comparar la estructura de paquetes y módulos contra el diagrama generado y corregir desviaciones.
 
 ### Mejores prácticas operativas

@@ -49,7 +49,10 @@
       "id": "calidad-001",
       "title": "Verificación y validación",
       "type": "concept",
-      "ambitos": ["calidad", "verificacion"],
+      "ambitos": [
+        "calidad",
+        "verificacion"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -68,7 +71,10 @@
       "id": "calidad-002",
       "title": "Calidad del software",
       "type": "concept",
-      "ambitos": ["calidad", "fundamentos"],
+      "ambitos": [
+        "calidad",
+        "fundamentos"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -87,7 +93,10 @@
       "id": "calidad-003",
       "title": "Niveles y tipos de pruebas",
       "type": "concept",
-      "ambitos": ["calidad", "testing"],
+      "ambitos": [
+        "calidad",
+        "testing"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -106,7 +115,10 @@
       "id": "calidad-004",
       "title": "Pruebas unitarias, integración y extremo a extremo",
       "type": "practice",
-      "ambitos": ["calidad", "testing"],
+      "ambitos": [
+        "calidad",
+        "testing"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -125,7 +137,10 @@
       "id": "calidad-005",
       "title": "Dobles de prueba",
       "type": "pattern",
-      "ambitos": ["calidad", "testing"],
+      "ambitos": [
+        "calidad",
+        "testing"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -144,7 +159,10 @@
       "id": "calidad-006",
       "title": "Diseño para la comprobabilidad",
       "type": "principle",
-      "ambitos": ["calidad", "diseno"],
+      "ambitos": [
+        "calidad",
+        "diseno"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -163,7 +181,10 @@
       "id": "calidad-007",
       "title": "Cobertura y límites de las métricas",
       "type": "practice",
-      "ambitos": ["calidad", "metricas"],
+      "ambitos": [
+        "calidad",
+        "metricas"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -182,7 +203,11 @@
       "id": "calidad-008",
       "title": "Pruebas de rendimiento y seguridad",
       "type": "practice",
-      "ambitos": ["calidad", "seguridad", "rendimiento"],
+      "ambitos": [
+        "calidad",
+        "seguridad",
+        "rendimiento"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -201,7 +226,10 @@
       "id": "calidad-009",
       "title": "Revisión de código",
       "type": "practice",
-      "ambitos": ["calidad", "diseno"],
+      "ambitos": [
+        "calidad",
+        "diseno"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -220,7 +248,11 @@
       "id": "calidad-010",
       "title": "Integración continua y calidad automatizada",
       "type": "procedure",
-      "ambitos": ["calidad", "operaciones", "devops"],
+      "ambitos": [
+        "calidad",
+        "operaciones",
+        "devops"
+      ],
       "estado": "draft",
       "status": "researching",
       "dependencies": [],
@@ -235,5 +267,18 @@
       "correction_cycles": 0,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses are preserved as recorded. The referenced execution artifacts are not present in the repository tree, so the historical research, audit and review results cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }

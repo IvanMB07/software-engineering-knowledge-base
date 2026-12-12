@@ -10,6 +10,8 @@ url: https://www.iso.org/standard/78176.html
 fecha_publicacion: 2023-11-15
 fecha_consulta: 2026-12-11
 tipo_fuente: standard
+aliases:
+  - "ISO/IEC 25010:2023"
 ---
 
 # ISO/IEC 25010:2023 — Modelo de calidad del producto

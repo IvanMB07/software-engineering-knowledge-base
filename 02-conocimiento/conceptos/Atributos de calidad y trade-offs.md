@@ -1,12 +1,16 @@
 ---
 tipo: concept
-ambitos: [arquitectura, calidad, requisitos]
+ambitos:
+  - arquitectura
+  - calidad
+  - requisitos
 estado: draft
 fuentes:
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
+
 
 # Atributos de calidad y trade-offs
 
@@ -88,7 +92,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 - [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y restricciones]]
 - [[Requisitos funcionales y no funcionales]]
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 - [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
 - [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]

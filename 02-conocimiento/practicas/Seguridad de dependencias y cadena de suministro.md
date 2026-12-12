@@ -1,14 +1,21 @@
 ---
 tipo: practice
-ambitos: ["seguridad", "cadena suministro"]
+ambitos:
+  - seguridad
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[OWASP Dependency-Check]]"
+  - "[[NIST SP 800-53]]"
+  - "[[SLSA Framework]]"
 ---
+
 
 # Seguridad de Dependencias y Cadena de Suministro
 
 ## Qué es
 
-La seguridad de dependencias y la cadena de suministro abarca las prácticas y mecanismos para asegurar que todas las componentes externas (bibliotecas, frameworks, servicios, contenedores, dependencias transitivas) utilizadas en un proyecto de software sean seguras, auténticas y libres de vulnerabilidades conocidas. Dado que el software moderno depende en gran medida de componentes de código abierto y servicios externos, esta área se ha convertido en crítica para la seguridad global del sistema.
+La seguridad de dependencias y la cadena de suministro abarca las prácticas y mecanismos para asegurar que todas las componentes externas (bibliotecas, frameworks, servicios, contenedores, dependencias transitivas) utilizadas en un proyecto de software tengan procedencia e integridad verificables y se gestionen frente a vulnerabilidades conocidas. El análisis automatizado no demuestra que una dependencia esté libre de vulnerabilidades. Dado que el software moderno depende en gran medida de componentes de código abierto y servicios externos, esta área se ha convertido en crítica para la seguridad global del sistema.
 
 ## Contexto y Riesgo
 
@@ -32,9 +39,9 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 
 ### 1. Gestión de Versiones Controlada
 
-- **Version pinning**: Bloquear versiones exactas en archivos de dependencia
-  - `package-lock.json`, `yarn.lock`, `Gemfile.lock`, `poetry.lock`
-  - Nunca usar `latest` o `^` en producción
+- **Reproducibilidad**: Mantener lockfiles versionados (`package-lock.json`, `yarn.lock`, `Gemfile.lock`, `poetry.lock`) y revisar los cambios de resolución.
+  - Fijar versiones exactas cuando el riesgo, la plataforma o el proceso de despliegue lo requieran.
+  - Los rangos semánticos pueden utilizarse con lockfiles y actualizaciones controladas; evitar depender de etiquetas flotantes como `latest` en builds reproducibles.
 - **Actualizaciones deliberadas**: Programa regular de actualización de dependencias
 - **Testing previo**: Probar actualizaciones en entorno de staging antes de producción
 
@@ -43,13 +50,12 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 - **Scanning automatizado**: Herramientas que detectan CVE's en dependencias
 - **Alertas de seguridad**: Suscribirse a notificadores de vulnerabilidades de los mantenedores
 - **Bases de datos de vulnerabilidades**: NVD, GitHub Advisory Database, OSV.dev
-- **Integración CI**: Fallar builds que introduzcan dependencias vulnerables
+- **Integración CI**: Aplicar políticas de bloqueo según severidad, explotabilidad, exposición y disponibilidad de mitigaciones; no todas las alertas justifican el mismo tratamiento.
 
 ### 3. Verificación de Integridad
 
-- **Hash verification**: Comparar hashes SHA/SHA256 de paquetes descargados
-- **Firma digital**: Verificar firmas criptográficas de paquetes (npm, PyPI, Maven signatures)
-- **Checksums**: Almacenar y verificar checksums fuera de banda
+- **Integridad y procedencia**: Usar lockfiles, hashes, firmas, attestations o mecanismos de provenance cuando el ecosistema los soporte.
+- Verificar que los controles de integridad proceden de una fuente de confianza independiente del artefacto descargado.
 
 ### 4. Principio de Mínima Dependencia
 
@@ -64,7 +70,7 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 - **Reportes automáticos**: Reportes regulares al equipo de seguridad
 - **Priorización**: Enfocarse en vulnerabilidades explotables y críticas
 
-### 6. Reposorios Confiables
+### 6. Repositorios Confiables
 
 - **Registros oficiales**: Usar npmjs.com, PyPI.org, Maven Central con verificación
 - **Registros privados**: Organizaciones usen repositorios internos proxy

@@ -4,12 +4,19 @@ ambitos:
   - ia
   - devops
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[AWS Well-Architected - Reliability Pillar]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
+aliases:
+  - "Métricas DORA y SPACE"
+  - "Métricas de calidad y DORA"
 ---
+
 
 # DevOps, observabilidad y operaciones
 
@@ -47,7 +54,7 @@ No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop
 ### Mejores prácticas de observabilidad
 
 - **Instrumenta con OpenTelemetry:** captura logs, métricas y trazas con un estándar vendor-neutral, con propagación de contexto (traceId/spanId) entre servicios.
-- **Logs estructurados en JSON:** nunca loguees contraseñas, tokens, PII ni tarjetas; incluye `correlationId`, `userId`, `service`, `level`, `message`.
+- **Logs estructurados en JSON:** excluir contraseñas, tokens, secretos y datos de pago; minimizar los datos personales y seudonimizar identificadores cuando exista una necesidad operativa justificada. Incluir campos como `correlationId`, `userId` seudónimo, `service`, `level` y `message`.
 - **Cuatro señales de oro (SRE):** latencia, tráfico, errores y saturación.
 - **SLA/SLO/SLI:** SLI = indicador (ej. tasa de requests exitosos), SLO = objetivo (ej. 99.9% mensual), SLA = acuerdo contractual con consecuencias.
 - **Alertas con umbrales significativos:** alerta sobre síntomas que afectan al usuario, no sobre métricas de infraestructura sin contexto; evita la fatiga de alertas.

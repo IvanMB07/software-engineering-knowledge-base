@@ -14,6 +14,7 @@ fuentes:
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
+
 # Evolución y mantenimiento del software
 
 La **evolución del software** es el proceso continuo de adaptación de un sistema tras su entrega inicial para corregir defectos, mejorar atributos de calidad, añadir funcionalidad, migrar plataformas o adaptarse a cambios en el entorno. El **mantenimiento** es el conjunto de actividades que sostienen la operatividad y relevancia del sistema durante su vida útil.
@@ -159,7 +160,7 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 **El software vive en la evolución.** Un sistema que no evoluciona muere (se vuelve irrelevante, inseguro, inoperable). La ingeniería de software excelente no es la que construye "bien a la primera", sino la que **diseña para el cambio**: abstracciones estables, módulos reemplazables, tests automatizados, observabilidad profunda, cultura de *continuous delivery*, y gobernanza que hace visible el coste de no evolucionar. El mantenimiento no es un coste inevitable; es la **inversión que protege el valor del activo software** durante toda su vida útil.
 
 ## Enlaces
-- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
+- [[Decisiones arquitectónicas y ADR]]
 - [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
 
@@ -170,7 +171,7 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Complejidad y gestión de la complejidad]]
 - [[Deuda técnica]]
-- [[refactorizacion|Refactorización]]
+- [[Refactorización]]
 - [[Arquitectura evolutiva y fitness functions]]
 - [[Estrategias de migración: Strangler Fig, Expand-Contract]]
 - [[Gestión de dependencias y obsolescencia]]

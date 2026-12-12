@@ -25,7 +25,7 @@ Mapa temático para notas enlazadas de Arquitectura de Software. El bloque abord
 
 - **Requisitos y producto**: [[Atributos de calidad y restricciones]], [[Requisitos funcionales y no funcionales]].
 - **Fundamentos**: [[Sistemas, componentes e interfaces]], [[Abstracción, modularidad y separación de responsabilidades]], [[Cohesión y acoplamiento]].
-- **Diseño y construcción**: [[api-y-contratos|API y contratos]], [[patrones-de-diseno|Patrones de diseño]], [[manejo-de-errores|Manejo de errores]], [[estado-y-concurrencia|Estado y concurrencia]], [[refactorizacion|Refactorización]].
+- **Diseño y construcción**: [[API y contratos]], [[Patrones de diseño]], [[Manejo de errores]], [[Estado y concurrencia]], [[Refactorización]].
 - **Evolución**: [[Deuda técnica]], [[Evolución y mantenimiento del software]].
 
 ## Véase también

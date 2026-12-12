@@ -10,6 +10,7 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
 ---
 
+
 # Cohesión y acoplamiento
 
 La **cohesión** mide qué tan enenfocadas y relacionadas están las responsabilidades *dentro* de un módulo o componente. El **acoplamiento** mide qué tan dependientes están unos módulos de otros. Juntos son los criterios fundamentales para evaluar y diseñar la estructura modular de un sistema de software: **cohesión alta, acoplamiento bajo** es el objetivo de una buena descomposición.
@@ -214,7 +215,7 @@ flowchart LR
 **Interpretación**: La zona verde (cohesión funcional + acoplamiento por datos/mensaje) es el objetivo de diseño. La zona roja indica deuda estructural que encarece cambios y testing.
 
 ## Enlaces
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
@@ -227,6 +228,6 @@ flowchart LR
 - [[Microservicios]]
 - [[Patrones de arquitectura modular]]
 - [[Métricas de calidad de código]]
-- [[refactorizacion|Refactorización]]
-- [[principios-de-diseno|Principios de diseño]]
+- [[Refactorización]]
+- [[Principios de diseño]]
 - [[Inmutabilidad]]

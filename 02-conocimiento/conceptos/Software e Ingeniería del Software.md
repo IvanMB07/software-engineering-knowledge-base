@@ -9,6 +9,7 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
+
 # Software e Ingeniería del Software
 
 El **software** es el conjunto de programas y elementos relacionados que permiten que un sistema realice funciones útiles y pueda construirse, ejecutarse, utilizarse y mantenerse. La **Ingeniería del Software** es la disciplina que aplica conocimientos, métodos y prácticas de forma sistemática para desarrollar, operar y evolucionar ese software.

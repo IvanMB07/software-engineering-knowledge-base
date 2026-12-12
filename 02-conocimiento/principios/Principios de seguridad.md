@@ -1,14 +1,24 @@
 ---
 tipo: principle
-ambitos: ["arquitectura", "calidad"]
+ambitos:
+  - arquitectura
+  - calidad
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 27001]]"
+  - "[[NIST SP 800-53]]"
+  - "[[Saltzer and Schroeder 1975]]"
+aliases:
+  - "OWASP - Open Web Application Security Project"
 ---
+
 
 # Principios de Seguridad
 
 ## Qué son
 
-Los principios de seguridad son directrices universales y verdades fundamentales que guían el diseño, implementación y evaluación de sistemas de software seguros. A diferencia de las prácticas específicas que pueden variar por contexto, los principios son atemporales y aplicables independientemente de la tecnología, dominio o dominio de aplicación. Sirven como base para tomar decisiones de diseño que priorizan la seguridad como propiedad intrínseca del sistema.
+Los principios de seguridad son directrices generales que orientan el diseño, implementación y evaluación de sistemas de software. Ofrecen criterios reutilizables para tomar decisiones, pero su aplicación concreta depende del contexto, el modelo de amenazas, las obligaciones y los trade-offs del sistema.
 
 ## Principios Fundamentales
 
@@ -17,7 +27,7 @@ Los principios de seguridad son directrices universales y verdades fundamentales
 - Reduce la superficie de ataque y el impacto de una compromisión
 - Aplicar a usuarios, procesos, cuentas de servicio y permisos de acceso
 
-### 2. Definición Superficial (Fail-Secure)
+### 2. Fallo seguro (Fail Secure / Fail Closed)
 - Los componentes deben fallar de forma segura, no insegura
 - Cuando falla un componente, debería entrar en un estado seguro o seguro por defecto
 - Evitar revelar información sensible durante fallos
@@ -28,7 +38,7 @@ Los principios de seguridad son directrices universales y verdades fundamentales
 - Incluir seguridad perimetral, de red, de aplicación y de datos
 
 ### 4. Seguridad por Defecto (Secure by Default)
-- El sistema debe ser seguro "out of the box"
+- El sistema debería ofrecer una configuración inicial segura ("secure by default")
 - Configuraciones inseguras deben requerir esfuerzo explícito para habilitar
 - Los valores seguros deben ser los valores predeterminados
 
@@ -42,10 +52,10 @@ Los principios de seguridad son directrices universales y verdades fundamentales
 - Dividir responsabilidades entre diferentes roles/usuarios
 - Usar zonas de confianza y segmentación de red
 
-### 7. Cripto-Análisis
-- Usar criptografía adecuada para la tarea correcta
-- Claves y algoritmos apropiados para el caso de uso
-- Rotación y gestión periódica de claves
+### 7. Uso adecuado de la criptografía
+- Seleccionar algoritmos y protocolos criptográficos estandarizados y adecuados al riesgo y al caso de uso
+- Gestionar claves, certificados y secretos mediante controles de ciclo de vida y acceso
+- Evitar diseñar algoritmos criptográficos propios; revisar la configuración y las dependencias criptográficas
 
 ### 8. Principio de Economía de Mecanismo
 - Mantener el sistema simple y mínimo
@@ -57,10 +67,11 @@ Los principios de seguridad son directrices universales y verdades fundamentales
 - La seguridad debe sostenerse incluso cuando el diseño es conocido
 - La obscuridad puede complementar pero nunca reemplazar controles reales
 
-### 10. Actualización y Parcheo Continuo
+### 10. Mantenimiento y gestión de vulnerabilidades
 - La seguridad es un proceso, no un estado final
-- Las vulnerabilidades descubiertas deben parchearse rápidamente
-- El sistema debe soportar actualizaciones seguras
+- Evaluar y priorizar vulnerabilidades según exposición, explotabilidad e impacto
+- Aplicar actualizaciones dentro de plazos definidos por la política de riesgo
+- Mantener mecanismos de actualización y recuperación seguros
 
 ## Aplicación en el Ciclo de Vida
 

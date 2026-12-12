@@ -3,27 +3,24 @@ tipo: practice
 ambitos: [datos, seguridad, calidad]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]
-  - ISO/IEC 27001 — seguridad de la información, control de integridad, clasificación de datos y gestión de activos
-  - Reglamento (UE) 2016/679 (GDPR) — Art. 5, Art. 17, Art. 32
-  - NIST (SP 800-53, SP 800-88) — sanitización/borrado de medios y control de integridad
-  - DAMA DMBOK — gobernanza de datos, ciclo de vida, calidad y metadatos
-  - Ralph Kimball, "The Data Warehouse Lifecycle Toolkit"
-  - Documentación de motores: restricciones SQL, particionamiento por tiempo, políticas de retención
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 27001]]"
+  - "[[GDPR - Reglamento General de Protección de Datos]]"
+  - "[[NIST SP 800-53]]"
+  - "[[NIST SP 800-88 Rev 2 - Guidelines for Media Sanitization]]"
+  - "[[DAMA-DMBOK 2nd Edition]]"
+  - "[[Kimball et al 2008 - Data Warehouse Lifecycle Toolkit]]"
 ---
 
 # Integridad, retención y ciclo de vida de datos
 
 Objetivo
 
-Garantizar que los datos sean precisos, consistentes y válidos (integridad), que se conserven solo el tiempo necesario (retención) y que se gestionen desde su creación hasta su eliminación (ciclo de vida). Combina restricciones de base de datos, validación de entrada, clasificación de datos, copias de seguridad, calendarios de retención, borrado seguro y cumplimiento normativo (p. ej. GDPR).
+Definir y aplicar controles para mantener la precisión, consistencia y validez de los datos (integridad), limitar su conservación al tiempo justificado (retención) y gestionar su ciclo de vida desde la creación hasta la disposición. Combina restricciones de base de datos, validación de entrada, clasificación de datos, copias de seguridad, calendarios de retención, borrado seguro y cumplimiento normativo (p. ej. GDPR).
 
 Cuándo aplicarla
 
-Cuando el sistema persista datos de valor para el negocio o sujetos a obligaciones legales, y se requiera garantizar su calidad, gobierno y eliminación oportuna. Aplicable a bases de datos operativas, almacenes de datos, archivos, copias de seguridad y cualquier repositorio persistente. Especialmente relevante cuando exista normativa de protección de datos (GDPR, sector financiero, sanitario) o requisitos de auditoría.
+Cuando el sistema persista datos de valor para el negocio o sujetos a obligaciones legales y sea necesario gestionar su calidad, gobierno y disposición de forma controlada. Aplicable a bases de datos operativas, almacenes de datos, archivos, copias de seguridad y cualquier repositorio persistente. Especialmente relevante cuando exista normativa de protección de datos (GDPR, sector financiero, sanitario) o requisitos de auditoría.
 
 Cómo aplicarla
 
@@ -37,14 +34,14 @@ Clasificación de datos: clasificar en públicos, internos, confidenciales y res
 
 Copias de seguridad y recuperación: definir frecuencia de backup, retención de backups, punto de recuperación (RPO) y tiempo de recuperación (RTO); probar restauraciones periódicamente.
 
-Cumplimiento legal: aplicar GDPR (derecho al olvido/supresión, portabilidad, limitación del plazo de conservación) y normativa sectorial; mantener registros de tratamiento y remitir al asesoramiento legal correspondiente según jurisdicción.
+Cumplimiento legal: aplicar el RGPD y la normativa sectorial pertinente. El derecho de supresión del artículo 17 está sujeto a condiciones y excepciones, incluidas determinadas obligaciones legales de conservación y el ejercicio o defensa de reclamaciones. Documentar la base jurídica, la finalidad y los plazos aplicables; obtener asesoramiento jurídico cuando la decisión dependa de la jurisdicción o del sector.
 
 Ejemplos prácticos
 
 - SQL integridad: `CREATE TABLE orders (... FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE CASCADE, email VARCHAR NOT NULL UNIQUE, total DECIMAL CHECK (total >= 0))`.
 - Retención por tiempo: tabla particionada por mes y `DELETE FROM events WHERE created_at < now() - interval '90 days'` como job programado, o `DROP PARTITION` para particiones antiguas.
 - GDPR derecho al olvido: script que anonimiza o borra datos de un `user_id` al recibir solicitud de supresión, salvo obligación legal de retención (facturas, contratos).
-- Borrado seguro: `shred`/sobrescritura de medios, criptoborrado (destruir la clave de cifrado), políticas NIST SP 800-88.
+- Sanitización de soportes: seleccionar y validar el método según el tipo de medio, la sensibilidad de los datos y la política aplicable, tomando como referencia NIST SP 800-88 Rev. 2 y los estándares que esta recomienda.
 - Clasificación y acceso: Row Level Security en PostgreSQL; cifrado de datos sensibles.
 - Backup: `pg_dump` diario + backup semanal completo, retención de backups 30 días, prueba de restauración trimestral.
 - Archiving: mover filas antiguas a tabla de historial o almacenamiento frío (S3 Glacier) antes de eliminar de la tabla operativa.

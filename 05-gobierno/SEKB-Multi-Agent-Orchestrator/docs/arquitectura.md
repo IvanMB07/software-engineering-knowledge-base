@@ -4,12 +4,15 @@ ambitos: [arquitectura, ia, gestion]
 estado: draft
 fuentes:
   - "[[OpenCode Documentation]]"
-  - "[[SEKB Especificación de la biblioteca]]"
 ---
 
 # Arquitectura del SEKB Multi-Agent Orchestrator
 
 > **Alcance de implementación:** este documento describe la arquitectura objetivo del orquestador. El ejecutor PowerShell disponible es heredado: procesa tareas secuencialmente y todavía no implementa una fase independiente `finalaudit`. La delegación nativa de OpenCode sigue su contrato en `.opencode/agents/` y en el esquema de trazabilidad.
+
+## Referencias internas
+
+- [[01-fase1-especificacion]] — especificación técnica del orquestador.
 
 ## Visión general
 

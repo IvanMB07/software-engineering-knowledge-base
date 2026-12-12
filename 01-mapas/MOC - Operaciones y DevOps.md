@@ -1,6 +1,6 @@
 ---
 tipo: map
-ambitos: [devops, operaciones]
+ambitos: [devops, devops]
 estado: draft
 ---
 

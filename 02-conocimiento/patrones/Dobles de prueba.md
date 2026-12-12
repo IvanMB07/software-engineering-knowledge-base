@@ -3,10 +3,10 @@ tipo: pattern
 ambitos: [calidad, testing]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - Gerard Meszaros, "xUnit Test Patterns: Refactoring Test Code" (Addison-Wesley, 2007)
-  - Martin Fowler, "Mocks Aren't Stubs" (martinfowler.com, 2007)
-  - ISTQB CTFL, Certified Tester Foundation Level
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Meszaros 2007 - xUnit Test Patterns]]"
+  - "[[Fowler 2007 - Mocks Aren't Stubs]]"
+  - "[[ISTQB Foundation Level]]"
 ---
 
 # Dobles de prueba

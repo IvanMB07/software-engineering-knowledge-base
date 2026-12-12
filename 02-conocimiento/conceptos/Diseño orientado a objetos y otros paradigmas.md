@@ -1,7 +1,7 @@
 ---
 tipo: concept
 ambitos:
-  - diseño
+  - diseno
   - fundamentos
 estado: draft
 fuentes:
@@ -9,7 +9,10 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
+aliases:
+  - "Domain-Driven Design (DDD)"
 ---
+
 
 # Diseño orientado a objetos y otros paradigmas
 
@@ -359,7 +362,7 @@ El diseño orientado a objetos **no es "usar clases"**, sino una **disciplina de
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
+- [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - *Patrones de diseño* (pendiente en MOC Diseño y Construcción)

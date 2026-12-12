@@ -3,23 +3,19 @@ tipo: architecture
 ambitos: [datos, arquitectura, distribuidos]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1471 - Arquitectura de sistemas]]
-  - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - Martin Kleppmann, "Designing Data-Intensive Applications" (O'Reilly, 2017) — cap. 5 y 6
-  - Eric Brewer, "Towards Robust Distributed Systems" (PODC 2000) — teorema CAP; PACELC
-  - Amazon, "Dynamo: Amazon's Highly Available Key-value Store" (SOSP 2007)
-  - Google, "Spanner: Google's Globally Distributed Database" (OSDI 2012)
-  - Documentación oficial: PostgreSQL, MongoDB, Redis, Cassandra, Elasticsearch, MySQL
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[Brewer 2000 - Towards Robust Distributed Systems]]"
+  - "[[DeCandia et al 2007 - Dynamo]]"
+  - "[[Corbett et al 2012 - Spanner]]"
 ---
 
 # Replicación y particionamiento
 
 Contexto
 
-Replicación y particionamiento son decisiones de arquitectura de datos distribuidos. La replicación copia datos en varios nodos para disponibilidad, tolerancia a fallos y escalado de lectura; el particionamiento (sharding) divide los datos entre nodos para escalado de escritura y almacenamiento. Ambas se combinan habitualmente (particiones, cada una replicada) y plantean trade-offs de consistencia, disponibilidad y latencia (CAP/PACELC).
+Replicación y particionamiento son decisiones de arquitectura de datos distribuidos. La replicación copia datos en varios nodos para disponibilidad, tolerancia a fallos y escalado de lectura; el particionamiento (sharding) divide los datos entre nodos para escalado de escritura y almacenamiento. Ambas se combinan habitualmente (particiones, cada una replicada) y plantean trade-offs de consistencia, disponibilidad y latencia. CAP se refiere a las decisiones que aparecen durante una partición de red: para las operaciones afectadas, un sistema no puede mantener simultáneamente consistencia fuerte y disponibilidad total. PACELC amplía el análisis al coste de latencia y consistencia también cuando no hay partición.
 
 Estructura y componentes
 
@@ -35,7 +31,7 @@ Transacciones y consistencia entre particiones y réplicas: transacciones de una
 
 Atributos de calidad
 
-Disponibilidad y tolerancia a fallos (ISO/IEC 25010 fiabilidad): la replicación permite seguir operando ante caída de un nodo. Consistencia y correción de datos: afectada por el modo de replicación y el nivel de quorum. Eficiencia de desempeño: escalado de lectura mediante réplicas, escalado de escritura mediante particionamiento. Latencia: afectada por replicación síncrona y consultas scatter-gather entre particiones.
+Disponibilidad y tolerancia a fallos (ISO/IEC 25010 fiabilidad): la replicación permite seguir operando ante caída de un nodo. Consistencia y corrección de datos: dependen del protocolo de replicación, el modelo de lectura/escritura, el quorum y las garantías ofrecidas por el motor. Eficiencia de desempeño: escalado de lectura mediante réplicas, escalado de escritura mediante particionamiento. Latencia: afectada por replicación síncrona y consultas scatter-gather entre particiones.
 
 Decisiones y restricciones
 

@@ -10,6 +10,7 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
+
 # Problema, necesidad y oportunidad
 
 El **problema** es una situación insatisfactoria que alguien quiere cambiar. La **necesidad** es la capacidad o condición que permitiría resolver ese problema. La **oportunidad** es la posibilidad de crear valor abordando esa necesidad con una solución de software.

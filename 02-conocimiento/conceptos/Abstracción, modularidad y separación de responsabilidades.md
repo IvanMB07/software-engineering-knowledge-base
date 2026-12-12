@@ -3,7 +3,7 @@ tipo: principle
 ambitos:
   - fundamentos
   - arquitectura
-  - diseño
+  - diseno
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -11,6 +11,7 @@ fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Abstracción, modularidad y separación de responsabilidades
 
@@ -300,18 +301,18 @@ class EmailNotificationService implements NotificationService { ... }
 **Abstracción, modularidad y separación de responsabilidades no son "buenas prácticas" opcionales: son la ingeniería misma.** Sin ellas, el software escala en líneas de código pero colapsa en complejidad cognitiva. Con ellas, cada pieza cabe en la cabeza de un desarrollador, se prueba en aislamiento, evoluciona sin romper el resto, y permite que equipos crezcan sin colisionar. El costo inicial de diseñar buenas abstracciones y fronteras se paga exponencialmente en mantenibilidad, testabilidad y capacidad de cambio durante toda la vida del sistema.
 
 ## Enlaces
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
 - [[Ciclo de vida y proceso de desarrollo]]
 - [[Sistemas, componentes e interfaces]]
 - [[Cohesión y acoplamiento]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-- [[patrones-de-diseno|Patrones de diseño]]
-- [[principios-de-diseno|Principios de diseño]]
-- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
-- [[refactorizacion|Refactorización]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[Patrones de diseño]]
+- [[Principios de diseño]]
+- [[Decisiones arquitectónicas y ADR]]
+- [[Refactorización]]
 - [[Stakeholders y usuarios]]
 - [[Requisitos funcionales y no funcionales]]
 - [[Historias de usuario y casos de uso]]

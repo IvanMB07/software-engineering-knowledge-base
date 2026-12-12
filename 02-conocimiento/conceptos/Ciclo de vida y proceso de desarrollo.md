@@ -10,6 +10,7 @@ fuentes:
   - "[[CMMI v2.0 - Marco de madurez]]"
 ---
 
+
 # Ciclo de vida y proceso de desarrollo
 
 El **ciclo de vida del software (SDLC, Software Development Life Cycle)** es la secuencia de fases, actividades y decisiones que transforma una necesidad o problema en un producto de software operativo y mantenible. El **proceso de desarrollo** es el conjunto organizado de prácticas, roles, artefactos y criterios que gobiernan cómo se ejecuta ese ciclo en un proyecto concreto.

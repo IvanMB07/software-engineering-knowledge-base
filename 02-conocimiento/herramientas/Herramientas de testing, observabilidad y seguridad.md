@@ -1,29 +1,27 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "calidad"]
+ambitos: [herramientas, calidad]
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría de múltiples herramientas de testing, observabilidad y seguridad
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[OWASP - Open Web Application Security Project]]
-  - [[OpenTelemetry Documentation]]
-  - [[Prometheus Documentation]]
-  - [[Grafana Documentation]]
-  - [[Jest Documentation]]
-  - [[Playwright Documentation]]
-  - [[HashiCorp Vault Documentation]]
-  - [[Snyk Documentation]]
-  - [[OWASP ZAP Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[OWASP ZAP Documentation]]"
+  - "[[OpenTelemetry Documentation]]"
+  - "[[Prometheus Documentation]]"
+  - "[[Grafana Documentation]]"
+  - "[[Jest Documentation]]"
+  - "[[Playwright Documentation]]"
+  - "[[HashiCorp Vault Documentation]]"
+  - "[[Snyk Documentation]]"
 ---
+
 
 # Herramientas de testing, observabilidad y seguridad
 
 ## Propósito
 
-Este concepto agrupa tres familias de herramientas que garantizan que el software sea **correcto, visible y seguro** a lo largo de su ciclo de vida:
+Este concepto agrupa tres familias de herramientas que ayudan a evaluar la corrección, comprender el comportamiento en ejecución y gestionar riesgos de seguridad a lo largo del ciclo de vida:
 
 1. **Herramientas de testing:** verifican que el software cumple sus requisitos y funciona correctamente (pruebas unitarias, de integración, de extremo a extremo, de rendimiento, de seguridad).
 2. **Herramientas de observabilidad:** permiten entender el estado interno de un sistema en ejecución a partir de los datos que genera (logs, métricas, trazas) para detectar, diagnosticar y resolver problemas en producción.
@@ -84,7 +82,7 @@ on: [push, pull_request]
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -107,19 +105,18 @@ on: [push, pull_request]
 
 jobs:
   sast:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: github/codeql-action/init@v3
-        with: { languages: javascript }
+        with: { languages: javascript-typescript }
       - uses: github/codeql-action/analyze@v3
   sca:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: snyk/actions/node@master
-        env:
-          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+      # Integrar la CLI o acción oficial de Snyk fijada a una versión verificada o SHA completo.
+      # Inyectar SNYK_TOKEN desde el gestor de secretos del entorno.
 ```
 
 ### 3. Observabilidad en producción
@@ -138,7 +135,7 @@ Los dashboards en **Grafana** muestran:
 
 ### 4. Seguridad de la cadena de suministro
 
-- `npm audit` en cada build falla si hay vulnerabilidades críticas.
+- `npm audit` puede ejecutarse en cada build; los umbrales de bloqueo deben definirse por política, severidad, explotabilidad y contexto.
 - `trivy` escanea la imagen Docker antes de subirla al registro.
 - Los secretos de conexión a la base de datos se almacenan en **HashiCorp Vault** e inyectan en Kubernetes mediante el Vault Agent injector.
 
@@ -153,7 +150,7 @@ Los dashboards en **Grafana** muestran:
 6. Shift-left testing: desplazar pruebas temprano en el ciclo de vida.
 
 **Observabilidad:**
-1. Instrumentación consistente: todos los servicios emiten logs estructurados, métricas estandarizadas y trazas con contexto de propagación.
+1. Instrumentación consistente: los servicios críticos emiten las señales necesarias (logs, métricas y trazas) con contexto de propagación, según sus objetivos de observabilidad.
 2. Logs estructurados: evitar texto libre difícil de parsear.
 3. Métricas con dimensiones: incluir etiquetas para segmentar y filtrar.
 4. Alertas basadas en SLO.
@@ -179,7 +176,7 @@ Los dashboards en **Grafana** muestran:
 
 ## Alternativas
 
-- **Pruebas manuales únicamente:** válido para proyectos muy pequeños, pero no escalable ni reproducible.
+- **Pruebas manuales como único mecanismo:** pueden ser útiles para exploración, usabilidad y aceptación; por sí solas ofrecen poca repetibilidad para regresiones y deben complementarse según el riesgo con automatización.
 - **Monitorización básica sin observabilidad:** alertas predefinidas sin capacidad de investigación de causa raíz.
 - **Plataformas comerciales de observabilidad unificada (Datadog, New Relic, Dynatrace):** menor esfuerzo de integración, pero costo de licencia y vendor lock-in.
 - **Servicios gestionados de cloud (AWS CloudWatch, Azure Monitor, Google Cloud Operations):** integración nativa con el proveedor, menor portabilidad.

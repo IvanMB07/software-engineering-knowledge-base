@@ -1,7 +1,7 @@
 ---
 tipo: concept
 ambitos:
-  - diseño
+  - diseno
   - fundamentos
 estado: draft
 fuentes:
@@ -11,6 +11,7 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Modelado y diseño de software
 
@@ -215,7 +216,7 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[Cohesión y acoplamiento]]
 - [[Inmutabilidad]]
 - [[Sistemas, componentes e interfaces]]
-- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
+- [[Qué es arquitectura y qué decisiones incluye]]
 - [[Complejidad y gestión de la complejidad]]
 - *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
 - *Principios de diseño* (pendiente en MOC Diseño y Construcción)

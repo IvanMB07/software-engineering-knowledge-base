@@ -5,11 +5,11 @@ ambitos:
   - metodologias
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[IEEE 1074 - Procesos de ciclo de vida del software]]
-  - [[CMMI v2.0 - Marco de madurez]]
-  - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
 
 # Ciclo de desarrollo y modelos de proceso
@@ -37,7 +37,7 @@ El alcance abarca la elección del modelo de ciclo de vida, su documentación en
 
 1. **Definir antes de ejecutar**: elegir el modelo de ciclo de vida y documentarlo en el *SDP* o *Team Working Agreement* antes de escribir código ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
 2. **Adaptar al riesgo y contexto** (*tailoring*): la profundidad de cada proceso es proporcional al riesgo del proyecto ([[ISO-IEC 12207 - Ciclo de vida del software]]).
-3. **Criterios de entrada y salida explícitos**: cada fase tiene *entry criteria* y *exit criteria* (Definition of Ready / Definition of Done) que impiden avanzar sin calidad ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
+3. **Criterios de entrada y salida explícitos**: cada fase tiene *entry criteria* y *exit criteria* (Definition of Ready / Definition of Done) que ayudan a evaluar si existen condiciones suficientes para avanzar ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
 4. **Retroalimentación y mejora continua**: inspeccionar el proceso y adaptarlo (retrospectivas, gate reviews, *process improvement* en CMMI).
 5. **Trazabilidad bidireccional**: requisitos ↔ diseño ↔ código ↔ pruebas ↔ operación ([[ISO-IEC 12207 - Ciclo de vida del software]]).
 
@@ -68,7 +68,7 @@ Por fase o modelo:
 
 ## Limitaciones
 
-- **El proceso no sustituye al juicio**: un modelo rígido mal aplicado genera burocracia y lento tiempo de mercado; el *tailoring* al riesgo es obligatorio ([[ISO-IEC 12207 - Ciclo de vida del software]]).
+- **El proceso no sustituye al juicio**: un modelo rígido mal aplicado genera burocracia y lento tiempo de mercado; el *tailoring* permite adaptar el proceso al riesgo y al contexto ([[ISO-IEC 12207 - Ciclo de vida del software]]).
 - **No elimina el riesgo**: los gates y criterios de entrada/salida reducen el riesgo, pero no lo anulan (requisitos erróneos validados temprano siguen siendo errores).
 - **Overhead en proyectos pequeños**: ceremonias y documentación pueden no amortizarse en iniciativas de 1-2 semanas; usar el modelo más ligero que aporte valor.
 - **Requiere disciplina y herramientas**: sin un SDP vivo, métricas y trazabilidad bidireccional, el modelo queda en letra muerta.
@@ -88,7 +88,7 @@ Una startup de tecnología financiera necesita lanzar una app de pagos móvil en
 - **Product Owner / stakeholders**: definen y priorizan requisitos; validan en los puntos de control.
 - **Equipo de desarrollo**: ejecuta las fases del ciclo (diseño, construcción, pruebas) y aplica Definition of Done.
 - **Scrum Master / líder de proceso**: facilita ceremonias, elimina impedimentos y vela por el cumplimiento del modelo elegido.
-- **Arquitecto / técnico líder**: define la arquitectura base y asegura trazabilidad entre requisitos, diseño y código.
+- **Arquitecto / técnico líder**: define o facilita la arquitectura base y contribuye a la trazabilidad entre requisitos, diseño y código.
 - **QA / pruebas**: verifica calidad en cada gate y valida cumplimiento de criterios de salida.
 - **Auditor / cumplimiento**: revisa trazabilidad y alineación con regulaciones aplicables.
 

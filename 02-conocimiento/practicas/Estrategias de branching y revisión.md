@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["herramientas", "gestion"]
+ambitos: [herramientas, gestion]
 estado: draft
 fuentes:
   - "[[Atlassian Comparing Workflows]]"
@@ -8,11 +8,12 @@ fuentes:
   - "[[Trunk Based Development]]"
 ---
 
+
 # Estrategias de Branching y Revisión
 
 ## Objetivo
 
-Definir cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código, garantizando que solo cambios revisados y probados lleguen a producción.
+Definir cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código y ayudan a que los cambios se revisen y prueben antes de su despliegue.
 
 ## Estrategias de Branching
 
@@ -20,7 +21,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 - **Estructura**: Rama `main` como única rama de producción
 - **Flujo**: Crea rama desde main → implementa → abre PR → revisa → mergea a main → despliega
 - **Cuándo usar**: Equipos que despliegan frecuentemente, aplicaciones web, SaaS
-- **Ventajas**: Simple, rápido, main siempre desplegable
+- **Ventajas**: Simple y rápido; favorece mantener main en estado desplegable mediante cambios pequeños, CI y rollback.
 
 ### GitFlow
 - **Estructura**: `main` (producción), `develop` (integración), `feature/*`, `release/*`, `hotfix/*`
@@ -94,7 +95,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 
 Equipo de 6 desarrolladores con GitHub Flow:
 
-1. `main` es la rama de producción, siempre desplegable
+1. `main` es la rama principal que el equipo procura mantener desplegable mediante CI, protección de rama y cambios pequeños.
 2. Cada funcionalidad va en rama `feature/descripcion-corta`
 3. PR requiere al menos 2 aprobaciones para cambios a `main`
 4. CI ejecuta: lint, tests unitarios, tests de integración, análisis de seguridad

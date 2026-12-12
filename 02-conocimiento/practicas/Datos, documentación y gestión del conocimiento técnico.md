@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - datos
+ambitos: [ia, datos]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
@@ -13,6 +10,9 @@ fuentes:
   - "[[Nygard - Documenting Architecture Decisions]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Datos, documentación y gestión del conocimiento técnico con IA

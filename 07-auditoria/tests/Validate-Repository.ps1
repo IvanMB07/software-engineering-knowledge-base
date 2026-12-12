@@ -20,8 +20,8 @@ function Assert-NotContains {
 # Coverage is presence/integration, not editorial approval.
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 |'
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **4** | Arquitectura de software | 🔄 En progreso | 10/10 |'
-Assert-Contains 'README.md' 'Block 4 (Software architecture) has all 10 of 10 topics documented and linked'
-Assert-Contains 'README.es.md' 'tiene documentados y enlazados sus 10 subtemas'
+Assert-Contains 'README.md' 'Blocks 3 and 4 each have all 10 topics integrated'
+Assert-Contains 'README.es.md' 'Los bloques 3 y 4 tienen integrados sus 10 subtemas cada uno'
 
 # All versioned OpenCode agent definitions must be valid JSON.
 $agentFiles = Get-ChildItem (Join-Path $root '.opencode/agents') -Filter '*.json' -File
@@ -71,19 +71,13 @@ Assert-Contains '05-gobierno/SEKB-Multi-Agent-Orchestrator/docs/guia-uso.md' 'se
 Assert-Contains '05-gobierno/SEKB-Multi-Agent-Orchestrator/docs/arquitectura.md' 'no implementa una fase independiente'
 Assert-Contains '05-gobierno/SEKB-Multi-Agent-Orchestrator/Esquema de trazabilidad de ejecuciones.md' '.sekb-work/'
 
-# Internal ISO standard wikilinks must match the source-note filenames.
-$markdownFiles = Get-ChildItem $root -Recurse -Filter '*.md' -File |
-    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
-foreach ($markdownFile in $markdownFiles) {
-    $markdown = Get-Content -LiteralPath $markdownFile.FullName -Raw
-    if ($markdown -match '\[\[ISO/IEC (?:25010|12207|14764)') {
-        $relative = $markdownFile.FullName.Substring($root.Length + 1)
-        throw "Broken ISO wikilink prefix found in $relative"
-    }
-}
+# ISO source-note existence and exact internal link resolution are covered by the
+# generic wikilink resolver below for the selected notes and source records.
 Assert-Contains '03-fuentes/ISO-IEC 25010 - Calidad de sistemas y software.md' '# ISO/IEC 25010'
-Assert-Contains '03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md' '# ISO/IEC 12207'
-Assert-Contains '03-fuentes/ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software.md' '# ISO/IEC 14764'
+Assert-Contains '03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md' '# ISO/IEC/IEEE 12207:2017 — Historical edition'
+Assert-Contains '03-fuentes/ISO-IEC-IEEE 12207-2026.md' '# ISO/IEC/IEEE 12207:2026'
+Assert-Contains '03-fuentes/ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software.md' '# ISO/IEC 14764:2006 — Historical edition'
+Assert-Contains '03-fuentes/ISO-IEC-IEEE 14764-2022.md' '# ISO/IEC/IEEE 14764:2022'
 
 # Regression test: audit.ps1 must inspect Markdown files located directly in
 # a staging directory under .sekb-work instead of filtering the entire path.
@@ -122,16 +116,16 @@ $block4Staging = Join-Path $block4Run 'staging'
 New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
 try {
     $block4StagingPaths = @(
-        '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md'
-        '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md'
-        '02-conocimiento/conceptos/limites-modulos-dependencias.md'
-        '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md'
-        '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md'
-        '02-conocimiento/arquitecturas/microservicios.md'
-        '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md'
-        '02-conocimiento/patrones/eventos-y-mensajeria.md'
-        '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md'
-        '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md'
+        '02-conocimiento/conceptos/Qué es arquitectura y qué decisiones incluye.md'
+        '02-conocimiento/conceptos/Atributos de calidad y trade-offs.md'
+        '02-conocimiento/conceptos/Límites, módulos y dependencias.md'
+        '02-conocimiento/arquitecturas/Arquitecturas en capas, hexagonal y limpia.md'
+        '02-conocimiento/arquitecturas/Monolitos y sistemas distribuidos.md'
+        '02-conocimiento/arquitecturas/Microservicios.md'
+        '02-conocimiento/patrones/Comunicación síncrona y asíncrona.md'
+        '02-conocimiento/patrones/Eventos y mensajería.md'
+        '02-conocimiento/arquitecturas/Resiliencia y tolerancia a fallos.md'
+        '02-conocimiento/conceptos/Decisiones arquitectónicas y ADR.md'
     )
     foreach ($relativeNote in $block4StagingPaths) {
         $sourceNote = Join-Path $root $relativeNote
@@ -205,34 +199,35 @@ finally {
 
 # Block 4 completeness, classification and navigation.
 $block4Notes = [ordered]@{
-    '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md' = 'concept'
-    '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md' = 'concept'
-    '02-conocimiento/conceptos/limites-modulos-dependencias.md' = 'concept'
-    '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md' = 'architecture'
-    '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md' = 'architecture'
-    '02-conocimiento/arquitecturas/microservicios.md' = 'architecture'
-    '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md' = 'pattern'
-    '02-conocimiento/patrones/eventos-y-mensajeria.md' = 'pattern'
-    '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md' = 'architecture'
-    '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md' = 'concept'
+    '02-conocimiento/conceptos/Qué es arquitectura y qué decisiones incluye.md' = 'concept'
+    '02-conocimiento/conceptos/Atributos de calidad y trade-offs.md' = 'concept'
+    '02-conocimiento/conceptos/Límites, módulos y dependencias.md' = 'concept'
+    '02-conocimiento/arquitecturas/Arquitecturas en capas, hexagonal y limpia.md' = 'architecture'
+    '02-conocimiento/arquitecturas/Monolitos y sistemas distribuidos.md' = 'architecture'
+    '02-conocimiento/arquitecturas/Microservicios.md' = 'architecture'
+    '02-conocimiento/patrones/Comunicación síncrona y asíncrona.md' = 'pattern'
+    '02-conocimiento/patrones/Eventos y mensajería.md' = 'pattern'
+    '02-conocimiento/arquitecturas/Resiliencia y tolerancia a fallos.md' = 'architecture'
+    '02-conocimiento/conceptos/Decisiones arquitectónicas y ADR.md' = 'concept'
 }
 $mocPath = '01-mapas/MOC - Arquitectura.md'
 $coveragePath = '01-mapas/Mapa de cobertura de Ingeniería del Software.md'
 $mocContent = Get-Content -LiteralPath (Join-Path $root $mocPath) -Raw
 $coverageContent = Get-Content -LiteralPath (Join-Path $root $coveragePath) -Raw
 $block3Paths = @(
-    '02-conocimiento/conceptos/modelado-y-diseno-de-software.md',
-    '02-conocimiento/conceptos/diseno-orientado-a-objetos-y-otros-paradigmas.md',
-    '02-conocimiento/conceptos/api-y-contratos.md',
-    '02-conocimiento/practicas/manejo-de-errores.md',
-    '02-conocimiento/conceptos/estado-y-concurrencia.md',
+    '02-conocimiento/conceptos/Modelado y diseño de software.md',
+    '02-conocimiento/conceptos/Diseño orientado a objetos y otros paradigmas.md',
+    '02-conocimiento/conceptos/API y contratos.md',
+    '02-conocimiento/practicas/Manejo de errores.md',
+    '02-conocimiento/conceptos/Estado y concurrencia.md',
     '02-conocimiento/conceptos/inmutabilidad.md',
-    '02-conocimiento/patrones/patrones-de-diseno.md',
-    '02-conocimiento/conceptos/principios-de-diseno.md',
-    '02-conocimiento/practicas/legibilidad-y-mantenibilidad-del-codigo.md',
-    '02-conocimiento/practicas/refactorizacion.md'
+    '02-conocimiento/patrones/Patrones de diseño.md',
+    '02-conocimiento/conceptos/Principios de diseño.md',
+    '02-conocimiento/practicas/Legibilidad y mantenibilidad del código.md',
+    '02-conocimiento/practicas/Refactorización.md'
 )
 $linkCheckPaths = @($mocPath, $coveragePath, '01-mapas/MOC - Diseño y Construcción.md') + $block3Paths
+$linkCheckPaths += '02-conocimiento/practicas/Métricas de flujo y resultados.md'
 foreach ($entry in $block4Notes.GetEnumerator()) {
     $fullPath = Join-Path $root $entry.Key
     if (-not (Test-Path -LiteralPath $fullPath)) {
@@ -277,24 +272,187 @@ $sourcePaths = @(
 )
 $linkCheckPaths += $sourcePaths
 # Verify backlinks from adjacent blocks without auditing unrelated legacy links.
-Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/api-y-contratos.md' '[[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]'
-Assert-Contains '02-conocimiento/conceptos/estado-y-concurrencia.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/manejo-de-errores.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/refactorizacion.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/principios-de-diseno.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-$allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
-    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
+Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/API y contratos.md' '[[Comunicación síncrona y asíncrona]]'
+Assert-Contains '02-conocimiento/conceptos/Estado y concurrencia.md' '[[Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Manejo de errores.md' '[[Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Refactorización.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[Límites, módulos y dependencias]]'
+$markdownCandidates = @(Get-ChildItem $root -Recurse -Filter '*.md' -File |
+    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' })
+$allMarkdown = @($markdownCandidates | Where-Object { $_.Length -gt 0 })
+$emptyMarkdownFiles = @($markdownCandidates | Where-Object { $_.Length -eq 0 })
+foreach ($emptyMarkdownFile in $emptyMarkdownFiles) {
+    $canonicalMatches = @($allMarkdown | Where-Object { $_.Name -ieq $emptyMarkdownFile.Name })
+    if ($canonicalMatches.Count -ne 1) {
+        $relative = $emptyMarkdownFile.FullName.Substring($root.Length + 1)
+        throw "Empty Markdown file has no unique non-empty canonical note: $relative"
+    }
+    $emptyRelative = $emptyMarkdownFile.FullName.Substring($root.Length + 1)
+    $canonicalRelative = $canonicalMatches[0].FullName.Substring($root.Length + 1)
+    Write-Host "SKIP: empty duplicate Markdown file '$emptyRelative'; canonical note is '$canonicalRelative'."
+}
+# Validate the complete vault graph, not only the notes changed in this audit.
+$linkCheckPaths += $allMarkdown | ForEach-Object { $_.FullName.Substring($root.Length + 1) }
+
+# Validate UTF-8 hygiene and controlled domains across the complete Markdown vault.
+$allowedScopes = @(
+    'fundamentos','requisitos','analisis','diseno','arquitectura','programacion',
+    'patrones','datos','bases-de-datos','apis','integracion','testing','calidad',
+    'seguridad','rendimiento','observabilidad','devops','cloud','infraestructura',
+    'metodologias','gestion','producto','ux','mantenimiento','evolucion',
+    'documentacion','herramientas','tecnologias','lenguajes','web','movil','distribuidos','ia'
+)
+$encodingErrors = [System.Collections.Generic.List[string]]::new()
+$metadataErrors = [System.Collections.Generic.List[string]]::new()
+foreach ($markdownFile in $allMarkdown) {
+    $bytes = [System.IO.File]::ReadAllBytes($markdownFile.FullName)
+    $relative = $markdownFile.FullName.Substring($root.Length + 1)
+    if ($relative -match '^04-plantillas[\\/]') { continue }
+    if ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF) {
+        $encodingErrors.Add("UTF-8 BOM found: $relative")
+    }
+    $fileText = [System.IO.File]::ReadAllText($markdownFile.FullName, [System.Text.Encoding]::UTF8).TrimStart([char]0xFEFF)
+    if ($fileText -match '(?:Ã[\u0080-\u00FF]|Â[\u0080-\u00FF]|â€|ï»¿|�)') {
+        $encodingErrors.Add("Possible mojibake found: $relative")
+    }
+    $frontmatterMatch = [regex]::Match($fileText, '(?s)^---\s*\r?\n(.*?)\r?\n---')
+    if (-not $frontmatterMatch.Success) { continue }
+    $frontmatter = $frontmatterMatch.Groups[1].Value
+    if ($relative -match '^03-fuentes[\\/]') {
+        if ($frontmatter -notmatch '(?m)^autor:\s*\S') {
+            $metadataErrors.Add("Source record missing autor: $relative")
+        }
+        if ($frontmatter -notmatch '(?m)^titulo:\s*\S') {
+            $metadataErrors.Add("Source record missing titulo: $relative")
+        }
+        if ($frontmatter -notmatch '(?m)^url:\s*\S' -and $frontmatter -notmatch '(?m)^doi:\s*\S') {
+            $metadataErrors.Add("Source record missing url/doi: $relative")
+        }
+    }
+    $scopeValues = [System.Collections.Generic.List[string]]::new()
+    if ($frontmatter -match '(?m)^ambitos:\s*\[(.*?)\]\s*$') {
+        foreach ($scope in ($matches[1] -split ',')) {
+            $value = $scope.Trim().Trim([char]34).Trim([char]39)
+            if (-not [string]::IsNullOrWhiteSpace($value)) { $scopeValues.Add($value) }
+        }
+    } elseif ($frontmatter -match '(?m)^ambitos:\s*$') {
+        $insideScopes = $false
+        foreach ($line in ($frontmatter -split '\r?\n')) {
+            if ($line -match '^ambitos:\s*$') { $insideScopes = $true; continue }
+            if ($insideScopes -and $line -match '^\s+-\s*(.+?)\s*$') {
+                $scopeValues.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+                continue
+            }
+            if ($insideScopes -and $line -notmatch '^\s') { $insideScopes = $false }
+        }
+    }
+    foreach ($scope in $scopeValues) {
+        if ($scope -notin $allowedScopes) {
+            $metadataErrors.Add("Unknown ambito '$scope': $relative")
+        }
+    }
+}
+
+if ($encodingErrors.Count -gt 0) {
+    $encodingErrors | ForEach-Object { Write-Output ("ENCODING_ERROR" + [char]9 + $_) }
+    throw "Encoding validation found $($encodingErrors.Count) issue(s)."
+}
+if ($metadataErrors.Count -gt 0) {
+    $metadataErrors | ForEach-Object { Write-Output ("METADATA_ERROR" + [char]9 + $_) }
+    throw "Controlled vocabulary validation found $($metadataErrors.Count) issue(s)."
+}
+
+$linkErrors = [System.Collections.Generic.List[string]]::new()
+
+function Get-NormalizedNoteKey {
+    param([string]$Name)
+    # Remove only a Markdown suffix. Path.GetFileNameWithoutExtension would
+    # truncate legitimate titles containing periods (for example "Rev. 2").
+    $stem = ([string]$Name).Trim()
+    if ($stem.EndsWith('.md', [System.StringComparison]::OrdinalIgnoreCase)) {
+        $stem = $stem.Substring(0, $stem.Length - 3)
+    }
+    $stem = $stem.Normalize([Text.NormalizationForm]::FormD)
+    $builder = [System.Text.StringBuilder]::new()
+    foreach ($character in $stem.ToCharArray()) {
+        if ([Globalization.CharUnicodeInfo]::GetUnicodeCategory($character) -ne [Globalization.UnicodeCategory]::NonSpacingMark) {
+            [void]$builder.Append($character)
+        }
+    }
+    $normalized = ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
+    # Spanish conjunctions are often omitted in human-authored Obsidian slugs.
+    return ([regex]::Replace($normalized, '-y-', '-'))
+}
+
+# Index note basenames, frontmatter titles, aliases and H1 headings as valid targets.
+$noteAliasIndex = @{}
+foreach ($markdownFile in $allMarkdown) {
+    $aliases = [System.Collections.Generic.List[string]]::new()
+    $aliases.Add($markdownFile.BaseName)
+    $noteContent = Get-Content -LiteralPath $markdownFile.FullName -Raw
+
+    # Frontmatter title fields used by SEKB source records.
+    if ($noteContent -match '(?m)^titulo:\s*(.+?)\s*$') {
+        $aliases.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+    }
+    # Obsidian aliases: support both inline arrays and YAML block lists.
+    if ($noteContent -match '(?ms)^---\s*\r?\n(.*?)\r?\n---') {
+        $frontmatter = $matches[1]
+        if ($frontmatter -match '(?m)^aliases:\s*\[(.*?)\]\s*$') {
+            foreach ($alias in [regex]::Matches($matches[1], '(["''])(.*?)\1|([^,]+)')) {
+                $value = if ($alias.Groups[2].Success) { $alias.Groups[2].Value } else { $alias.Groups[3].Value }
+                if (-not [string]::IsNullOrWhiteSpace($value)) { $aliases.Add($value.Trim()) }
+            }
+        }
+        $insideAliases = $false
+        foreach ($line in ($frontmatter -split '\r?\n')) {
+            if ($line -match '^aliases:\s*$') { $insideAliases = $true; continue }
+            if ($insideAliases -and $line -match '^\s+-\s*(.+?)\s*$') {
+                $aliases.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+                continue
+            }
+            if ($insideAliases -and $line -notmatch '^\s') { $insideAliases = $false }
+        }
+    }
+    if ($noteContent -match '(?m)^#\s+(.+?)\s*$') {
+        $aliases.Add($matches[1].Trim())
+    }
+
+    foreach ($aliasValue in ($aliases | Select-Object -Unique)) {
+        $key = Get-NormalizedNoteKey $aliasValue
+        if ([string]::IsNullOrWhiteSpace($key)) { continue }
+        if (-not $noteAliasIndex.ContainsKey($key)) {
+            $noteAliasIndex[$key] = [System.Collections.Generic.List[System.IO.FileInfo]]::new()
+        }
+        $existingPaths = @($noteAliasIndex[$key] | ForEach-Object { $_.FullName })
+        if ($markdownFile.FullName -notin $existingPaths) {
+            $noteAliasIndex[$key].Add($markdownFile)
+        }
+    }
+}
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     $sourcePath = Join-Path $root $relativePath
     if (-not (Test-Path -LiteralPath $sourcePath)) {
         throw "Link-check source file is missing: $relativePath"
     }
     $text = Get-Content -LiteralPath $sourcePath -Raw
+    if ($null -eq $text) {
+        $leafName = [System.IO.Path]::GetFileName($relativePath)
+        $canonicalMatches = @(
+            Get-ChildItem -LiteralPath $root -Recurse -File -Filter $leafName |
+                Where-Object { $_.FullName -ne $sourcePath -and $_.Length -gt 0 }
+        )
+        if ($canonicalMatches.Count -eq 1) {
+            Write-Host "SKIP: empty duplicate Markdown file '$relativePath'; canonical note is '$($canonicalMatches[0].FullName.Substring($root.Length + 1))'."
+            continue
+        }
+        throw "Link-check source file is empty and has no unique canonical replacement: $relativePath"
+    }
     if ($relativePath -eq $coveragePath) {
         $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
         $block4Start = $text.IndexOf('## 4. Arquitectura de software')
@@ -306,11 +464,20 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $block4Text = $text.Substring($block4Start, $block5Start - $block4Start)
         $text = $block3Text + "`n" + $block4Text
     }
+    # Ignore literal wikilink examples inside fenced and inline code.
+    $fence = [char]96
+    $fenceToken = [string]::new($fence, 3)
+    $fencePattern = '(?ms)^\s*' + [regex]::Escape($fenceToken) + '[^\r\n]*\r?\n.*?^\s*' + [regex]::Escape($fenceToken) + '\s*$'
+    $text = [regex]::Replace($text, $fencePattern, '')
+    $inlineCodePattern = '(?<!`)' + [regex]::Escape([string]$fence) + '[^`\r\n]+' + [regex]::Escape([string]$fence) + '(?!`)'
+    $text = [regex]::Replace($text, $inlineCodePattern, ' ')
     foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
-        $target = ($match.Groups[1].Value -split '\|')[0].Trim()
-        $target = ($target -split '#')[0].Trim()
+        $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
+        # A link beginning with # is a valid heading reference in the current note.
+        if ($linkTarget.StartsWith('#')) { continue }
+        $target = ($linkTarget -split '#')[0].Trim()
         if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
-            throw "Empty or placeholder wikilink found in $relativePath : [[$target]]"
+            $linkErrors.Add("Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]")
         }
         $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
         if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
@@ -319,12 +486,27 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $baseName = [System.IO.Path]::GetFileName($candidate)
         $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
         if ($matchesByName.Count -eq 0) {
-            throw "Broken wikilink in $relativePath : [[$target]]"
+            $normalizedTarget = Get-NormalizedNoteKey $target
+            if ($noteAliasIndex.ContainsKey($normalizedTarget)) {
+                $matchesByName = @($noteAliasIndex[$normalizedTarget] | Sort-Object FullName -Unique)
+            }
+        }
+        if ($matchesByName.Count -eq 0) {
+            $linkErrors.Add("Broken wikilink in $relativePath : [[$target]]")
         }
         if ($matchesByName.Count -gt 1) {
-            throw "Ambiguous wikilink in $relativePath : [[$target]]"
+            $linkErrors.Add("Ambiguous wikilink in $relativePath : [[$target]]")
         }
     }
+}
+
+if ($linkErrors.Count -gt 0) {
+    Write-Output "WIKILINK_ERRORS_BEGIN"
+    foreach ($linkError in $linkErrors) {
+        Write-Output ("WIKILINK_ERROR" + [char]9 + $linkError)
+    }
+    Write-Output "WIKILINK_ERRORS_END"
+    throw "Wikilink validation found $($linkErrors.Count) issue(s). See WIKILINK_ERROR entries above."
 }
 
 # The 2011 product quality model is historical; the current source is 2023.

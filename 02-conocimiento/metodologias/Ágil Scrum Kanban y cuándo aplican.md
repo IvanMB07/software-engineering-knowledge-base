@@ -5,12 +5,17 @@ ambitos:
   - metodologias
 estado: draft
 fuentes:
-  - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-  - [[Cohn - User Stories Applied (2004)]]
-  - [[Cockburn - Writing Effective Use Cases (2000)]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[CMMI v2.0 - Marco de madurez]]
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[Cohn - User Stories Applied (2004)]]"
+  - "[[Cockburn - Writing Effective Use Cases (2000)]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[Manifesto for Agile Software Development]]"
+  - "[[Scrum Guide 2020]]"
+  - "[[Kanban Guide May 2025]]"
+aliases:
+  - "Metodologías ágiles vs predictivas"
 ---
 
 # Ágil, Scrum, Kanban y cuándo aplican
@@ -23,7 +28,7 @@ Entregar valor temprano y frecuentemente mediante marcos ágiles ligeros, acepta
 
 **Ágil (Agile)** es un conjunto de valores y principios plasmados en el *Manifiesto Ágil* (2001): individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación de contratos; respuesta al cambio sobre seguimiento de un plan.
 
-**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* (típicamente 1-4 semanas), con roles definidos (*Product Owner*, *Scrum Master*, equipo de desarrollo), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
+**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* (típicamente 1-4 semanas), con tres responsabilidades (*Product Owner*, *Scrum Master* y *Developers*), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
 
 **Kanban** es un método de gestión de trabajo basado en visualizar el flujo (*kanban board*), limitar el trabajo en curso (*WIP limits*) y mejorar continuamente el *lead time* y *cycle time*, sin iteraciones fijas ni roles obligatorios.
 
@@ -50,7 +55,7 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 - **Transparencia**: artefactos visibles para todos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
 - **Inspección**: revisar el progreso y el producto en *Sprint Review* y *Retrospective*.
 - **Adaptación**: ajustar el backlog y el proceso según lo inspeccionado.
-- **Time-boxing**: todos los eventos tienen duración máxima fija.
+- **Time-boxing**: los eventos Scrum tienen timeboxes definidos; el Daily Scrum dura 15 minutos.
 - **Autoorganización**: el equipo decide cómo hacer el trabajo, no se le asignan tareas.
 
 ### Principios clave de Kanban
@@ -66,7 +71,7 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 | Dimensión | Scrum | Kanban | Scrumban (híbrido) |
 |-----------|-------|--------|--------------------|
 | **Cadencia** | Sprints fijos (1-4 sem) | Flujo continuo, sin iteraciones | Sprints opcionales + flujo Kanban |
-| **Roles** | PO, SM, Equipo (obligatorios) | No hay roles obligatorios | Roles Scrum opcionales |
+| **Responsabilidades** | Product Owner, Scrum Master y Developers | No prescribe roles específicos | Depende del diseño híbrido |
 | **Cambios mid-sprint** | No (backlog del sprint congelado) | Sí, en cualquier momento | Según política del equipo |
 | **Métrica principal** | Velocity (SP por sprint) | Lead time, Cycle time, Throughput | Combinación |
 | **Planning** | Sprint Planning al inicio de cada sprint | Bajo demanda (cuando hay capacidad) | Híbrido |
@@ -87,7 +92,7 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 - **Scrum no encaja en proyectos muy cortos**: el overhead de ceremonias no se amortiza en iniciativas de 1-2 semanas.
 - **Sprints fijos chocan con prioridades inestables**: si los requisitos cambian varias veces por semana, Kanban es más adecuado.
 - **Kanban no impone cadencia de entrega**: equipos sin disciplina pueden dilatar los entregables sin fecha fija.
-- **Ningún marco ágil compensa prácticas técnicas débiles**: sin integración continua ni pruebas automáticas, la velocidad decae cuanto más se escala.
+- **Los marcos ágiles no sustituyen las prácticas técnicas**: sin integración continua ni pruebas adecuadas, aumenta el riesgo de regresiones y el coste de coordinación al crecer el producto y el equipo.
 - **Requiere stakeholders disponibles y un Product Owner empoderado**: sin decisiones oportunas, el backlog se estanca.
 - **Escalar a varios equipos requiere frameworks adicionales**: SAFe, LeSS o Scrum of Scrums; Scrum y Kanban por sí solos no se escalan solos.
 

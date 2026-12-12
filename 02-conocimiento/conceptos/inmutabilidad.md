@@ -1,7 +1,7 @@
 ---
 tipo: principle
 ambitos:
-  - diseño
+  - diseno
   - calidad
   - patrones
 estado: draft
@@ -11,6 +11,7 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
+
 
 # Inmutabilidad
 

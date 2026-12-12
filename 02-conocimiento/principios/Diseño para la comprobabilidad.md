@@ -1,10 +1,14 @@
 ---
 tipo: principle
-ambitos:
-  - calidad
-  - diseno
+ambitos: [calidad, diseno]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[Meszaros 2007 - xUnit Test Patterns]]"
 ---
+
 
 # Diseño para la comprobabilidad
 

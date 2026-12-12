@@ -1,12 +1,18 @@
 ---
 tipo: procedure
-ambitos: ["operaciones", "devops", "seguridad"]
+ambitos:
+  - devops
+  - infraestructura
+  - seguridad
 estado: draft
 fuentes:
-  - "[[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]"
-  - "[[ISO/IEC 27035 - Information security incident management]]"
+  - "[[NIST SP 800-61 Rev. 3]]"
+  - "[[NIST SP 800-61 Rev. 2]]"
+  - "[[ISO-IEC 27035]]"
+  - "[[GDPR - Reglamento General de Protección de Datos]]"
   - "[[CIS Critical Security Controls - Control 17: Incident Response]]"
 ---
+
 
 # Registro Seguro y Respuesta a Incidentes
 
@@ -26,17 +32,17 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 ### Principios Fundamentales
 
 #### 1. No Exponer Datos Sensibles en Logs
-- Nunca logar contraseñas, tokens, claves API, PII (Personally Identifiable Information)
-- Filtrar o masked datos sensibles antes de escribir en logs
-- Usar placeholders genéricos en lugar de valores reales
+- No registrar contraseñas, tokens de autenticación, claves API, claves privadas ni secretos.
+- Minimizar los datos personales en los logs; cuando exista una necesidad justificada, utilizar identificadores seudónimos y controles de acceso, retención y auditoría.
+- Filtrar o enmascarar datos sensibles antes de escribirlos en logs y evitar incluir payloads completos por defecto.
 
 #### 2. Formato Estructurado
-- Logs en formato JSON para facilitar parsing y análisis
-- Campos consistentes en toda la aplicación
-- Incluir metadatos útiles: timestamp, nivel, servicio, request ID
+- Preferir logs estructurados (JSON es una opción habitual) para facilitar su procesamiento.
+- Mantener campos y niveles consistentes en toda la aplicación.
+- Incluir metadatos útiles y minimizados: timestamp, nivel, servicio y request/correlation ID.
 
 #### 3. Niveles de Severidad
-- **DEBUG**: Información detallada para desarrollo (nunca en producción con datos sensibles)
+- **DEBUG**: Información detallada para diagnóstico; si se habilita en producción, limitar alcance, acceso y retención, y excluir secretos y datos sensibles.
 - **INFO**: Eventos normales de operación
 - **WARN**: Situaciones inusuales pero no críticas
 - **ERROR**: Fallos de operación que afectan funcionalidad
@@ -53,7 +59,7 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 - Identificadores de request/correlation ID para rastrear flujos distribuidos
 - Identificación de servicio/instancia para microservicios
 
-### Qué Nunca Debe Ir en un Log
+### Datos que deben excluirse de los logs
 
 - Contraseñas y credenciales en texto plano
 - Números de tarjetas de crédito o CNPJ/CPF
@@ -131,7 +137,7 @@ app.use((err, req, res, next) => {
     stack: process.env.NODE_ENV === 'development' ? err.stack : undefined
   }, 'Error occurred');
   
-  // Nunca enviar stack trace al cliente
+  // No exponer stack traces ni detalles internos al cliente
   res.status(500).json({ error: 'Internal server error' });
   next();
 });
@@ -190,51 +196,33 @@ async def logging_middleware(request: Request, call_next):
 
 ## Respuesta a Incidentes (Incident Response)
 
-### Marco Estructurado (NIST SP 800-61 Rev. 2)
+### Referencia vigente: NIST SP 800-61 Rev. 3
 
-El marco NIST define cuatro fases principales:
+NIST SP 800-61 Rev. 3 sustituye a la Rev. 2 e integra la respuesta a incidentes en la gestión del riesgo de ciberseguridad del NIST Cybersecurity Framework 2.0. Es la referencia principal para orientación vigente; el ciclo clásico de la Rev. 2 se conserva a continuación como modelo histórico y operativo.
+
+### Ciclo clásico de cuatro fases (NIST SP 800-61 Rev. 2, histórico)
 
 #### 1. Preparation (Preparación)
-- Políticas y procedimientos de respuesta a incidentes
-- Capacitación del equipo de respuesta
-- Herramientas y acceso necesario pre-configurado
-- Mapas de activos y dependencias críticas
-- Listas de contacto establecidas
+- Definir políticas, procedimientos, roles y criterios de escalado.
+- Capacitar al equipo y preparar herramientas, accesos y contactos.
+- Mantener inventarios de activos, servicios y dependencias críticas.
 
-#### 2. Identification (Identificación)
-- Detección y reconocimiento de incidentes
-- Clasificación por severidad e impacto
-- Determinación del alcance y afectados
-- Preservación de evidencias forenses
-- Activación del plan de respuesta
+#### 2. Detection and Analysis (Detección y análisis)
+- Detectar y validar señales de actividad sospechosa.
+- Clasificar el incidente según impacto, alcance y criticidad.
+- Preservar evidencias y documentar la cronología de decisiones.
+- Determinar sistemas, identidades y datos potencialmente afectados.
 
-#### 3. Containment (Contención)
-- Acciones inmediatas para limitar el daño
-- Aislamiento de sistemas afectados
-- Preservación de evidencias durante el containment
-- Decisión: containment a corto plazo vs. largo plazo
-- Comunicación interna y externa según sea necesario
+#### 3. Containment, Eradication and Recovery (Contención, erradicación y recuperación)
+- Contener el impacto mediante aislamiento, segmentación o revocación de credenciales.
+- Erradicar la causa y la persistencia maliciosa; aplicar correcciones y validar su eficacia.
+- Recuperar desde estados conocidos y confiables, comprobar integridad y monitorizar la vuelta al servicio.
+- Preservar logs y evidencias durante todo el proceso; no eliminarlos como parte de la limpieza del sistema.
 
-#### 4. Eradicación (Erradicación)
-- Identificar causa raíz
-- Remover componentes maliciosos o vulnerables
-- Aplicar parches y actualizaciones
-- Limpiar registros y restablecer sistemas afectados
-- Verificar que la amenaza ha sido removida
-
-#### 5. Recovery (Recuperación)
-- Restablecer sistemas operativos de manera segura
-- Monitorear para confirmar estabilidad
-- Validar que funcionalidades regresan al normal
-- Transición gradual de vuelos de recuperación a producción
-- Validación posterior a recuperación
-
-#### 6. Lessons Learned (Lecciones Aprendidas)
-- Análisis post-incidente (Post-mortem)
-- Documentar qué funcionó y qué no
-- Actualizar políticas y procedimientos
-- Mejorar detección y prevención
-- Compartir información con comunidad/ISACs si aplica
+#### 4. Post-Incident Activity (Actividad posterior al incidente)
+- Realizar una revisión posterior sin enfoque punitivo y documentar lecciones aprendidas.
+- Actualizar controles, detecciones, planes y formación.
+- Compartir información con comunidades o ISACs cuando proceda y esté autorizado.
 
 ### Equipo de Respuesta a Incidentes (CSIRT/SOC)
 
@@ -247,37 +235,39 @@ El marco NIST define cuatro fases principales:
 5. **Legal/Compliance**: Asesoramiento legal, notificaciones regulatorias
 6. **HR**: Coordinación si el incidente involucra empleados internos
 
-### Fases Operativas Típicas
+## Flujo Operativo de Ejemplo
 
-#### Fase 1: Detección y Alerta
+Los pasos siguientes son una secuencia operativa ilustrativa que una organización puede adaptar; no constituyen una taxonomía adicional definida por NIST.
+
+#### Paso 1: Detección y Alerta
 - Sistemas de monitoreo alertan sobre actividad sospechosa
 - Analyst review alerts for false positives
 - Confirmar que es un incidente real vs. ruido
 
-#### Fase 2: Análisis Inicial
+#### Paso 2: Análisis Inicial
 - Determinar qué sistemas/ dato están afectados
 - Evaluar el vector de ataque
 - Clasificar severidad (low, medium, high, critical)
 - Asignar prioridad al incidente
 
-#### Fase 3: Contención Temporal
+#### Paso 3: Contención Temporal
 - Aplicar parches temporales si es necesario
 - Cambiar credenciales comprometidas
 - Desactivar funcionalidades afectadas
 - Aislar segmentos de red
 
-#### Fase 4: Contención Permanente
+#### Paso 4: Contención Permanente
 - Decisión de mantener sistemas offline vs. restore
 - Implementar soluciones permanentes
 - Migración a sistemas alternativos si es necesario
 
-#### Fase 5: Recuperación
+#### Paso 5: Recuperación
 - Restore desde backups conocidos-limpios
 - Validar integridad de datos post-restore
 - Monitorear durante ventana de recuperación
 - Gradual retorno a operación normal
 
-#### Fase 6: Post-Incidente
+#### Paso 6: Post-Incidente
 - Reunión de post-mortem (within 1-2 weeks)
 - Documentación completa del incidente
 - Actualización de planes de respuesta
@@ -328,7 +318,7 @@ El marco NIST define cuatro fases principales:
 - CIS Critical Security Controls, Control 17: Incident Response: https://www.ciscontrols.org/
 - OWASP Incident Response: https://owasp.org/www-project-incident-response/
 - SANS Institute Incident Response: https://www.sans.org/incident-handler-diary/
-- GDPR Breach Notification Requirements: https://www.eugdpr.org/article-33.html
+- RGPD, artículos 33 y 34 (notificación de violaciones de seguridad): [[GDPR - Reglamento General de Protección de Datos]]
 
 ## Ejemplo de Aplicación
 
@@ -336,9 +326,9 @@ Para una plataforma SaaS empresarial:
 
 ### Configuración de logging seguro
 
-1. **Log structure**: Todos los logs en JSON con campos: timestamp, level, service, correlation_id, message, user_id (hashteado), endpoint
-2. **Sensitive data filtering**: Middleware que busca y enmascara patrones de tarjetas, tokens, passwords antes de logar
-3. **Log retention**: 90 días en archivos, 1 año en archivo frío (S3 Glacier), indefinitely en SIEM para seguridad
+1. **Log structure**: En este ejemplo se utilizan logs estructurados con timestamp, level, service, correlation_id, message, un identificador de usuario seudónimo y endpoint.
+2. **Sensitive data filtering**: Middleware que excluye secretos y minimiza o enmascara datos personales y financieros antes de registrar eventos.
+3. **Log retention**: Definir plazos diferenciados según finalidad, sensibilidad, requisitos legales y necesidad operativa; evitar retención indefinida sin una base y justificación documentadas.
 4. **Alerting**: Umbrales automáticos: >5 errores 500 en 1 min, tasa de login fallida >100/hr, exportación de datos inusual
 
 ### Plan de respuesta a incidentes

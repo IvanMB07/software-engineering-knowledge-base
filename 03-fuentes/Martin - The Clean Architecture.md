@@ -10,6 +10,8 @@ url: https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.htm
 fecha_publicacion: 2012-08-13
 fecha_consulta: 2026-12-11
 tipo_fuente: primary_article
+aliases:
+  - "Martin, R. C. - Clean Architecture / Agile Software Development"
 ---
 
 # Robert C. Martin — The Clean Architecture

@@ -3,8 +3,7 @@ tipo: practice
 ambitos:
   - requisitos
   - metodologias
-  - ágil
-  - análisis
+  - analisis
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -13,6 +12,7 @@ fuentes:
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
+
 
 # Historias de usuario y casos de uso
 

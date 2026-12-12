@@ -2,7 +2,7 @@
 
 **Run ID:** run-20261211-block11-001  
 **Fecha:** 2026-12-12  
-**Estado:** Completado  
+**Estado:** Integración registrada; revisión editorial independiente pendiente  
 **Ejecutor:** SEKB Orchestrator (agente principal)
 
 ---
@@ -65,7 +65,7 @@ Se han desarrollado e integrado los 9 subtemas pendientes del Bloqueo 11 "IA apl
 
 1. **Revisión manual en Obsidian:** Abrir el vault y verificar que todos los enlaces internos (`[[...]]`) resuelvan correctamente
 2. **MOC - IA aplicada a la Ingeniería del Software:** Verificar que la navegación entre el MOC y las nuevas notas funcione
-3. **Estado del proyecto:** Todos los bloques 1-11 están completos. El repositorio SEKB tiene cobertura completa de todas las 11 áreas definidas en el mapa de cobertura.
+3. **Estado del proyecto:** Los once bloques tienen sus subtemas documentados en el mapa de cobertura. Esto acredita cobertura documental, no aprobación editorial: los bloques 3-11 mantienen revisión editorial pendiente y sus notas nuevas permanecen en `draft`.
 4. **Limpieza final:** Los archivos en `.sekb-work/runs/run-20261211-block11-001/staging/` son evidencia intermedia y pueden conservarse como referencia
 
 ---
@@ -76,3 +76,18 @@ Se han desarrollado e integrado los 9 subtemas pendientes del Bloqueo 11 "IA apl
 - Research files: Eliminados (limpieza post-integración, instrucción del sistema)
 - Staging files: `.sekb-work/runs/run-20261211-block11-001/staging/*.md`
 - Report: `.sekb-work/runs/run-20261211-block11-001/report.md`
+
+---
+
+## Reconciliación de evidencias — 2026-12-12
+
+Este informe conserva el resultado histórico registrado por el orquestador. La inspección del árbol Git confirma que, para esta ejecución, solo se conservan el manifiesto y este informe. Los artefactos referenciados por el manifiesto —`tasks/*/research.md`, `staging/*.md`, `audit.md` y `review.md`— no están presentes en el repositorio.
+
+En consecuencia:
+
+- La integración de las notas sí puede comprobarse por la presencia de los archivos, sus enlaces en los MOC y el mapa de cobertura.
+- Las afirmaciones históricas de PASS de la auditoría de staging y las puntuaciones de revisión que aparecen arriba no pueden reproducirse de forma independiente con los artefactos conservados. Se mantienen como datos históricos declarados, no como resultados verificados en esta revisión.
+- La ejecución CI #654 valida el estado actual del repositorio: sintaxis YAML en 273 archivos Markdown, incluida la detección de claves duplicadas, referencias a fuentes existentes en 95 notas de conocimiento (479 wikilinks), consistencia del repositorio y auditoría estructural de 288 notas y 37 diagramas Mermaid. Estas comprobaciones no evalúan la exactitud semántica ni sustituyen la revisión editorial nota a nota.
+- El estado editorial de las notas sigue siendo `draft` hasta que exista una revisión independiente con evidencia conservada.
+
+La propiedad `evidence_reconciliation` del manifiesto registra esta limitación. No se han cambiado retroactivamente los resultados de las fases históricas.

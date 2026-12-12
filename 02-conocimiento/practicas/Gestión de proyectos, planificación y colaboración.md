@@ -1,16 +1,15 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - gestion
+ambitos: [ia, gestion]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Gestión de proyectos, planificación y colaboración

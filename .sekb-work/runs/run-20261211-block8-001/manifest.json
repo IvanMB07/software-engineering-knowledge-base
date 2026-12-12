@@ -6,7 +6,7 @@
   "block_name": "Entrega, operación y evolución",
   "objective": "Desarrollar los 9 subtemas pendientes del Bloqueo 8: Control de versiones y colaboración, Estrategias de branching y revisión, Build, integración y despliegue continuos, Entornos y configuración, Contenedores e infraestructura como código, Observabilidad: logs, métricas y trazas, Fiabilidad, disponibilidad y recuperación, Gestión de cambios y releases, Incidentes y aprendizaje operativo, respetando la taxonomía, plantillas, estilo, fuentes, navegación y validación del repositorio.",
   "execution_mode": "delegated-agents",
-  "status": "research_complete",
+  "status": "integrated",
   "phases": {
     "research": {
       "status": "completed",
@@ -49,7 +49,10 @@
       "id": "ops-001",
       "title": "Control de versiones y colaboración",
       "type": "practice",
-      "ambitos": ["herramientas", "gestion"],
+      "ambitos": [
+        "herramientas",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -63,10 +66,15 @@
       "id": "ops-002",
       "title": "Estrategias de branching y revisión",
       "type": "practice",
-      "ambitos": ["herramientas", "gestion"],
+      "ambitos": [
+        "herramientas",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["ops-001"],
+      "dependencies": [
+        "ops-001"
+      ],
       "final_path": "02-conocimiento/practicas/Estrategias de branching y revisión.md",
       "review_status": "passed",
       "final_audit_status": "passed",
@@ -77,10 +85,15 @@
       "id": "ops-003",
       "title": "Build, integración y despliegue continuos",
       "type": "procedure",
-      "ambitos": ["operaciones", "devops"],
+      "ambitos": [
+        "operaciones",
+        "devops"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["ops-002"],
+      "dependencies": [
+        "ops-002"
+      ],
       "final_path": "02-conocimiento/procedimientos/Build, integración y despliegue continuos.md",
       "review_status": "passed",
       "final_audit_status": "passed",
@@ -91,7 +104,10 @@
       "id": "ops-004",
       "title": "Entornos y configuración",
       "type": "configuration",
-      "ambitos": ["herramientas", "calidad"],
+      "ambitos": [
+        "herramientas",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -105,7 +121,10 @@
       "id": "ops-005",
       "title": "Contenedores e infraestructura como código",
       "type": "technology",
-      "ambitos": ["tecnologias", "devops"],
+      "ambitos": [
+        "tecnologias",
+        "devops"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -119,7 +138,10 @@
       "id": "ops-006",
       "title": "Observabilidad: logs, métricas y trazas",
       "type": "practice",
-      "ambitos": ["operaciones", "calidad"],
+      "ambitos": [
+        "operaciones",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -133,7 +155,10 @@
       "id": "ops-007",
       "title": "Fiabilidad, disponibilidad y recuperación",
       "type": "architecture",
-      "ambitos": ["arquitectura", "distribuidos"],
+      "ambitos": [
+        "arquitectura",
+        "distribuidos"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -147,10 +172,15 @@
       "id": "ops-008",
       "title": "Gestión de cambios y releases",
       "type": "procedure",
-      "ambitos": ["operaciones", "gestion"],
+      "ambitos": [
+        "operaciones",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["ops-003"],
+      "dependencies": [
+        "ops-003"
+      ],
       "final_path": "02-conocimiento/procedimientos/Gestión de cambios y releases.md",
       "review_status": "passed",
       "final_audit_status": "passed",
@@ -161,15 +191,34 @@
       "id": "ops-009",
       "title": "Incidentes y aprendizaje operativo",
       "type": "practice",
-      "ambitos": ["operaciones", "gestion"],
+      "ambitos": [
+        "operaciones",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["ops-006"],
+      "dependencies": [
+        "ops-006"
+      ],
       "final_path": "02-conocimiento/practicas/Incidentes y aprendizaje operativo.md",
       "review_status": "passed",
       "final_audit_status": "passed",
       "correction_cycles": 0,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json",
+      "report.md"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses are preserved as recorded. The referenced execution artifacts are not present in the repository tree, so the historical research, audit and review results cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }

@@ -1,7 +1,7 @@
 ---
 tipo: principle
 ambitos:
-  - diseño
+  - diseno
   - calidad
   - patrones
 estado: draft
@@ -11,7 +11,10 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
+aliases:
+  - "Principios SOLID"
 ---
+
 
 # Principios de diseño
 
@@ -203,12 +206,12 @@ graph TD
 Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son directrices con juicio contextual. **SOLID proporciona el marco estructural para el diseño orientado a objetos**, **GRASP ofrece patronos más granulares y prácticos de asignación de responsabilidades**, y los **principios de arquitectura (SoC, ocultamiento, DIP) operan a niveles superiores de granularidad y organización del sistema**. La verdadera competencia en diseño de software radica en saber cuándo aplicar cada principio, cuándo combinarlos y cuándo excederse (abstracción prematura, over-engineering). El objetivo no es aplicar todos los principios al pie de la letra, sino usarlos como lentes para evaluar y mejorar la calidad del diseño, equilibrando la necesidad de cambio contra la complejidad introducida. **Un diseño que respeta SRP, DIP y cohesión funcional, pero que evita sobre-aplicar OCP o crear interfaces excesivas, suele ser más mantenible que un diseño "puramente SOLID" que sofoca la productividad.**
 
 ## Enlaces
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 - [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
 
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- [[patrones-de-diseno|Patrones de diseño]]
+- [[Patrones de diseño]]
 - [[api-y-contratos|API y contratos]]
 - [[MOC - Diseño y Construcción]]
-- [[manejo-de-errores|Manejo de errores]]
+- [[Manejo de errores]]

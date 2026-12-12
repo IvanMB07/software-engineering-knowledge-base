@@ -13,6 +13,7 @@ fuentes:
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
+
 # Producto, alcance y valor
 
 El **producto** es el sistema de software (o servicio, o incremento) que se entrega para satisfacer necesidades de *stakeholders*. El **alcance** (*scope*) define **qué está dentro y qué está fuera** del producto: límites funcionales, de calidad, técnicos, temporales y organizativos. El **valor** es el **beneficio neto percibido por los stakeholders** (ingresos, ahorro, riesgo reducido, satisfacción, cumplimiento) medido en resultados (*outcomes*), no en salidas (*outputs*).

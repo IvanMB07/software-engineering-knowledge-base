@@ -1,18 +1,19 @@
 ---
 tipo: architecture
-ambitos: ["arquitectura", "distribuidos"]
+ambitos: [arquitectura, distribuidos]
 estado: draft
 fuentes:
   - "[[Google SRE Book - Reliability]]"
-  - "[[AWS Well-Architected Framework - Reliability]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
   - "[[Chaos Engineering - Principles]]"
 ---
+
 
 # Fiabilidad, Disponibilidad y Recuperación
 
 ## Objetivo
 
-Garantizar que el sistema funcione correctamente bajo condiciones especificadas, esté accesible el mayor tiempo posible, y pueda restaurarse después de una falla.
+Diseñar el sistema para que funcione dentro de condiciones especificadas, mantenga la disponibilidad requerida y pueda recuperarse tras fallos.
 
 ## Fiabilidad (Reliability)
 
@@ -38,7 +39,7 @@ Garantizar que el sistema funcione correctamente bajo condiciones especificadas,
 ### Redundancia
 
 #### Redundanza Activa-Activa
-- Todos los nodos procesan tráfico simultáneamente
+- En una configuración activa-activa, varios nodos procesan tráfico simultáneamente.
 - Balanceador de carga distribuye entre nodos
 - Si un nodo falla, los otros continúan atendiendo
 - Requiere estado sincronizado o estado sin estado (stateless)
@@ -76,7 +77,7 @@ Garantizar que el sistema funcione correctamente bajo condiciones especificadas,
 | Estrategia | RTO | Costo | Descripción |
 |------------|-----|-------|-------------|
 | Backup and Restore | Alto | Bajo | Respaldos regulares, restauración en caso de desastre |
-| Pilot Light | Medio | Medio | Versión mínima siempre en región secundaria |
+| Pilot Light | Medio | Medio | Conjunto mínimo de recursos esenciales preparado en una región secundaria |
 | Warm Standby | Bajo | Medio-alto | Versión reducida pero funcional en región secundaria |
 | Multi-Site Active-Active | Casi cero | Alto | Sistema completo en múltiples regiones simultáneamente |
 

@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - requisitos
+ambitos: [ia, requisitos]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 830 - Especificación de requisitos de software]]"
@@ -14,6 +11,8 @@ fuentes:
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
 ---
 
 # Descubrimiento y análisis de requisitos

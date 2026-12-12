@@ -9,6 +9,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
+
 # Sistemas, componentes e interfaces
 
 Un **sistema** es un conjunto de elementos interrelacionados que trabajan juntos para cumplir un propósito común. En ingeniería de software, el sistema es el todo que entregamos y operamos; los **componentes** son sus partes constituyentes con responsabilidades bien definidas; y las **interfaces** son los contratos que permiten que los componentes colaboren sin conocer sus detalles internos.
@@ -285,8 +286,8 @@ responses:
 La arquitectura de un sistema de software **es, fundamentalmente, el diseño de sus componentes y las interfaces que los conectan**. Una buena descomposición aísla lo que cambia por razones distintas, expone contratos estables y mínimos, y permite que cada parte evolucione sin romper el todo. La interfaz es el *contrato social* entre componentes: si el contrato es claro, estable y testeable, el sistema es mantenible; si es difuso, filtrado o frágil, el sistema se vuelve rígido y frágil.
 
 ## Enlaces
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[Límites, módulos y dependencias]]
+- [[Monolitos y sistemas distribuidos]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
@@ -295,9 +296,9 @@ La arquitectura de un sistema de software **es, fundamentalmente, el diseño de 
 - [[Cohesión y acoplamiento]]
 - [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
 - [[Microservicios]]
-- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
+- [[Comunicación síncrona y asíncrona]]
 - [[eventos-y-mensajeria|Eventos y mensajería]]
-- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
+- [[Decisiones arquitectónicas y ADR]]
 - [[Stakeholders y usuarios]]
 - [[Historias de usuario y casos de uso]]
 - [[Descubrimiento, análisis y especificación de requisitos]]

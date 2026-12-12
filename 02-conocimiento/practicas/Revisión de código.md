@@ -1,16 +1,19 @@
 ---
 tipo: practice
-ambitos:
-  - calidad
-  - diseno
+ambitos: [calidad, diseno]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[Google Engineering Practices - Code Review]]"
 ---
+
 
 # Revisión de código
 
 ## Objetivo
 
-Garantizar que cada cambio integrado al código base cumpla con los estándares de calidad, legibilidad, seguridad y diseño del equipo, mediante una revisión sistemática realizada por uno o más pares antes de la fusión (*merge*). La revisión de código (*code review*, *pull request review*) deteja defectos, propaga conocimiento, homogénea el estilo y protege el sistema contra regresiones y deuda técnica.
+Establecer una revisión sistemática de cambios antes de integrarlos, para evaluar su adecuación a los estándares de calidad, legibilidad, seguridad y diseño del equipo. La revisión de código (*code review*, *pull request review*) ayuda a detectar defectos, compartir conocimiento, mantener coherencia y reducir el riesgo de regresiones y deuda técnica.
 
 ## Cuándo aplicarla
 
@@ -32,7 +35,7 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 
 ## Señales de que funciona
 
-- Los defectos se detectan en la revisión, no en producción ni en el pipeline de CI.
+- La revisión contribuye a detectar defectos antes de la integración y complementa las pruebas automatizadas y el análisis estático; no sustituye a estos controles ni elimina la posibilidad de defectos posteriores.
 - El conocimiento del código se distribuye entre varios miembros del equipo (no hay "solo una persona entiende ese módulo").
 - El estilo y los estándares de diseño son consistentes en todo el código base.
 - Los cambios pequeños se revisan y aprueban rápidamente; los cambios grandes se dividen en PRs más pequeños.

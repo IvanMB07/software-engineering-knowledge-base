@@ -1,16 +1,20 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "frameworks"]
+ambitos: [tecnologias, herramientas]
 estado: draft
-version: ""
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software]]
-  - [[Fowler, M. - Inversion of Control Containers and the Dependency Injection pattern]]
-  - [[Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
-  - [[OWASP Dependency-Check / npm audit]]
-  - [[Cockburn, A. - Hexagonal Architecture]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Design Patterns- Elements of Reusable Object-Oriented Software]]"
+  - "[[Inversion of Control Containers and the Dependency Injection pattern]]"
+  - "[[React Documentation]]"
+  - "[[Angular Documentation]]"
+  - "[[Spring Boot Documentation]]"
+  - "[[Django Documentation]]"
+  - "[[Express Documentation]]"
+  - "[[FastAPI Documentation]]"
+  - "[[OWASP Dependency-Check]]"
 ---
+
 
 # Frameworks y bibliotecas
 
@@ -64,11 +68,11 @@ El SWEBOK Guide v4.0 incluye la construcción de software y el uso de componente
 
 #### Desarrollo backend
 
-- **Spring Boot** (framework Java): IoC, autoconfiguración, seguridad, datos, cloud. Estándar empresarial.
-- **Express** (biblioteca Node.js): routing y middlewares minimalistas.
+- **Spring Boot** (framework Java): IoC, autoconfiguración e integración con seguridad, acceso a datos y servicios cloud; ampliamente utilizado en aplicaciones Java empresariales.
+- **Express** (framework web para Node.js): routing y middleware con una arquitectura minimalista.
 - **ASP.NET Core** (framework Microsoft .NET): C#, rendimiento, DI, ORM Entity Framework.
 - **Django** (framework Python): "baterías incluidas", ORM, admin, autenticación.
-- **FastAPI** (biblioteca Python): async, validación con Pydantic, OpenAPI automático.
+- **FastAPI** (framework web para Python): APIs con soporte asíncrono, validación con Pydantic y generación de documentación OpenAPI.
 
 #### Acceso a datos / ORM
 

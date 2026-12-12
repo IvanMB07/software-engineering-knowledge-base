@@ -2,7 +2,12 @@
 tipo: concept
 ambitos: [calidad, testing]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISTQB Foundation Level]]"
 ---
+
 
 # Niveles y tipos de pruebas
 
@@ -45,7 +50,7 @@ Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independi
 
 ### Pirámide de pruebas
 
-La pirámide de pruebas es un modelo que sugiere cuántas pruebas de cada tipo escribir, optimizando por velocidad de ejecución, coste de mantenimiento y confianza:
+La pirámide de pruebas es una heurística que orienta la distribución relativa de pruebas según velocidad de ejecución, coste de mantenimiento y confianza; la proporción adecuada depende de arquitectura, riesgos y contexto:
 
 ```
         /\
@@ -57,7 +62,7 @@ La pirámide de pruebas es un modelo que sugiere cuántas pruebas de cada tipo e
   /____________\
 ```
 
-- **Base (pruebas unitarias)**: muchas, rápidas, baratas, ejecutadas en cada commit.
+- **Base (pruebas unitarias)**: suelen ser numerosas, rápidas y baratas; se ejecutan con alta frecuencia, a menudo en cada commit o conjunto de cambios.
 - **Medio (pruebas de integración)**: menos que las unitarias, verifican colaboración entre componentes.
 - **Cima (pruebas E2E / de extremo a extremo)**: pocas, lentas, costosas, validan flujos críticos de usuario.
 

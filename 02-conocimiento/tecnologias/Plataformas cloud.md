@@ -1,19 +1,18 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "cloud"]
+ambitos: [tecnologias, cloud]
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría multiproveedor (cada servicio gestiona sus propias versiones)
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[AWS Well-Architected - Reliability Pillar]]
-  - [[AWS Documentation]]
-  - [[Microsoft Azure Documentation]]
-  - [[Google Cloud Documentation]]
-  - [[HashiCorp Terraform Documentation]]
-  - [[Kubernetes Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
+  - "[[AWS Documentation]]"
+  - "[[Microsoft Azure Documentation]]"
+  - "[[Google Cloud Documentation]]"
+  - "[[Terraform Documentation]]"
+  - "[[Kubernetes Documentation]]"
 ---
+
 
 # Plataformas cloud
 
@@ -57,7 +56,7 @@ Desde el punto de vista de ingeniería de software, el cloud cambia el límite e
 
 ## Versiones relevantes
 
-No aplica una versión única: cada proveedor y servicio gestiona sus propias versiones y regiones. Los servicios gestionados se actualizan continuamente por el proveedor; el cliente consume la versión disponible en la región seleccionada.
+No aplica una versión única: cada proveedor y servicio gestiona sus propias versiones y regiones. El proveedor gestiona parte de la infraestructura subyacente; las actualizaciones de plataforma y los cambios de versión visibles para el cliente dependen del servicio, su política de compatibilidad y la región.
 
 ## Integración
 

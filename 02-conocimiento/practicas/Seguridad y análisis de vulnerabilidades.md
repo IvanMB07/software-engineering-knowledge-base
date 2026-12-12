@@ -1,16 +1,19 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - seguridad
+ambitos: [ia, seguridad]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[Modelado de amenazas]]"
-  - "[[Seguridad de dependencias y cadena de suministro]]"
-  - "[[Validación de entradas]]"
+  - "[[NIST SP 800-30]]"
+  - "[[NIST SP 800-53]]"
+  - "[[OWASP ZAP Documentation]]"
+  - "[[OWASP Input Validation Cheat Sheet]]"
+  - "[[OWASP Dependency-Check]]"
+  - "[[SLSA Framework]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
 ---
 
 # Seguridad y análisis de vulnerabilidades con IA
@@ -40,11 +43,11 @@ No aplicar esta práctica sin revisión humana de cada hallazgo, ni fusionar cor
 ### Principios clave
 
 1. **Secure by design y shift-left:** modelado de amenazas en arquitectura/diseño (STRIDE, PASTA) antes de codificar; análisis de seguridad en cada PR, no solo antes del release.
-2. **IA asiste, el humano decide:** un humano verifica cada hallazgo, su corrección y su prioridad; nunca se fusiona una corrección sugerida por IA sin revisión y prueba.
+2. **IA asiste, el humano decide:** una persona competente valida los hallazgos relevantes, su prioridad y la corrección propuesta antes de integrarla; el nivel de revisión y prueba se ajusta al impacto del cambio.
 3. **Priorización basada en riesgo:** clasificar por CVSS, exploitabilidad, exposición y activo crítico (EPSS ayuda a estimar probabilidad de explotación).
 4. **Defensa en profundidad:** no confiar en una sola capa; combinar SAST, SCA, secret scanning, DAST y pruebas en runtime.
 5. **Cadena de suministro de software:** inventario de dependencias (SBOM), escaneo de vulnerabilidades conocidas (CVE/CWE), parches oportunos y verificación de procedencia.
-6. **Secretos fuera del código:** nunca credenciales ni claves en el repositorio; detección automática en commits y bloqueo en CI.
+6. **Secretos fuera del código:** evitar credenciales y claves en el repositorio; detección automática en commits y bloqueo en CI.
 7. **Seguridad de sistemas de IA:** aplicar OWASP Top 10 para LLMs (prompt injection, divulgación de datos, uso inadecuado de plugins, envenenamiento de datos/modelo).
 8. **Trazabilidad seguridad:** cada hallazgo queda vinculado a su corrección y a una prueba de regresión que impida su reintroducción.
 

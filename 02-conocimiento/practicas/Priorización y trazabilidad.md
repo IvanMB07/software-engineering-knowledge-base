@@ -14,6 +14,7 @@ fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
 
+
 # Priorización y trazabilidad
 
 La **priorización** es el proceso de ordenar requisitos, historias o elementos de *backlog* según su valor, riesgo, coste y dependencias para maximizar el valor entregado por unidad de tiempo. La **trazabilidad** es la capacidad de vincular cada requisito hacia atrás (origen: *stakeholder*, problema, norma) y hacia adelante (diseño, código, pruebas, despliegue) para garantizar cobertura, gestionar cambios y demostrar cumplimiento.

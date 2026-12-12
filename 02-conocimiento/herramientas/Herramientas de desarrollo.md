@@ -1,16 +1,20 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "devops"]
+ambitos: [herramientas, devops]
 estado: draft
-version: ""
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Fowler, M. - Continuous Integration y Feature Branching]]
-  - [[Forsgren, Humble, Kim - Accelerate: The Science of Lean Software and DevOps]]
-  - [[Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
-  - [[OWASP Dependency-Check / npm audit]]
-  - [[12-Factor App]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Continuous Integration - Martin Fowler]]"
+  - "[[Accelerate- The Science of Lean Software and DevOps]]"
+  - "[[Pro Git Book]]"
+  - "[[Docker Documentation]]"
+  - "[[GitHub Actions Documentation]]"
+  - "[[Jest Documentation]]"
+  - "[[SonarQube SonarCloud Documentation]]"
+  - "[[ESLint Documentation]]"
+  - "[[OWASP Dependency-Check]]"
 ---
+
 
 # Herramientas de desarrollo
 

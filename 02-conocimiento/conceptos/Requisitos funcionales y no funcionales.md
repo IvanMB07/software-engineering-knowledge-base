@@ -6,10 +6,11 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
-  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[ISO-IEC-IEEE 24765-2017]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
+
 
 # Requisitos funcionales y no funcionales
 

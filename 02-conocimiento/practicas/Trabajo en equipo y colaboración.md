@@ -1,13 +1,24 @@
 ---
 tipo: practice
-ambitos: ["gestion"]
+ambitos: [gestion]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
+aliases:
+  - "SAFe"
+  - "SAFe - Scaled Agile Framework"
+  - "Google - Proyecto Aristóteles / seguridad psicológica"
+  - "Edmondson - Teaming (1999/2012)"
+  - "Tuckman - etapas de desarrollo de equipos (1965)"
+  - "Skelton & Pais - Team Topologies (2019)"
+  - "Tuckman - etapas de desarrollo de equipos"
+  - "Team Topologies"
+  - "Lencioni - Las cinco disfunciones de un equipo"
 ---
+
 
 # Trabajo en equipo y colaboración
 
@@ -67,7 +78,7 @@ Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints
 
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Revisiones y retrospectivas]]
 - [[Ágil, Scrum, Kanban y cuándo aplican]]
 - [[Tuckman - etapas de desarrollo de equipos]]

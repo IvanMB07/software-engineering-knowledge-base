@@ -1,11 +1,13 @@
 ---
 tipo: configuration
-ambitos: ["herramientas", "calidad"]
+ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
   - "[[HashiCorp Vault Documentation]]"
   - "[[AWS Secrets Manager Documentation]]"
   - "[[OWASP Secrets Management Cheat Sheet]]"
+aliases:
+  - "Gestión de secretos"
 ---
 
 # Gestión de Secretos
@@ -74,13 +76,13 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 - Políticas de acceso por ruta, no acceso global a todo el almacén
 - Revocar acceso cuando cambien los equipos o responsabilidades
 
-### 4. Rotación automática de secretos
-- Programar rotación regular (30-90 días dependiendo riesgo)
-- Rotación bajo demanda después de incidentes
-- Actualizar aplicaciones automáticamente tras rotación
+### 4. Rotación y ciclo de vida de secretos
+- Definir una política según tipo de secreto, exposición, caducidad, obligaciones y capacidad de rotación del sistema; no existe un intervalo universal aplicable a todos los secretos.
+- Rotar o revocar tras sospecha de exposición, cambio de responsables, modificación de permisos o expiración.
+- Coordinar la distribución de versiones y el despliegue de consumidores para evitar interrupciones; automatizar cuando el sistema soporte una transición segura.
 
 ### 5. Encriptación en reposo y en tránsito
-- Los secretos deben estar encriptados en el almacén (AES-256 o mejor)
+- Proteger los secretos en reposo mediante algoritmos aprobados y gestión de claves acorde con la política criptográfica de la organización.
 - Transporte seguro (TLS 1.2+) cuando se accede a los secretos
 - Rotación de claves de encriptación del propio almacén
 
@@ -97,7 +99,7 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 ### 8. Secret scanning continuo
 - Escaneo automático en cada commit y pull request
 - Herramientas: git-secrets, truffleHog, detect-secrets
-- Fallar builds que contengan secretos expuestos
+- Bloquear builds ante secretos confirmados con alta confianza y disponer de un proceso de revisión para falsos positivos.
 
 ## Integración con CI/CD
 

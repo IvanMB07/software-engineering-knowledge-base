@@ -1,6 +1,6 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "devops"]
+ambitos: [infraestructura, devops]
 estado: draft
 fuentes:
   - "[[Docker Documentation]]"
@@ -36,7 +36,7 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 
 ### Mejores Prácticas Docker
 
-1. **Imágenes base oficiales y mantenidas**: `node:20-alpine`, no `node:latest`
+1. **Imágenes base oficiales y mantenidas**: `node:<LTS-major>-alpine` con versión y digest fijados; evitar etiquetas flotantes como `latest` en builds reproducibles.
 2. **Imágenes slim/distroless**: Menos superficie de ataque, menos vulnerabilidades
 3. **Usuario no root**: `USER node` en lugar de ejecutar como root
 4. **Multi-stage builds**: Separar etapas de build y runtime para reducir tamaño final
@@ -46,7 +46,7 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 ### Ejemplo Dockerfile
 
 ```dockerfile
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --only=production
@@ -89,7 +89,7 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 resource "aws_instance" "web" {
   ami           = "ami-0c55b159cbfafe1f0"
   instance_type = "t3.micro"
-  
+
   tags = {
     Name = "web-server-${var.environment}"
     Environment = var.environment
@@ -142,4 +142,4 @@ Arquitectura de microservicios con contenedores e IaC:
 - [[MOC - Operaciones y DevOps]]
 - [[Entornos y configuración]]
 - [[Build, integración y despliegue continuos]]
-- [[Observabilidad: logs, métricas y trazas]]
+- [[Observabilidad logs, métricas y trazas]]

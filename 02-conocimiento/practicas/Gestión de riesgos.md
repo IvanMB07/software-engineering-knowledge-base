@@ -7,7 +7,10 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+aliases:
+  - "Gestión de riesgos en proyectos de software"
 ---
+
 
 # Gestión de riesgos
 
@@ -69,7 +72,7 @@ El registro se revisa en cada planificación de sprint. Tras el *spike* de cumpl
 
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Estimación, planificación y priorización]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]

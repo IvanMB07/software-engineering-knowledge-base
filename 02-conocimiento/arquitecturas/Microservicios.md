@@ -1,6 +1,9 @@
 ---
 tipo: architecture
-ambitos: [arquitectura, distribuidos, cloud]
+ambitos:
+  - arquitectura
+  - distribuidos
+  - cloud
 fuentes:
   - "[[Microsoft Learn - Microservices architecture]]"
   - "[[Microsoft Learn - Architecture styles]]"
@@ -8,6 +11,7 @@ fuentes:
 estado: draft
 estilo: microservicios
 ---
+
 
 # Microservicios
 

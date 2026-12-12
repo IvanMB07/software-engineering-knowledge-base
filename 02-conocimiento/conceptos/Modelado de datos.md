@@ -3,13 +3,10 @@ tipo: concept
 ambitos: [datos, fundamentos]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
-  - Codd, E. F. (1970). "A Relational Model of Data for Large Shared Data Banks". Communications of the ACM, 13(6), 377-387.
-  - Date, C. J. An Introduction to Database Systems.
-  - Elmasri, R. & Navathe, S. Fundamentals of Database Systems.
-  - Silberschatz, A., Korth, H. & Sudarshan, S. Database System Concepts.
-  - Evans, E. Domain-Driven Design (2003).
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
 ---
 
 # Modelado de datos

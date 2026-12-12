@@ -6,9 +6,10 @@ fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
   - "[[DORA Four Key Metrics]]"
   - "[[SPACE Framework - Google]]"
-  - "[[ISO/IEC 25010 - Calidad de software (SQuaRE)]]"
-  - "[[IEEE SWEBOK - Medición de ingeniería de software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
+
 
 # Métricas de Flujo y Resultados
 
@@ -76,7 +77,7 @@ Contexto: equipo de producto con tablero Kanban (Backlog → Análisis → Desar
 
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Revisiones y retrospectivas]]
 - [[Observabilidad logs, métricas y trazas]]
 - [[Cobertura y límites de las métricas]]

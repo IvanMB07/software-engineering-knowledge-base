@@ -1,13 +1,16 @@
 ---
 tipo: practice
-ambitos: ["operaciones", "calidad"]
+ambitos: [devops, calidad]
 estado: draft
 fuentes:
   - "[[OpenTelemetry Documentation]]"
   - "[[Prometheus Documentation]]"
   - "[[Google SRE Book - Monitoring]]"
-  - "[[The Four Golden Signals - SRE]]"
+  - "[[Google SRE Book - Monitoring]]"
+aliases:
+  - "Observabilidad: logs, métricas y trazas"
 ---
+
 
 # Observabilidad: Logs, Métricas y Trazas
 
@@ -40,7 +43,7 @@ Eventos discretos con timestamp que registran algo que ocurrió en el sistema.
 }
 ```
 
-**Principios de logging seguro**: Nunca logar contraseñas, tokens, PII, tarjetas de crédito.
+**Principios de logging seguro**: excluir secretos, contraseñas, tokens y datos de pago; minimizar los datos personales y seudonimizar identificadores cuando exista una necesidad operativa justificada.
 
 ### Métricas
 

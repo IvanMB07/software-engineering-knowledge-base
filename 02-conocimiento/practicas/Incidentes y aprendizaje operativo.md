@@ -1,13 +1,16 @@
 ---
 tipo: practice
-ambitos: ["operaciones", "gestion"]
+ambitos:
+  - devops
+  - gestion
 estado: draft
 fuentes:
-  - "[[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]"
+  - "[[NIST SP 800-61 Rev. 3]]"
   - "[[ISO/IEC 27035 - Information security incident management]]"
   - "[[Google SRE Book - Postmortem Culture]]"
-  - "[[GDPR Article 33 - Breach Notification]]"
+  - "[[GDPR - Reglamento General de Protección de Datos]]"
 ---
+
 
 # Incidentes y Aprendizaje Operativo
 
@@ -33,7 +36,9 @@ Detectar, responder, resolver y aprender de incidentes de seguridad o operaciona
 - **Incidente de integridad**: Datos corruptos, configuración incorrecta, despliegue fallido
 - **Incidente de cumplimiento**: Violación de regulación, auditoría fallida
 
-## Marco de Respuesta a Incidentes (NIST SP 800-61)
+## Respuesta a Incidentes y NIST SP 800-61 Rev. 3
+
+NIST SP 800-61 Rev. 3 es la referencia vigente y sustituye a la Rev. 2, integrando la respuesta a incidentes en la gestión del riesgo del Cybersecurity Framework 2.0. El siguiente flujo de cuatro fases se presenta como un modelo operativo práctico inspirado en el ciclo clásico de la Rev. 2; no debe interpretarse como una reproducción literal de la estructura de Rev. 3.
 
 ### Fase 1: Preparación
 - **Plan de respuesta a incidentes**: Documento con procedimientos, roles, responsabilidades

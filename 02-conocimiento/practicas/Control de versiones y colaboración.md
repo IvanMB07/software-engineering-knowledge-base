@@ -1,12 +1,13 @@
 ---
 tipo: practice
-ambitos: ["herramientas", "gestion"]
+ambitos: [herramientas, gestion]
 estado: draft
 fuentes:
   - "[[Pro Git Book]]"
   - "[[GitHub Flow Guide]]"
-  - "[[GitFlow - A successful Git branching model]]"
+  - "[[GitFlow]]"
 ---
+
 
 # Control de Versiones y Colaboración
 
@@ -33,7 +34,7 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 
 ### Etiqueta (Tag)
 - Marca puntos específicos en el historial (versiones, releases)
-- Inmutable: apunta a un commit específico
+- Debe tratarse como referencia inmutable por convención; proteger las etiquetas de release y restringir su modificación en el servidor.
 
 ## Mejores Prácticas
 
@@ -60,7 +61,7 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 ## Flujos de Trabajo Comunes
 
 ### GitHub Flow
-- `main`: Código de producción estable y siempre desplegable
+- `main`: Rama principal que el equipo procura mantener en estado desplegable mediante CI y políticas de integración.
 - Ramas de feature cortas directamente desde main
 - PR con revisión y CI antes de merge
 - Despliegue continuo después de merge

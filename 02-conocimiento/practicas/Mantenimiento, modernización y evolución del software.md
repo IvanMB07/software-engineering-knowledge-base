@@ -1,17 +1,23 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - evolucion
+ambitos: [ia, evolucion]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
+aliases:
+  - "Arquitectura evolutiva y fitness functions"
+  - "Estrategias de migración: Strangler Fig, Expand-Contract"
+  - "Gestión de dependencias y obsolescencia"
+  - "Martin Fowler - Strangler Fig Pattern"
 ---
 
 # Mantenimiento, modernización y evolución del software
@@ -20,7 +26,7 @@ fuentes:
 
 Modificar un producto software tras su entrega para corregir defectos, adaptarlo a entornos cambiantes, mejorar su rendimiento o adaptarlo a nuevos requisitos (mantenimiento, ISO/IEC 14764; SWEBOK), evolucionar deliberadamente sistemas legacy hacia arquitecturas, plataformas y tecnologías más sostenibles (modernización), y gestionar el cambio continuo del software a lo largo de su vida (evolución, Leyes de Lehman). La IA acelera la comprensión de código legacy, la generación de tests de seguridad, la refactorización, la migración de lenguajes/frameworks y la detección de deuda técnica.
 
-El mantenimiento consume la mayor parte del coste del ciclo de vida del software; la entropía técnica degrada el diseño si no se controla; los sistemas legacy sin evolucionar se vuelven costosos, frágiles y difíciles de asegurar.
+El mantenimiento suele representar una parte importante del coste del ciclo de vida, aunque su proporción varía según el sistema y el contexto. La entropía técnica puede degradar el diseño si no se gestiona; los sistemas heredados sin evolución pueden volverse costosos, frágiles y difíciles de proteger.
 
 ## Cuándo aplicarla
 
@@ -41,7 +47,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 
 1. **Preservar el comportamiento externo en refactorización:** la refactorización reorganiza el código sin cambiar lo que hace; no es optimización de rendimiento ni añadir funcionalidad.
 2. **Refactoriza continuamente, en pasos pequeños:** higiene diaria, no "big bang" al final; cada cambio pequeño debe contar con tests que lo respalden.
-3. **No toques código sin red de seguridad:** antes de refactorizar, asegura que existen tests (unitarios, de integración, caracterización) que verifiquen el comportamiento actual.
+3. **Reduce el riesgo antes de cambiar código:** comprueba qué pruebas existen y, si la cobertura es insuficiente, añade pruebas de caracterización u otra estrategia de validación adecuada al riesgo antes de refactorizar.
 4. **Registra y prioriza la deuda técnica:** déjala explícita en el backlog con coste de cambio e interés estimado; decide cuándo pagarla.
 5. **Mantén la documentación actualizada:** README, diagramas de arquitectura, ADR, runbooks y comentarios que expliquen el "por qué", no el "qué".
 6. **Mide la mantenibilidad:** complejidad ciclomática, duplicación, acoplamiento, cohesión, cobertura de tests, índice de defectos, tiempo de ciclo de cambio.
@@ -60,7 +66,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 - **Inventario y evaluación del legacy:** catálogo de sistemas, tecnologías, dependencias, críticos para el negocio, deuda técnica, vulnerabilidades y coste de mantenimiento.
 - **Estrategia de modernización por valor:** prioriza sistemas por riesgo de negocio, coste de mantenimiento y dificultad de cambio, no por antigüedad.
 - **Evolución incremental (*Strangler Fig*):** ir reemplazando funcionalidad del sistema monolítico poco a poco por nuevos servicios, manteniendo ambos en coexistencia mediante enrutamiento/facade ([[Martin Fowler - Strangler Fig Pattern]]).
-- **Pruebas de regresión antes y después:** garantiza que el comportamiento de negocio se preserva durante la migración.
+- **Pruebas de regresión antes y después:** aporta evidencia para detectar regresiones y comprobar que el comportamiento de negocio esperado se mantiene durante la migración.
 - **Despliegue paralelo y *canary* / *blue-green*:** valida el nuevo sistema con tráfico real reducido antes del corte total.
 - **Datos y migración:** plan de migración de datos, validación de integridad, retroceso (*rollback*) definido.
 - **Parcheo de vulnerabilidades:** mantén dependencias y runtime actualizados; monitoriza CVEs (NIST SP 800-61; OWASP).

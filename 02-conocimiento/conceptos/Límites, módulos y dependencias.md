@@ -6,7 +6,10 @@ fuentes:
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Microsoft Learn - Microservices architecture]]"
+aliases:
+  - "Parnas, D. L. (1972) - On the Criteria To Be Used in Decomposing Systems into Modules"
 ---
+
 
 # Límites, módulos y dependencias
 

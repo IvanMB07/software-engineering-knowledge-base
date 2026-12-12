@@ -1,13 +1,12 @@
 ---
 tipo: practice
-ambitos: [datos, persistencia]
+ambitos: [datos, bases-de-datos, rendimiento]
 estado: draft
 fuentes:
-  - Silberschatz, A., Korth, H. & Sudarshan, S. Database System Concepts. Estructuras de índice (B-tree, hash, bitmap), procesamiento de consultas y optimizador.
-  - ISO/IEC 9075 (SQL). Lenguaje de consulta y definición de índices (CREATE INDEX).
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]] — diseño y operación de software; acceso eficiente a datos. Nota: sección exacta no re-verificada contra el texto completo de v4.0.
-  - Kleppmann, M. Designing Data-Intensive Applications (2017). Estructuras de índice (B-tree, LSM-tree, invertido, espacial), planes de ejecución y trade-offs de escritura.
-  - Documentación oficial: PostgreSQL (CREATE INDEX, EXPLAIN/ANALYZE, índices GIN/GiST/BRIN), MySQL (índices B-tree, covering indexes), MongoDB (índices de campo, compuesto, texto, geoespacial).
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[PostgreSQL Documentation - Indexes and EXPLAIN]]"
 ---
 
 # Índices y consultas
@@ -26,13 +25,13 @@ Cuándo aplicarla
 Cómo aplicarla
 
 1. **Crear índices en las columnas usadas en WHERE, JOIN, ORDER BY y GROUP BY.** Preferir B-tree para igualdad y rangos (el índice por defecto), hash para igualdad exacta, invertido/full-text para búsqueda de texto y geoespacial para ubicaciones.
-2. **Usar índices compuestos con el orden correcto de columnas.** La columna más selectiva/restrictiva va primero, porque el índice se puede usar para prefijos de consulta. Ejemplo: `CREATE INDEX idx_pedidos_cliente_fecha ON pedidos (cliente_id, fecha);` sirve para filtrar por `cliente_id` y por `cliente_id` + `fecha`, pero no suele usarse para consultas que solo filtran por `fecha`.
+2. **Usar índices compuestos con el orden correcto de columnas.** El orden debe responder a los predicados y ordenaciones habituales: las columnas usadas con igualdad suelen preceder a las de rango u ordenación cuando ese patrón de consulta lo justifica. La selectividad influye en el coste estimado, pero no existe una regla universal de colocar siempre primero la columna más selectiva. Ejemplo: `CREATE INDEX idx_pedidos_cliente_fecha ON pedidos (cliente_id, fecha);` sirve para filtrar por `cliente_id` y por `cliente_id` + `fecha`, pero no suele usarse para consultas que solo filtran por `fecha`.
 3. **Usar columnas incluidas / covering index** para consultas que solo leen columnas indexadas (index-only scan), sin tocar la tabla. Ejemplo: `CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);`.
 4. **Verificar con el plan de ejecución** (`EXPLAIN` / `EXPLAIN ANALYZE`) para distinguir escaneo secuencial de escaneo por índice (index scan, index-only scan).
 5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE YEAR(fecha) = 2026` impide usar el índice sobre `fecha`; usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
 6. **Evitar el problema N+1:** no ejecutar una consulta por cada fila de un resultado anterior; resolver con JOIN o carga anticipada (eager loading / batch).
 7. **Paginar por cursor/keyset en lugar de OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` escala mejor que `OFFSET 10000 LIMIT 20` en tablas grandes.
-8. **No indexar cuando no compense:** tablas muy pequeñas, columnas con baja cardinalidad sin filtro selectivo (género, estado booleano) salvo índices parciales o bitmap, y tablas con escritura masiva y pocas lecturas.
+8. **No indexar cuando no compense:** tablas muy pequeñas o cargas dominadas por escrituras donde el coste de mantenimiento supera el beneficio. La cardinalidad por sí sola no determina si un índice compensa: evaluar distribución, selectividad, consultas y capacidades del motor. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
 9. **Revisar periódicamente:** el acceso a los datos cambia con el volumen y los patrones de uso; reajustar índices y consultas según evolución.
 
 Ejemplos prácticos:
