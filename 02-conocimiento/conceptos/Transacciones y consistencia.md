@@ -3,14 +3,14 @@ tipo: concept
 ambitos: [datos, calidad]
 estado: draft
 fuentes:
-  - Gray, J. & Reuter, A. Transaction Processing: Concepts and Techniques (1993). Definición canónica de ACID y modelos de transacción.
-  - ISO/IEC 9075 (SQL). Sentencias COMMIT/ROLLBACK, START TRANSACTION y los cuatro niveles de aislamiento SQL con sus fenómenos asociados.
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]] — consistencia como atributo de calidad relacionado con integridad y corrección de datos.
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]] — consistencia como atributo de calidad relacionado con integridad y corrección de datos.
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]] — ingeniería de software y calidad; datos y transacciones dentro del diseño/operación. Nota: sección exacta no re-verificada contra el texto completo de v4.0.
-  - Brewer, E. A. (2000). "Towards Robust Distributed Systems". PODC 2000. Teorema CAP.
-  - Kleppmann, M. Designing Data-Intensive Applications (2017). Niveles de aislamiento, fenómenos de concurrencia, consistencia eventual, sistemas distribuidos y sagas.
-  - Pritchett, D. (eBay). "BASE: An ACID alternative" (2008). Modelo Basically Available, Soft state, Eventual consistency.
+  - "Gray, J. & Reuter, A. Transaction Processing: Concepts and Techniques (1993). Definición canónica de ACID y modelos de transacción."
+  - "ISO/IEC 9075 (SQL). Sentencias COMMIT/ROLLBACK, START TRANSACTION y los cuatro niveles de aislamiento SQL con sus fenómenos asociados."
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]] — consistencia como atributo de calidad relacionado con integridad y corrección de datos."
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]] — consistencia como atributo de calidad relacionado con integridad y corrección de datos."
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]] — ingeniería de software y calidad; datos y transacciones dentro del diseño/operación. Nota: sección exacta no re-verificada contra el texto completo de v4.0."
+  - "Brewer, E. A. (2000). \"Towards Robust Distributed Systems\". PODC 2000. Teorema CAP."
+  - "Kleppmann, M. Designing Data-Intensive Applications (2017). Niveles de aislamiento, fenómenos de concurrencia, consistencia eventual, sistemas distribuidos y sagas."
+  - "Pritchett, D. (eBay). \"BASE: An ACID alternative\" (2008). Modelo Basically Available, Soft state, Eventual consistency."
 ---
 
 # Transacciones y consistencia
