@@ -3,9 +3,9 @@ tipo: concept
 ambitos: [calidad, testing]
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[IEEE 1012 - Verificación y validación de software]]
+  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 ---
 
 # Verificación y validación
@@ -44,7 +44,7 @@ Actividades típicas de validación:
 
 ### Relación entre ambas
 
-La verificación precede y habilita a la validación: no se puede validar un producto que no se ha verificado. Un producto puede estar verificado (cumple la especificación) pero no validado (no resuelve la necesidad), y viceversa. Ambas actividades se aplican en todas las fases del ciclo de vida, no solo al final.
+La verificación y la validación son actividades complementarias que pueden solaparse a lo largo del ciclo de vida. No existe una regla general por la que toda validación deba esperar a una verificación completa: prototipos, modelos y productos parciales pueden validarse frente a necesidades y escenarios de uso. Un producto puede cumplir su especificación y no resolver la necesidad real; también puede resultar útil en un contexto de uso aunque presente defectos de conformidad que deban corregirse.
 
 ### Niveles de rigor (IEEE 1012)
 
