@@ -3,16 +3,16 @@ tipo: technology
 ambitos: [tecnologias, herramientas]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Design Patterns- Elements of Reusable Object-Oriented Software]]
-  - [[Inversion of Control Containers and the Dependency Injection pattern]]
-  - [[React Documentation]]
-  - [[Angular Documentation]]
-  - [[Spring Boot Documentation]]
-  - [[Django Documentation]]
-  - [[Express Documentation]]
-  - [[FastAPI Documentation]]
-  - [[OWASP Dependency-Check]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Design Patterns- Elements of Reusable Object-Oriented Software]]"
+  - "[[Inversion of Control Containers and the Dependency Injection pattern]]"
+  - "[[React Documentation]]"
+  - "[[Angular Documentation]]"
+  - "[[Spring Boot Documentation]]"
+  - "[[Django Documentation]]"
+  - "[[Express Documentation]]"
+  - "[[FastAPI Documentation]]"
+  - "[[OWASP Dependency-Check]]"
 ---
 
 
