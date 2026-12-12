@@ -1,7 +1,8 @@
 ---
 tipo: concept
 ambitos: [datos, calidad]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Gray y Reuter - Transaction Processing Concepts and Techniques]]"
   - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
