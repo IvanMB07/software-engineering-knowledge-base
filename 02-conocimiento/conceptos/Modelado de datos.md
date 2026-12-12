@@ -61,12 +61,17 @@ CREATE TABLE pedido (
     total         NUMERIC(12,2) NOT NULL CHECK (total >= 0)
 );
 
+CREATE TABLE producto (
+    producto_id   UUID PRIMARY KEY,
+    nombre        TEXT NOT NULL
+);
+
 CREATE TABLE linea_pedido (
-    pedido_id     UUID NOT NULL REFERENCES pedido(pedido_id),
-    producto_id   UUID NOT NULL REFERENCES producto(producto_id),
-    cantidad      INTEGER NOT NULL CHECK (cantidad > 0),
-    precio_unitario NUMERIC(12,2) NOT NULL CHECK (precio_unitario >= 0),
-    PRIMARY KEY (pedido_id, producto_id)
+    linea_pedido_id UUID PRIMARY KEY,
+    pedido_id       UUID NOT NULL REFERENCES pedido(pedido_id),
+    producto_id     UUID NOT NULL REFERENCES producto(producto_id),
+    cantidad        INTEGER NOT NULL CHECK (cantidad > 0),
+    precio_unitario NUMERIC(12,2) NOT NULL CHECK (precio_unitario >= 0)
 );
 ```
 
