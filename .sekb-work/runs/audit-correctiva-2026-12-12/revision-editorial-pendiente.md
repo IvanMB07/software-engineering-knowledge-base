@@ -88,7 +88,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [x] **Cobertura y límites de las métricas** — 02-conocimiento/practicas/Cobertura y límites de las métricas.md (contraste de SWEBOK, ISO 25010, McCabe y Curtis; matizados Goodhart, densidad LOC y herramientas .NET).
 - [x] **Pruebas de rendimiento y seguridad** — 02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md (contraste de ISO 25010, IEEE 1012, NIST 800-53/800-115 y OWASP ZAP; matizados umbrales de rendimiento y ejecución CI).
 - [x] **Revisión de código** — 02-conocimiento/practicas/Revisión de código.md (contraste de Google Engineering Practices, SWEBOK e IEEE 1012; ajustada la profundidad de revisión por riesgo y política del repositorio).
-- [ ] **Integración continua y calidad automatizada** — 02-conocimiento/procedimientos/Integración continua y calidad automatizada.md
+- [x] **Integración continua y calidad automatizada** — 02-conocimiento/procedimientos/Integración continua y calidad automatizada.md (contraste de Fowler, GitHub Actions, ISO/IEC/IEEE 12207:2026, SWEBOK e IEEE 1012; corregidos SonarScanner, MTTR de CI y gates por riesgo/código nuevo).
 
 ## Bloque 7 — Seguridad, privacidad y confianza
 
