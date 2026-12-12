@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: ["gestion"]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Nygard - Documenting Architecture Decisions]]"
   - "[[ISO-IEC-IEEE 12207-2026]]"
