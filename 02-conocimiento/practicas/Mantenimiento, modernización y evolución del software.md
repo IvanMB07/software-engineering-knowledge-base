@@ -3,17 +3,16 @@ tipo: practice
 ambitos: [ia, evolucion]
 estado: draft
 fuentes:
-  - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
-  - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
-  - "[[Lehman 1985 - Laws of Software Evolution]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[Cunningham - The WyCash Portfolio Management System (1992)]]
+  - [[Avgeriou et al. - Managing Technical Debt (2016)]]
+  - [[Lehman 1985 - Laws of Software Evolution]]
+  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 aliases:
   - "Arquitectura evolutiva y fitness functions"
   - "Estrategias de migración: Strangler Fig, Expand-Contract"
   - "Gestión de dependencias y obsolescencia"
-aliases:
   - "Martin Fowler - Strangler Fig Pattern"
 ---
 
