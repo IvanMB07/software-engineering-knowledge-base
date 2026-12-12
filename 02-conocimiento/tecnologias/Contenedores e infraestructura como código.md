@@ -46,8 +46,9 @@ Empaquetar aplicaciones y dependencias en unidades portables y aisladas que se e
 ### Ejemplo Dockerfile
 
 ```dockerfile
-# Ejemplo ilustrativo: en builds de producción, fijar también el digest verificado de la imagen base.
-FROM node:24-alpine AS deps
+ARG NODE_IMAGE=node:24-alpine
+# En producción, definir NODE_IMAGE con la etiqueta y el digest SHA-256 verificados.
+FROM ${NODE_IMAGE} AS deps
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
@@ -56,8 +57,8 @@ FROM deps AS builder
 COPY . .
 RUN npm run build
 
-# Utilizar el mismo digest verificado que en la etapa deps para builds reproducibles.
-FROM node:24-alpine AS runtime
+# Utilizar el mismo NODE_IMAGE que en la etapa deps para builds reproducibles.
+FROM ${NODE_IMAGE} AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
 COPY package*.json ./
