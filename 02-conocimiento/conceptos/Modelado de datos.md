@@ -58,7 +58,7 @@ CREATE TABLE pedido (
     pedido_id     UUID PRIMARY KEY,
     cliente_id    UUID NOT NULL REFERENCES cliente(cliente_id),
     estado        TEXT NOT NULL CHECK (estado IN ('borrador','pagado','enviado','cancelado')),
-    total         NUMERIC(12,2) NOT NULL CHECK (total >= 0)
+    total         NUMERIC(12,2) NOT NULL CHECK (total >= 0) -- Snapshot del pedido; mantenerlo coherente con sus líneas
 );
 
 CREATE TABLE producto (
