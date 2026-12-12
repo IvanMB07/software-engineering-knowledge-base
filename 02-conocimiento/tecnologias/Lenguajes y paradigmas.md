@@ -3,11 +3,11 @@ tipo: technology
 ambitos: [tecnologias, lenguajes]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[TypeScript Documentation]]
-  - [[Java Documentation]]
-  - [[Python Documentation]]
-  - [[Go Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[TypeScript Documentation]]"
+  - "[[Java Documentation]]"
+  - "[[Python Documentation]]"
+  - "[[Go Documentation]]"
 ---
 
 
