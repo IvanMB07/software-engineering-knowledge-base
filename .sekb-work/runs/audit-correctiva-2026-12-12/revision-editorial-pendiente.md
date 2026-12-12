@@ -72,7 +72,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [x] **Bases de datos relacionales y no relacionales** — 02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md (contraste de Codd, SQL/Foundation, DDIA, Dynamo y Spanner; matizados límites de RDBMS, documento, wide-column y NewSQL).
 - [x] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md (contraste de Gray/Reuter, Brewer, Pritchett, SQL/Foundation y DDIA; ajustadas garantías de durabilidad, 2PC y sintaxis del ejemplo).
 - [x] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md (contraste de SQL/Foundation, DDIA y PostgreSQL; matizados index-only scans, SARGability y EXPLAIN ANALYZE).
-- [ ] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md
+- [x] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md (contraste de Ambler/Sadalage, Continuous Delivery, ISO 14764 y documentación oficial de Flyway; corregidos backup, undo, validate y repair).
 - [ ] **Caché** — 02-conocimiento/patrones/Caché.md
 - [ ] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md
 - [ ] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
