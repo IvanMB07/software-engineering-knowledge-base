@@ -36,7 +36,7 @@ Mantener un conjunto de artefactos escritos que describan el software, su arquit
 4. **Usa ADR (Architecture Decision Records).** Registro breve y modular de decisiones arquitectónicas significativas: contexto, decisión, consecuencias (Nygard). Solo decisiones relevantes, no todas.
 5. **Define el público objetivo.** Desarrollador, operador, usuario final, auditor: cada uno necesita un tipo y nivel de detalle diferente.
 6. **Incluye la documentación en la Definition of Done.** Una funcionalidad no se da por terminada sin su documentación asociada (API, README, operativa).
-7. **Garantiza trazabilidad bidireccional.** Requisitos ↔ diseño ↔ código ↔ pruebas ↔ operación (ISO/IEC 12207).
+7. **Facilita la trazabilidad bidireccional.** Requisitos ↔ diseño ↔ código ↔ pruebas ↔ operación (ISO/IEC 12207).
 8. **Usa niveles de abstracción (C4).** Diagrama de contexto, contenedores, componentes y código, según el lector (Simon Brown).
 9. **Clasifica por propósito (Diátaxis).** Tutoriales, guías "cómo hacer", referencia y explicación, orientados al usuario final.
 10. **Cumple la normativa aplicable.** En sistemas regulados, la documentación es obligatoria y está sujeta a auditoría.
@@ -51,7 +51,7 @@ Mantener un conjunto de artefactos escritos que describan el software, su arquit
 - **IEEE 1074:** procesos de ciclo de vida del software, con documentación asociada a cada proceso y entregables del plan de desarrollo de software (SDP); fuente: `03-fuentes/IEEE 1074 - Procesos de ciclo de vida del software.md`.
 - **IEEE 830:** especificación de requisitos de software (SRS) — estructura y contenido de la documentación de requisitos; fuente: `03-fuentes/IEEE 830 - Especificación de requisitos de software.md`.
 - **Diátaxis (Daniele Procida):** framework de tipos de documentación orientada al usuario (tutoriales, cómo-hacer, referencia, explicación).
-- **CMMI v2.0:** áreas de práctica KM (Gestión de conocimiento) y PPQA (aseguramiento de calidad) que cubren disponibilidad y corrección de la documentación; fuente: `03-fuentes/CMMI v2.0 - Marco de madurez.md`.
+- **CMMI v2.0:** prácticas de gestión del conocimiento y aseguramiento de la calidad que pueden apoyar la disponibilidad y revisión de la documentación; fuente: `03-fuentes/CMMI v2.0 - Marco de madurez.md`.
 - **SWEBOK Guide v4.0 (IEEE):** KAs de requisitos, diseño, prueba e ingeniería de software — documentación asociada a cada área; fuente: `03-fuentes/SWEBOK Guide v4.0 - IEEE Computer Society.md`.
 
 ### Ejemplo de aplicación
