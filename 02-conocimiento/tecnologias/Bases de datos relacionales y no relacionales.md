@@ -29,13 +29,13 @@ La distinción no es excluyente: una solución puede combinar varios almacenes (
 
 Usos
 
-- RDBMS: datos con integridad crítica y relaciones estructuradas (por ejemplo, transferencias bancarias), esquema estable y consistencia fuerte.
+- RDBMS: datos con integridad crítica y relaciones estructuradas (por ejemplo, transferencias bancarias), normalmente con transacciones y restricciones; la consistencia observable depende del aislamiento, la configuración y si se consulta una réplica asíncrona.
 - Documento: catálogos, perfiles de usuario y contenidos cuyos atributos varían, sin necesidad de esquemas predefinidos.
 - Clave-valor: sesiones de usuario, caché y contadores de alto volumen por clave.
 - Columna ancha: series de tiempo y analítica ligera con escritura masiva y lecturas por rangos.
 - Grafo: redes sociales, detección de fraude y sistemas de recomendación donde las relaciones son centrales.
 
-La elección no es binaria y depende de criterios como estructura de datos, volumen, concurrencia, consistencia requerida y patrones de consulta.
+La elección no es binaria y depende de criterios como estructura de datos, volumen, concurrencia, consistencia requerida y patrones de consulta. **NewSQL** es una etiqueta de uso variable para sistemas que combinan interfaces/modelos relacionales y transacciones con objetivos de escalado distribuido; no define una arquitectura única.
 
 Versiones relevantes
 
@@ -44,7 +44,7 @@ Versiones relevantes
 
 Integración
 
-El modelo lógico/físico del modelado de datos se materializa en una de estas tecnologías. Los patrones habituales combinan varias: políglota persistencia (cada pieza usa el almacén más adecuado), capas SQL sobre almacenes NoSQL, NewSQL y búsqueda especializada (por ejemplo, Elasticsearch) junto al almacén principal. La clave-valor sirve a menudo como capa de caché. Véase también [[Modelado de datos]].
+El modelo lógico/físico del modelado de datos se materializa en una de estas tecnologías. Los patrones habituales combinan varias: políglota persistencia (cada pieza usa el almacén más adecuado), motores no relacionales que ofrecen interfaces SQL o similares, NewSQL y búsqueda especializada (por ejemplo, Elasticsearch) junto al almacén principal. La clave-valor sirve a menudo como capa de caché. Véase también [[Modelado de datos]].
 
 Alternativas
 
