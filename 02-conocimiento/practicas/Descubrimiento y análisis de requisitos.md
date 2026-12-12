@@ -91,10 +91,10 @@ Preguntas abiertas: ...
 ## Enlaces
 
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[IEEE 830 - Especificación de requisitos de software]]
+- [[ISO-IEC-IEEE 29148-2018]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
