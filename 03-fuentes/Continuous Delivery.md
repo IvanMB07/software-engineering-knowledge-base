@@ -1,11 +1,11 @@
 ---
 tipo: source
-ambitos: [devops, testing, operaciones]
+ambitos: [devops, testing, calidad]
 estado: draft
 autor: "Jez Humble y David Farley"
 titulo: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
 editorial: "Addison-Wesley Professional"
-fecha_publicacion: 2010
+fecha_publicacion: 2010-07-27
 isbn: "9780321601919"
 url: https://www.informit.com/store/continuous-delivery-reliable-software-releases-through-9780321601919
 tipo_fuente: libro
