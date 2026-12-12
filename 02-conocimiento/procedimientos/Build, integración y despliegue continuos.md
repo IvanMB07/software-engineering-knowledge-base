@@ -89,7 +89,7 @@ jobs:
     needs: test
     runs-on: ubuntu-24.04
     # Publicar solo desde eventos de confianza; no exponer credenciales a PRs de forks.
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     permissions:
       contents: read
       id-token: write
