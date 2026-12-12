@@ -56,7 +56,7 @@ Desde el punto de vista de ingeniería de software, el cloud cambia el límite e
 
 ## Versiones relevantes
 
-No aplica una versión única: cada proveedor y servicio gestiona sus propias versiones y regiones. Los servicios gestionados se actualizan continuamente por el proveedor; el cliente consume la versión disponible en la región seleccionada.
+No aplica una versión única: cada proveedor y servicio gestiona sus propias versiones y regiones. El proveedor gestiona parte de la infraestructura subyacente; las actualizaciones de plataforma y los cambios de versión visibles para el cliente dependen del servicio, su política de compatibilidad y la región.
 
 ## Integración
 
