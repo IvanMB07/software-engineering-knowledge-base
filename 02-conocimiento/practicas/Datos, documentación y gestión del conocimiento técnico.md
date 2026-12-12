@@ -10,6 +10,9 @@ fuentes:
   - "[[Nygard - Documenting Architecture Decisions]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Datos, documentación y gestión del conocimiento técnico con IA
