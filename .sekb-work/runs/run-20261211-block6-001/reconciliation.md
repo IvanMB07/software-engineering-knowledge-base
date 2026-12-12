@@ -8,7 +8,7 @@
 
 - El manifiesto histórico se conserva sin alterar sus estados de fase.
 - Las diez notas del bloque están presentes en `02-conocimiento/` y enlazadas desde la navegación del bloque.
-- Las referencias bibliográficas de las 95 notas de conocimiento se validan mediante `07-auditoria/tests/validate-source-references.rb`; la ejecución CI #613 obtuvo PASS para 479 wikilinks de fuentes.
+- Las referencias bibliográficas de las 95 notas de conocimiento se validan mediante `07-auditoria/tests/validate-source-references.rb`; la ejecución CI #641 obtuvo PASS para 479 wikilinks de fuentes.
 - Los artefactos de investigación y staging referenciados por el manifiesto (`tasks/*/research.md`, `staging/*.md`, `audit.md`, `review.md`) no están presentes en el árbol Git.
 
 ## Correcciones técnicas realizadas
