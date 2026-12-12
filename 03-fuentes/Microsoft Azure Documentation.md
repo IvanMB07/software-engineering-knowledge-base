@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [herramientas, tecnologias]
+ambitos: [cloud, infraestructura, herramientas]
 estado: draft
 autor: "Microsoft"
 titulo: "Microsoft Azure Documentation"
@@ -11,4 +11,4 @@ tipo_fuente: documentacion
 
 # Microsoft Azure Documentation
 
-Documentación oficial de Microsoft. Fuente de referencia para el uso, configuración y operación de la herramienta.
+Documentación oficial de Microsoft Azure. Esta ficha identifica el portal de documentación; para respaldar una afirmación concreta debe citarse la página del servicio y la versión aplicable.
