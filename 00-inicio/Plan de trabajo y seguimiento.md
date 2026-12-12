@@ -60,6 +60,7 @@ fuentes: []
 | 2026-12-12 | Se cerró la revisión editorial del bloque 8 (9/9 notas validadas). Los bloques 5-8 suman 35 notas validadas; quedan 23 notas en revisión (bloques 9-11). |
 | 2026-12-12 | Se cerró la revisión editorial del bloque 9 (8/8 notas validadas). Los bloques 5-9 suman 43 notas validadas; quedan 15 notas en revisión (bloques 10-11). |
 | 2026-12-12 | CI #49009559194 pasó sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`: 302 frontmatter YAML, 95 notas de conocimiento, 517 referencias de fuentes, consistencia del repositorio y auditoría estructural (317 notas y 37 diagramas Mermaid). |
+| 2026-12-12 | CI #49009879776 pasó sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`: 302 frontmatter YAML, 95 notas de conocimiento, 517 referencias de fuentes, consistencia del repositorio y auditoría estructural (317 notas y 37 diagramas Mermaid). |
 | 2026-12-12 | CI #49008561352 pasó sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`: 298 frontmatter YAML, 95 notas de conocimiento, 508 referencias de fuentes, consistencia del repositorio y auditoría estructural (313 notas y 37 diagramas Mermaid). |
 | 2026-12-12 | CI #49007704868 pasó sobre el commit `50e56c069a4935a40872c181f2c01a545fdac713`: 297 frontmatter YAML, 95 notas de conocimiento, 507 referencias de fuentes, consistencia del repositorio y auditoría estructural (312 notas y 37 diagramas Mermaid). |
 
