@@ -133,7 +133,7 @@ jobs:
       - name: SCA with Snyk
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
-        run: npx --no-install snyk test --all-projects --severity-threshold=high
+        run: ./node_modules/.bin/snyk test --all-projects --severity-threshold=high
 ```
 
 ### 3. Observabilidad en producción
