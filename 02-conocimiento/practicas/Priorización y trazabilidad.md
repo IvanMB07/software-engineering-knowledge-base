@@ -7,11 +7,11 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 830 - EspecificaciÃ³n de requisitos de software]]"
+  - "[[IEEE 830 - Especificación de requisitos de software]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
-  - "[[PMBOK - Guía de los fundamentos para la direcciÃ³n de proyectos]]"
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
 
 
