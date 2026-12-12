@@ -1,13 +1,14 @@
 ---
 tipo: source
-ambitos: [fundamentos, arquitectura, herramientas]
+ambitos: [cloud, infraestructura, herramientas]
 estado: draft
-autor: "Google"
+autor: "Google Cloud"
 titulo: "Google Cloud Documentation"
 url: https://cloud.google.com/docs/
+fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
 ---
 
 # Google Cloud Documentation
 
-Referencia bibliográfica identificada en la documentación del repositorio. La ficha conserva los datos bibliográficos disponibles; los detalles editoriales y la paginación quedan pendientes de completar con una fuente primaria.
+Portal oficial de documentación de Google Cloud. La ficha sirve como índice general; las afirmaciones técnicas deben enlazar a la página específica del servicio, producto o arquitectura consultada.
