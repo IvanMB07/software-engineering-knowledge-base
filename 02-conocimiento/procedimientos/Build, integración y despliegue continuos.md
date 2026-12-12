@@ -4,7 +4,8 @@ ambitos:
   - calidad
   - devops
   - infraestructura
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Continuous Integration - Martin Fowler]]"
   - "[[The State of DevOps Report (DORA)]]"
