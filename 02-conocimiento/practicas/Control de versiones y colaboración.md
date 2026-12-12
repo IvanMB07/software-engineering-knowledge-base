@@ -4,6 +4,7 @@ ambitos: [herramientas, gestion]
 estado: draft
 fuentes:
   - "[[Pro Git Book]]"
+  - "[[Git Hash Function Transition]]"
   - "[[GitHub Flow Guide]]"
   - "[[GitFlow]]"
 ---
