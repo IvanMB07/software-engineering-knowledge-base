@@ -67,16 +67,16 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 |--------------------------|----------------|-----------------|
 | **Estado de la rama principal** | Dashboard de CI e historial de builds | La rama debe mantenerse en estado integrable; investigar y resolver con prioridad los fallos, incluidos los causados por infraestructura |
 | **Política de integración** | Reglas de protección y checks asociados a PR | Los checks obligatorios deben pasar antes de integrar; las excepciones operativas deben quedar autorizadas y registradas |
-| **Tiempo de retroalimentación** | Medir desde push hasta resultado del pipeline | < 10 minutos para el 90 % de los builds |
+| **Tiempo de retroalimentación** | Medir desde push hasta resultado del pipeline | Objetivo acordado por el equipo (por ejemplo, < 10 minutos para el 90 % de los builds rápidos); no es un umbral universal |
 | **Cobertura de pruebas** | Informe de cobertura publicado en CI | Cumple umbral definido por el equipo |
-| **Vulnerabilidades críticas resueltas** | Informe de análisis de seguridad | 0 críticas abiertas en la rama principal |
+| **Vulnerabilidades críticas** | Informe de análisis de seguridad y excepciones | Umbral y política de excepción definidos por riesgo; un objetivo puede ser 0 críticas sin mitigación en la rama principal |
 
 ## Recuperación ante errores
 
 | Escenario de fallo | Acción correctiva | Prevención |
 |--------------------|-------------------|------------|
 | **Build roto en rama principal** | 1. Revertir el commit o aplicar *hotfix* inmediato<br>2. Investigar causa raíz (*5 Whys*)<br>3. Añadir prueba que evite la regresión | Pipeline obligatorio en PR; prohibir *push* directo a `main` |
-| **Pruebas flaky** | 1. Aislar la prueba flaky<br>2. Reparar o deshabilitar temporalmente con ticket vinculado<br>3. Volver a habilitar una vez corregida | Evitar dependencias de tiempo, orden o estado compartido entre pruebas |
+| **Pruebas flaky** | 1. Aislar la prueba<br>2. Reparar o poner en cuarentena temporalmente con responsable, ticket y fecha de caducidad<br>3. Volver a habilitar tras corregirla | Evitar dependencias de tiempo, orden o estado compartido; no mantener exclusiones indefinidas |
 | **Cobertura por debajo del umbral** | 1. Bloquear el *merge*<br>2. Añadir pruebas para las zonas no cubiertas antes de integrar | Umbral mínimo definido y aplicado en calidad gate |
 | **Vulnerabilidad en dependencia** | 1. Actualizar la dependencia a versión parcheada<br>2. Si no hay parche, aplicar mitigación o aislar el componente<br>3. Registrar en el backlog de seguridad | Análisis de dependencias (*SCA*) en cada build; alertas automáticas |
 | **Pipeline lento** | 1. Identificar etapas costosas<br>2. Paralelizar jobs, cachear dependencias, reducir alcance de pruebas en PRs pequeños | Monitoreo continuo de tiempos de build; optimización periódica |
