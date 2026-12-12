@@ -1,12 +1,14 @@
 ---
 tipo: concept
 ambitos: [datos, fundamentos]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]"
   - "[[Kleppmann - Designing Data-Intensive Applications]]"
   - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
+  - "[[PostgreSQL Documentation - Data Types]]"
 ---
 
 # Modelado de datos
