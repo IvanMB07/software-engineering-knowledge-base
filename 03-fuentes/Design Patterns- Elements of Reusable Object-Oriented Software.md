@@ -1,14 +1,18 @@
 ---
 tipo: source
-ambitos: [fundamentos, arquitectura, herramientas]
+ambitos: [patrones, arquitectura, diseno]
 estado: draft
 autor: "Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides"
 titulo: "Design Patterns: Elements of Reusable Object-Oriented Software"
-tipo_fuente: book
+editorial: "Addison-Wesley Professional"
+fecha_publicacion: 1994
+isbn: "9780201633610"
+url: https://www.pearson.com/en-us/subject-catalog/p/Gamma-Design-Patterns-Elements-of-Reusable-Object-Oriented-Software/P200000009480/9780321700698
+tipo_fuente: libro
 aliases:
   - "Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software"
 ---
 
 # Design Patterns: Elements of Reusable Object-Oriented Software
 
-Referencia bibliográfica identificada en la documentación del repositorio. La ficha conserva los datos bibliográficos disponibles; los detalles editoriales y la paginación quedan pendientes de completar con una fuente primaria.
+Obra de Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides, publicada por Addison-Wesley Professional en 1994. ISBN de la edición original en tapa dura: 9780201633610. La ficha identifica la edición; las referencias a patrones concretos deben indicar capítulo o página cuando se disponga de la obra.
