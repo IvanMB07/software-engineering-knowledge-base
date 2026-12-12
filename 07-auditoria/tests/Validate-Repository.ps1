@@ -309,6 +309,17 @@ foreach ($markdownFile in $allMarkdown) {
     $frontmatterMatch = [regex]::Match($fileText, '(?s)^---\s*\r?\n(.*?)\r?\n---')
     if (-not $frontmatterMatch.Success) { continue }
     $frontmatter = $frontmatterMatch.Groups[1].Value
+    if ($relative -match '^03-fuentes[\\/]') {
+        if ($frontmatter -notmatch '(?m)^autor:\s*\S') {
+            $metadataErrors.Add("Source record missing autor: $relative")
+        }
+        if ($frontmatter -notmatch '(?m)^titulo:\s*\S') {
+            $metadataErrors.Add("Source record missing titulo: $relative")
+        }
+        if ($frontmatter -notmatch '(?m)^url:\s*\S' -and $frontmatter -notmatch '(?m)^doi:\s*\S') {
+            $metadataErrors.Add("Source record missing url/doi: $relative")
+        }
+    }
     $scopeValues = [System.Collections.Generic.List[string]]::new()
     if ($frontmatter -match '(?m)^ambitos:\s*\[(.*?)\]\s*$') {
         foreach ($scope in ($matches[1] -split ',')) {
