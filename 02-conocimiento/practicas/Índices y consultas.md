@@ -26,9 +26,9 @@ Cómo aplicarla
 
 1. **Crear índices a partir de consultas reales** en WHERE, JOIN y ORDER BY. B-tree es una opción versátil para igualdad y rangos en muchos SGBD. Los índices hash solo deben considerarse cuando el motor los soporte y las mediciones justifiquen su uso; los índices invertidos/full-text y geoespaciales responden a otros operadores y motores.
 2. **Usar índices compuestos con el orden correcto de columnas.** El orden debe responder a los predicados y ordenaciones habituales: las columnas usadas con igualdad suelen preceder a las de rango u ordenación cuando ese patrón de consulta lo justifica. La selectividad influye en el coste estimado, pero no existe una regla universal de colocar siempre primero la columna más selectiva. Ejemplo: `CREATE INDEX idx_pedidos_cliente_fecha ON pedidos (cliente_id, fecha);` sirve para filtrar por `cliente_id` y por `cliente_id` + `fecha`, pero no suele usarse para consultas que solo filtran por `fecha`.
-3. **Usar columnas incluidas / covering index** para consultas que solo leen columnas indexadas (index-only scan), sin tocar la tabla. Ejemplo: `CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);`.
+3. **Usar columnas incluidas / covering index** para cubrir las columnas que necesita una consulta. En PostgreSQL, un index-only scan también depende de la visibilidad de las tuplas (visibility map); no está garantizado por el mero hecho de que las columnas estén en el índice. Ejemplo: `CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);`.
 4. **Verificar con el plan de ejecución** (`EXPLAIN` / `EXPLAIN ANALYZE`) para distinguir escaneo secuencial de escaneo por índice. `EXPLAIN ANALYZE` ejecuta la consulta: evaluar su coste y efectos antes de utilizarlo en operaciones costosas o con efectos secundarios.
-5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE YEAR(fecha) = 2026` impide usar el índice sobre `fecha`; usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
+5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE EXTRACT(YEAR FROM fecha) = 2026` normalmente no aprovecha un índice B-tree simple sobre `fecha` (salvo índice de expresión); usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
 6. **Evitar el problema N+1:** no ejecutar una consulta por cada fila de un resultado anterior; resolver con JOIN o carga anticipada (eager loading / batch).
 7. **Valorar paginación por cursor/keyset frente a OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` puede evitar el coste de descartar muchas filas. El cursor debe reflejar un orden estable y único (por ejemplo, fecha más ID); no ofrece navegación arbitraria por número de página y debe considerar inserciones concurrentes.
 8. **No indexar cuando no compense:** tablas muy pequeñas o cargas dominadas por escrituras donde el coste de mantenimiento supera el beneficio. La cardinalidad por sí sola no determina si un índice compensa: evaluar distribución, selectividad, consultas y capacidades del motor. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
@@ -62,7 +62,7 @@ EXPLAIN ANALYZE SELECT * FROM pedidos WHERE cliente_id = 'x';
 **Consulta SARGable:**
 ```sql
 -- Evitar: función sobre columna indexada impide usar índice
-WHERE YEAR(fecha_creacion) = 2026
+WHERE EXTRACT(YEAR FROM fecha_creacion) = 2026
 
 -- Preferir: comparación directa sobre la columna
 WHERE fecha_creacion >= '2026-01-01' AND fecha_creacion < '2027-01-01'
