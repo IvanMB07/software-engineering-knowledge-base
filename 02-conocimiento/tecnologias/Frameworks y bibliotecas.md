@@ -8,11 +8,11 @@ fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software]]
   - [[Fowler, M. - Inversion of Control Containers and the Dependency Injection pattern]]
-  - [[DocumentaciÃ³n oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
+  - [[Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
   - [[OWASP Dependency-Check / npm audit]]
   - [[Cockburn, A. - Hexagonal Architecture]]
 aliases:
-  - "DocumentaciÃ³n oficial: React, Angular, Spring Boot, Django, Express, FastAPI"
+  - "Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI"
 ---
 
 
