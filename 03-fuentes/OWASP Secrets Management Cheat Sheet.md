@@ -2,14 +2,13 @@
 tipo: source
 ambitos: [herramientas, seguridad]
 estado: draft
-autor: OWASP
+autor: "OWASP Foundation"
 titulo: "OWASP Secrets Management Cheat Sheet"
 url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
-fecha_publicacion: 2024-01
 fecha_consulta: 2026-12-12
-tipo_fuente: guide
+tipo_fuente: guia
 ---
 
 # OWASP Secrets Management Cheat Sheet
 
-Guía de mejores prácticas para gestión segura de secretos: almacenamiento, rotación, acceso, auditoría, y prevención de filtraciones en código y CI/CD.
+Guía de OWASP sobre gestión segura de secretos: almacenamiento, ciclo de vida, rotación, control de acceso, auditoría y prevención de exposiciones en código y pipelines. Las recomendaciones deben adaptarse a las capacidades del gestor de secretos y al modelo de amenazas.
