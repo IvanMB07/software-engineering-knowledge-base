@@ -46,6 +46,7 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 ### Ejemplo Dockerfile
 
 ```dockerfile
+# Ejemplo ilustrativo: en builds de producción, fijar también el digest verificado de la imagen base.
 FROM node:24-alpine AS deps
 WORKDIR /app
 COPY package*.json ./
@@ -78,7 +79,7 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 - **Versionado**: Historial de cambios de infraestructura en Git
 - **Revisión**: PR para cambios de infraestructura, como con código de aplicación
 - **Reproducibilidad**: aprovisionar entornos de forma repetible; el tiempo de creación depende del tamaño, los proveedores y las dependencias externas.
-- **Documentación**: El código es la documentación de la infraestructura
+- **Documentación**: el código declara el estado deseado y sus parámetros; no sustituye la documentación del propósito, las decisiones, los riesgos y los procedimientos operativos.
 
 ### Herramientas IaC
 
@@ -91,6 +92,15 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 ### Ejemplo Terraform
 
 ```hcl
+variable "ami_id" {
+  type        = string
+  description = "AMI aprobada para la región y arquitectura elegidas"
+}
+
+variable "environment" {
+  type = string
+}
+
 resource "aws_instance" "web" {
   ami           = var.ami_id
   instance_type = "t3.micro"
