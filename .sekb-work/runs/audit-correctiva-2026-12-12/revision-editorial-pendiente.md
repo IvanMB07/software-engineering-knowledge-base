@@ -62,7 +62,7 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Fuentes primarias añadidas:** PostgreSQL Documentation — Transaction Isolation; Table Partitioning; Data Types; Redgate Flyway — Migrations and Undo.
 
-**Verificación automatizada:** workflow de GitHub Actions `Documentation and audit`, ejecución asociada al commit `c5620379be21f2f2f6fef63161953795e0426c4d`, resultado satisfactorio. La ejecución validó YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final de la rama antes de integrar.
+**Verificación automatizada:** workflow de GitHub Actions `Documentation and audit` #49005897075, asociado al commit `19891560e0c2f5b5e26750c332b1fd48e40a5778`, resultado `success`. La ejecución validó YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final de la rama antes de integrar.
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
