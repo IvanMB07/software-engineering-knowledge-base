@@ -5,10 +5,10 @@ ambitos:
   - calidad
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC-IEEE 24765-2017]]
-  - [[ISO-IEC-IEEE 29148-2018]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC-IEEE 24765-2017]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 
