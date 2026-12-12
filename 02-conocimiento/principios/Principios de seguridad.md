@@ -1,6 +1,7 @@
 ---
 tipo: principle
 ambitos:
+  - seguridad
   - arquitectura
   - calidad
 estado: draft
