@@ -1,7 +1,8 @@
 ---
 tipo: pattern
 ambitos: [datos, rendimiento, arquitectura]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Kleppmann - Designing Data-Intensive Applications]]"
   - "[[Microsoft Learn - Cache-Aside Pattern]]"
