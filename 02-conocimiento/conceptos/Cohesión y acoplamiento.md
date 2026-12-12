@@ -6,7 +6,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
-  - "[[IEEE 610.12-1990 - Glosario de terminologÃ­a de IngenierÃ­a del Software]]"
+  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
 ---
 
