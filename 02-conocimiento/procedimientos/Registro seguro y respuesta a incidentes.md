@@ -127,7 +127,7 @@ app.use((err, req, res, next) => {
 });
 ```
 
-El ejemplo genera el identificador en el servidor. Si se decide aceptar un identificador recibido en una cabecera de un proxy de confianza, debe validarse su formato y longitud y el proxy debe eliminar valores enviados directamente por clientes. No registrar cuerpos, query strings ni cabeceras completas por defecto.
+El ejemplo genera el identificador en el servidor. Registrar este middleware antes de las rutas y el middleware de errores después de ellas. Si se decide aceptar un identificador recibido en una cabecera de un proxy de confianza, debe validarse su formato y longitud y el proxy debe eliminar valores enviados directamente por clientes. Para trazas distribuidas, propagar contexto W3C Trace Context/OpenTelemetry en lugar de generar un identificador independiente en cada salto. No registrar cuerpos, query strings ni cabeceras completas por defecto.
 
 ### Ejemplo en Python/FastAPI
 
