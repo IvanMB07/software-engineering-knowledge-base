@@ -10,7 +10,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 
 | Bloque | Notas leídas en primera pasada | Correcciones aplicadas en primera pasada | Estado de revisión completa |
 |---|---:|---|---|
-| 5 — Datos y persistencia | 8/8 | Modelo relacional y DDL, índices y consultas, transacciones, caché, retención y migraciones | Pendiente |
+| 5 — Datos y persistencia | 8/8 | Revisión técnica y editorial cerrada; ejemplos, fuentes y enlaces contrastados | **Validado (8/8)** |
 | 6 — Verificación, pruebas y calidad | 10/10 | V&V, modelos ISO 25010/25019, ejemplo de integración, rendimiento/seguridad, revisión de código y umbrales de CI | Pendiente |
 | 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
 | 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
@@ -48,13 +48,31 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 - **Tecnologías:** se corrigieron distinciones de paradigmas y frameworks, se actualizó el nombre SonarQube Cloud y se aclaró la reproducibilidad de imágenes Docker y fragmentos Terraform.
 - **IA:** se actualizaron referencias de arquitectura, incidentes, requisitos, gestión y mantenimiento, y se reforzó la revisión humana de resultados y la gobernanza de datos. Se sustituyeron las referencias obsoletas de Code Climate Quality por Qlty y SWE-agent por mini-SWE-agent, distinguiendo el agente del benchmark SWE-bench.
 
-### Pendiente para las 58 notas leídas
+### Cierre editorial — Bloque 5
+
+**Resultado:** validado; 8/8 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Contraste de las afirmaciones sobre modelado relacional, SQL, transacciones, ACID, aislamiento, CAP/BASE, NoSQL, índices, caché, replicación, migraciones y ciclo de vida de datos con las fichas de fuentes enlazadas.
+- Contraste adicional de comportamientos específicos de PostgreSQL con su documentación oficial (aislamiento, índices, tipos de datos y mantenimiento de particiones).
+- Contraste de la disponibilidad de Flyway Undo con la documentación vigente de Redgate: Teams; no disponible en Community.
+- Revisión de ejemplos SQL y comandos: DDL PostgreSQL, transferencias, índices de cobertura, búsqueda full-text, keyset pagination, migraciones, Redis lock, particiones, RLS, retención y backup/restore.
+- Corrección de afirmaciones absolutas o ambiguas sobre ACID/NoSQL, serializabilidad estricta, efectos externos al rollback, consistencia de réplicas, TTL frente a evicción y supresión RGPD.
+- Revisión de navegación desde el MOC y el mapa de cobertura.
+
+**Fuentes primarias añadidas:** PostgreSQL Documentation — Transaction Isolation; Table Partitioning; Data Types; Redgate Flyway — Migrations and Undo.
+
+**Verificación automatizada:** workflow de GitHub Actions `Documentation and audit`, ejecución asociada al commit `c5620379be21f2f2f6fef63161953795e0426c4d`, resultado satisfactorio. La ejecución validó YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final de la rama antes de integrar.
+
+**Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
+
+### Pendiente para las 50 notas restantes (bloques 6-11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marcarse como `validated` hasta completar el contraste afirmación-fuente, la comprobación técnica de ejemplos y la revisión editorial independiente.
+Las ocho notas del bloque 5 han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 50 notas de los bloques 6-11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -66,16 +84,16 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [ ] Revisar diagramas, código y tablas contra el texto y las fuentes.
 - [ ] Registrar hallazgos, correcciones y decisión editorial.
 
-## Bloque 5 — Datos y persistencia
+## Bloque 5 — Datos y persistencia (cerrado el 2026-12-12)
 
-- [ ] **Modelado de datos** — 02-conocimiento/conceptos/Modelado de datos.md
-- [ ] **Bases de datos relacionales y no relacionales** — 02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md
-- [ ] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md
-- [ ] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md
-- [ ] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md
-- [ ] **Caché** — 02-conocimiento/patrones/Caché.md
-- [ ] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md
-- [ ] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
+- [x] **Modelado de datos** — 02-conocimiento/conceptos/Modelado de datos.md
+- [x] **Bases de datos relacionales y no relacionales** — 02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md
+- [x] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md
+- [x] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md
+- [x] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md
+- [x] **Caché** — 02-conocimiento/patrones/Caché.md
+- [x] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md
+- [x] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
 
 ## Bloque 6 — Verificación, pruebas y calidad
 
