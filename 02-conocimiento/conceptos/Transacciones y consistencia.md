@@ -24,7 +24,7 @@ Las aplicaciones escriben y leen datos de forma concurrente, y las operaciones p
 
 Una transacción es una secuencia de operaciones sobre datos que se ejecuta como una unidad indivisible. Si todas sus operaciones tienen éxito, se confirma (commit) y sus efectos se vuelven permanentes; si cualquiera falla, se deshace (rollback) y el sistema vuelve al estado anterior, como si la transacción nunca hubiera existido.
 
-Sus propiedades canónicas son ACID, definidas formalmente por Gray & Reuter (1993):
+Sus propiedades canónicas se resumen en ACID, desarrolladas en la literatura de procesamiento transaccional, por ejemplo Gray y Reuter (1992):
 
 - **Atomicidad**: todo o nada; una transacción fallida no deja efectos parciales.
 - **Consistencia**: la transacción lleva la base de datos de un estado válido a otro estado válido, respetando restricciones de integridad (claves, tipos, reglas de negocio declaradas).
@@ -42,7 +42,7 @@ SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TR
 
 Mayor aislamiento reduce la concurrencia y puede aumentar deadlocks y el tiempo de retención de bloqueos (bloqueos o versiones, MVCC).
 
-La consistencia, por su parte, es la propiedad de que los datos cumplen las reglas de integridad definidas en todo momento observable. En una sola base de datos relacional con transacciones ACID se habla de consistencia fuerte. En sistemas distribuidos se habla de modelos de consistencia (fuerte, secuencial, causal, eventual) y del equilibrio capturado por el teorema CAP (consistencia, disponibilidad, tolerancia a particiones: se cumplen a lo sumo dos ante una partición de red). BASE (Basically Available, Soft state, Eventual consistency) es una alternativa relajada a ACID para sistemas distribuidos a gran escala.
+La consistencia, por su parte, es la preservación de las reglas de integridad e invariantes definidas por el dominio y el esquema. En una sola base de datos relacional con transacciones ACID se habla de consistencia fuerte. En sistemas distribuidos se habla de modelos de consistencia (fuerte, secuencial, causal, eventual) y del equilibrio capturado por el teorema CAP (consistencia, disponibilidad, tolerancia a particiones: se cumplen a lo sumo dos ante una partición de red). BASE (Basically Available, Soft state, Eventual consistency) es una alternativa relajada a ACID para sistemas distribuidos a gran escala.
 
 En transacciones distribuidas, el commit en dos fases (2PC) usa un coordinador y participantes; el coordinador es un punto de bloqueo. Para flujos de larga duración, los patrones habituales son la saga (secuencia de transacciones locales con transacciones compensadoras), el outbox pattern y la idempotencia de operaciones.
 
@@ -55,7 +55,7 @@ BEGIN;
 UPDATE cuenta SET saldo = saldo - 100.00 WHERE cuenta_id = 'A' AND saldo >= 100.00;
 UPDATE cuenta SET saldo = saldo + 100.00 WHERE cuenta_id = 'B';
 -- si la segunda sentencia falla:
-ROLLBACK;   -- el débito de A se deshace; nunca hay dinero "perdido"
+ROLLBACK;   -- el débito y el crédito de esta transacción se deshacen juntos
 -- si todo sale bien:
 COMMIT;
 ```
