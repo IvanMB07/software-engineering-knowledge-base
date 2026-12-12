@@ -3,6 +3,8 @@ tipo: practice
 ambitos:
   - gestion
 estado: draft
+aliases:
+  - "Estimación, planificación y priorización"
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SAFe - Weighted Shortest Job First]]"
