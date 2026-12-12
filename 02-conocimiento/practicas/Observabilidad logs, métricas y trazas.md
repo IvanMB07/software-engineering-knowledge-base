@@ -15,7 +15,7 @@ aliases:
 
 ## Objetivo
 
-Entender el estado interno de un sistema examinando sus salidas externas, respondiendo "¿por qué está fallando?" basándose en datos recopilados del sistema en ejecución.
+Entender el estado interno de un sistema examinando sus salidas externas, respondiendo "¿qué explica el comportamiento observado?" a partir de señales y contexto del sistema en ejecución.
 
 ## Los Tres Pilares de la Observabilidad
 
