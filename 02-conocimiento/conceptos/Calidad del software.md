@@ -108,7 +108,7 @@ flowchart TD
     subgraph CalidadUso[Calidad en uso<br/>ISO/IEC 25019:2023]
         U1[Beneficialness<br/>usabilidad, accesibilidad, adecuación]
         U2[Freedom from risk<br/>económico, ambiental/social,<br/>salud y vida humana]
-        U3[Acceptability<br/>experiencia, confiabilidad y cumplimiento]
+        U3[Acceptability<br/>experiencia, confianza verificable y cumplimiento]
     end
 
     subgraph Contexto[Contexto de uso]
