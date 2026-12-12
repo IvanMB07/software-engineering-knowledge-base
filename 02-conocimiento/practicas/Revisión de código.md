@@ -24,7 +24,7 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 ## Cómo aplicarla
 
 1. **Definir una definición de revisión (*Definition of Done* del PR):** criterios claros sobre qué se revisa (funcionalidad, pruebas, legibilidad, seguridad, documentación, rendimiento) y qué se considera aprobatorio.
-2. **Mantener los PR pequeños y enfocados:** revisiones de menos de 400 líneas y con un único propósito son más efectivas y menos propensas a aprobaciones superficiales.
+2. **Mantener los PR pequeños y enfocados:** dividir cambios independientes y facilitar que el revisor comprenda el propósito, el diseño y los riesgos. No existe un límite universal de líneas que determine la calidad de una revisión; la complejidad, el contexto y la capacidad de inspección importan más que un umbral aislado.
 3. **Asignar revisores adecuados:** al menos un revisor con conocimiento del área modificada; para cambios críticos, dos revisores o un experto (*tech lead*, arquitecto).
 4. **Usar una plantilla de PR:** descripción del cambio, motivo, pruebas realizadas, capturas o enlaces relevantes, y lista de verificación (*checklist*) de revisión.
 5. **Revisar por capas:** diseño y arquitectura, lógica de negocio, pruebas (unitarias, integración, e2e), seguridad, legibilidad y mantenibilidad, documentación y comentarios.
