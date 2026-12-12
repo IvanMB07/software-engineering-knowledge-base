@@ -9,6 +9,7 @@ fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
 aliases:
   - "SonarQube SonarCloud Documentation"
+  - "SonarQube / SonarCloud"
 ---
 
 # SonarQube and SonarCloud Documentation
