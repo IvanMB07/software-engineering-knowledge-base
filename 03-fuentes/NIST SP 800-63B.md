@@ -8,6 +8,8 @@ url: https://pages.nist.gov/800-63-3/sp800-63b.html
 fecha_publicacion: 2017-06
 fecha_consulta: 2026-12-12
 tipo_fuente: standard
+aliases:
+  - "NIST SP 800-63B - Digital Identity Guidelines"
 ---
 
 # NIST SP 800-63B
