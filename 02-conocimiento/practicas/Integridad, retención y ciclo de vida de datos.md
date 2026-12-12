@@ -16,11 +16,11 @@ fuentes:
 
 Objetivo
 
-Garantizar que los datos sean precisos, consistentes y válidos (integridad), que se conserven solo el tiempo necesario (retención) y que se gestionen desde su creación hasta su eliminación (ciclo de vida). Combina restricciones de base de datos, validación de entrada, clasificación de datos, copias de seguridad, calendarios de retención, borrado seguro y cumplimiento normativo (p. ej. GDPR).
+Definir y aplicar controles para mantener la precisión, consistencia y validez de los datos (integridad), limitar su conservación al tiempo justificado (retención) y gestionar su ciclo de vida desde la creación hasta la disposición. Combina restricciones de base de datos, validación de entrada, clasificación de datos, copias de seguridad, calendarios de retención, borrado seguro y cumplimiento normativo (p. ej. GDPR).
 
 Cuándo aplicarla
 
-Cuando el sistema persista datos de valor para el negocio o sujetos a obligaciones legales, y se requiera garantizar su calidad, gobierno y eliminación oportuna. Aplicable a bases de datos operativas, almacenes de datos, archivos, copias de seguridad y cualquier repositorio persistente. Especialmente relevante cuando exista normativa de protección de datos (GDPR, sector financiero, sanitario) o requisitos de auditoría.
+Cuando el sistema persista datos de valor para el negocio o sujetos a obligaciones legales y sea necesario gestionar su calidad, gobierno y disposición de forma controlada. Aplicable a bases de datos operativas, almacenes de datos, archivos, copias de seguridad y cualquier repositorio persistente. Especialmente relevante cuando exista normativa de protección de datos (GDPR, sector financiero, sanitario) o requisitos de auditoría.
 
 Cómo aplicarla
 
