@@ -212,10 +212,10 @@ flowchart TD
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO/IEC/IEEE 29148 - Especificación de requisitos de software]]
+- [[ISO-IEC-IEEE 29148-2018]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[ISO-IEC-IEEE 12207-2026]]
 - [[Definition of Done y Quality Gates]]
-- [[acuerdo de preparación del backlog (si el equipo lo utiliza)]]
+- acuerdo de preparación del backlog (si el equipo lo utiliza)
 - [[BDD y Specification by Example]]
