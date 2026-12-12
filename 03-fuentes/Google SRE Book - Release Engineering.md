@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [devops, operaciones, gestion]
+ambitos: [devops, devops, gestion]
 estado: draft
 autor: "Beyer, B., Jones, C., Petoff, J., Murphy, N."
 titulo: "Site Reliability Engineering — Chapter: Release Engineering"
