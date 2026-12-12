@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** los bloques 5, 6 y 7 (26 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 8-11 (32 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
+**Estado:** los bloques 5-8 (35 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 9-11 (23 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5, 6 y 7 están validados editorialmente (26/26); los bloques 8-11 (32 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5-8 están validados editorialmente (35/35); los bloques 9-11 (23 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 163 |
+| Fichas de fuentes | 164 |
 | Referencias bibliográficas wikilink validadas | 507 |
 | Archivos Markdown con frontmatter YAML comprobado | 297 |
 | Notas revisadas por la auditoría estructural básica | 312 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #49007704868, sobre el commit `50e56c069a4935a40872c181f2c01a545fdac713`, pasó las comprobaciones de YAML (297 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 507 wikilinks), consistencia del repositorio y auditoría estructural (312 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49008561352, sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`, pasó las comprobaciones de YAML (298 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 508 wikilinks), consistencia del repositorio y auditoría estructural (313 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -65,13 +65,19 @@ La ejecución CI #49007704868, sobre el commit `50e56c069a4935a40872c181f2c01a54
 - Se actualizó respuesta a incidentes con NIST SP 800-61 Rev. 3 y se conservó Rev. 2 como modelo histórico; se corrigieron umbrales, contención, recuperación y herramientas SIEM/SOAR.
 - Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
-### Bloque 8 — Entrega, operación y evolución (9 notas)
+### Bloque 8 — Entrega, operación y evolución (9 notas) — VALIDADO
 
-- Se matizaron las afirmaciones sobre ramas siempre desplegables y despliegues sin riesgo.
-- Se distinguió entrega continua de despliegue continuo.
-- Se actualizaron ejemplos de runners de GitHub Actions y de imágenes Node.js.
-- Se revisaron recomendaciones sobre secretos, logs, observabilidad, disponibilidad y recuperación.
-- Se aclaró que el flujo operativo de incidentes es una adaptación práctica y no una reproducción literal de NIST SP 800-61 Rev. 3.
+- Se corrigió la descripción del modelo de objetos Git y se enlazó la documentación oficial de transición SHA-1/SHA-256; se aclaró cuándo reescribir historial y cómo tratar ramas compartidas.
+- Se precisó GitHub Flow, GitFlow, trunk-based development y la distinción entre Continuous Delivery y Continuous Deployment.
+- Se revisó el pipeline de GitHub Actions: SHA completos, permisos, build, publicación de imagen y despliegue a staging; se dejó explícito que la promoción a producción requiere un job/entorno separado y que el ejemplo no incluye autenticación específica del proveedor.
+- Se aclararon los límites de los entornos y la gestión de configuración; producción admite procedimientos de emergencia controlados además del pipeline ordinario.
+- Se corrigió la diferencia entre Docker HEALTHCHECK y las probes de Kubernetes; se añadieron controles de estado Terraform, cifrado, locking, permisos y protección del state.
+- Se revisó la instrumentación OpenTelemetry: import correcto de ConsoleSpanExporter, apagado ordenado del SDK y minimización de atributos y logs; se evitó registrar identificadores directos y stack traces en logs generales.
+- Se ajustó el uso de escalado stateless y la hipótesis de Chaos Engineering a objetivos de estado estable y recuperación medibles.
+- Se matizaron blue-green, rollback y cadencias de release; se añadió un proceso de hotfix con validación mínima y reconciliación de ramas.
+- Se corrigió la duración del ejemplo de incidente (22 minutos) y se matizaron umbrales de alertas, bloqueo de orígenes y contención.
+- Se renombró la ficha DORA para reflejar las cinco métricas actuales y se actualizaron sus enlaces en los bloques 8, 9 y 11.
+- Las nueve notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
 ### Bloque 9 — Procesos, equipos y gestión (8 notas)
 
@@ -131,15 +137,15 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 32 notas de los bloques 8-11. Los bloques 5, 6 y 7 (26/26) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 23 notas de los bloques 9-11. Los bloques 5-8 (35/35) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #49007704868:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 507 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49008561352:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 508 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validar las 32 notas de los bloques 8-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
+**Pendiente:** validar las 23 notas de los bloques 9-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
-Los bloques 5, 6 y 7 están cerrados; las notas de los bloques 8-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
+Los bloques 5-8 están cerrados; las notas de los bloques 9-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
