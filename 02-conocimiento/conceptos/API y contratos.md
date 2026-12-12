@@ -689,7 +689,7 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 ---
 
 ## Enlaces
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Comunicación síncrona y asíncrona]]
 - [[microservicios|Microservicios]]
 
