@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, frameworks, programacion]
+ambitos: [tecnologias, herramientas, programacion]
 estado: draft
 autor: "VMware Tanzu / Spring"
 titulo: "Spring Boot Reference Documentation"
