@@ -6,8 +6,8 @@ ambitos:
   - metodologias
 estado: draft
 aliases:
-  - "PMBOK - GuÃ­a de los fundamentos para la direcciÃ³n de proyectos"
-  - "PMBOK - Guía de los fundamentos para la direcciÃ³n de proyectos"
+  - "PMBOK - Guía de los fundamentos para la dirección de proyectos"
+  - "PMBOK - Guía de los fundamentos para la dirección de proyectos"
 ---
 
 # PMBOK - Guía de los fundamentos para la dirección de proyectos
