@@ -8,6 +8,8 @@ url: https://owasp.org/www-project-dependency-check/
 fecha_publicacion: 2024-01
 fecha_consulta: 2026-12-12
 tipo_fuente: tool
+aliases:
+  - "OWASP Dependency-Check / npm audit"
 ---
 
 # OWASP Dependency-Check
