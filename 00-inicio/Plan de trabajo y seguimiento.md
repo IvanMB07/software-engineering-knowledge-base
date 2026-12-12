@@ -1,6 +1,6 @@
 ---
 tipo: map
-ambitos: [gestion, planificacion]
+ambitos: [gestion, gestion]
 estado: draft
 fuentes: []
 ---
