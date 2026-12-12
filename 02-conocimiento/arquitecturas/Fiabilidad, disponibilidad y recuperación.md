@@ -20,7 +20,7 @@ Diseñar el sistema para que funcione dentro de condiciones especificadas, mante
 ### Métricas de Fiabilidad
 
 - **MTBF (Mean Time Between Failures)**: Tiempo promedio entre fallos
-- **MTTR (Mean Time To Repair)**: tiempo medio de reparación; documentar qué evento inicia y finaliza la medición.
+- **MTTR**: tiempo medio hasta una condición de recuperación definida. Especificar si significa repair, recovery o resolution y documentar los eventos de inicio y fin.
 - **Disponibilidad aproximada**: MTBF / (MTBF + MTTR) × 100% bajo un modelo de sistema reparable en régimen estable, con periodos de funcionamiento y reparación definidos. Para servicios reales suele ser más útil medir disponibilidad observada mediante SLI y ventanas explícitas.
 
 ### Niveles de Disponibilidad ("Nueves")
@@ -38,13 +38,13 @@ Diseñar el sistema para que funcione dentro de condiciones especificadas, mante
 
 ### Redundancia
 
-#### Redundanza Activa-Activa
+#### Redundancia Activa-Activa
 - En una configuración activa-activa, varios nodos procesan tráfico simultáneamente.
 - Balanceador de carga distribuye entre nodos
 - Si un nodo falla, los demás pueden continuar atendiendo si conservan capacidad suficiente, el fallo se detecta y el tráfico se redirige correctamente.
 - Requiere estado sincronizado o estado sin estado (stateless)
 
-#### Redundanza Activa-Pasiva
+#### Redundancia Activa-Pasiva
 - Un nodo primario recibe todo el tráfico
 - Nodo secundario en espera (standby).
 - Si el primario falla, un mecanismo de failover automático o manual puede transferir el servicio al secundario; hay que considerar detección, fencing, consistencia y riesgo de split-brain.
@@ -126,7 +126,7 @@ Práctica de experimentar intencionalmente con fallos en un sistema para constru
 
 ### Rate Limiting
 - Limitar número de solicitudes por cliente o tiempo
-- Protege contra sobrecarga y ataques de denegación de servicio
+- Limita el consumo de recursos y complementa los controles de protección DDoS en el borde; no sustituye mitigaciones volumétricas.
 
 ## Referencias
 
@@ -141,11 +141,11 @@ Práctica de experimentar intencionalmente con fallos en un sistema para constru
 
 Sistema de e-commerce con alta disponibilidad:
 
-1. **Arquitectura**: Microservicios en Kubernetes en 3 zonas de disponibilidad (AZs)
+1. **Arquitectura**: microservicios en Kubernetes distribuidos entre varias zonas de disponibilidad, si la región y el servicio seleccionado las ofrecen.
 2. **Balanceo**: AWS ALB distribuye tráfico entre instancias en diferentes AZs
-3. **Base de datos**: despliegue Amazon RDS Multi-AZ con replicación síncrona y failover gestionado, verificando el comportamiento y los límites de la modalidad elegida.
+3. **Base de datos**: despliegue Amazon RDS Multi-AZ con failover gestionado; comprobar el comportamiento de replicación y los objetivos de RPO/RTO de la modalidad concreta elegida.
 4. **Caché**: Redis con replicación y failover configurados mediante el servicio o mecanismo elegido; la recuperación automática no debe asumirse por defecto.
-5. **Mensajería**: RabbitMQ en clúster con colas replicadas
+5. **Mensajería**: RabbitMQ en clúster con colas replicadas y política de quorum/failover configurada según la topología.
 6. **Circuit breaker**: Entre servicios para evitar cascadas de fallo
 7. **Respaldos**: Snapshots diarios de BD, respaldos semanales de configuración
 8. **RTO objetivo**: menos de 30 minutos ante un fallo de zona completa.
