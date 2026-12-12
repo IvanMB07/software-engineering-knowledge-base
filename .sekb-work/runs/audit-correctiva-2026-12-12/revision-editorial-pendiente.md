@@ -84,7 +84,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [x] **Niveles y tipos de pruebas** — 02-conocimiento/conceptos/Niveles y tipos de pruebas.md (contraste de ISTQB CTFL 4.0.1 y SWEBOK; alineados cinco niveles y tipos funcionales/no funcionales, caja negra/blanca y relacionados con cambios).
 - [x] **Pruebas unitarias, integración y extremo a extremo** — 02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md (contraste de ISTQB, Jest, Playwright, SWEBOK y Practical Test Pyramid; ajustados límites de la pirámide, evidencia y ejemplos).
 - [x] **Dobles de prueba** — 02-conocimiento/patrones/Dobles de prueba.md (contraste de Meszaros y Fowler; precisadas las diferencias entre mock, stub, spy y fake y los límites del fake en integración).
-- [ ] **Diseño para la comprobabilidad** — 02-conocimiento/principios/Diseño para la comprobabilidad.md
+- [x] **Diseño para la comprobabilidad** — 02-conocimiento/principios/Diseño para la comprobabilidad.md (contraste de ISO/IEC 25010:2023, SWEBOK, IEEE 1012 y Meszaros; límites de testabilidad y sobre-mockeo revisados).
 - [ ] **Cobertura y límites de las métricas** — 02-conocimiento/practicas/Cobertura y límites de las métricas.md
 - [ ] **Pruebas de rendimiento y seguridad** — 02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md
 - [ ] **Revisión de código** — 02-conocimiento/practicas/Revisión de código.md
