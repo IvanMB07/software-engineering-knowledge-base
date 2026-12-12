@@ -80,18 +80,18 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## 4. Arquitectura de software
 
-| Subtema | Tipo sugerido | Estado | Nota |
-|---------|---------------|--------|------|
-| Qué es arquitectura y qué decisiones incluye | concept | ✅ | [[Qué es arquitectura y qué decisiones incluye]] |
-| Atributos de calidad y trade-offs | concept | ✅ | [[Atributos de calidad y trade-offs]] |
-| Límites, módulos y dependencias | concept | ✅ | [[Límites, módulos y dependencias]] |
-| Arquitecturas en capas, hexagonal y limpia | architecture | ✅ | [[Arquitecturas en capas, hexagonal y limpia]] |
-| Monolitos y sistemas distribuidos | architecture | ✅ | [[Monolitos y sistemas distribuidos]] |
-| Microservicios | architecture | ✅ | [[Microservicios]] |
-| Comunicación síncrona y asíncrona | pattern | ✅ | [[Comunicación síncrona y asíncrona]] |
-| Eventos y mensajería | pattern | ✅ | [[Eventos y mensajería]] |
-| Resiliencia y tolerancia a fallos | architecture | ✅ | [[Resiliencia y tolerancia a fallos]] |
-| Decisiones arquitectónicas y ADR | concept | ✅ | [[Decisiones arquitectónicas y ADR]] |
+| Subtema                                      | Tipo sugerido | Estado | Nota                                             |
+| -------------------------------------------- | ------------- | ------ | ------------------------------------------------ |
+| Qué es arquitectura y qué decisiones incluye | concept       | ✅      | [[Qué es arquitectura y qué decisiones incluye]] |
+| Atributos de calidad y trade-offs            | concept       | ✅      | [[Atributos de calidad y trade-offs]]            |
+| Límites, módulos y dependencias              | concept       | ✅      | [[Límites, módulos y dependencias]]              |
+| Arquitecturas en capas, hexagonal y limpia   | architecture  | ✅      | [[Arquitecturas en capas, hexagonal y limpia]]   |
+| Monolitos y sistemas distribuidos            | architecture  | ✅      | [[Monolitos y sistemas distribuidos]]            |
+| Microservicios                               | architecture  | ✅      | [[Microservicios]]                               |
+| Comunicación síncrona y asíncrona            | pattern       | ✅      | [[Comunicación síncrona y asíncrona]]            |
+| Eventos y mensajería                         | pattern       | ✅      | [[Eventos y mensajería]]                         |
+| Resiliencia y tolerancia a fallos            | architecture  | ✅      | [[Resiliencia y tolerancia a fallos]]            |
+| Decisiones arquitectónicas y ADR             | concept       | ✅      | [[Decisiones arquitectónicas y ADR]]             |
 
 **MOC relacionado:** [[01-mapas/MOC - Arquitectura]]
 
@@ -99,16 +99,16 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## 5. Datos y persistencia
 
-| Subtema | Tipo sugerido | Estado | Nota |
-|---------|---------------|--------|------|
-| Modelado de datos | concept | ✅ | [[Modelado de datos]] |
-| Bases de datos relacionales y no relacionales | technology | ✅ | [[Bases de datos relacionales y no relacionales]] |
-| Transacciones y consistencia | concept | ✅ | [[Transacciones y consistencia]] |
-| Índices y consultas | practice | ✅ | [[Índices y consultas]] |
-| Migraciones de esquema | procedure | ✅ | [[Migraciones de esquema]] |
-| Caché | pattern | ✅ | [[Caché]] |
-| Replicación y particionamiento | architecture | ✅ | [[Replicación y particionamiento]] |
-| Integridad, retención y ciclo de vida de datos | practice | ✅ | [[Integridad, retención y ciclo de vida de datos]] |
+| Subtema                                        | Tipo sugerido | Estado | Nota                                               |
+| ---------------------------------------------- | ------------- | ------ | -------------------------------------------------- |
+| Modelado de datos                              | concept       | ✅      | [[Modelado de datos]]                              |
+| Bases de datos relacionales y no relacionales  | technology    | ✅      | [[Bases de datos relacionales y no relacionales]]  |
+| Transacciones y consistencia                   | concept       | ✅      | [[Transacciones y consistencia]]                   |
+| Índices y consultas                            | practice      | ✅      | [[Índices y consultas]]                            |
+| Migraciones de esquema                         | procedure     | ✅      | [[Migraciones de esquema]]                         |
+| Caché                                          | pattern       | ✅      | [[Caché]]                                          |
+| Replicación y particionamiento                 | architecture  | ✅      | [[Replicación y particionamiento]]                 |
+| Integridad, retención y ciclo de vida de datos | practice      | ✅      | [[Integridad, retención y ciclo de vida de datos]] |
 
 **MOC relacionado:** [[01-mapas/MOC - Datos y Persistencia]]
 
