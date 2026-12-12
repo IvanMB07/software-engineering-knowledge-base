@@ -1,7 +1,8 @@
 ---
 tipo: technology
 ambitos: [tecnologias, seguridad]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[RFC 6749 - The OAuth 2.0 Framework]]"
   - "[[RFC 9700 - Best Current Practice for OAuth 2.0 Security]]"
