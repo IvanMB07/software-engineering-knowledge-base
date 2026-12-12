@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [metodologias, gestion, procesos]
+ambitos: [metodologias, gestion]
 estado: draft
 autor: "Ken Schwaber y Jeff Sutherland"
 titulo: "The Scrum Guide — The Definitive Guide to Scrum: The Rules of the Game"
