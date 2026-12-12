@@ -30,8 +30,8 @@ Según el modelo de calidad de ISO/IEC 25010 (SQuaRE), la calidad de un producto
 2. **Eficiencia de desempeño** — desempeño relativo a la cantidad de recursos utilizados.
 3. **Compatibilidad** — capacidad de intercambiar información y realizar funciones mientras comparte el mismo entorno con otros productos.
 4. **Capacidad de interacción** — capacidad de ser utilizado por usuarios específicos para alcanzar objetivos específicos.
-5. **Fiabilidad** — grado en que el sistema opera sin fallo durante un periodo de tiempo dado.
-6. **Seguridad** — grado en que el producto protege la información y los datos frente a accesos no autorizados y mantiene la integridad.
+5. **Fiabilidad** — capacidad del producto para mantener sus funciones bajo condiciones y periodos definidos; incluye madurez, disponibilidad, tolerancia a fallos y recuperabilidad.
+6. **Seguridad** — capacidad de proteger información y datos frente a accesos no autorizados y de mantener confidencialidad, integridad, autenticidad, responsabilidad y no repudio cuando corresponda.
 7. **Mantenibilidad** — facilidad con que el producto puede ser modificado para corregir defectos, mejorar el rendimiento o adaptarse a cambios de entorno.
 8. **Flexibilidad** — capacidad de adaptarse a diferentes entornos y especificaciones sin requerir acciones distintas de las previstas.
 9. **Seguridad operacional (Safety)** — grado en que el producto no genera riesgos de daño a personas, bienes o el entorno.
@@ -110,6 +110,7 @@ flowchart TD
         U2[Productividad]
         U3[Satisfacción]
         U4[Libertad de riesgo]
+        U5[Cobertura del contexto]
     end
 
     subgraph Contexto[Contexto de uso]
