@@ -24,7 +24,8 @@ Define un modelo de calidad en uso compuesto por tres características y sus sub
 
 ## Afirmaciones respaldadas
 
-- ISO/IEC 25019:2023 es el estándar SQuaRE dedicado al modelo de calidad en uso.
+- ISO/IEC 25019:2023 es el estándar SQuaRE dedicado al modelo de calidad en uso y define tres características: beneficialness, freedom from risk y acceptability.
+- Entre sus subcaracterísticas se encuentran usability, accessibility y suitability (beneficialness); freedom from economic, environmental and societal, health y human life risk; y experience, trustworthiness y compliance (acceptability).
 - La evaluación de calidad en uso depende del contexto de uso especificado.
 - El modelo puede apoyar la definición de requisitos, objetivos de diseño, criterios de control y criterios de aceptación relacionados con la calidad en uso.
 
