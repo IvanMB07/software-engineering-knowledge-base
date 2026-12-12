@@ -19,14 +19,14 @@ Predecir esfuerzo, coste y tiempo; decidir qué se entrega, cuándo y con qué r
 
 ## Cuándo aplicarla
 
-Esta práctica se aplica siempre que haya que comprometerse con alcance, fechas o recursos en un proyecto de software. Es especialmente necesaria cuando:
+Esta práctica resulta útil cuando hay que elaborar previsiones, coordinar dependencias o tomar decisiones sobre alcance, fechas y recursos. No todos los flujos de trabajo requieren estimaciones detalladas ni compromisos predictivos. Es especialmente relevante cuando:
 
 - Hay que estimar el esfuerzo de historias, features o releases para planificar sprints o entregas.
 - Existen múltiples ítems pendientes y hay que decidir qué entregar primero para maximizar ROI.
 - Hay incertidumbre sobre requisitos o tecnología y se necesitan rangos, márgenes de contingencia o *spikes*.
 - Hay que tomar decisiones de go/no-go con datos y evitar *scope creep* o sobrecarga del equipo.
 
-Sin estas tres prácticas, los proyectos entregan tarde, superan presupuesto y entregan funcionalidades de bajo valor.
+Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de compromisos poco realistas, desviaciones de coste y trabajo de bajo valor.
 
 ## Cómo aplicarla
 
