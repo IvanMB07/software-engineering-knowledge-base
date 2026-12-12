@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [metodologias, gestion, procesos]
+ambitos: [metodologias, gestion]
 estado: draft
 autor: "The 17 authors of the Agile Manifesto"
 titulo: "Manifesto for Agile Software Development"
