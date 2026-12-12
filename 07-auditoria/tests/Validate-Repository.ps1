@@ -285,6 +285,194 @@ $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
 # Validate the complete vault graph, not only the notes changed in this audit.
 $linkCheckPaths += $allMarkdown | ForEach-Object { $_.FullName.Substring($root.Length + 1) }
 $linkErrors = [System.Collections.Generic.List[string]]::new()
+
+function Get-NormalizedNoteKey {
+    param([string]$Name)
+    $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name).Normalize([Text.NormalizationForm]::FormD)
+    $builder = [System.Text.StringBuilder]::new()
+    foreach ($character in $stem.ToCharArray()) {
+        if ([Globalization.CharUnicodeInfo]::GetUnicodeCategory($character) -ne [Globalization.UnicodeCategory]::NonSpacingMark) {
+            [void]$builder.Append($character)
+        }
+    }
+    return ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
+}
+
+# Index real note names, frontmatter titles and H1 headings as valid Obsidian targets.
+$noteAliasIndex = @{}
+foreach ($markdownFile in $allMarkdown) {
+    $aliases = [System.Collections.Generic.List[string]]::new()
+    $aliases.Add($markdownFile.BaseName)
+    $noteContent = Get-Content -LiteralPath $markdownFile.FullName -Raw
+    if ($noteContent -match '(?m)^titulo:\s*["'']?(.+?)["'']?\s*foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
+    $sourcePath = Join-Path $root $relativePath
+    if (-not (Test-Path -LiteralPath $sourcePath)) {
+        throw "Link-check source file is missing: $relativePath"
+    }
+    $text = Get-Content -LiteralPath $sourcePath -Raw
+    if ($relativePath -eq $coveragePath) {
+        $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
+        $block4Start = $text.IndexOf('## 4. Arquitectura de software')
+        $block5Start = $text.IndexOf('## 5. Datos y persistencia')
+        if ($block3Start -lt 0 -or $block4Start -lt 0 -or $block5Start -lt 0) {
+            throw 'Coverage map does not contain bounded Block 3 and Block 4 sections.'
+        }
+        $block3Text = $text.Substring($block3Start, $block4Start - $block3Start)
+        $block4Text = $text.Substring($block4Start, $block5Start - $block4Start)
+        $text = $block3Text + "`n" + $block4Text
+    }
+    # Ignore literal wikilink examples inside fenced and inline code.
+    $fence = [char]96
+    $fenceToken = [string]::new($fence, 3)
+    $fencePattern = '(?ms)^\s*' + [regex]::Escape($fenceToken) + '[^\r\n]*\r?\n.*?^\s*' + [regex]::Escape($fenceToken) + '\s*$'
+    $text = [regex]::Replace($text, $fencePattern, '')
+    $inlineCodePattern = '(?<!`)' + [regex]::Escape([string]$fence) + '[^`\r\n]+' + [regex]::Escape([string]$fence) + '(?!`)'
+    $text = [regex]::Replace($text, $inlineCodePattern, ' ')
+    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
+        $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
+        # A link beginning with # is a valid heading reference in the current note.
+        if ($linkTarget.StartsWith('#')) { continue }
+        $target = ($linkTarget -split '#')[0].Trim()
+        if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
+            $linkErrors.Add("Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]")
+        }
+        $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
+        if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
+        $candidatePath = Join-Path $root $candidate
+        if (Test-Path -LiteralPath $candidatePath) { continue }
+        $baseName = [System.IO.Path]::GetFileName($candidate)
+        $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
+        if ($matchesByName.Count -eq 0) {
+            $normalizedTarget = Get-NormalizedNoteKey $target
+            if ($noteAliasIndex.ContainsKey($normalizedTarget)) {
+                $matchesByName = @($noteAliasIndex[$normalizedTarget])
+            }
+            if ($matchesByName.Count -eq 0 -and $match.Groups[1].Value.Contains('|')) {
+                $alias = ($match.Groups[1].Value -split '\\|', 2)[1].Trim()
+                $normalizedAlias = Get-NormalizedNoteKey $alias
+                if ($noteAliasIndex.ContainsKey($normalizedAlias)) {
+                    $matchesByName = @($noteAliasIndex[$normalizedAlias])
+                }
+            }
+        }
+        if ($matchesByName.Count -eq 0) {
+            $linkErrors.Add("Broken wikilink in $relativePath : [[$target]]")
+        }
+        if ($matchesByName.Count -gt 1) {
+            $linkErrors.Add("Ambiguous wikilink in $relativePath : [[$target]]")
+        }
+    }
+}
+
+if ($linkErrors.Count -gt 0) {
+    $details = $linkErrors -join [Environment]::NewLine
+    throw "Wikilink validation found $($linkErrors.Count) issue(s):$([Environment]::NewLine)$details"
+}
+
+# The 2011 product quality model is historical; the current source is 2023.
+Assert-Contains '03-fuentes/ISO-IEC 25010-2023 - Modelo de calidad del producto.md' 'nueve características'
+Assert-Contains '03-fuentes/ISO-IEC 25010 - Calidad de sistemas y software.md' 'figura como retirada'
+
+Write-Output 'PASS: SEKB repository consistency checks'
+) {
+        $aliases.Add($matches[1].Trim().Trim('"').Trim("'"))
+    }
+    if ($noteContent -match '(?m)^#\s+(.+?)\s*foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
+    $sourcePath = Join-Path $root $relativePath
+    if (-not (Test-Path -LiteralPath $sourcePath)) {
+        throw "Link-check source file is missing: $relativePath"
+    }
+    $text = Get-Content -LiteralPath $sourcePath -Raw
+    if ($relativePath -eq $coveragePath) {
+        $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
+        $block4Start = $text.IndexOf('## 4. Arquitectura de software')
+        $block5Start = $text.IndexOf('## 5. Datos y persistencia')
+        if ($block3Start -lt 0 -or $block4Start -lt 0 -or $block5Start -lt 0) {
+            throw 'Coverage map does not contain bounded Block 3 and Block 4 sections.'
+        }
+        $block3Text = $text.Substring($block3Start, $block4Start - $block3Start)
+        $block4Text = $text.Substring($block4Start, $block5Start - $block4Start)
+        $text = $block3Text + "`n" + $block4Text
+    }
+    # Ignore literal wikilink examples inside fenced and inline code.
+    $fence = [char]96
+    $fenceToken = [string]::new($fence, 3)
+    $fencePattern = '(?ms)^\s*' + [regex]::Escape($fenceToken) + '[^\r\n]*\r?\n.*?^\s*' + [regex]::Escape($fenceToken) + '\s*$'
+    $text = [regex]::Replace($text, $fencePattern, '')
+    $inlineCodePattern = '(?<!`)' + [regex]::Escape([string]$fence) + '[^`\r\n]+' + [regex]::Escape([string]$fence) + '(?!`)'
+    $text = [regex]::Replace($text, $inlineCodePattern, ' ')
+    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
+        $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
+        # A link beginning with # is a valid heading reference in the current note.
+        if ($linkTarget.StartsWith('#')) { continue }
+        $target = ($linkTarget -split '#')[0].Trim()
+        if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
+            $linkErrors.Add("Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]")
+        }
+        $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
+        if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
+        $candidatePath = Join-Path $root $candidate
+        if (Test-Path -LiteralPath $candidatePath) { continue }
+        $baseName = [System.IO.Path]::GetFileName($candidate)
+        $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
+        if ($matchesByName.Count -eq 0) {
+            # Obsidian links may use normalized targets and a human-readable
+            # alias. Resolve the alias against the actual note basename too.
+            $normalizeNoteName = {
+                param([string]$Name)
+                $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name).Normalize([Text.NormalizationForm]::FormD)
+                $builder = [System.Text.StringBuilder]::new()
+                foreach ($character in $stem.ToCharArray()) {
+                    if ([Globalization.CharUnicodeInfo]::GetUnicodeCategory($character) -ne [Globalization.UnicodeCategory]::NonSpacingMark) {
+                        [void]$builder.Append($character)
+                    }
+                }
+                return ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
+            }
+            $normalizedTarget = & $normalizeNoteName $baseName
+            $matchesByName = @($allMarkdown | Where-Object {
+                (& $normalizeNoteName $_.Name) -eq $normalizedTarget
+            })
+            if ($matchesByName.Count -eq 0 -and $match.Groups[1].Value.Contains('|')) {
+                $alias = ($match.Groups[1].Value -split '\|', 2)[1].Trim()
+                $normalizedAlias = & $normalizeNoteName $alias
+                $matchesByName = @($allMarkdown | Where-Object {
+                    (& $normalizeNoteName $_.Name) -eq $normalizedAlias
+                })
+            }
+        }
+        if ($matchesByName.Count -eq 0) {
+            $linkErrors.Add("Broken wikilink in $relativePath : [[$target]]")
+        }
+        if ($matchesByName.Count -gt 1) {
+            $linkErrors.Add("Ambiguous wikilink in $relativePath : [[$target]]")
+        }
+    }
+}
+
+if ($linkErrors.Count -gt 0) {
+    $details = $linkErrors -join [Environment]::NewLine
+    throw "Wikilink validation found $($linkErrors.Count) issue(s):$([Environment]::NewLine)$details"
+}
+
+# The 2011 product quality model is historical; the current source is 2023.
+Assert-Contains '03-fuentes/ISO-IEC 25010-2023 - Modelo de calidad del producto.md' 'nueve características'
+Assert-Contains '03-fuentes/ISO-IEC 25010 - Calidad de sistemas y software.md' 'figura como retirada'
+
+Write-Output 'PASS: SEKB repository consistency checks'
+) {
+        $aliases.Add($matches[1].Trim())
+    }
+    foreach ($aliasValue in $aliases) {
+        $key = Get-NormalizedNoteKey $aliasValue
+        if (-not $noteAliasIndex.ContainsKey($key)) {
+            $noteAliasIndex[$key] = [System.Collections.Generic.List[System.IO.FileInfo]]::new()
+        }
+        if (-not ($noteAliasIndex[$key].FullName -contains $markdownFile.FullName)) {
+            $noteAliasIndex[$key].Add($markdownFile)
+        }
+    }
+}
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     $sourcePath = Join-Path $root $relativePath
     if (-not (Test-Path -LiteralPath $sourcePath)) {
