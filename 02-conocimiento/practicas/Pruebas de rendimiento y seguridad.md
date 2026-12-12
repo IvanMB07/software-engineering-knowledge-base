@@ -3,11 +3,11 @@ tipo: practice
 ambitos: [calidad, seguridad, rendimiento]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[NIST SP 800-53]]
-  - [[OWASP ZAP Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[NIST SP 800-53]]"
+  - "[[OWASP ZAP Documentation]]"
 ---
 
 
