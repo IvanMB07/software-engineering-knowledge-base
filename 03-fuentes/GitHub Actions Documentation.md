@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [herramientas, tecnologias]
+ambitos: [herramientas, devops, infraestructura]
 estado: draft
 autor: "GitHub"
 titulo: "GitHub Actions Documentation"
@@ -11,4 +11,4 @@ tipo_fuente: documentacion
 
 # GitHub Actions Documentation
 
-Documentación oficial de GitHub. Fuente de referencia para el uso, configuración y operación de la herramienta.
+Documentación oficial de GitHub Actions. Esta ficha identifica el portal del producto; las afirmaciones sobre workflows, runners, permisos o sintaxis deben enlazar a la página concreta y considerar la versión vigente.
