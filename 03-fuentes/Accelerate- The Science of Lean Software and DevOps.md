@@ -5,6 +5,8 @@ estado: draft
 autor: "Nicole Forsgren, Jez Humble y Gene Kim"
 titulo: "Accelerate: The Science of Lean Software and DevOps"
 tipo_fuente: book
+aliases:
+  - "Forsgren, Humble, Kim - Accelerate: The Science of Lean Software and DevOps"
 ---
 
 # Accelerate: The Science of Lean Software and DevOps
