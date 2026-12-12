@@ -17,7 +17,6 @@ aliases:
   - "Tuckman - etapas de desarrollo de equipos (1965)"
   - "Skelton & Pais - Team Topologies (2019)"
   - "Tuckman - etapas de desarrollo de equipos"
-  - "Team Topologies"
   - "Lencioni - Las cinco disfunciones de un equipo"
 ---
 
@@ -85,4 +84,4 @@ Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints
 - [[Ágil, Scrum, Kanban y cuándo aplican]]
 - [[Tuckman - etapas de desarrollo de equipos]]
 - [[Lencioni - Las cinco disfunciones de un equipo]]
-- [[Team Topologies]]
+- [[Team Topologies - Skelton and Pais]]
