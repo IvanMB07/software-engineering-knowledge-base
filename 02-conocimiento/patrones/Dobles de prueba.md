@@ -87,6 +87,8 @@ Ejemplo de implementación
 **Implementación real (producción, pseudocódigo de un adaptador):**
 
 ```typescript
+type ResultadoPago = { exitoso: boolean; idTransaccion?: string };
+
 interface IPagoService {
   procesarPago(monto: number, moneda: string): Promise<ResultadoPago>;
 }
@@ -111,7 +113,7 @@ class ServicioPedidos {
 }
 ```
 
-### Dobles de prueba para probar ServicioPedidos sin Stripe
+### Dobles de prueba para probar ServicioPedidos sin invocar el proveedor externo
 
 **Stub (pago exitoso):**
 
