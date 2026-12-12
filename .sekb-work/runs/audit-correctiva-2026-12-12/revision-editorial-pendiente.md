@@ -4,6 +4,36 @@
 **Alcance:** 58 notas de conocimiento  
 **Estado de integridad:** metadatos y referencias bibliográficas validados por CI; revisión editorial independiente pendiente.
 
+## Primera pasada editorial — 2026-12-12
+
+Se ha realizado una primera lectura de contenido de las 18 notas de los bloques 5 y 6. Esta pasada identifica y corrige defectos concretos, pero **no equivale a aprobación editorial completa**: las casillas de cierre permanecen sin marcar hasta terminar el contraste afirmación-fuente, la revisión de ejemplos, diagramas y límites, y la validación final de cada nota.
+
+| Bloque | Notas leídas | Correcciones aplicadas en esta pasada | Estado de revisión completa |
+|---|---:|---|---|
+| 5 — Datos y persistencia | 8/8 | Transacciones, caché, replicación/particionamiento y migraciones | Pendiente |
+| 6 — Verificación, pruebas y calidad | 10/10 | Verificación y validación, modelo de calidad ISO, ejemplo Playwright, dobles de prueba, revisión de código e integración continua | Pendiente |
+
+### Hallazgos corregidos en esta pasada
+
+- **Transacciones:** el ejemplo de transferencia podía acreditar la cuenta destino aunque el débito no hubiera afectado ninguna fila. Se añadió la comprobación de filas afectadas y el rollback ante fallos.
+- **NoSQL y ACID:** se eliminó la generalización de que ACID sea propio de bases relacionales; el alcance de las transacciones depende del motor.
+- **Caché:** se separó la expiración TTL de las políticas de evicción.
+- **Replicación:** se precisaron el retardo de replicación, las condiciones necesarias para failover y los trade-offs de consistencia/latencia.
+- **Migraciones:** se acotó la regla de no modificar migraciones ya aplicadas a entornos compartidos.
+- **Verificación y validación:** se corrigió texto con mojibake, se eliminó una secuencia Mermaid que sugería que la verificación debe finalizar antes de validar y se precisó la interpretación de los niveles de integridad de IEEE 1012-2024.
+- **Calidad del software:** se separaron los modelos ISO/IEC 25010:2023 (calidad de producto) e ISO/IEC 25019:2023 (calidad en uso); se añadió la ficha de fuente primaria de ISO/IEC 25019.
+- **Pruebas E2E:** se corrigió el ejemplo Playwright para utilizar `expect(locator)` y la API de locators.
+- **Dobles de prueba:** se corrigieron el mock de Jest y el ejemplo de adaptador de pagos, evitando presentar una llamada antigua de Stripe como patrón actual.
+- **Revisión de código e integración continua:** se retiró el umbral universal de 400 líneas y se ajustaron los criterios de CI a la estrategia de ramas y a políticas de checks explícitas.
+
+### Pendiente para las 18 notas leídas
+
+- Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
+- Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
+- Registrar hallazgos residuales y una decisión editorial por nota.
+
+Las 40 notas restantes de los bloques 7-11 todavía no han pasado por esta primera lectura editorial en esta ejecución.
+
 ## Criterios por nota
 
 - [x] Archivo presente y enlazado desde la navegación del bloque.
