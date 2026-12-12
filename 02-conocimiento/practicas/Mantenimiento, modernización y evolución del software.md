@@ -26,7 +26,7 @@ aliases:
 
 Modificar un producto software tras su entrega para corregir defectos, adaptarlo a entornos cambiantes, mejorar su rendimiento o adaptarlo a nuevos requisitos (mantenimiento, ISO/IEC 14764; SWEBOK), evolucionar deliberadamente sistemas legacy hacia arquitecturas, plataformas y tecnologías más sostenibles (modernización), y gestionar el cambio continuo del software a lo largo de su vida (evolución, Leyes de Lehman). La IA acelera la comprensión de código legacy, la generación de tests de seguridad, la refactorización, la migración de lenguajes/frameworks y la detección de deuda técnica.
 
-El mantenimiento consume la mayor parte del coste del ciclo de vida del software; la entropía técnica degrada el diseño si no se controla; los sistemas legacy sin evolucionar se vuelven costosos, frágiles y difíciles de asegurar.
+El mantenimiento suele representar una parte importante del coste del ciclo de vida, aunque su proporción varía según el sistema y el contexto. La entropía técnica puede degradar el diseño si no se gestiona; los sistemas heredados sin evolución pueden volverse costosos, frágiles y difíciles de proteger.
 
 ## Cuándo aplicarla
 
@@ -66,7 +66,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 - **Inventario y evaluación del legacy:** catálogo de sistemas, tecnologías, dependencias, críticos para el negocio, deuda técnica, vulnerabilidades y coste de mantenimiento.
 - **Estrategia de modernización por valor:** prioriza sistemas por riesgo de negocio, coste de mantenimiento y dificultad de cambio, no por antigüedad.
 - **Evolución incremental (*Strangler Fig*):** ir reemplazando funcionalidad del sistema monolítico poco a poco por nuevos servicios, manteniendo ambos en coexistencia mediante enrutamiento/facade ([[Martin Fowler - Strangler Fig Pattern]]).
-- **Pruebas de regresión antes y después:** garantiza que el comportamiento de negocio se preserva durante la migración.
+- **Pruebas de regresión antes y después:** aporta evidencia para detectar regresiones y comprobar que el comportamiento de negocio esperado se mantiene durante la migración.
 - **Despliegue paralelo y *canary* / *blue-green*:** valida el nuevo sistema con tráfico real reducido antes del corte total.
 - **Datos y migración:** plan de migración de datos, validación de integridad, retroceso (*rollback*) definido.
 - **Parcheo de vulnerabilidades:** mantén dependencias y runtime actualizados; monitoriza CVEs (NIST SP 800-61; OWASP).
