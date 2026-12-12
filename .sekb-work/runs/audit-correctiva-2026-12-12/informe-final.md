@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** los bloques 5-9 (43 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 10-11 (15 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
+**Estado:** los bloques 5-10 (49 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. El bloque 11 (9 notas) sigue pendiente de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5-9 están validados editorialmente (43/43); los bloques 10-11 (15 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5-10 están validados editorialmente (49/49); el bloque 11 (9 notas) sigue en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -21,7 +21,7 @@ El repositorio contiene actualmente:
 | Notas revisadas por la auditoría estructural básica | 317 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #49009879776, sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`, pasó las comprobaciones de YAML (302 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 517 wikilinks), consistencia del repositorio y auditoría estructural (317 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49010291530, sobre el commit `5f90b88406689c10706428ee4daef104e01423f7`, pasó las comprobaciones de YAML (302 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 517 wikilinks), consistencia del repositorio y auditoría estructural (317 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -93,17 +93,24 @@ La ejecución CI #49009879776, sobre el commit `13568346c1f052d8eb08caa2c741f867
 - Se repararon tres wikilinks rotos detectados en una nota del bloque 11 (SAFe y seguridad psicológica). La reparación de enlaces no supone validar el contenido de esa nota.
 - Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
-**Verificación automatizada:** workflow `Documentation and audit` #49009879776, resultado `success` sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+**Verificación automatizada:** workflow `Documentation and audit` #49010291530, resultado `success` sobre el commit `5f90b88406689c10706428ee4daef104e01423f7`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
-### Bloque 10 — Tecnologías y herramientas (6 notas)
+### Bloque 10 — Tecnologías y herramientas (6 notas) — VALIDADO
 
-- Se corrigió la clasificación de Express y FastAPI como frameworks web.
-- Se matizaron las afirmaciones sobre reproducibilidad de builds, cloud y herramientas de testing.
-- Se distinguieron los modelos de continuous delivery y continuous deployment.
-- Se actualizaron los ejemplos de GitHub Actions y runners.
-- Se añadieron fichas de documentación oficial para lenguajes y frameworks citados por las notas.
+- Se aclaró la distinción entre lenguajes dinámicos y TypeScript, que añade tipado estático gradual a JavaScript.
+- Se revisaron las definiciones de framework, biblioteca e inversión de control, así como los ejemplos de ecosistemas JavaScript/TypeScript, Java, Python y .NET.
+- Se corrigió la redacción de la nota de herramientas de desarrollo y se matizó que la configuración compartida debe versionarse como código cuando sea viable.
+- Se actualizó el modelo cloud: prestación por red, modelos de consumo y capacidad reservada, costes fijos residuales y responsabilidades del consumidor en SaaS.
+- Se endureció el ejemplo CI/CD: acciones fijadas a SHA completos, permisos mínimos por job, escritura de paquetes solo en build y autenticación OIDC de Azure con contexto AKS explícito. Se alineó la imagen publicada con la desplegada.
+- Se mejoró el ejemplo de seguridad en CI: permisos de CodeQL, ejecución de Snyk CLI fijada en dependencias, distinción entre SAST y linting, y sustitución de tfsec por Trivy config/Checkov.
+- Se matizaron cumplimiento normativo, calidad de pruebas y pirámide de testing como heurística, no como regla universal.
+- Las seis notas tienen `estado: validated` y `revisado: 2026-12-12`.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49010291530, resultado `success` sobre el commit `5f90b88406689c10706428ee4daef104e01423f7`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural.
+
+**Alcance de la aprobación:** cubre las seis notas de conocimiento del bloque 10. No declara validado el bloque 11 ni sustituye la revisión global del repositorio.
 
 ### Bloque 11 — IA aplicada a la Ingeniería del Software (9 notas)
 
@@ -148,15 +155,15 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 15 notas de los bloques 10-11. Los bloques 5-9 (43/43) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 9 notas del bloque 11. Los bloques 5-10 (49/49) ya están validados; el bloque pendiente ha pasado una primera lectura, pero requiere contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #49009879776:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 517 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49010291530:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 517 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validar las 15 notas de los bloques 10-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
+**Pendiente:** validar las 9 notas del bloque 11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
-Los bloques 5-9 están cerrados; las notas de los bloques 10-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
+Los bloques 5-10 están cerrados; las notas del bloque 11 mantienen `draft`. No se declara completo el bloque pendiente por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
