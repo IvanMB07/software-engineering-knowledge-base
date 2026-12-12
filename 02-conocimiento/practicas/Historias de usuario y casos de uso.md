@@ -7,7 +7,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
@@ -16,7 +16,7 @@ fuentes:
 
 # Historias de usuario y casos de uso
 
-Las **historias de usuario** (*user stories*) y los **casos de uso** (*use cases*) son las dos técnicas principales para expresar requisitos funcionales desde la perspectiva del usuario. Las **historias** son ligeras, conversacionales y optimizadas para priorización y entrega incremental en contextos ágiles. Los **casos de uso** son estructurados, completos en flujos y alternativas, y optimizados para trazabilidad, validación formal y flujos complejos.
+Las **historias de usuario** (*user stories*) y los **casos de uso** (*use cases*) son dos técnicas ampliamente utilizadas para expresar requisitos funcionales desde la perspectiva del usuario. Las **historias** son ligeras, conversacionales y optimizadas para priorización y entrega incremental en contextos ágiles. Los **casos de uso** son estructurados, completos en flujos y alternativas, y optimizados para trazabilidad, validación formal y flujos complejos.
 
 La idea central es que **no son excluyentes**: se complementan. Historias para *backlog management* y planificación ágil; casos de uso para *flujos complejos*, *reglas de negocio* y *trazabilidad contractual*. La elección depende de granularidad, criticidad, regulación y cultura del equipo.
 
@@ -25,7 +25,7 @@ La idea central es que **no son excluyentes**: se complementan. Historias para *
 - Capturar **qué necesita el usuario** (no *cómo* se implementa)
 - Permitir **priorización por valor** (historias) y **análisis completo de flujos** (casos de uso)
 - Servir como **base para testing** (ACs en historias, escenarios en casos de uso)
-- Habilitar **trazabilidad bidireccional** hacia diseño, código y pruebas
+- Habilitar trazabilidad hacia diseño, código y pruebas con una profundidad proporcional al riesgo, la criticidad y las obligaciones aplicables
 
 ## Cuándo aplicarla
 
@@ -33,7 +33,7 @@ La idea central es que **no son excluyentes**: se complementan. Historias para *
 |-----------|-------------------|-------------|
 | **Backlog ágil (Scrum/Kanban/SAFe)** | Historias de usuario (INVEST) | Casos de uso para *epics* complejos |
 | **Flujos complejos** (checkout, onboarding, renovación) | Caso de uso *Sea Level* (Cockburn) | Historias por escenario/alternativa |
-| **Proyectos regulados / contractuales** | Casos de uso + SRS (IEEE 830) | Historias para *sprint backlog* interno |
+| **Proyectos regulados / contractuales** | Casos de uso + SRS (ISO/IEC/IEEE 29148) | Historias para *sprint backlog* interno |
 | **Descubrimiento temprano** | *User Story Mapping*, *Impact Mapping* | *Actor-Goal List* (Cockburn) |
 | **Validación con usuarios** | Prototipos + Historias (conversación) | Casos de uso como *test scripts* base |
 | **Migración legacy** | Casos de uso (ingeniería reversa) | Historias para reescritura incremental |
@@ -212,7 +212,7 @@ flowchart TD
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[IEEE 830 - Especificación de requisitos de software]]
+- [[ISO/IEC/IEEE 29148 - Especificación de requisitos de software]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
