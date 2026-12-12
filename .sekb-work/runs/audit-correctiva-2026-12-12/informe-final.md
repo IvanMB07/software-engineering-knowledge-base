@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 150 |
-| Referencias bibliográficas wikilink validadas | 494 |
-| Archivos Markdown con frontmatter YAML comprobado | 284 |
-| Notas revisadas por la auditoría estructural básica | 288 |
+| Fichas de fuentes | 154 |
+| Referencias bibliográficas wikilink validadas | 498 |
+| Archivos Markdown con frontmatter YAML comprobado | 288 |
+| Notas revisadas por la auditoría estructural básica | 303 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #881, sobre el commit `17f0cae`, pasó las comprobaciones de YAML (284 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 494 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49005897075, sobre el commit `19891560e0c2f5b5e26750c332b1fd48e40a5778`, pasó las comprobaciones de YAML (288 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 498 wikilinks), consistencia del repositorio y auditoría estructural (303 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -129,7 +129,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #881:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 494 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49005897075:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 498 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
 **Pendiente:** validar las 50 notas de los bloques 6-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
