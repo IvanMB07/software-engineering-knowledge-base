@@ -24,11 +24,11 @@ También debe aplicarse cuando se observe que el equipo empieza a "jugar" con la
 
 ## Cómo aplicarla
 
-1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; defectos por mil líneas de código; tiempo de detección y recuperación, con eventos de inicio y fin definidos; MTTR se utiliza con significados distintos (repair, resolve, recover); tiempo de ejecución de la suite de pruebas.
+1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; densidad de defectos (por ejemplo, defectos por KLOC, si la definición y el denominador son consistentes); tiempo de detección y recuperación, con eventos de inicio y fin definidos; MTTR se utiliza con significados distintos (*repair*, *resolve*, *recover*); tiempo de ejecución de la suite de pruebas. No utilizar densidad de defectos o KLOC para comparar directamente equipos, lenguajes o productos distintos.
 
 2. **Establecer líneas base y umbrales realistas:** no perseguir una cobertura del 100 % de forma ciega. Definir umbrales mínimos por módulo o componente según criticidad, y aceptar zonas de menor cobertura en código de bajo riesgo o difícil de probar (interfaz de usuario, configuración, código generado).
 
-3. **Automatizar la medición en el pipeline de CI:** ejecutar herramientas de cobertura (JaCoCo, Istanbul/nyc, Coverage.py, OpenCover) en cada build y publicar el informe como artefacto.
+3. **Automatizar la medición en el pipeline de CI:** ejecutar herramientas de cobertura (JaCoCo, Istanbul/nyc, Coverage.py, OpenCover) en los builds definidos por la política del repositorio y publicar el informe como artefacto.
 
 4. **Usar las métricas como indicadores, no como objetivos de rendimiento individual:** no premiar ni sancionar a personas por subir o bajar la cobertura. El objetivo es mejorar el sistema, no el número.
 
