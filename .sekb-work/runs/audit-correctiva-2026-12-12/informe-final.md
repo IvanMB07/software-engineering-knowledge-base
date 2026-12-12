@@ -2,8 +2,8 @@
 
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
-**Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #881 (commit `17f0cae`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
+**Integración:** PR #16 fusionado en `main` mediante squash; commit `737c684`.  
+**Estado:** la primera pasada editorial y las correcciones técnicas están integradas en `main`. CI #888 pasó antes de fusionar y CI #890 pasó sobre el commit de `main` `737c684`. La comprobación exhaustiva afirmación-fuente y la decisión editorial independiente de las 58 notas siguen pendientes; la integración no equivale a aprobación editorial.
 
 ## 1. Resumen ejecutivo
 
@@ -21,7 +21,7 @@ El repositorio contiene actualmente:
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #881, sobre el commit `17f0cae`, pasó las comprobaciones de YAML (284 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 494 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+CI #888 pasó sobre la rama de integración y CI #890 volvió a pasar sobre `main` tras la fusión (284 archivos Markdown, 95 notas de conocimiento y 494 wikilinks). Ambas ejecuciones validan YAML, referencias, consistencia y auditoría estructural; no demuestran la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -114,21 +114,21 @@ No se han cambiado retroactivamente fases incompletas a completadas.
 
 ## 5. Cambios fuera del alcance directo
 
-La comparación de árboles Git por SHA de blob con `main` identifica **68 archivos modificados, 9 añadidos y ninguno eliminado**: 58 notas de conocimiento de los bloques 5-11, 4 fichas de fuentes existentes, 2 README, 1 MOC, 1 plan de trabajo y 2 artefactos de auditoría. Los 9 archivos añadidos son nuevas fichas de fuentes. La rama de auditoría tiene un historial divergente por la integración previa mediante squash en `main`; para evitar arrastrar cientos de commits ya representados en el árbol principal, la integración final se preparará en una rama nueva basada en `main`, copiando únicamente estos 77 archivos con diferencias reales. Esta estrategia conserva los cambios de contenido sin duplicar el historial.
+El diff integrado mediante PR #16 contiene **68 archivos modificados, 11 añadidos y ninguno eliminado**: 58 notas de conocimiento de los bloques 5-11, 4 fichas de fuentes existentes, 2 README, 1 MOC, 1 plan de trabajo y 2 artefactos de auditoría; además, 11 nuevas fichas de fuentes. Se preparó una rama de integración basada directamente en el `main` actualizado y un único commit de squash, evitando arrastrar el historial divergente de la rama de trabajo original.
 
 La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de fuentes, pruebas y evidencias de ejecución.
 
-## 6. Pendiente antes de integrar
+## 6. Pendiente para cerrar la auditoría editorial
 
 - Completar la revisión semántica y editorial independiente de las 58 notas. La primera pasada de lectura de contenido cubre 58/58 notas de los bloques 5-11 y ha generado correcciones concretas en los siete bloques. Las 58 siguen pendientes de contraste afirmación-fuente exhaustivo, revisión final de ejemplos/diagramas y decisión editorial independiente. El seguimiento nota a nota está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
-- Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
-- Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
+- La integración ya está completada. Continuar el contraste afirmación-fuente de las 58 notas y registrar cualquier corrección adicional en una rama de seguimiento basada en `main`.
+- Revisar de forma independiente los ejemplos, diagramas y enlaces externos que requieran comprobación manual; mantener `draft` hasta disponer de evidencia suficiente.
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #881:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 494 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Integración completada:** PR #16 fusionado en `main` (squash `737c684`); CI #890 posterior a la fusión pasó todos los controles automatizados: frontmatter YAML, 494 referencias bibliográficas, consistencia del repositorio y auditoría estructural.
 
-**Pendiente:** validación semántica y editorial independiente nota a nota, conservación de evidencia reproducible para las ejecuciones históricas e integración final con `main`.
+**Pendiente:** validación semántica y editorial independiente nota a nota y contraste afirmación-fuente. La integración no convierte las notas en `validated`; permanecen en `draft`.
 
 Las notas nuevas mantienen el estado `draft`. No se declara completo ningún bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
