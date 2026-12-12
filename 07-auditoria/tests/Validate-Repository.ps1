@@ -305,6 +305,7 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     # Ignore literal wikilink examples inside fenced and inline code.
     $text = [regex]::Replace($text, '(?ms)^\s*```[^\r\n]*\r?\n.*?^\s*```\s*$', '')
     $text = [regex]::Replace($text, '(?<!`)`[^`\r\n]+`(?!`)', ' ')
+    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
         $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
         # A link beginning with # is a valid heading reference in the current note.
         if ($linkTarget.StartsWith('#')) { continue }
