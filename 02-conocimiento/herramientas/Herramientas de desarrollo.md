@@ -38,7 +38,7 @@ La distinción con una **technology** (según la Guía de tipos de nota de SEKB)
 
 | Principio | Qué significa | Aplicación práctica |
 |-----------|---------------|---------------------|
-| **El herramienta sirve al proceso, no al revés** | Se adopta porque resuelve un problema real, no por moda. | Evitar "herramienta del mes"; evaluar contra el flujo del equipo. |
+| **La herramienta sirve al proceso, no al revés** | Se adopta porque resuelve un problema real, no por moda. | Evitar "herramienta del mes"; evaluar contra el flujo del equipo. |
 | **Integración sobre aislamiento** | Las herramientas deben encajar entre sí y con el control de versiones. | CLI ejecutable en CI, plugins de IDE, webhooks en Git. |
 | **Retroalimentación corta** | Cuanto antes se detecte un problema, más barato es arreglarlo. | Linters en pre-commit, pruebas unitarias en cada push, builds rápidos. |
 | **Todo como código** | Configuración de herramientas versionada y revisable. | Archivos de lint, CI como YAML en Git, Infrastructure as Code. |
@@ -107,7 +107,7 @@ La distinción con una **technology** (según la Guía de tipos de nota de SEKB)
 
 ## Configuración
 
-Las herramientas deben configurarse como código, versionadas en control de versiones y revisables mediante pull requests. Ejemplos de configuración habitual:
+Siempre que sea viable, la configuración compartida y relevante para el proyecto debe definirse como código, versionarse y revisarse mediante pull requests. Ejemplos:
 
 - Archivos de lint y formato (`.eslintrc`, `.prettierrc`, `pyproject.toml`, `EditorConfig`) revisados en el repositorio.
 - Pipelines de CI definidos como YAML en Git (GitHub Actions, GitLab CI).
