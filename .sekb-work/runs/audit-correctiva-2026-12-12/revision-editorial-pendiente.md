@@ -11,7 +11,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 | Bloque | Notas leídas en primera pasada | Correcciones aplicadas en primera pasada | Estado de revisión completa |
 |---|---:|---|---|
 | 5 — Datos y persistencia | 8/8 | Revisión técnica y editorial cerrada; ejemplos, fuentes y enlaces contrastados | **Validado (8/8)** |
-| 6 — Verificación, pruebas y calidad | 10/10 | V&V, modelos ISO 25010/25019, ejemplo de integración, rendimiento/seguridad, revisión de código y umbrales de CI | Pendiente |
+| 6 — Verificación, pruebas y calidad | 10/10 | Revisión técnica y editorial cerrada; normas, ejemplos, métricas, diagramas y enlaces contrastados | **Validado (10/10)** |
 | 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
 | 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
 | 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
@@ -66,13 +66,13 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
-### Pendiente para las 50 notas restantes (bloques 6-11)
+### Pendiente para las 40 notas restantes (bloques 7-11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las ocho notas del bloque 5 han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 50 notas de los bloques 6-11 siguen en `draft` hasta completar esos mismos criterios.
+Las notas de los bloques 5 y 6 (18 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 40 notas de los bloques 7-11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -95,18 +95,40 @@ Las ocho notas del bloque 5 han completado el contraste de fuentes, la revisión
 - [x] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md
 - [x] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
 
-## Bloque 6 — Verificación, pruebas y calidad
+## Bloque 6 — Verificación, pruebas y calidad (cerrado el 2026-12-12)
 
-- [ ] **Verificación y validación** — 02-conocimiento/conceptos/Verificación y validación.md
-- [ ] **Calidad del software** — 02-conocimiento/conceptos/Calidad del software.md
-- [ ] **Niveles y tipos de pruebas** — 02-conocimiento/conceptos/Niveles y tipos de pruebas.md
-- [ ] **Pruebas unitarias, integración y extremo a extremo** — 02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md
-- [ ] **Dobles de prueba** — 02-conocimiento/patrones/Dobles de prueba.md
-- [ ] **Diseño para la comprobabilidad** — 02-conocimiento/principios/Diseño para la comprobabilidad.md
-- [ ] **Cobertura y límites de las métricas** — 02-conocimiento/practicas/Cobertura y límites de las métricas.md
-- [ ] **Pruebas de rendimiento y seguridad** — 02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md
-- [ ] **Revisión de código** — 02-conocimiento/practicas/Revisión de código.md
-- [ ] **Integración continua y calidad automatizada** — 02-conocimiento/procedimientos/Integración continua y calidad automatizada.md
+- [x] **Verificación y validación** — 02-conocimiento/conceptos/Verificación y validación.md
+- [x] **Calidad del software** — 02-conocimiento/conceptos/Calidad del software.md
+- [x] **Niveles y tipos de pruebas** — 02-conocimiento/conceptos/Niveles y tipos de pruebas.md
+- [x] **Pruebas unitarias, integración y extremo a extremo** — 02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md
+- [x] **Dobles de prueba** — 02-conocimiento/patrones/Dobles de prueba.md
+- [x] **Diseño para la comprobabilidad** — 02-conocimiento/principios/Diseño para la comprobabilidad.md
+- [x] **Cobertura y límites de las métricas** — 02-conocimiento/practicas/Cobertura y límites de las métricas.md
+- [x] **Pruebas de rendimiento y seguridad** — 02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md
+- [x] **Revisión de código** — 02-conocimiento/practicas/Revisión de código.md
+- [x] **Integración continua y calidad automatizada** — 02-conocimiento/procedimientos/Integración continua y calidad automatizada.md
+
+### Cierre editorial — Bloque 6
+
+**Resultado:** validado; 10/10 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Contraste de V&V e integridad con IEEE 1012-2024; se comprobó el esquema de cuatro niveles y su asignación basada en criticidad/riesgo.
+- Contraste de los modelos ISO/IEC 25010:2023 (nueve características de producto) e ISO/IEC 25019:2023 (beneficialness, freedom from risk y acceptability), incluidas sus subcaracterísticas.
+- Revisión de niveles, tipos y enfoques de prueba; se separó la prueba exploratoria como enfoque y no como nivel.
+- Revisión de ejemplos Jest, integración con base de datos de prueba y Playwright; se corrigieron precisión numérica, fixtures y aserción determinista del total.
+- Revisión de la taxonomía de dobles de prueba según Meszaros y Fowler; se completó el tipo de resultado del adaptador de pagos y se aclaró el carácter pseudocódigo de la integración externa.
+- Revisión de testability, cobertura y límites de métricas; se matizó la densidad de defectos y se evitó tratar cobertura como prueba de corrección.
+- Revisión de rendimiento y seguridad; se añadieron límites para pruebas de estrés en producción y se aclaró que variables de entorno no sustituyen un gestor de secretos.
+- Revisión de code review y CI; se eliminaron reglas universales y se aclaró que las pruebas de integración deben comprobar componentes reales dentro del límite elegido.
+- Corrección de la ficha y los wikilinks del artículo de Curtis et al. (1979), cuyo nombre anterior indicaba erróneamente 1988.
+- Revisión de los enlaces desde el MOC de Calidad y Testing y el mapa de cobertura.
+
+**Fuentes contrastadas:** IEEE 1012-2024, ISO/IEC 25010:2023, ISO/IEC 25019:2023, ISTQB CTFL v4.0.1, documentación de Jest y Playwright, Meszaros, Fowler, Google Engineering Practices y documentación de GitHub Actions.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49006534563, resultado `success` sobre el commit `8cdc628260ddc4b5cf4f025b034ef80ce7d55cde`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las diez notas de conocimiento del bloque 6. No declara validados los bloques 7-11 ni sustituye la revisión global del repositorio.
 
 ## Bloque 7 — Seguridad, privacidad y confianza
 
