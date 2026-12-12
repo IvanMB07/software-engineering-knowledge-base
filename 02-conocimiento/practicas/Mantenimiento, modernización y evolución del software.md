@@ -9,6 +9,10 @@ fuentes:
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+aliases:
+  - "Arquitectura evolutiva y fitness functions"
+  - "Estrategias de migración: Strangler Fig, Expand-Contract"
+  - "Gestión de dependencias y obsolescencia"
 ---
 
 # Mantenimiento, modernización y evolución del software
