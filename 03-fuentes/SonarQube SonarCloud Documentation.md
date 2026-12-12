@@ -6,6 +6,8 @@ autor: "SonarSource"
 titulo: "SonarQube SonarCloud Documentation"
 url: https://docs.sonarsource.com/
 tipo_fuente: documentacion
+aliases:
+  - "SonarQube / SonarCloud"
 ---
 
 # SonarQube SonarCloud Documentation
