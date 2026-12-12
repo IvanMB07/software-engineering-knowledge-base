@@ -9,7 +9,7 @@ fuentes:
   - "[[Continuous Integration - Martin Fowler]]"
   - "[[The State of DevOps Report (DORA)]]"
   - "[[12-Factor App]]"
-  - "[[DORA Four Key Metrics]]"
+  - "[[DORA Software Delivery Performance Metrics]]"
 aliases:
   - "Build, integración y despliegue continuos"
 ---
@@ -155,7 +155,7 @@ Equipo de desarrollo de microservicios:
 ## Enlaces
 
 - [[MOC - Operaciones y DevOps]]
-- [[DORA Four Key Metrics]]
+- [[DORA Software Delivery Performance Metrics]]
 - [[Control de versiones y colaboración]]
 - [[Estrategias de branching y revisión]]
 - [[Contenedores e infraestructura como código]]
