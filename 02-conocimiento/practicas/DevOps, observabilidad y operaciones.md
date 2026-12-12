@@ -64,7 +64,7 @@ Para acciones de remediación de alto impacto, exigir aprobación humana y contr
 ### Mejores prácticas de operaciones
 
 - **Runbooks y playbooks documentados** para incidentes comunes (base de datos no responde, despliegue fallido, certificado expirado).
-- **Gestión de incidentes:** detección, triaje, contención, erradicación, recuperación y post-mortem (NIST SP 800-61).
+- **Gestión de incidentes:** detección, triaje, contención, erradicación, recuperación y post-mortem (NIST SP 800-61 Rev. 3).
 - **MTTD y tiempo de recuperación:** medir desde eventos de inicio y fin definidos. Aclarar si MTTR significa reparación, respuesta, resolución o recuperación, ya que el acrónimo se usa con distintos significados.
 - **FinOps:** visibilidad y control de costes de cloud; alertas de anomalía de gasto.
 - **Seguridad operativa:** parcheo, gestión de secretos (no en código), control de acceso y auditoría.
