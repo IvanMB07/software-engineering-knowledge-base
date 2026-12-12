@@ -1,18 +1,18 @@
 ---
 tipo: technology
-ambitos:
-  - tecnologias
-  - herramientas
+ambitos: [tecnologias, herramientas]
 estado: draft
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software]]
-  - [[Fowler, M. - Inversion of Control Containers and the Dependency Injection pattern]]
-  - [[Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
+  - [[Design Patterns- Elements of Reusable Object-Oriented Software]]
+  - [[Inversion of Control Containers and the Dependency Injection pattern]]
+  - [[React Documentation]]
+  - [[Angular Documentation]]
+  - [[Spring Boot Documentation]]
+  - [[Django Documentation]]
+  - [[Express Documentation]]
+  - [[FastAPI Documentation]]
   - [[OWASP Dependency-Check]]
-  - [[Cockburn, A. - Hexagonal Architecture]]
-aliases:
-  - "Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI"
 ---
 
 
