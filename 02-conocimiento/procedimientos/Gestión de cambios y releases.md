@@ -94,7 +94,7 @@ Ejemplo: `2.4.1` → Mayor 2, Menor 4, Parche 1
 - Expandir gradualmente al 100% si todo va bien
 
 ### Release Blue-Green
-- Dos entornos idénticos (blue y green)
+- Dos entornos equivalentes (blue y green), con configuración, capacidad y dependencias suficientemente compatibles para el cambio.
 - Desplegar nueva versión en green
 - Cambiar tráfico de blue a green cuando esté validado
 - El cambio de tráfico puede ser rápido, pero la reversión no siempre es inmediata: migraciones de datos, efectos secundarios y compatibilidad entre versiones deben diseñarse para permitir rollback seguro.
@@ -128,7 +128,7 @@ Ejemplo: `2.4.1` → Mayor 2, Menor 4, Parche 1
 
 Equipo de desarrollo de plataforma SaaS:
 
-1. **Ciclo de release**: Menor cada 2 semanas, Parche según necesidad, Mayor cada 6 meses
+1. **Ciclo de release (cadencia ilustrativa)**: menor cada dos semanas, parches según necesidad y mayor cada seis meses; adaptar la frecuencia al producto, el riesgo y la capacidad del equipo.
 2. **Proceso**:
    - Desarrollador crea PR con cambios
    - Revisión de código y pruebas automatizadas
@@ -139,7 +139,7 @@ Equipo de desarrollo de plataforma SaaS:
    - Tag `v2.4.0`, merge a `main` y `develop`
    - Despliegue a producción con estrategia canary
    - Publicar release notes en GitHub con changelog
-3. **Emergencias**: Hotfix directo desde `main`, tag, despliegue inmediato
+3. **Emergencias**: crear el hotfix desde la versión afectada; aplicar revisión y pruebas críticas abreviadas pero documentadas, obtener la aprobación de emergencia definida, etiquetar y desplegar de forma controlada. Reconciliar después el cambio con las ramas activas y documentar el incidente.
 4. **Comunicación**: Release notes enviadas a usuarios, announcement en canal de Slack interno
 
 ## Enlaces
