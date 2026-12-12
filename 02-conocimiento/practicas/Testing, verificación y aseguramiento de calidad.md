@@ -14,6 +14,9 @@ fuentes:
   - "[[GitHub CodeQL Advanced Security Documentation]]"
   - "[[SonarQube SonarCloud Documentation]]"
   - "[[Playwright Documentation]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
 ---
 
 # Testing, verificación y aseguramiento de calidad con IA
