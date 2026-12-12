@@ -288,7 +288,13 @@ $linkErrors = [System.Collections.Generic.List[string]]::new()
 
 function Get-NormalizedNoteKey {
     param([string]$Name)
-    $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name).Normalize([Text.NormalizationForm]::FormD)
+    # Remove only a Markdown suffix. Path.GetFileNameWithoutExtension would
+    # truncate legitimate titles containing periods (for example "Rev. 2").
+    $stem = ([string]$Name).Trim()
+    if ($stem.EndsWith('.md', [System.StringComparison]::OrdinalIgnoreCase)) {
+        $stem = $stem.Substring(0, $stem.Length - 3)
+    }
+    $stem = $stem.Normalize([Text.NormalizationForm]::FormD)
     $builder = [System.Text.StringBuilder]::new()
     foreach ($character in $stem.ToCharArray()) {
         if ([Globalization.CharUnicodeInfo]::GetUnicodeCategory($character) -ne [Globalization.UnicodeCategory]::NonSpacingMark) {
@@ -360,29 +366,9 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $baseName = [System.IO.Path]::GetFileName($candidate)
         $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
         if ($matchesByName.Count -eq 0) {
-            # Obsidian links may use normalized targets and a human-readable
-            # alias. Resolve the alias against the actual note basename too.
-            $normalizeNoteName = {
-                param([string]$Name)
-                $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name).Normalize([Text.NormalizationForm]::FormD)
-                $builder = [System.Text.StringBuilder]::new()
-                foreach ($character in $stem.ToCharArray()) {
-                    if ([Globalization.CharUnicodeInfo]::GetUnicodeCategory($character) -ne [Globalization.UnicodeCategory]::NonSpacingMark) {
-                        [void]$builder.Append($character)
-                    }
-                }
-                return ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
-            }
-            $normalizedTarget = & $normalizeNoteName $baseName
-            $matchesByName = @($allMarkdown | Where-Object {
-                (& $normalizeNoteName $_.Name) -eq $normalizedTarget
-            })
-            if ($matchesByName.Count -eq 0 -and $match.Groups[1].Value.Contains('|')) {
-                $alias = ($match.Groups[1].Value -split '\|', 2)[1].Trim()
-                $normalizedAlias = & $normalizeNoteName $alias
-                $matchesByName = @($allMarkdown | Where-Object {
-                    (& $normalizeNoteName $_.Name) -eq $normalizedAlias
-                })
+            $normalizedTarget = Get-NormalizedNoteKey $target
+            if ($noteAliasIndex.ContainsKey($normalizedTarget)) {
+                $matchesByName = @($noteAliasIndex[$normalizedTarget] | Sort-Object FullName -Unique)
             }
         }
         if ($matchesByName.Count -eq 0) {
