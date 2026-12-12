@@ -21,13 +21,13 @@ Las aplicaciones escriben y leen datos de forma concurrente, y las operaciones p
 
 ## Explicación
 
-Una transacción es una secuencia de operaciones sobre datos que se ejecuta como una unidad indivisible. Si todas sus operaciones tienen éxito, se confirma (commit) y sus efectos se vuelven permanentes; si cualquiera falla, se deshace (rollback) y el sistema vuelve al estado anterior, como si la transacción nunca hubiera existido.
+Una transacción de base de datos agrupa operaciones sobre datos como una unidad atómica. Si todas tienen éxito, se confirma (commit); si falla la operación y se ejecuta rollback, se deshacen los cambios incluidos en esa transacción. Los efectos externos —por ejemplo, un correo, una llamada HTTP o un cobro en otro servicio— no se revierten automáticamente y requieren coordinación o compensación.
 
 Sus propiedades canónicas se resumen en ACID, desarrolladas en la literatura de procesamiento transaccional, por ejemplo Gray y Reuter (1992):
 
 - **Atomicidad**: todo o nada; una transacción fallida no deja efectos parciales.
 - **Consistencia**: la transacción lleva la base de datos de un estado válido a otro estado válido, respetando restricciones de integridad (claves, tipos, reglas de negocio declaradas).
-- **Aislamiento**: limita la interferencia entre transacciones concurrentes según el nivel elegido por el motor. La serialización estricta corresponde al nivel Serializable; niveles inferiores permiten determinados fenómenos de concurrencia.
+- **Aislamiento**: limita la interferencia entre transacciones concurrentes según el nivel elegido por el motor. `Serializable` exige un resultado equivalente a alguna ejecución serial; no implica necesariamente *strict serializability*, que además respeta el orden temporal real de las operaciones.
 - **Durabilidad**: una vez confirmada (commit), la transacción sobrevive a fallos posteriores del sistema.
 
 SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TRANSACTION / BEGIN, COMMIT y ROLLBACK. El estándar define niveles de aislamiento y fenómenos de concurrencia; el comportamiento observable debe contrastarse con el motor y su implementación:
@@ -70,7 +70,7 @@ COMMIT;
 
 El ejemplo omite el tratamiento de errores propio del lenguaje o driver utilizado. La comprobación del número de filas afectadas es necesaria: sin ella, una cuenta de origen inexistente o con saldo insuficiente podría no generar el débito y aun así permitir el crédito.
 
-La restricción `saldo >= 100.00` representa una regla de integridad que debe hacerse cumplir en la base de datos o en la lógica transaccional; para evitar carreras entre transferencias concurrentes, el diseño también debe controlar el aislamiento o bloquear/actualizar las filas de forma segura.
+La condición `saldo >= 100.00` del `UPDATE` impide que esta operación debite un saldo insuficiente. Si el dominio exige que el saldo nunca sea negativo, conviene expresar también esa invariante mediante una restricción `CHECK (saldo >= 0)` en el esquema; las actualizaciones concurrentes deben ejecutarse de forma atómica.
 
 **Nivel de aislamiento Read Committed evita lecturas sucias:** una transacción no ve cambios no confirmados de otra transacción.
 
