@@ -38,16 +38,16 @@ Según el modelo de calidad de ISO/IEC 25010 (SQuaRE), la calidad de un producto
 
 Cada característica se descompone en subcaracterísticas que pueden especificarse, medirse y evaluarse. El modelo sirve como referencia para requisitos, objetivos de diseño, objetivos de prueba y criterios de aceptación; no proporciona umbrales universales aplicables a todos los sistemas.
 
-### Calidad de producto vs calidad en uso
+### Calidad de producto y calidad en uso
 
-ISO/IEC 25010 distingue dos modelos:
+ISO/IEC 25010:2023 define el modelo de calidad del producto software mediante nueve características. La calidad en uso se trata en un modelo separado, ISO/IEC 25019:2023, que evalúa la calidad cuando un producto o sistema se utiliza en un contexto de uso especificado.
 
-| Modelo | Qué evalúa | Enfoque |
-|--------|-----------|---------|
-| **Calidad de producto** | Propiedades inherentes del software | Funcionalidad, rendimiento, seguridad, mantenibilidad, etc. |
-| **Calidad en uso** | Experiencia del usuario en un contexto específico | Eficacia, productividad, satisfacción, libertad de riesgo, cobertura de contexto |
+| Modelo | Norma | Qué evalúa |
+|--------|-------|-----------|
+| **Calidad de producto** | ISO/IEC 25010:2023 | Propiedades del producto software, como adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety. |
+| **Calidad en uso** | ISO/IEC 25019:2023 | Resultados y características de calidad que experimentan los stakeholders al utilizar el producto en un contexto de uso especificado. |
 
-Un producto puede tener alta calidad de producto (bien construido, pocos defectos) pero baja calidad en uso (difícil de usar, no se adapta al flujo de trabajo real).
+Un producto puede presentar buenas propiedades internas y, aun así, ofrecer una experiencia deficiente o no adaptarse al contexto real. Ambos modelos son complementarios, pero no deben atribuirse a la misma edición de ISO/IEC 25010.
 
 ### Calidad como característica socio-técnica
 
@@ -75,17 +75,17 @@ Medir no es lo mismo que definir qué es aceptable. Umbrales sin contexto son me
 
 Una aplicación de banca móvil define sus prioridades de calidad de forma explícita:
 
-1. **Seguridad**: objetivo prioritario. Cifrado de extremo a extremo, autenticación multifactor, auditoría de accesos.
+1. **Seguridad**: objetivo prioritario. Cifrado en tránsito y en reposo, autenticación multifactor y auditoría de accesos.
 2. **Fiabilidad**: disponibilidad > 99.9%, recuperación ante fallos en menos de 5 minutos.
 3. **Capacidad de interacción**: interfaz accesible, tiempo de respuesta < 2 segundos en operaciones críticas.
-4. **Mantenibilidad**: cobertura de pruebas > 85%, complejidad ciclomática < 10 por método.
+4. **Mantenibilidad**: por ejemplo, una política interna podría fijar objetivos de cobertura de pruebas y complejidad por método; los valores concretos deben justificarse según criticidad, arquitectura y coste de mantenimiento, no son umbrales de ISO/IEC 25010.
 
 El mismo equipo, si desarrollara una aplicación de notas personales, probablemente priorizaría diferente: facilidad de uso y velocidad de desarrollo sobre disponibilidad extrema o cifrado avanzado. La calidad es contextual.
 
 ## Límites y confusiones frecuentes
 
 - **Calidad ≠ Ausencia de defectos**: un sistema sin defectos conocidos puede ser de baja calidad si no resuelve la necesidad del usuario.
-- **Calidad no se puede inspeccionar al final**: se construye a lo largo de todo el ciclo de vida mediante requisitos claros, buen diseño, pruebas y revisión continua.
+- **La calidad no se puede evaluar únicamente al final**: se desarrolla y evalúa a lo largo del ciclo de vida mediante requisitos claros, diseño, pruebas y revisión continua.
 - **Más calidad no es siempre mejor**: perseguir la máxima calidad en todos los atributos es inviable y costoso. Se prioriza según el contexto y los stakeholders.
 - **Calidad de producto ≠ Calidad en uso**: un producto técnicamente impecable puede ser inusable si no se adapta al contexto real.
 
