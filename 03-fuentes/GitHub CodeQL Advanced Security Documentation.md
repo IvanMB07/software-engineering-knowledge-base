@@ -6,6 +6,8 @@ autor: "GitHub"
 titulo: "GitHub CodeQL Advanced Security Documentation"
 url: https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql
 tipo_fuente: documentacion
+aliases:
+  - "GitHub CodeQL / Advanced Security"
 ---
 
 # GitHub CodeQL Advanced Security Documentation
