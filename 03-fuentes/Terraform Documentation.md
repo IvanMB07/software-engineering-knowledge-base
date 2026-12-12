@@ -8,7 +8,8 @@ url: https://developer.hashicorp.com/terraform/docs
 fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
 aliases:
-  - "Terraform"
+  - "HashiCorp Terraform Documentation"
+  - "HashiCorp Terraform"
 ---
 
 # Terraform Documentation
