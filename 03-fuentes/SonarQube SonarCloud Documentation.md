@@ -1,15 +1,16 @@
 ---
 tipo: source
-ambitos: [calidad, testing, seguridad]
+ambitos: [calidad, seguridad, herramientas]
 estado: draft
 autor: "SonarSource"
-titulo: "SonarQube SonarCloud Documentation"
+titulo: "SonarQube and SonarCloud Documentation"
 url: https://docs.sonarsource.com/
+fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
 aliases:
-  - "SonarQube / SonarCloud"
+  - "SonarQube SonarCloud Documentation"
 ---
 
-# SonarQube SonarCloud Documentation
+# SonarQube and SonarCloud Documentation
 
-Referencia para los procesos y herramientas de aseguramiento de calidad del software. La ficha se limita a identificar la fuente; el contenido técnico detallado queda pendiente de revisión documental.
+Portal oficial de documentación de SonarSource para SonarQube y SonarCloud. Las afirmaciones deben distinguir el producto, modalidad de despliegue y versión aplicables.
