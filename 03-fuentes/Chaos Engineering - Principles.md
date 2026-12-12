@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [arquitectura, devops, operaciones]
+ambitos: [arquitectura, devops, devops]
 estado: draft
 autor: "Principles of Chaos Engineering Community"
 titulo: "Principles of Chaos Engineering"
