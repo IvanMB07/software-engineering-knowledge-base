@@ -3,16 +3,16 @@ tipo: tool
 ambitos: [herramientas, devops]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Continuous Integration - Martin Fowler]]
-  - [[Accelerate- The Science of Lean Software and DevOps]]
-  - [[Pro Git Book]]
-  - [[Docker Documentation]]
-  - [[GitHub Actions Documentation]]
-  - [[Jest Documentation]]
-  - [[SonarQube SonarCloud Documentation]]
-  - [[ESLint Documentation]]
-  - [[OWASP Dependency-Check]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Continuous Integration - Martin Fowler]]"
+  - "[[Accelerate- The Science of Lean Software and DevOps]]"
+  - "[[Pro Git Book]]"
+  - "[[Docker Documentation]]"
+  - "[[GitHub Actions Documentation]]"
+  - "[[Jest Documentation]]"
+  - "[[SonarQube SonarCloud Documentation]]"
+  - "[[ESLint Documentation]]"
+  - "[[OWASP Dependency-Check]]"
 ---
 
 
