@@ -28,7 +28,7 @@ Son importantes porque:
 
 - Detectan defectos temprano: cada cambio se compila y prueba automáticamente al integrarse, reduciendo el coste de corregir errores.
 - Favorecen la reproducibilidad: lockfiles, toolchains controladas, entornos declarativos y builds deterministas reducen diferencias entre entornos. La reproducibilidad exacta depende de las herramientas, dependencias, configuración y fuentes externas.
-- Aceleran la entrega: el despliegue a producción pasa de semanas o días a horas o minutos, con aprobaciones controladas.
+- Aceleran la entrega al reducir pasos manuales y tiempos de espera; el resultado depende de la arquitectura, las pruebas, las aprobaciones y la capacidad operativa.
 - Reducen el error humano: eliminan pasos manuales propensos a fallo (copiado de archivos, configuración a mano, olvidar ejecutar pruebas).
 - Proporcionan trazabilidad: cada despliegue queda vinculado al commit, al artefacto y a los resultados de prueba.
 
@@ -48,7 +48,7 @@ Son importantes porque:
 - Desplegar artefactos a entornos de desarrollo, staging y producción (CD).
 - Ejecutar análisis estático, escaneo de dependencias y pruebas de seguridad en el pipeline.
 - Aplicar feature flags para activar o desactivar funcionalidades sin nuevo despliegue.
-- Revertir rápidamente al despliegue anterior ante incidentes.
+- **Recuperar ante incidentes:** disponer de procedimientos de rollback o roll-forward y comprobar la compatibilidad de datos y los efectos secundarios antes de revertir.
 
 ## Configuración
 
@@ -63,6 +63,11 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
@@ -71,10 +76,11 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7 # En el workflow real, fijar también el SHA completo verificado.
-      - uses: actions/setup-node@v4
+      # Plantilla esquemática: sustituir los marcadores por SHA completos verificados.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - uses: actions/setup-node@<SHA_COMPLETO_VERIFICADO>
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
       - run: npm ci
       - run: npm run lint
@@ -86,13 +92,13 @@ jobs:
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v7
-      - uses: docker/setup-buildx-action@v3
-      - uses: docker/login-action@v3
+      - uses: docker/setup-buildx-action@<SHA_COMPLETO_VERIFICADO>
+      - uses: docker/login-action@<SHA_COMPLETO_VERIFICADO>
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - uses: docker/build-push-action@v5
+      - uses: docker/build-push-action@<SHA_COMPLETO_VERIFICADO>
         with:
           context: .
           push: true
@@ -103,8 +109,14 @@ jobs:
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
     steps:
-      - uses: actions/checkout@v7
-      - uses: azure/k8s-deploy@v4
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      # Autenticar antes con Azure mediante OIDC/workload identity.
+      - uses: azure/login@<SHA_COMPLETO_VERIFICADO>
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - uses: azure/k8s-deploy@<SHA_COMPLETO_VERIFICADO>
         with:
           namespace: staging
           manifests: |
@@ -125,10 +137,10 @@ Flujo típico:
 
 - **Repositorio único de código fuente:** todo el código, configuración, scripts de build y pruebas vive en control de versiones (Git).
 - **Automatizar el build:** un único comando debe compilar el proyecto y ejecutar las pruebas.
-- **Build rápido:** el build de feedback rápido debe completarse en pocos minutos.
-- **Integrar en la rama principal:** cada desarrollador integra al menos una vez al día; evita ramas de larga vida.
+- **Feedback rápido:** acordar y medir objetivos de duración según el tamaño de la suite y el contexto; no existe un umbral universal de pocos minutos.
+- **Integrar con frecuencia:** favorecer cambios pequeños y ramas de corta duración; la cadencia concreta depende del flujo del equipo y de la estrategia de ramas.
 - **Corregir la build rota inmediatamente:** una build fallida tiene prioridad máxima.
-- **Desplegar en entornos idénticos:** staging debe replicar lo más posible la producción.
+- **Entornos representativos:** staging debe reproducir los componentes y condiciones relevantes de producción; las diferencias de datos, escala, permisos y servicios externos deben quedar documentadas.
 - **Despliegues pequeños y frecuentes:** cambios reducidos son más fáciles de revisar, probar y revertir.
 - **Principio de mínimo privilegio:** el pipeline tiene solo los permisos estrictamente necesarios por etapa.
 
