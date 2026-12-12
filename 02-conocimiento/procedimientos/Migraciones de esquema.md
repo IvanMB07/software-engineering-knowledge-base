@@ -51,7 +51,7 @@ Recuperación ante errores
 - Ejecutar el paso `down`/`rollback` si está definido y es seguro; de lo contrario, restaurar desde la copia de seguridad previa.
 - En Flyway Community (sin `undo` soportado), planear una migración `down` manual o restaurar desde respaldo en lugar de confiar en una reversión automática.
 - Usar `flyway repair`/`validate` (o el equivalente de la herramienta) para detectar migraciones no aplicadas o checksums alterados antes de volver a ejecutar.
-- Nunca editar una migración ya aplicada; crear una nueva migración que corrija el estado.
+- No modificar una migración que ya se haya aplicado en algún entorno compartido; crear una nueva migración que corrija el estado y mantenga el historial reproducible.
 
 ## Enlaces
 
