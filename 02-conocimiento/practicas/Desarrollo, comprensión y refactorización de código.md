@@ -42,8 +42,8 @@ No aplicar esta práctica sin revisión humana, sin pruebas que respalden los ca
 
 ### Principios clave
 
-1. **El desarrollador mantiene la autoridad (human-in-the-loop):** la IA genera código; el desarrollador lo revisa, lo entiende, lo prueba y lo aprueba. Nunca se acepta código generado por la IA sin leerlo y validarlo. El desarrollador sigue siendo responsable del comportamiento y la calidad del código.
-2. **El código generado por IA debe tener pruebas:** cualquier código producido o modificado por IA debe ir acompañado de pruebas que verifiquen su comportamiento. La refactorización asistida por IA nunca debe hacerse sin una red de seguridad de tests que confirme que el comportamiento externo se preserva.
+1. **El desarrollador mantiene la autoridad (human-in-the-loop):** la IA genera código; el desarrollador lo revisa, lo entiende, lo prueba y lo aprueba. El código generado por IA requiere revisión humana, comprensión suficiente y validación mediante pruebas y análisis adecuados al riesgo. El desarrollador sigue siendo responsable del comportamiento y la calidad del código.
+2. **El código generado por IA debe tener pruebas:** cualquier código producido o modificado por IA debe ir acompañado de pruebas que verifiquen su comportamiento. Antes de una refactorización asistida por IA, conviene disponer de pruebas de caracterización o una estrategia alternativa de validación que permita detectar cambios de comportamiento.
 3. **Comprender antes de modificar:** no se debe ejecutar ni comprometer código generado por IA que el desarrollador no entienda. Si la IA explica un fragmento de forma incorrecta o incompleta, se debe investigar hasta comprenderlo antes de usarlo.
 4. **Refactorizar en pequeños pasos con protección:** la refactorización asistida por IA debe hacerse en cambios pequeños y aislados, cada uno con tests que pasen antes y después. Evitar "big bangs" de refactorización generados por IA que toquen muchas zonas a la vez.
 5. **Privacidad y propiedad intelectual:** no enviar código propietario, secretos, credenciales o datos sensibles a modelos públicos sin anonimización y revisión legal. Preferir despliegues privados o modelos con garantías de no-retención cuando el código es sensible o está bajo restricciones de licencia.
@@ -62,7 +62,7 @@ No aplicar esta práctica sin revisión humana, sin pruebas que respalden los ca
 
 - Pedir código con comentarios y explicación: solicitar que la IA justifique cada decisión de diseño en el código generado.
 - Generar pruebas antes del código (TDD asistido): usar la IA para escribir pruebas a partir de criterios de aceptación, luego generar código que las pase.
-- Revisar seguridad: el código de IA puede introducir vulnerabilidades (inyección, credenciales hardcodeadas, validaciones faltantes); revisar siempre con criterios de seguridad.
+- Revisar seguridad: el código de IA puede introducir vulnerabilidades (inyección, credenciales hardcodeadas, validaciones faltantes); revisar con criterios de seguridad y controles proporcionales al impacto del cambio.
 - Evitar dependencias innecesarias: la IA puede sugerir librerías para problemas sencillos; evaluar si realmente se necesitan.
 - Versionar cambios de IA: conservar el prompt y la salida para auditoría y reproducibilidad.
 
