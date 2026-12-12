@@ -4,10 +4,10 @@ ambitos: [calidad, testing]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 1012 - VerificaciÃ³n y validaciÃ³n de software]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
   - "[[Cohn - User Stories Applied (2004)]]"
 aliases:
-  - "Pruebas unitarias, integraciÃ³n y extremo a extremo"
+  - "Pruebas unitarias, integración y extremo a extremo"
 ---
 
 
