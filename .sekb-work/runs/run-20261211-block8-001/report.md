@@ -1,8 +1,8 @@
-# Report - Bloqueo 8: Entrega, operación y evolución
+# Report - Bloque 8: Entrega, operación y evolución
 
 **Run ID:** run-20261211-block8-001  
 **Fecha:** 2026-12-11  
-**Estado:** Completado  
+**Estado:** Integración registrada; revisión editorial independiente pendiente  
 **Ejecutor:** SEKB Orchestrator (agente principal)
 
 ---
@@ -69,3 +69,18 @@ Se han desarrollado e integrado los 9 subtemas pendientes del Bloqueo 8 "Entrega
 - Research files: Eliminados (limpieza post-integración, instrucción del sistema)
 - Staging files: `.sekb-work/runs/run-20261211-block8-001/staging/*.md`
 - Report: `.sekb-work/runs/run-20261211-block8-001/report.md`
+
+---
+
+## Reconciliación de evidencias — 2026-12-12
+
+Este informe conserva el resultado histórico registrado por el orquestador. La inspección del árbol Git confirma que, para esta ejecución, solo se conservan el manifiesto y este informe. Los artefactos referenciados por el manifiesto —`tasks/*/research.md`, `staging/*.md`, `audit.md` y `review.md`— no están presentes en el repositorio.
+
+En consecuencia:
+
+- La integración de las notas sí puede comprobarse por la presencia de los archivos, sus enlaces en los MOC y el mapa de cobertura.
+- Las afirmaciones históricas de PASS de la auditoría de staging y las puntuaciones de revisión que aparecen arriba no pueden reproducirse de forma independiente con los artefactos conservados. Se mantienen como datos históricos declarados, no como resultados verificados en esta revisión.
+- La ejecución CI #523 comprobó el estado actual de las 58 notas de los bloques 5-11: sintaxis YAML, referencias a fichas de fuente existentes, consistencia del repositorio y auditoría estructural. Estas comprobaciones no evalúan la exactitud semántica ni sustituyen la revisión editorial nota a nota.
+- El estado editorial de las notas sigue siendo `draft` hasta que exista una revisión independiente con evidencia conservada.
+
+La propiedad `evidence_reconciliation` del manifiesto registra esta limitación. No se han cambiado retroactivamente los resultados de las fases históricas.
