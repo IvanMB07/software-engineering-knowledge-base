@@ -3,15 +3,9 @@ tipo: pattern
 ambitos: [datos, rendimiento, arquitectura]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - Martin Kleppmann, "Designing Data-Intensive Applications" (O'Reilly, 2017)
-  - Michael T. Nygard, "Release It!" (2nd ed., 2018)
-  - Martin Fowler, "Patterns of Enterprise Application Architecture" (2002)
-  - Microsoft Learn / Azure Architecture — "Caching pattern", "Cache-aside pattern", Azure Cache for Redis
-  - AWS Well-Architected Framework — pilar de Excelencia del desempeño (caché, CDN)
-  - Documentación oficial: Redis, Memcached, Hibernate (second-level cache), Django cache framework, ASP.NET Core IMemoryCache/IDistributedCache
+  - [[Kleppmann - Designing Data-Intensive Applications]]
+  - [[Microsoft Learn - Cache-Aside Pattern]]
+  - [[AWS Well-Architected - Reliability Pillar]]
 ---
 
 # Caché
@@ -22,11 +16,11 @@ Latencia alta, carga excesiva sobre el origen de verdad (base de datos, servicio
 
 Contexto
 
-Un sistema necesita atender solicitudes de lectura (o cómputo) más rápido de lo que el origen de verdad puede responder, reducir la carga sobre ese origen o evitar recalcular resultados costosos. Un caché es una capa de almacenamiento transitoria que mantiene copias de datos (o resultados de cómputo) para atender solicitudes futuras más rápido que accediendo al origen de verdad. No es una base de datos principal: su contenido es derivado, volátil y reconstruible, y puede estar desactualizado (stale). Se rige por el acierto (hit) y el fallo (miss): en un hit se devuelve el dato desde el caché; en un miss se consulta el origen y, opcionalmente, se almacena en el caché para próximas veces.
+Un sistema necesita atender solicitudes de lectura (o cómputo) más rápido de lo que el origen de verdad puede responder, reducir la carga sobre ese origen o evitar recalcular resultados costosos. En el patrón cache-aside, la caché es una capa de almacenamiento auxiliar que mantiene copias de datos o resultados de cómputo para atender solicitudes futuras con menor latencia que el origen. Sus entradas suelen ser derivadas, expirables y potencialmente obsoletas. Otros usos de almacenes en memoria como almacenamiento primario quedan fuera del alcance de este patrón. Se rige por el acierto (hit) y el fallo (miss): en un hit se devuelve el dato desde el caché; en un miss se consulta el origen y, opcionalmente, se almacena en el caché para próximas veces.
 
 Solución
 
-Introducir una capa de caché entre el consumidor y el origen de verdad, definida por ubicación, política de invalidación, estrategia de lectura y algoritmo de evicción. El caché nunca es la fuente autoritativa; los datos pueden estar desactualizados y debe planificarse la invalidación y la degradación graceful si el caché falla.
+Introducir una capa de caché entre el consumidor y el origen de verdad, definida por ubicación, política de invalidación, estrategia de lectura y algoritmo de evicción. En cache-aside, el origen de datos sigue siendo la referencia autoritativa; por ello deben definirse la expiración, la invalidación y el comportamiento degradado cuando la caché no está disponible.
 
 Estructura
 
