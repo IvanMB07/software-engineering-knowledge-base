@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** los bloques 5-8 (35 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 9-11 (23 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
+**Estado:** los bloques 5-9 (43 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 10-11 (15 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5-8 están validados editorialmente (35/35); los bloques 9-11 (23 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5-9 están validados editorialmente (43/43); los bloques 10-11 (15 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 164 |
-| Referencias bibliográficas wikilink validadas | 508 |
-| Archivos Markdown con frontmatter YAML comprobado | 298 |
-| Notas revisadas por la auditoría estructural básica | 313 |
+| Fichas de fuentes | 168 |
+| Referencias bibliográficas wikilink validadas | 517 |
+| Archivos Markdown con frontmatter YAML comprobado | 302 |
+| Notas revisadas por la auditoría estructural básica | 317 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #49008561352, sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`, pasó las comprobaciones de YAML (298 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 508 wikilinks), consistencia del repositorio y auditoría estructural (313 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49009559194, sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`, pasó las comprobaciones de YAML (302 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 517 wikilinks), consistencia del repositorio y auditoría estructural (317 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -79,12 +79,23 @@ La ejecución CI #49008561352, sobre el commit `733968f19b7524931ce5cafdc299399b
 - Se renombró la ficha DORA para reflejar las cinco métricas actuales y se actualizaron sus enlaces en los bloques 8, 9 y 11.
 - Las nueve notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
-### Bloque 9 — Procesos, equipos y gestión (8 notas)
+### Bloque 9 — Procesos, equipos y gestión (8 notas) — VALIDADO
 
-- Se añadieron referencias al Manifiesto Ágil, Scrum Guide 2020 y Kanban Guide de mayo de 2025.
-- Se corrigió la terminología de Scrum: Product Owner, Scrum Master y Developers son las tres responsabilidades del Scrum Team.
-- Se precisó que un Sprint dura un mes o menos; los ciclos de una a cuatro semanas son una práctica frecuente, no una regla independiente.
-- Se matizaron las afirmaciones sobre estimación, trazabilidad documental y resultados de las retrospectivas.
+- Se actualizaron las referencias del ciclo de vida a ISO/IEC/IEEE 12207:2026 y CMMI v3.0; se mantuvieron PMBOK Guide 8.ª edición e ISO 31000:2018 con sus límites y estado de revisión.
+- Se alineó Scrum con la Scrum Guide 2020: sprint de un mes o menos, Product Backlog no limitado a historias de usuario, INVEST como heurística y velocity como métrica opcional, no prescrita.
+- Se corrigió Cost of Delay para distinguirlo de WSJF; se conservaron los cálculos ilustrativos y la separación entre Story Points y horas.
+- Se revisaron RACI, Tuckman y Team Topologies; se corrigieron los límites entre SAFe y LeSS, se retiró la atribución errónea del modelo GRPI y se añadieron fuentes para seguridad psicológica y disfunciones de equipo.
+- Se matizó la aplicación de métodos ágiles en entornos regulados y proyectos breves; se aclaró que la trazabilidad y documentación se adaptan al riesgo, contrato y norma aplicable.
+- Se actualizó gestión de riesgos con CMMI v3.0, ISO 12207:2026, PMBOK 8 e ISO 31000; se precisó que matrices de riesgo son ordinales y que ROAM no sustituye la respuesta ni la aceptación formal.
+- Se corrigió la guía de documentación: se sustituyó IEEE 830 por ISO/IEC/IEEE 29148:2018, se actualizó el ciclo de vida y se matizaron trazabilidad, Definition of Done y documentación regulatoria.
+- Se revisaron las retrospectivas: la Prime Directive como pauta de facilitación, acciones pequeñas como heurística y no como máximo normativo, y decisiones de revisión con evidencia.
+- Se alinearon las métricas DORA con las cinco métricas actuales y se revisaron Little's Law, SLE, cycle time, WIP y el modelo de calidad ISO/IEC 25010:2023.
+- Se repararon tres wikilinks rotos detectados en una nota del bloque 11 (SAFe y seguridad psicológica). La reparación de enlaces no supone validar el contenido de esa nota.
+- Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49009559194, resultado `success` sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
 ### Bloque 10 — Tecnologías y herramientas (6 notas)
 
@@ -137,15 +148,15 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 23 notas de los bloques 9-11. Los bloques 5-8 (35/35) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 15 notas de los bloques 10-11. Los bloques 5-9 (43/43) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #49008561352:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 508 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49009559194:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 517 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validar las 23 notas de los bloques 9-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
+**Pendiente:** validar las 15 notas de los bloques 10-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
-Los bloques 5-8 están cerrados; las notas de los bloques 9-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
+Los bloques 5-9 están cerrados; las notas de los bloques 10-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
