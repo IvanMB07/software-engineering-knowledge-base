@@ -2,14 +2,13 @@
 tipo: source
 ambitos: [observabilidad, devops, herramientas]
 estado: draft
-autor: Prometheus / CNCF
+autor: "Prometheus Authors"
 titulo: "Prometheus Documentation"
 url: https://prometheus.io/docs/
-fecha_publicacion: 2024-01
 fecha_consulta: 2026-12-12
-tipo_fuente: documentation
+tipo_fuente: documentacion
 ---
 
 # Prometheus Documentation
 
-Documentación oficial de Prometheus: modelo de datos, PromQL, almacenamiento, alerting, service discovery, y mejores prácticas para métricas.
+Documentación oficial de Prometheus. El portal cubre el modelo de datos, PromQL, almacenamiento, alerting y descubrimiento de servicios. Las afirmaciones deben enlazar a la sección y versión concretas.
