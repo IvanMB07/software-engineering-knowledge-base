@@ -106,8 +106,10 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 
 ### Pipeline seguro
 ```yaml
-# Ejemplo conceptual - no usar secretos reales
-# En el job que contiene estos steps, conceder solo contents: read e id-token: write.
+# Fragmento conceptual dentro de un job; no usar secretos reales.
+permissions:
+  contents: read
+  id-token: write
 steps:
   - name: Import database secret
     id: fetch-secret
