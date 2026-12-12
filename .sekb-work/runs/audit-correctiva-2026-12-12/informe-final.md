@@ -16,9 +16,9 @@ El repositorio contiene actualmente:
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
 | Fichas de fuentes | 164 |
-| Referencias bibliográficas wikilink validadas | 507 |
-| Archivos Markdown con frontmatter YAML comprobado | 297 |
-| Notas revisadas por la auditoría estructural básica | 312 |
+| Referencias bibliográficas wikilink validadas | 508 |
+| Archivos Markdown con frontmatter YAML comprobado | 298 |
+| Notas revisadas por la auditoría estructural básica | 313 |
 | Diagramas Mermaid revisados | 37 |
 
 La ejecución CI #49008561352, sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`, pasó las comprobaciones de YAML (298 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 508 wikilinks), consistencia del repositorio y auditoría estructural (313 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
