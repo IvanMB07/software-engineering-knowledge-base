@@ -1,6 +1,6 @@
 ---
 tipo: configuration
-ambitos: [herramientas, calidad]
+ambitos: [herramientas, seguridad]
 estado: draft
 fuentes:
   - "[[HashiCorp Vault Documentation]]"
@@ -22,7 +22,7 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 - **Rotación y ciclo de vida**: algunos secretos tienen caducidad; la frecuencia de rotación debe responder al tipo de credencial, la exposición, la política y la capacidad de transición segura. Ante una filtración sospechada o confirmada, revocar o rotar con prioridad.
 - **Acceso distribuido**: Los microservicios y aplicaciones en la nube necesitan acceder a secretos de manera segura
 - **Conformidad:** marcos como GDPR, HIPAA y PCI DSS pueden imponer obligaciones sobre protección y acceso a información sensible, según su ámbito de aplicación.
-- **Prevención de filtraciones**: Secretos expuestos en repositorios, logs o variables de entorno
+- **Prevención de filtraciones**: secretos expuestos en repositorios, logs, volcados de procesos o variables de entorno accesibles a procesos no autorizados.
 
 ## Desafíos Comunes
 
@@ -122,7 +122,7 @@ steps:
   
   - name: Run tests
     env:
-      DATABASE_PASSWORD: ${{ steps.fetch-secret.outputs.DATABASE_PASSWORD }}
+      # vault-action exporta DATABASE_PASSWORD al entorno por defecto (exportEnv=true).
     run: ./run-tests.sh
 ```
 
@@ -157,11 +157,11 @@ Para una arquitectura de microservicios de comercio electrónico:
 **Políticas de ejemplo**:
 ```
 # Servicio de pagos - política Vault
-path "database/payments/*" {
+path "secret/data/database/*" {
   capabilities = ["read"]
 }
-path "secrets/payment-gateway/*" {
-  capabilities = ["read", "list"]
+path "secret/metadata/database/*" {
+  capabilities = ["list"]
 }
 ```
 
