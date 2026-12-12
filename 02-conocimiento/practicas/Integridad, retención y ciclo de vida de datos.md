@@ -26,7 +26,7 @@ Cómo aplicarla
 
 Integridad: aplicar restricciones de entidad (clave primaria), referencial (claves foráneas con acciones ON DELETE/UPDATE), de dominio (CHECK, tipos, rangos, unicidad); validar entrada en la capa de aplicación; usar checksums para integridad de archivos; envolver operaciones en transacciones para atomicidad.
 
-Retención: definir calendarios de retención por categoría de dato, considerando obligaciones legales (plazos mínimos y máximos). Gestionar legal hold (suspensión de borrado por litigio o auditoría). Archivar datos antiguos en almacenamiento frío. Anonimizar o pseudonimizar antes de un uso secundario cuando exista una base y justificación para conservar los datos; la seudonimización no elimina por sí sola el carácter personal. Si corresponde suprimirlos, eliminar los datos y las copias bajo control según la política de retención. Aplicar un método de disposición adecuado al medio y al alcance (sanitización, borrado criptográfico cuando todas las copias estén protegidas por las claves destruidas o destrucción física). Considerar réplicas, snapshots y copias de seguridad.
+Retención: definir calendarios de retención por categoría de dato, considerando obligaciones legales y contractuales aplicables, así como el principio de limitación del plazo de conservación. Gestionar legal hold (suspensión de borrado por litigio o auditoría). Archivar datos antiguos en almacenamiento frío. Anonimizar o pseudonimizar antes de un uso secundario cuando exista una base y justificación para conservar los datos; la seudonimización no elimina por sí sola el carácter personal. Si corresponde suprimirlos, eliminar los datos y las copias bajo control según la política de retención. Aplicar un método de disposición adecuado al medio y al alcance (sanitización, borrado criptográfico cuando todas las copias estén protegidas por las claves destruidas o destrucción física). Considerar réplicas, snapshots y copias de seguridad.
 
 Ciclo de vida: gobernar los estados —creación/ingesta, almacenamiento, uso/acceso, compartido, archivado y eliminación/destrucción—. Asignar roles (dueño de datos, data steward, custodio). Mantener trazabilidad y auditoría (quién, qué, cuándo).
 
@@ -38,12 +38,12 @@ Cumplimiento legal: aplicar el RGPD y la normativa sectorial pertinente. El dere
 
 Ejemplos prácticos
 
-- SQL integridad: `CREATE TABLE orders (... FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE CASCADE, email VARCHAR NOT NULL UNIQUE, total DECIMAL CHECK (total >= 0))`.
-- Retención por tiempo: tabla particionada por mes y `DELETE FROM events WHERE created_at < now() - interval '90 days'` como job programado, o `DROP PARTITION` para particiones antiguas.
+- SQL integridad: `CREATE TABLE orders (order_id BIGINT PRIMARY KEY, customer_id BIGINT NOT NULL REFERENCES customers(id) ON DELETE RESTRICT, total NUMERIC(12,2) NOT NULL CHECK (total >= 0))`. La política `RESTRICT` obliga a tratar explícitamente la retención de pedidos; evitar `CASCADE` cuando pueda borrar facturas o registros que deban conservarse.
+- Retención por tiempo: tabla particionada por mes y, en PostgreSQL, `DELETE FROM events WHERE created_at < now() - interval '90 days'` como job programado, o la operación de eliminación de particiones equivalente del motor. Los 90 días son un valor ilustrativo, no un plazo legal recomendado.
 - GDPR derecho al olvido: script que anonimiza o borra datos de un `user_id` al recibir solicitud de supresión, salvo obligación legal de retención (facturas, contratos).
 - Sanitización de soportes: seleccionar y validar el método según el tipo de medio, la sensibilidad de los datos y la política aplicable, tomando como referencia NIST SP 800-88 Rev. 2 y los estándares que esta recomienda.
 - Clasificación y acceso: Row Level Security en PostgreSQL; cifrado de datos sensibles.
-- Backup (valores ilustrativos): `pg_dump` diario, copia completa semanal, retención de 30 días y prueba de restauración trimestral. La frecuencia y retención reales deben derivarse del RPO/RTO, las obligaciones aplicables y el coste.
+- Backup PostgreSQL (valores ilustrativos): `pg_dump` diario, copia completa semanal, retención de 30 días y prueba de restauración trimestral. La frecuencia y retención reales deben derivarse del RPO/RTO, las obligaciones aplicables y el coste.
 - Archiving: mover filas antiguas a tabla de historial o almacenamiento frío (S3 Glacier) antes de eliminar de la tabla operativa.
 
 Señales de que funciona
