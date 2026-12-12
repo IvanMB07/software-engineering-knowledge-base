@@ -15,7 +15,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 | 7 — Seguridad, privacidad y confianza | 8/8 | Revisión técnica y editorial cerrada; estándares, ejemplos, referencias legales y controles de seguridad contrastados | **Validado (8/8)** |
 | 8 — Entrega, operación y evolución | 9/9 | Revisión técnica y editorial cerrada; ejemplos de pipeline, observabilidad, IaC, fiabilidad, releases e incidentes contrastados | **Validado (9/9)** |
 | 9 — Procesos, equipos y gestión | 8/8 | Revisión técnica y editorial cerrada; modelos, estándares, métricas y prácticas de gestión contrastados | **Validado (8/8)** |
-| 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
+| 10 — Tecnologías y herramientas | 6/6 | Revisión técnica y editorial cerrada; ejemplos de CI, seguridad, cloud y herramientas contrastados | **Validado (6/6)** |
 | 11 — IA aplicada a la Ingeniería del Software | 9/9 | Requisitos, diseño, desarrollo, testing, seguridad, datos/documentación, DevOps, gestión y mantenimiento | Pendiente |
 
 ### Hallazgos corregidos en esta pasada
@@ -66,13 +66,13 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
-### Pendiente para las 15 notas restantes (bloques 10-11)
+### Pendiente para las 9 notas restantes (bloque 11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las notas de los bloques 5-9 (43 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 15 notas de los bloques 10-11 siguen en `draft` hasta completar esos mismos criterios.
+Las notas de los bloques 5-10 (49 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 9 notas del bloque 11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -227,14 +227,31 @@ Las notas de los bloques 5-9 (43 en total) han completado el contraste de fuente
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
-## Bloque 10 — Tecnologías y herramientas
+## Bloque 10 — Tecnologías y herramientas (cerrado el 2026-12-12)
 
-- [ ] **Lenguajes y paradigmas** — 02-conocimiento/tecnologias/Lenguajes y paradigmas.md
-- [ ] **Frameworks y bibliotecas** — 02-conocimiento/tecnologias/Frameworks y bibliotecas.md
-- [ ] **Herramientas de desarrollo** — 02-conocimiento/herramientas/Herramientas de desarrollo.md
-- [ ] **Plataformas cloud** — 02-conocimiento/tecnologias/Plataformas cloud.md
-- [ ] **Sistemas de build y CI-CD** — 02-conocimiento/herramientas/Sistemas de build y CI-CD.md
-- [ ] **Herramientas de testing, observabilidad y seguridad** — 02-conocimiento/herramientas/Herramientas de testing, observabilidad y seguridad.md
+- [x] **Lenguajes y paradigmas** — 02-conocimiento/tecnologias/Lenguajes y paradigmas.md
+- [x] **Frameworks y bibliotecas** — 02-conocimiento/tecnologias/Frameworks y bibliotecas.md
+- [x] **Herramientas de desarrollo** — 02-conocimiento/herramientas/Herramientas de desarrollo.md
+- [x] **Plataformas cloud** — 02-conocimiento/tecnologias/Plataformas cloud.md
+- [x] **Sistemas de build y CI-CD** — 02-conocimiento/herramientas/Sistemas de build y CI-CD.md
+- [x] **Herramientas de testing, observabilidad y seguridad** — 02-conocimiento/herramientas/Herramientas de testing, observabilidad y seguridad.md
+
+### Cierre editorial — Bloque 10
+
+**Resultado:** validado; 6/6 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Se aclaró la distinción entre lenguajes dinámicos y TypeScript, que añade tipado estático gradual a JavaScript.
+- Se revisaron las definiciones de framework, biblioteca e inversión de control, así como los ejemplos de ecosistemas JavaScript/TypeScript, Java, Python y .NET.
+- Se corrigió la redacción de la nota de herramientas de desarrollo y se matizó que la configuración compartida debe versionarse como código cuando sea viable.
+- Se actualizó el modelo cloud: prestación por red, modelos de consumo y capacidad reservada, costes fijos residuales y responsabilidades del consumidor en SaaS.
+- Se endureció el ejemplo CI/CD: acciones fijadas a SHA completos, permisos mínimos por job, escritura de paquetes solo en build y autenticación OIDC de Azure con contexto AKS explícito. Se alineó la imagen publicada con la desplegada.
+- Se mejoró el ejemplo de seguridad en CI: permisos de CodeQL, ejecución de Snyk CLI fijada en dependencias, distinción entre SAST y linting, y sustitución de tfsec por Trivy config/Checkov.
+- Se matizaron cumplimiento normativo, calidad de pruebas y pirámide de testing como heurística, no como regla universal.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49010291530, resultado `success` sobre el commit `5f90b88406689c10706428ee4daef104e01423f7`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las seis notas de conocimiento del bloque 10. No declara validado el bloque 11 ni sustituye la revisión global del repositorio.
 
 ## Bloque 11 — IA aplicada a la Ingeniería del Software
 
