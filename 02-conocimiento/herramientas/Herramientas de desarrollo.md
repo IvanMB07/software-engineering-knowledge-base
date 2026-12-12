@@ -8,13 +8,13 @@ fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Fowler, M. - Continuous Integration y Feature Branching]]
   - [[Forsgren, Humble, Kim - Accelerate: The Science of Lean Software and DevOps]]
-  - [[DocumentaciÃ³n oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
+  - [[Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
   - [[OWASP Dependency-Check / npm audit]]
   - [[12-Factor App]]
 aliases:
   - "Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
 aliases:
-  - "DocumentaciÃ³n oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
+  - "Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
 ---
 
 
