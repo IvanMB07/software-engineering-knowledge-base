@@ -4,6 +4,9 @@ ambitos: ["gestion"]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[PMBOK Guide Eighth Edition - PMI]]"
+  - "[[ISO 31000-2018 - Gestión del riesgo]]"
+  - "[[NIST SP 800-30]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -20,30 +23,30 @@ Gestionar de forma sistemática los eventos inciertos que pueden afectar los obj
 
 ## Cuándo aplicarla
 
-- En todo proyecto de desarrollo de software, por su naturaleza intrínsecamente incierta (requisitos volátiles, tecnología nueva, dependencias de terceros, personas clave y cambio regulatorio).
+- En cualquier proyecto conviene considerar la incertidumbre y los riesgos (requisitos, tecnología, dependencias, personas y cambios externos); la formalidad del registro y del seguimiento debe ser proporcional al tamaño, la criticidad y el contexto.
 - Cuando se necesite priorizar mitigaciones y contingencias con criterio: saber qué puede salir mal, con qué probabilidad y qué impacto.
-- En entornos regulados y críticos (médico, automovilístico, financiero, defensa), donde es requisito.
+- En entornos regulados o críticos (médico, automovilístico, financiero, defensa), cuando las normas sectoriales y el alcance del sistema establezcan requisitos específicos de gestión y evidencia del riesgo.
 - A lo largo de todo el ciclo de vida (planificación, ejecución y cierre), no solo al inicio.
 - Cuando se quiera mejorar la previsibilidad y la confianza de los stakeholders en el plan de entrega.
 
 ## Cómo aplicarla
 
 1. **Identifica riesgos de forma temprana y continua.** Usa risk storming, assumption mapping, pre-mortem, listas de verificación, entrevistas con expertos y revisión de dependencias y tecnologías nuevas.
-2. **Analiza los riesgos.** Aplica una matriz de riesgos (probabilidad × impacto); cuando proceda, usa valor monetario esperado (EMV) o simulación Monte Carlo para el análisis cuantitativo.
+2. **Analiza los riesgos.** Una matriz de probabilidad e impacto suele ser una herramienta cualitativa u ordinal, no una medición precisa. Cuando existan datos y la decisión lo justifique, utiliza valor monetario esperado (EMV), análisis de sensibilidad o simulación Monte Carlo.
 3. **Mantén un registro de riesgos (risk register).** Artefacto único con descripción, probabilidad, impacto, propietario, respuesta, estado y fecha de revisión.
 4. **Asigna un propietario y umbrales a cada riesgo.** Cada riesgo tiene un responsable y triggers (indicadores) que disparan la respuesta cuando se activan.
 5. **Define estrategias de respuesta.** Para amenazas: evitar, mitigar, transferir (seguros, subcontratación) o aceptar; para oportunidades: explotar, compartir, mejorar o aceptar. Escala/agudiza al nivel superior cuando supera la autoridad del equipo.
 6. **Prepara planes de contingencia y fallback.** Qué hacer si el riesgo se materializa, aprobado con antelación.
 7. **Aplica un enfoque basado en riesgo.** La profundidad de cada proceso es proporcional al riesgo del proyecto; evita burocracia innecesaria en proyectos de bajo riesgo (ISO/IEC 12207).
 8. **Monitoriza y revisa constantemente.** Revisa riesgos en planificación, daily, revisión de sprint y retrospectiva; cierra los que ya no aplican y abre los nuevos.
-9. **Ordena el backlog por exposición al riesgo.** Usa risk-adjusted backlog y clasifica riesgos como Resolved, Owned, Accepted, Mitigated (ROAM); prioriza por Cost of Delay.
+9. **Ordena el trabajo considerando la exposición al riesgo.** Puedes utilizar un backlog ajustado por riesgo y, en contextos SAFe, la categorización ROAM (Resolved, Owned, Accepted, Mitigated) como mecanismo de seguimiento. ROAM no sustituye el análisis, la respuesta ni la aceptación formal del riesgo.
 
 ### Frameworks y metodologías relevantes
 
-- **PMBOK 7ª edición (PMI, 2021):** principio 9 Riesgo; Dominio 8 Incertidumbre (risk storming, spike stories, assumption mapping, cost of delay); prácticas ROAM, pre-mortem, risk burn-down, risk-adjusted backlog. Fuente: `03-fuentes/PMBOK - Guía de los fundamentos para la dirección de proyectos.md`.
-- **PMBOK 6ª edición (PMI, 2017):** 7 procesos de gestión de riesgos del proyecto (planificar, identificar, realizar análisis cualitativo, realizar análisis cuantitativo, planificar respuestas, implementar respuestas, monitorear riesgos).
-- **ISO/IEC 12207:2017:** proceso organizacional Gestión de riesgos; enfoque basado en riesgo; trazabilidad de riesgos a lo largo del ciclo de vida. Fuente: `03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md`.
-- **ISO 31000:2018 (ISO):** Gestión del riesgo — Principios y directrices aplicables a cualquier organización; marco, proceso de gestión del riesgo e integración en la gobernanza.
+- **PMBOK Guide, 8.ª edición (PMI, 2025):** edición publicada más reciente según el catálogo oficial consultado; incluye siete dominios de desempeño, entre ellos riesgo, y enfatiza la adaptación al contexto. La séptima edición (2021) es una referencia histórica útil para su principio de riesgo y el dominio de incertidumbre, pero no debe presentarse como la edición actual. Fuente: `03-fuentes/PMBOK Guide Eighth Edition - PMI.md`.
+- **PMBOK 6.ª edición (PMI, 2017, histórica):** describe siete procesos de gestión de riesgos del proyecto. Mantener esta referencia solo cuando se explique ese modelo de procesos histórico, no como estructura vigente de la guía.
+- **ISO/IEC 12207:** procesos del ciclo de vida que incluyen actividades de gestión del riesgo; adaptar el alcance y las evidencias a la edición citada. Fuente: `03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md`.
+- **ISO 31000:2018 (ISO):** principios, marco y directrices para integrar la gestión del riesgo en la gobernanza y las actividades de la organización. Es una guía no certificable por sí misma; consultar el estado de revisión antes de citarla como edición vigente. Fuente: `03-fuentes/ISO 31000-2018 - Gestión del riesgo.md`.
 - **CMMI v2.0:** área de práctica RSKM (Risk Management), niveles de capacidad 2-3. Fuente: `03-fuentes/CMMI v2.0 - Marco de madurez.md`.
 - **SWEBOK Guide v4.0 (IEEE):** KA Software Engineering Management — gestión de riesgos del proyecto (identificación, análisis, control, monitoreo). Fuente: `03-fuentes/SWEBOK Guide v4.0 - IEEE Computer Society.md`.
 - **Cynefin (Snowden, 2002):** clasifica el contexto (obvio, complicado, complejo, caótico, desorden) para decidir cómo gestionar la incertidumbre y el riesgo.
