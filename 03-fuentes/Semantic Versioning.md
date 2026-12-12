@@ -2,14 +2,14 @@
 tipo: source
 ambitos: [herramientas, gestion, devops]
 estado: draft
-autor: "Preston-Werner, T."
+autor: "Tom Preston-Werner"
 titulo: "Semantic Versioning 2.0.0"
 url: https://semver.org/
-fecha_publicacion: 2013-04
+anio_publicacion: 2013
 fecha_consulta: 2026-12-12
-tipo_fuente: specification
+tipo_fuente: especificacion
 ---
 
 # Semantic Versioning 2.0.0
 
-Especificación para versionado semántico: MAJOR.MINOR.PATCH, con reglas para incrementos, pre-releases, y metadata de build.
+Especificación de versionado semántico que define el formato MAJOR.MINOR.PATCH y las reglas de compatibilidad asociadas, además de versiones preliminares y metadatos de build. La aplicación de las reglas depende de que el proyecto declare una API pública.
