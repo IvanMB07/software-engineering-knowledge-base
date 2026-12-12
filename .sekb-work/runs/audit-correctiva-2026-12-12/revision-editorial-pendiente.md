@@ -10,8 +10,8 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 
 | Bloque | Notas leídas en primera pasada | Correcciones aplicadas en primera pasada | Estado de revisión completa |
 |---|---:|---|---|
-| 5 — Datos y persistencia | 8/8 | Transacciones, caché, replicación/particionamiento y migraciones | Pendiente |
-| 6 — Verificación, pruebas y calidad | 10/10 | Verificación y validación, modelos ISO, ejemplos Playwright/Jest y guía de CI/revisión | Pendiente |
+| 5 — Datos y persistencia | 8/8 | Modelo relacional y DDL, índices y consultas, transacciones, caché, retención y migraciones | Pendiente |
+| 6 — Verificación, pruebas y calidad | 10/10 | V&V, modelos ISO 25010/25019, ejemplo de integración, rendimiento/seguridad, revisión de código y umbrales de CI | Pendiente |
 | 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
 | 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
 | 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
