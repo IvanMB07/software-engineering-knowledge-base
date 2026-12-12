@@ -17,13 +17,13 @@ Establecer una revisión sistemática de cambios antes de integrarlos, para eval
 
 ## Cuándo aplicarla
 
-En cada pull request o cambio de código antes de integrarse en la rama principal. También es aplicable en revisiones de código legado antes de refactorizaciones importantes, en auditorías de seguridad periódicas y en la incorporación de nuevos miembros al equipo (como mecanismo de aprendizaje del código base).
+En los cambios que se integran en una rama compartida, con profundidad proporcional al riesgo y a la política del repositorio. Los cambios de alto impacto requieren revisión más rigurosa; los cambios mecánicos o documentales pueden seguir un flujo más ligero y explícito. También es aplicable en revisiones de código legado antes de refactorizaciones importantes y como mecanismo de aprendizaje del código base.
 
 Es especialmente crítica cuando el cambio toca módulos de negocio complejos, código de seguridad (autenticación, autorización, criptografía), integraciones externas o rutas de rendimiento crítico.
 
 ## Cómo aplicarla
 
-1. **Definir una definición de revisión (*Definition of Done* del PR):** criterios claros sobre qué se revisa (funcionalidad, pruebas, legibilidad, seguridad, documentación, rendimiento) y qué se considera aprobatorio.
+1. **Definir criterios de revisión del PR:** establecer qué se revisa (funcionalidad, pruebas, legibilidad, seguridad, documentación y rendimiento) y qué evidencia se considera suficiente para el tipo de cambio.
 2. **Mantener los PR pequeños y enfocados:** dividir cambios independientes y facilitar que el revisor comprenda el propósito, el diseño y los riesgos. No existe un límite universal de líneas que determine la calidad de una revisión; la complejidad, el contexto y la capacidad de inspección importan más que un umbral aislado.
 3. **Asignar revisores adecuados:** definir el número y la especialización según la política del repositorio y el riesgo; los cambios críticos pueden requerir revisión independiente adicional.
 4. **Usar una plantilla de PR:** descripción del cambio, motivo, pruebas realizadas, capturas o enlaces relevantes, y lista de verificación (*checklist*) de revisión.
@@ -31,7 +31,7 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 6. **Comentar de forma constructiva:** enfocarse en el código y en los objetivos del producto, no en la persona; usar tono respetuoso y ofrecer alternativas concretas.
 7. **Verificar la evidencia de pruebas:** los cambios de comportamiento deben incluir pruebas relevantes y considerar casos límite; para cambios sin comportamiento ejecutable, justificar qué validación corresponde.
 8. **Aprobar o solicitar cambios:** el autor debe resolver los comentarios antes del *merge*; los cambios solicitados deben revisarse nuevamente si afectan la lógica.
-9. **Fusionar solo tras aprobación:** ninguna integración a la rama principal sin la aprobación requerida y las pruebas del pipeline pasando.
+9. **Fusionar según la política del repositorio:** exigir las aprobaciones y comprobaciones configuradas para el nivel de riesgo; no presentar un número fijo de revisores como regla universal.
 
 ## Señales de que funciona
 
@@ -40,7 +40,7 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 - El estilo y los estándares de diseño son consistentes en todo el código base.
 - Los cambios pequeños se revisan y aprueban rápidamente; los cambios grandes se dividen en PRs más pequeños.
 - Los comentarios de revisión son constructivos y se resuelven antes del *merge*.
-- La velocidad de revisión no se convierte en cuello de botella (los PR no esperan días sin revisarse).
+- La revisión mantiene un tiempo de respuesta razonable sin sacrificar profundidad ni calidad; los cambios urgentes siguen un procedimiento explícito de excepción.
 
 ## Enlaces
 
