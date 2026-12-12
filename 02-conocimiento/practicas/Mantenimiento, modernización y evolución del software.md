@@ -13,6 +13,8 @@ aliases:
   - "Arquitectura evolutiva y fitness functions"
   - "Estrategias de migración: Strangler Fig, Expand-Contract"
   - "Gestión de dependencias y obsolescencia"
+aliases:
+  - "Martin Fowler - Strangler Fig Pattern"
 ---
 
 # Mantenimiento, modernización y evolución del software
