@@ -71,7 +71,7 @@ Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de comp
 | Story Points | Unidad relativa | Fibonacci (1,2,3,5,8,13,21…) | Comparar complejidad entre historias | [[Cohn - User Stories Applied (2004)]] |
 | WSJF | Priorización | Cost of Delay relativo / tamaño relativo | Backlog en contextos que utilicen SAFe | [[SAFe - Weighted Shortest Job First]] |
 | MoSCoW | Priorización | Must/Should/Could/Won't | Acordar alcance y releases | Técnica de priorización; adaptar categorías al contexto |
-| Cost of Delay | Priorización cuantitativo | CoD / Duración | Decisiones de portafolio | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
+| Cost of Delay | Priorización | Impacto de retrasar una entrega durante un periodo definido | Decisiones de producto y portafolio; es una entrada de WSJF, no una fórmula de priorización por sí sola | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
 | Kano | Priorización por valor percibido | Básico / Desempeño / Atractivo | Investigación de necesidades y satisfacción | Requiere investigación con usuarios |
 | Velocity | Señal de previsión del equipo | Puntos completados por sprint | Previsión del mismo equipo; no comparar equipos ni personas | [[Cohn - User Stories Applied (2004)]] |
 | Rolling wave | Planificación | Detalle corto plazo, alto nivel largo | Proyectos largos con incertidumbre | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
