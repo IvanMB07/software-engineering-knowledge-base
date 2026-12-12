@@ -87,7 +87,9 @@ const { trace } = require('@opentelemetry/api');
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });
 sdk.start();
 process.on('SIGTERM', async () => {
+  // Cerrar antes el servidor HTTP y otros recursos de la aplicación.
   await sdk.shutdown();
+  process.exit(0);
 });
 
 const tracer = trace.getTracer('mi-servicio');
