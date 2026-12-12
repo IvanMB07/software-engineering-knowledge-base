@@ -25,12 +25,13 @@ Los niveles de pruebas se organizan por granularidad, desde el componente más p
 
 | Nivel | Qué se prueba | Objetivo | Quién lo ejecuta típicamente |
 |-------|--------------|----------|------------------------------|
-| **Pruebas unitarias** | Unidades individuales (funciones, métodos, clases) aisladas de sus dependencias | Verificar que cada unidad funciona correctamente de forma aislada | Desarrolladores |
-| **Pruebas de integración** | Interacciones entre dos o más componentes, módulos o servicios | Verificar que los componentes colaboran correctamente y que las interfaces funcionan | Desarrolladores / QA |
-| **Pruebas de sistema** | El sistema completo e integrado | Verificar que el sistema cumple los requisitos funcionales y no funcionales | QA / Analistas de pruebas |
-| **Pruebas de aceptación** | El sistema desde la perspectiva del usuario/stakeholder | Verificar que el sistema cumple las necesidades del negocio y está listo para entregar | Usuarios / Product Owner / QA |
+| **Componente / unidad** | Una unidad o componente aislado | Verificar su comportamiento y estructura | Desarrolladores |
+| **Integración de componentes** | Interfaces e interacciones entre componentes | Detectar defectos en contratos e interacción interna | Desarrolladores / QA |
+| **Sistema** | El sistema integrado completo | Evaluar requisitos funcionales y no funcionales de extremo a extremo dentro del sistema | QA / analistas de pruebas |
+| **Integración de sistemas** | Interacción entre el sistema y otros sistemas o servicios | Verificar interfaces y flujos entre sistemas | QA / equipos de integración |
+| **Aceptación** | El sistema desde la perspectiva de usuarios y stakeholders | Evaluar si satisface criterios de aceptación y necesidades de negocio | Usuarios / Product Owner / QA |
 
-Los niveles no son excluyentes: un mismo sistema puede requerir pruebas en todos los niveles. Cada nivel detecta defectos distintos y a diferente coste: un defecto encontrado en pruebas unitarias es mucho más barato de corregir que uno encontrado en aceptación o producción.
+ISTQB distingue cinco niveles: componente, integración de componentes, sistema, integración de sistemas y aceptación. Algunos equipos agrupan los dos niveles de integración bajo una única categoría; conviene conservar la distinción cuando existan integraciones entre sistemas o equipos diferentes. Los niveles no son excluyentes y detectan defectos distintos; encontrar un defecto pronto suele reducir el coste de diagnóstico y corrección.
 
 ### Tipos de pruebas
 
@@ -38,15 +39,18 @@ Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independi
 
 | Tipo | Qué evalúa | Ejemplo |
 |------|-----------|---------|
-| **Funcional** | Qué hace el sistema (requisitos funcionales) | "El usuario puede añadir un producto al carrito" |
-| **No funcional** | Cómo lo hace (rendimiento, seguridad, usabilidad, fiabilidad) | "La página carga en menos de 2 segundos" |
-| **Regresión** | Que cambios nuevos no rompan lo que ya funcionaba | Ejecutar el suite de pruebas tras cada release |
-| **Humo (smoke)** | Funcionalidad crítica tras un nuevo build | "El sistema arranca y el login funciona" |
-| **Exploratoria** | Descubrimiento de defectos sin casos predefinidos | Tester navega libremente buscando comportamientos inesperados |
-| **Rendimiento** | Comportamiento bajo carga | "El sistema soporta 1000 usuarios concurrentes" |
-| **Seguridad** | Protección frente a amenazas y vulnerabilidades | "No es posible acceder a datos de otro usuario" |
-| **Usabilidad** | Facilidad de uso para el usuario final | "Un usuario nuevo completa la compra en menos de 3 minutos" |
-| **Compatibilidad** | Comportamiento en diferentes entornos | "La aplicación funciona en Chrome, Firefox y Safari" |
+| **Funcional** | Si el comportamiento cumple los requisitos funcionales | "El usuario puede añadir un producto al carrito" |
+| **No funcional** | Atributos como rendimiento, seguridad, usabilidad, fiabilidad o compatibilidad | "La API mantiene la latencia objetivo bajo la carga acordada" |
+| **Estructural** | Estructura interna, flujo de control, ramas o cobertura de código | Pruebas basadas en ramas y condiciones |
+| **Relacionado con cambios** | Si una corrección funciona y si el cambio afecta comportamiento existente | Pruebas de confirmación y regresión |
+
+### Enfoques de prueba
+
+Algunas etiquetas habituales describen el enfoque o la selección de pruebas, no una categoría equivalente a funcional/no funcional:
+
+- **Smoke testing:** conjunto reducido de comprobaciones para determinar si una build o despliegue permite continuar con pruebas más profundas.
+- **Exploratory testing:** diseño, ejecución y aprendizaje ocurren de forma simultánea; el tester adapta la exploración a la evidencia obtenida.
+- **Regression testing:** se selecciona según el impacto del cambio y el riesgo; puede abarcar varios niveles y tipos de prueba.
 
 ### Pirámide de pruebas
 
@@ -85,11 +89,11 @@ Una tienda online implementa una funcionalidad de "aplicar cupón de descuento":
 - **Prueba de sistema**: verifica que un usuario puede añadir productos al carrito, aplicar un cupón y ver el total actualizado en la interfaz completa.
 - **Prueba de aceptación**: el dueño del negocio confirma que el flujo de cupón cumple con la regla de negocio acordada (por ejemplo, "un cupón por cliente, no acumulable con otras promociones").
 
-Los tipos aplicados en este ejemplo incluyen funcional (el cupón se aplica), no funcional (respuesta en menos de 200 ms) y regresión (el descuento no se aplica dos veces al repetir la acción).
+Los tipos aplicados en este ejemplo incluyen pruebas funcionales (el cupón se aplica), no funcionales (latencia bajo carga acordada) y relacionadas con cambios (la regresión confirma que el descuento no se aplica dos veces).
 
 ## Límites y confusiones frecuentes
 
-- **Nivel ≠ Tipo**: el nivel define el alcance (qué componentes), el tipo define la propiedad evaluada (qué característica). Una prueba unitaria puede ser funcional o no funcional.
+- **Nivel ≠ Tipo**: el nivel define el alcance (qué componentes), el tipo define la propiedad evaluada (qué característica). Una prueba de componente puede ser funcional, no funcional o estructural.
 - **Más pruebas ≠ mejor calidad**: cientos de pruebas unitarias que no cubren rutas críticas aportan poco valor. La calidad depende de qué se prueba y con qué criterio de aceptación.
 - **Pruebas de sistema sustituyen a pruebas unitarias**: falso. Las pruebas de sistema son lentas y frágiles; no detectan errores de lógica interna con la precisión de una prueba unitaria.
 - **La pirámide es una regla rígida**: es una guía, no una ley. Algunos sistemas (APIs sin UI, sistemas embebidos) pueden invertir la forma de la pirámide.
