@@ -13,6 +13,8 @@ fuentes:
   - "[[Curtis 1988 - Complexity Metrics]]"
   - "[[Martin - The Clean Architecture]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
 ---
 
 # Desarrollo, comprensión y refactorización de código
