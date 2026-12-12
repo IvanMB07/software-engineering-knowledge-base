@@ -4,7 +4,7 @@ ambitos: [datos, calidad]
 estado: draft
 fuentes:
   - [[Gray y Reuter - Transaction Processing Concepts and Techniques]]
-  - [[ISO-IEC 9075-1 2023 - SQL Framework]]
+  - [[ISO-IEC 9075-2 2023 - SQL Foundation]]
   - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Brewer 2000 - Towards Robust Distributed Systems]]
@@ -28,10 +28,10 @@ Sus propiedades canónicas son ACID, definidas formalmente por Gray & Reuter (19
 
 - **Atomicidad**: todo o nada; una transacción fallida no deja efectos parciales.
 - **Consistencia**: la transacción lleva la base de datos de un estado válido a otro estado válido, respetando restricciones de integridad (claves, tipos, reglas de negocio declaradas).
-- **Aislamiento**: las transacciones concurrentes no se ven afectadas mutuamente en ejecución; el resultado es el mismo que si se hubieran ejecutado en serie.
+- **Aislamiento**: limita la interferencia entre transacciones concurrentes según el nivel elegido por el motor. La serialización estricta corresponde al nivel Serializable; niveles inferiores permiten determinados fenómenos de concurrencia.
 - **Durabilidad**: una vez confirmada (commit), la transacción sobrevive a fallos posteriores del sistema.
 
-SQL (ISO/IEC 9075) operativiza ACID mediante sentencias como START TRANSACTION / BEGIN, COMMIT y ROLLBACK, y define cuatro niveles de aislamiento con los fenómenos de concurrencia que permiten o previenen:
+SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TRANSACTION / BEGIN, COMMIT y ROLLBACK. El estándar define niveles de aislamiento y fenómenos de concurrencia; el comportamiento observable debe contrastarse con el motor y su implementación:
 
 | Nivel de aislamiento | Lectura sucia | Lectura no repetible | Lectura fantasma |
 |---|---|---|---|
