@@ -44,7 +44,7 @@ Pedido N:M Producto (a través de Línea de pedido)
 
 Claves: `cliente_id` (PK de Cliente), `pedido_id` (PK de Pedido, FK `cliente_id` en Pedido), `producto_id` (PK de Producto).
 
-**DDL derivada del modelo lógico (SQL):**
+**DDL derivada del modelo lógico (PostgreSQL):**
 
 ```sql
 CREATE TABLE cliente (
@@ -74,6 +74,8 @@ CREATE TABLE linea_pedido (
     precio_unitario NUMERIC(12,2) NOT NULL CHECK (precio_unitario >= 0)
 );
 ```
+
+El ejemplo utiliza tipos y funciones de PostgreSQL (`UUID`, `TIMESTAMPTZ`, `TEXT`, `now()`). Adaptar tipos, generación de identificadores y funciones al SGBD elegido; no es DDL portable sin cambios.
 
 **Normalización:** separar `direccion` de `cliente` a una tabla propia `cliente_direccion` evita redundancia cuando un cliente tiene varias direcciones y simplifica actualizaciones.
 
