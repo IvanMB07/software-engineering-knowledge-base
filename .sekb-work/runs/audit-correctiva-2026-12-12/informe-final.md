@@ -118,12 +118,12 @@ La comparación con `main` muestra cambios en las 95 notas de conocimiento: las 
 
 La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de fuentes, pruebas y evidencias de ejecución.
 
-## 6. Pendiente antes de integrar
+## 6. Revisión editorial pendiente
 
 - Completar la revisión semántica y editorial independiente de las 58 notas. El seguimiento nota a nota está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
-- Revisar las 37 notas anteriores incluidas en el diff de la rama y confirmar que las modificaciones de navegación y metadatos son las esperadas.
-- Reconciliar el único commit de `main` que estaba ausente de la rama. El workflow reconoce los tres archivos Markdown vacíos de la raíz únicamente cuando existe una nota canónica no vacía con el mismo nombre; tras integrar la rama, eliminarlos de `main` en un commit de limpieza.
-- Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
+- Revisar con calma las 37 notas de bloques anteriores incluidas en el diff de integración y confirmar que las modificaciones de navegación y metadatos son las esperadas.
+- Mantener las notas nuevas en `draft` hasta que exista una revisión independiente con evidencia conservada.
+- Completar también las revisiones editoriales pendientes de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
 
 ## 7. Veredicto
 
