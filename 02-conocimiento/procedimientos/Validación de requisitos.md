@@ -1,10 +1,22 @@
 ---
-
+tipo: procedure
+ambitos:
+  - requisitos
+  - calidad
+  - testing
+  - gestion
+estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[Cockburn - Writing Effective Use Cases (2000)]]"
+  - "[[Cohn - User Stories Applied (2004)]]"
 aliases:
   - "Definition of Done y Quality Gates"
   - "Definition of Ready"
   - "BDD y Specification by Example"
-  - "Gestión de riesgos en proyectos de software"
 ---
 
 
