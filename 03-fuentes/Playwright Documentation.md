@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [herramientas, tecnologias]
+ambitos: [testing, herramientas]
 estado: draft
 autor: "Microsoft"
 titulo: "Playwright Documentation"
@@ -13,4 +13,4 @@ aliases:
 
 # Playwright Documentation
 
-Documentación oficial de Microsoft. Fuente de referencia para el uso, configuración y operación de la herramienta.
+Documentación oficial de Playwright. Esta ficha identifica la documentación primaria del framework de automatización; las afirmaciones técnicas derivadas deben enlazar a páginas concretas y verificarse contra la versión consultada.
