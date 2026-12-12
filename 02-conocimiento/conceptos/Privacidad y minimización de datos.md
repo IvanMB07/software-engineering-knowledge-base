@@ -13,7 +13,7 @@ fuentes:
 
 ## Qué es
 
-La privacidad en ingeniería del software se refiere a la capacidad de un sistema para controlar la colección, uso, compartición y eliminación de información personal identificable (PII) y otros datos sensibles. La minimización de datos es un principio fundamental que establece que solo se deben coleccionar y procesar los datos estrictamente necesarios para el propósito explícito para el cual fueron obtenidos.
+La privacidad en ingeniería del software comprende cómo un sistema recoge, utiliza, comparte, conserva y elimina datos personales y otra información sensible. En el RGPD, dato personal es cualquier información sobre una persona física identificada o identificable; no se limita a identificadores directos ni al concepto estadounidense de PII. La minimización exige que los datos sean adecuados, pertinentes y limitados a lo necesario para los fines del tratamiento.
 
 ## Principio de Minimización de Datos
 
@@ -22,7 +22,7 @@ La privacidad en ingeniería del software se refiere a la capacidad de un sistem
 Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 > "The controller shall obtain and process personal data which are adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed" (Artículo 5.1.c).
 
-### Cinco Estrategias de Minimización
+### Principios y controles relacionados con la minimización
 
 1. **Recolección Limitada**: Solicitar solo los datos necesarios para el propósito funcional
    - Campos obligatorios vs. opcionales claramente diferenciados
@@ -30,14 +30,14 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
    - Formularios progresivos que revelan campos según sea necesario
 
 2. **Limitación del Propósito**: Usar datos solo para los fines declarados
-   - Documentar el propósito de cada dato collectado
+   - Documentar el propósito de cada dato recogido
    - Implementar controles para prevenir uso secundario no autorizado
    - Revisiones periódicas para evaluar y documentar el cumplimiento del propósito
 
 3. **Limitación del Tiempo**: Retener datos solo el tiempo necesario
    - Políticas de retención definidas y documentadas
    - Eliminación automática después del período establecido
-   - Excepción legal cuando la retención esté requerida por ley
+   - Conservar datos más tiempo solo cuando exista una base y justificación aplicable, como una obligación legal; documentar el alcance y el plazo.
 
 4. **Limitación de Acceso**: Solo personal autorizado puede acceder a datos personales
    - Control de acceso basado en rol (RBAC) para datos sensibles
@@ -63,7 +63,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 - Permite re-identificación con información adicional
 - GDPR reconoce esto como medida de seguridad técnica
 
-### Encriptación
+### Cifrado
 - **En tránsito**: utilizar versiones y configuraciones TLS mantenidas por el proveedor y la política criptográfica; TLS 1.2 o superior suele ser el mínimo operativo, con preferencia por TLS 1.3 cuando sea compatible.
 - **En reposo**: seleccionar algoritmos y tamaños de clave aprobados para el contexto, y proteger también copias de seguridad y exportaciones.
 - **Gestión de claves**: separar claves de los datos, limitar su acceso, registrar su uso y establecer procedimientos de rotación y recuperación.
@@ -74,10 +74,11 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 - Definir y controlar el presupuesto de privacidad (por ejemplo, epsilon y delta); la privacidad diferencial depende de la composición de consultas y del mecanismo.
 - Usado en telemetría, analytics, y reportes agregados
 
-### K-Anonymity y L-Diversity
-- En k-anonymity, cada clase de equivalencia de cuasi-identificadores contiene al menos k registros.
-- K-anonymity reduce determinados riesgos de vinculación, pero no elimina por sí sola la reidentificación ni la divulgación de atributos sensibles; deben evaluarse ataques y contexto.
-- Útil para datasets de investigación y estadística
+### K-anonymity y L-diversity
+- En k-anonymity, cada clase de equivalencia definida por cuasi-identificadores contiene al menos k registros indistinguibles respecto de esos atributos.
+- L-diversity exige diversidad suficiente de valores sensibles dentro de cada clase de equivalencia; su definición concreta depende de la variante utilizada.
+- K-anonymity y L-diversity reducen ciertos riesgos, pero no eliminan por sí solas la reidentificación, la homogeneidad ni la inferencia de atributos sensibles. Deben evaluarse el contexto, los datos auxiliares y los ataques posibles.
+- Son técnicas para escenarios de publicación o análisis de datos; no convierten automáticamente un conjunto de datos en anónimo.
 
 ## Arquitectura Privada
 
@@ -85,7 +86,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 
 1. **Identificación de datos personales**: Mapeo de todos los datos PII que fluyen por el sistema
 2. **Mapa de flujos**: Documentar cómo se mueven los datos entre componentes
-3. **Puntos de consentimiento**: Designar dónde y cómo se obtiene el consentimiento del usuario
+3. **Base jurídica y transparencia**: identificar la base jurídica aplicable a cada finalidad y explicar el tratamiento. El consentimiento es una de las posibles bases jurídicas, no un requisito universal para todo tratamiento.
 4. **Puntos de eliminación**: Designar dónde se pueden eliminar/anonimizar datos
 5. **Capas de protección**: Múltiples controles a lo largo del flujo de datos
 
@@ -110,14 +111,14 @@ Usuario → [Frontend] → [API Gateway] → [Auth Service] → [User Service] �
 
 1. **GDPR (UE)**: Reglamento General de Protección de Datos
    - Derechos del usuario: acceso, rectificación, supresión, portabilidad
-   - Notificación de brechas: 72 horas para reportar brechas de datos personales
+   - Notificación de brechas: cuando una violación de datos personales pueda entrañar un riesgo para los derechos y libertades, el responsable la notificará a la autoridad de control sin dilación indebida y, cuando sea posible, dentro de las 72 horas desde que tenga constancia. Si es probable que entrañe un alto riesgo, también deberá comunicarse a las personas afectadas sin dilación indebida, salvo las excepciones previstas en el RGPD.
    - Responsable del tratamiento vs. Encargado del tratamiento
    - Designación de DPO (Data Protection Officer) en ciertos casos
 
 2. **CCPA/CPRA (California)**: California Consumer Privacy Act
    - Derechos de consumidores californianos
    - Obligaciones de businesses que recolectan datos de residentes de CA
-   - Opt-out de venta de información personal
+   - Derechos y opciones de privacidad, incluidos los mecanismos de exclusión de la venta o compartición de información personal en los supuestos cubiertos por la normativa aplicable.
 
 3. **HIPAA (EE.UU.)**: Health Insurance Portability and Accountability Act
    - Datos de salud protegidos (PHI)
@@ -152,14 +153,18 @@ Usuario → [Frontend] → [API Gateway] → [Auth Service] → [User Service] �
 ```
 
 ```javascript
-// Ejemplo de cliente-side pseudonimización
-function pseudonymize(id) {
-  // Hash determinista pero sin asociación directa con identidad
-  const hash = simpleHash(id);
-  return `user_${hash.substring(0, 8)}`;
+// Ejemplo ilustrativo de pseudonimización en servidor (Node.js)
+import { createHmac } from 'node:crypto';
+
+function pseudonymize(identifier, secretKey) {
+  // La clave se obtiene de un gestor de secretos; no se incluye en el código.
+  return createHmac('sha256', secretKey)
+    .update(identifier, 'utf8')
+    .digest('hex');
 }
 
-// Usar en lugar de IDs reales en URLs, logs, etc.
+// El resultado sigue siendo dato personal pseudonimizado si puede vincularse
+// a una persona mediante información adicional o correlación.
 ```
 
 ### En Base de Datos
