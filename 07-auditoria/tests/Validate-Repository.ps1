@@ -74,8 +74,10 @@ Assert-Contains '05-gobierno/SEKB-Multi-Agent-Orchestrator/Esquema de trazabilid
 # ISO source-note existence and exact internal link resolution are covered by the
 # generic wikilink resolver below for the selected notes and source records.
 Assert-Contains '03-fuentes/ISO-IEC 25010 - Calidad de sistemas y software.md' '# ISO/IEC 25010'
-Assert-Contains '03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md' '# ISO/IEC 12207'
-Assert-Contains '03-fuentes/ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software.md' '# ISO/IEC 14764'
+Assert-Contains '03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md' '# ISO/IEC/IEEE 12207:2017 — Historical edition'
+Assert-Contains '03-fuentes/ISO-IEC-IEEE 12207-2026.md' '# ISO/IEC/IEEE 12207:2026'
+Assert-Contains '03-fuentes/ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software.md' '# ISO/IEC 14764:2006 — Historical edition'
+Assert-Contains '03-fuentes/ISO-IEC-IEEE 14764-2022.md' '# ISO/IEC/IEEE 14764:2022'
 
 # Regression test: audit.ps1 must inspect Markdown files located directly in
 # a staging directory under .sekb-work instead of filtering the entire path.
