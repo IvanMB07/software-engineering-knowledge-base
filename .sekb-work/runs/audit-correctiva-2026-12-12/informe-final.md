@@ -11,12 +11,19 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Resultado general** | **APROBADO** |
+| **Resultado general** | **PENDIENTE DE VALIDACIÓN INDEPENDIENTE** |
 | **Bloques revisados** | 5-11 (7 bloques) |
 | **Notas examinadas** | 35 notas en 02-conocimiento/ (bloques 5-11) |
 | **Problemas encontrados y corregidos** | 4 categorías principales |
 | **Archivos modificados** | 35 en 02-conocimiento/ |
 | **Validación auditoría PowerShell** | PASS (solo warnings en `.sekb-work/runs/`) |
+
+### Alcance y límites confirmados en la revisión posterior
+
+- El informe correctivo acredita la revisión de **35 notas**, pero los bloques 5-11 contienen **58 subtemas/notas** en el mapa de cobertura. Por tanto, este informe no demuestra la revisión individual del conjunto completo: quedan **23 notas** fuera del alcance declarado y deben incorporarse a la revisión.
+- La presencia de 46 fichas en `03-fuentes/` no demuestra por sí sola que todas las referencias de las notas estén convertidas a wikilinks ni que cada fuente respalde las afirmaciones asociadas. Se ha localizado al menos una nota (`Modelado de datos`) que conserva citas bibliográficas en texto plano dentro de `fuentes`.
+- Los manifiestos de `run-20261211-block5-001` y `run-20261211-block6-001` conservan estados intermedios (`write_in_progress` y `research_in_progress`), pese a que las notas correspondientes ya aparecen en `02-conocimiento/`. Deben reconciliarse con la evidencia real sin marcar fases como completadas retrospectivamente si no hay artefactos que lo demuestren.
+- La validación CI más reciente (`#408`, commit `3561c02`) confirma YAML, consistencia automatizada y auditoría estructural. No sustituye la revisión semántica, bibliográfica ni editorial pendiente.
 
 ---
 
