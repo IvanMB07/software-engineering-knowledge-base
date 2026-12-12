@@ -10,6 +10,7 @@ problema: "Coordinar componentes sin introducir más acoplamiento temporal del n
 contexto: "Sistemas con componentes que necesitan intercambiar solicitudes, respuestas o trabajo pendiente."
 ---
 
+
 # Comunicación síncrona y asíncrona
 
 La comunicación **síncrona** hace que el emisor espere una respuesta o resultado de la interacción antes de continuar con esa parte del flujo. La comunicación **asíncrona** permite que el emisor continúe sin esperar a que el receptor complete el procesamiento; el resultado puede llegar mediante otro mensaje, una notificación o una consulta posterior.

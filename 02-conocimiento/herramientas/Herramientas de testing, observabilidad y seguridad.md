@@ -1,12 +1,12 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "calidad"]
+ambitos:
+  - herramientas
+  - calidad
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría de múltiples herramientas de testing, observabilidad y seguridad
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
+  - [[IEEE 1012 - VerificaciÃ³n y validaciÃ³n de software]]
   - [[ISO-IEC 25010 - Calidad de sistemas y software]]
   - [[OWASP - Open Web Application Security Project]]
   - [[OpenTelemetry Documentation]]
@@ -18,6 +18,7 @@ fuentes:
   - [[Snyk Documentation]]
   - [[OWASP ZAP Documentation]]
 ---
+
 
 # Herramientas de testing, observabilidad y seguridad
 

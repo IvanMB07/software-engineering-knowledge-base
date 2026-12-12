@@ -7,10 +7,11 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
-  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[IEEE 830 - EspecificaciÃ³n de requisitos de software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
+
 
 # Documentación técnica
 

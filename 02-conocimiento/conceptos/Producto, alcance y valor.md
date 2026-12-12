@@ -6,12 +6,13 @@ ambitos:
   - fundamentos
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
-  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[ISO-IEC 12207 - Ciclo de vida del software]]
+  - [[IEEE 610.12-1990 - Glosario de terminologÃ­a de IngenierÃ­a del Software]]
+  - [[PMBOK - GuÃ­a de los fundamentos para la direcciÃ³n de proyectos]]
+  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 ---
+
 
 # Producto, alcance y valor
 

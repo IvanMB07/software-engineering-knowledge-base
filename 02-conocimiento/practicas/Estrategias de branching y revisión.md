@@ -1,12 +1,13 @@
 ---
 tipo: practice
-ambitos: ["herramientas", "gestion"]
+ambitos: [herramientas, gestion]
 estado: draft
 fuentes:
   - "[[Atlassian Comparing Workflows]]"
   - "[[Google Engineering Practices - Code Review]]"
   - "[[Trunk Based Development]]"
 ---
+
 
 # Estrategias de Branching y Revisión
 

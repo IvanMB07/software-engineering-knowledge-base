@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - arquitectura
+ambitos: [ia, arquitectura]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"

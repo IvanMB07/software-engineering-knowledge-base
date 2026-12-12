@@ -1,9 +1,9 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "devops"]
+ambitos:
+  - herramientas
+  - devops
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría de múltiples herramientas de build/CI/CD
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[ISO-IEC 12207 - Ciclo de vida del software]]
@@ -16,6 +16,7 @@ fuentes:
   - [[Continuous Delivery - Jez Humble y David Farley]]
   - [[The DevOps Handbook]]
 ---
+
 
 # Sistemas de build y CI/CD
 

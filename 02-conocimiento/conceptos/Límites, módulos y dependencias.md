@@ -8,6 +8,7 @@ fuentes:
   - "[[Microsoft Learn - Microservices architecture]]"
 ---
 
+
 # Límites, módulos y dependencias
 
 Un **límite arquitectónico** define qué responsabilidades pertenecen a una parte del sistema y qué interacciones están permitidas con el resto. Un **módulo** agrupa elementos que colaboran para ofrecer una responsabilidad coherente. Las **dependencias** expresan qué elementos necesitan a otros para compilar, ejecutarse o completar una operación.

@@ -2,15 +2,16 @@
 tipo: practice
 ambitos:
   - calidad
-  - diseño
+  - diseno
 estado: draft
 fuentes:
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
-  - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
-  - "[[Yourdon y Constantine - Structured Design (1979)]]"
-  - "[[IEEE 1471 - Arquitectura de sistemas]]"
-  - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
+  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
+  - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
+  - [[Yourdon y Constantine - Structured Design (1979)]]
+  - [[IEEE 1471 - Arquitectura de sistemas]]
+  - [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]
 ---
+
 
 # Manejo de errores
 

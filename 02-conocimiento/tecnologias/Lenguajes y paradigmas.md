@@ -1,14 +1,16 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "lenguajes"]
+ambitos:
+  - tecnologias
+  - lenguajes
 estado: draft
-version: ""
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Parnas, D. L. (1972) - On the Criteria To Be Used in Decomposing Systems into Modules]]
   - [[Documentación oficial de lenguajes: TypeScript, Java, Python, Go]]
   - [[Martin, R. C. - Clean Architecture / Agile Software Development]]
 ---
+
 
 # Lenguajes y paradigmas
 

@@ -165,8 +165,8 @@ La arquitectura es el conjunto de decisiones que determinan la forma del sistema
 
 ## Enlaces
 
-- [[MOC - Arquitectura]]
-- [[MOC - Fundamentos]]
+- [[01-mapas/MOC - Arquitectura]]
+- [[01-mapas/MOC - Fundamentos]]
 - [[Atributos de calidad y restricciones]]
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
@@ -178,3 +178,4 @@ La arquitectura es el conjunto de decisiones que determinan la forma del sistema
 - [[IEEE 1471 - Arquitectura de sistemas]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
+

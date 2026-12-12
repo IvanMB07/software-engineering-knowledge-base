@@ -1,12 +1,13 @@
 ---
 tipo: architecture
-ambitos: ["arquitectura", "distribuidos"]
+ambitos: [arquitectura, distribuidos]
 estado: draft
 fuentes:
   - "[[Google SRE Book - Reliability]]"
   - "[[AWS Well-Architected Framework - Reliability]]"
   - "[[Chaos Engineering - Principles]]"
 ---
+
 
 # Fiabilidad, Disponibilidad y Recuperación
 

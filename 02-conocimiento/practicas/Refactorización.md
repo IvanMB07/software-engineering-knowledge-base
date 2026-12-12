@@ -1,7 +1,7 @@
 ---
 tipo: practice
 ambitos:
-  - diseño
+  - diseÃ±o
   - mantenimiento
   - calidad
 estado: draft
@@ -10,6 +10,7 @@ fuentes:
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
 ---
+
 # Refactorización
 
 La **refactorización** es el proceso de reorganizar el código existente sin cambiar su comportamiento externo, con el objetivo de mejorar su estructura interna, legibilidad y mantenibilidad. Es una práctica esencial en el desarrollo de software continuo, realizada en ráfagas pequeñas y frecuentes como parte del flujo de trabajo diario, no como una actividad aislada o "big bang".

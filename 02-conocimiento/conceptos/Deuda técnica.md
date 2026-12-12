@@ -13,6 +13,7 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
+
 # Deuda técnica
 
 La **deuda técnica** es una metáfora que describe el **coste implícito de rework futuro** causado por elegir una solución rápida, limitada o subóptima hoy en lugar de una mejor que llevaría más tiempo. Al igual que la deuda financiera, genera **intereses** (esfuerzo adicional en mantenimiento, cambios más lentos, mayor riesgo de defectos) hasta que se **paga** (refactoring, rediseño, reemplazo).

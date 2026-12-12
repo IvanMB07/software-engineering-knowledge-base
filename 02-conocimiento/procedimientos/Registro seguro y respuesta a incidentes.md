@@ -1,12 +1,16 @@
 ---
 tipo: procedure
-ambitos: ["operaciones", "devops", "seguridad"]
+ambitos:
+  - devops
+  - infraestructura
+  - seguridad
 estado: draft
 fuentes:
-  - "[[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]"
-  - "[[ISO/IEC 27035 - Information security incident management]]"
-  - "[[CIS Critical Security Controls - Control 17: Incident Response]]"
+  - [[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]
+  - [[ISO/IEC 27035 - Information security incident management]]
+  - [[CIS Critical Security Controls - Control 17: Incident Response]]
 ---
+
 
 # Registro Seguro y Respuesta a Incidentes
 

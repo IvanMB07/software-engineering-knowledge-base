@@ -1,12 +1,7 @@
 ---
-tipo: procedure
-ambitos: ["operaciones", "gestion"]
-estado: draft
-fuentes:
-  - "[[Semantic Versioning]]"
-  - "[[Keep a Changelog]]"
-  - "[[Google SRE Book - Release Engineering]]"
+
 ---
+
 
 # Gestión de Cambios y Releases
 

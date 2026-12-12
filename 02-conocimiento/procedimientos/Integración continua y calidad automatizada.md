@@ -2,10 +2,9 @@
 tipo: procedure
 ambitos:
   - calidad
-  - operaciones
   - devops
+  - infraestructura
 estado: draft
-version: ""
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"

@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - seguridad
+ambitos: [ia, seguridad]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"

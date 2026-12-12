@@ -1,14 +1,21 @@
 ---
 tipo: architecture
-ambitos: [arquitectura, diseno, testing]
+ambitos:
+  - arquitectura
+  - diseno
+  - testing
 fuentes:
-  - "[[Microsoft Learn - Architecture styles]]"
-  - "[[Cockburn - Hexagonal Architecture]]"
-  - "[[Martin - The Clean Architecture]]"
-  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
+  - [[Microsoft Learn - Architecture styles]]
+  - [[Cockburn - Hexagonal Architecture]]
+  - [[Martin - The Clean Architecture]]
+  - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
 estado: draft
-estilo: [capas, ports-and-adapters, clean-architecture]
+estilo:
+  - capas
+  - ports-and-adapters
+  - clean-architecture
 ---
+
 
 # Arquitecturas en capas, hexagonal y limpia
 

@@ -1,8 +1,16 @@
 ---
 tipo: principle
-ambitos: ["arquitectura", "calidad"]
+ambitos:
+  - arquitectura
+  - calidad
 estado: draft
+fuentes:
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[ISO-IEC 27001]]
+  - [[NIST SP 800-53]]
+  - [[Saltzer and Schroeder 1975]]
 ---
+
 
 # Principios de Seguridad
 

@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - evolucion
+ambitos: [ia, evolucion]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"

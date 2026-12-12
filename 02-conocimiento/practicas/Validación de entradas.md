@@ -1,7 +1,11 @@
 ---
 tipo: practice
-ambitos: ["calidad", "seguridad"]
+ambitos: [calidad, seguridad]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[OWASP Input Validation Cheat Sheet]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 # Validación de Entradas

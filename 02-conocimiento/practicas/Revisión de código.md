@@ -1,10 +1,13 @@
 ---
 tipo: practice
-ambitos:
-  - calidad
-  - diseno
+ambitos: [calidad, diseno]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - VerificaciÃ³n y validaciÃ³n de software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
+
 
 # Revisión de código
 

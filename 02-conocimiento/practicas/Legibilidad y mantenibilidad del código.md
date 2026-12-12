@@ -2,12 +2,13 @@
 tipo: practice
 ambitos:
   - calidad
-  - diseño
+  - diseno
 estado: draft
 fuentes:
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Legibilidad y mantenibilidad del código
 

@@ -1,12 +1,13 @@
 ---
 tipo: practice
-ambitos: ["herramientas", "gestion"]
+ambitos: [herramientas, gestion]
 estado: draft
 fuentes:
   - "[[Pro Git Book]]"
   - "[[GitHub Flow Guide]]"
   - "[[GitFlow - A successful Git branching model]]"
 ---
+
 
 # Control de Versiones y Colaboración
 

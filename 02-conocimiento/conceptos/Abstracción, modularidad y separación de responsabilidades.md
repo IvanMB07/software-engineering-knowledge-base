@@ -3,7 +3,7 @@ tipo: principle
 ambitos:
   - fundamentos
   - arquitectura
-  - diseño
+  - diseno
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -11,6 +11,7 @@ fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Abstracción, modularidad y separación de responsabilidades
 

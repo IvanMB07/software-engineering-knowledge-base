@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - gestion
+ambitos: [ia, gestion]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"

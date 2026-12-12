@@ -9,6 +9,7 @@ problema: "Difundir hechos o coordinar trabajo entre componentes sin acoplar dir
 contexto: "Sistemas con procesos independientes, consumidores múltiples o trabajo diferido."
 ---
 
+
 # Eventos y mensajería
 
 Un **evento** representa un hecho que ya ha ocurrido y que otros componentes pueden necesitar conocer. La **mensajería** transporta información entre productores y consumidores mediante mensajes, colas, topics o brokers. Un evento puede transportarse como mensaje, pero no todo mensaje es un evento: un comando solicita una acción, mientras que un evento comunica un hecho.

@@ -1,6 +1,6 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "seguridad", "autenticacion"]
+ambitos: [tecnologias, seguridad]
 estado: draft
 fuentes:
   - "[[RFC 6749 - The OAuth 2.0 Framework]]"

@@ -1,16 +1,18 @@
 ---
 tipo: tool
-ambitos: ["herramientas", "devops"]
+ambitos:
+  - herramientas
+  - devops
 estado: draft
-version: ""
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Fowler, M. - Continuous Integration y Feature Branching]]
   - [[Forsgren, Humble, Kim - Accelerate: The Science of Lean Software and DevOps]]
-  - [[Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
+  - [[DocumentaciÃ³n oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
   - [[OWASP Dependency-Check / npm audit]]
   - [[12-Factor App]]
 ---
+
 
 # Herramientas de desarrollo
 

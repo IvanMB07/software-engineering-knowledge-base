@@ -1,6 +1,6 @@
----
+﻿---
 tipo: configuration
-ambitos: ["herramientas", "calidad"]
+ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
   - "[[12-Factor App - Config]]"
@@ -8,11 +8,11 @@ fuentes:
   - "[[AWS Secrets Manager Documentation]]"
 ---
 
-# Entornos y Configuración
+# Entornos y ConfiguraciÃ³n
 
 ## Objetivo
 
-Crear, provisión y administrar los diferentes entornos donde se ejecuta el software (desarrollo, testing, staging, producción), separando la configuración del código para permitir cambios sin recompilar ni redeployar.
+Crear, provisiÃ³n y administrar los diferentes entornos donde se ejecuta el software (desarrollo, testing, staging, producciÃ³n), separando la configuraciÃ³n del cÃ³digo para permitir cambios sin recompilar ni redeployar.
 
 ## Tipos de Entornos
 
@@ -23,65 +23,65 @@ Crear, provisión y administrar los diferentes entornos donde se ejecuta el soft
 
 ### Testing / QA
 - Entorno para pruebas controladas
-- Datos anonimizados o sintéticos
-- Pruebas de integración, aceptación, seguridad
+- Datos anonimizados o sintÃ©ticos
+- Pruebas de integraciÃ³n, aceptaciÃ³n, seguridad
 
-### Staging / Pre-producción
-- Réplica lo más fiel posible de producción
-- Usado para validación final antes del despliegue
+### Staging / Pre-producciÃ³n
+- RÃ©plica lo mÃ¡s fiel posible de producciÃ³n
+- Usado para validaciÃ³n final antes del despliegue
 - Pruebas de rendimiento, smoke tests post-despliegue
 
-### Producción (Production)
-- Entorno donde los usuarios finales interactúan con el sistema
-- Datos reales, seguridad máxima, monitoreo activo
-- Cambios solo a través del pipeline CI/CD aprobado
+### ProducciÃ³n (Production)
+- Entorno donde los usuarios finales interactÃºan con el sistema
+- Datos reales, seguridad mÃ¡xima, monitoreo activo
+- Cambios solo a travÃ©s del pipeline CI/CD aprobado
 
-## Gestión de Configuración
+## GestiÃ³n de ConfiguraciÃ³n
 
-### Principio de Configuración Separada del Código (12-Factor App)
+### Principio de ConfiguraciÃ³n Separada del CÃ³digo (12-Factor App)
 
-> "Guarda la configuración en el entorno, no en el código"
+> "Guarda la configuraciÃ³n en el entorno, no en el cÃ³digo"
 
-La configuración incluye:
+La configuraciÃ³n incluye:
 - URLs de bases de datos y servicios externos
 - Credenciales y claves API
 - Puertos y direcciones de red
-- Banderas de características (feature flags)
+- Banderas de caracterÃ­sticas (feature flags)
 - Niveles de logging
 
-### Métodos de Gestión de Configuración
+### MÃ©todos de GestiÃ³n de ConfiguraciÃ³n
 
 #### Variables de Entorno
-- Estándar en la mayoría de plataformas
-- Fácil de cambiar por entorno
-- Riesgo: exposición accidental en logs o repositorios
+- EstÃ¡ndar en la mayorÃ­a de plataformas
+- FÃ¡cil de cambiar por entorno
+- Riesgo: exposiciÃ³n accidental en logs o repositorios
 
-#### Archivos de Configuración por Entorno
+#### Archivos de ConfiguraciÃ³n por Entorno
 - `config.development.yaml`, `config.production.yaml`
 - Cada entorno tiene su propio archivo
-- Riesgo: múltiples archivos a mantener, posibilidad de confusión
+- Riesgo: mÃºltiples archivos a mantener, posibilidad de confusiÃ³n
 
 #### Gestor de Secretos Dedicado
 - HashiCorp Vault, AWS Secrets Manager, Azure Key Vault
-- Acceso controlado, auditoría, rotación automática
-- Recomendado para producción y credenciales sensibles
+- Acceso controlado, auditorÃ­a, rotaciÃ³n automÃ¡tica
+- Recomendado para producciÃ³n y credenciales sensibles
 
 #### Config Maps y Secrets (Kubernetes)
-- `ConfigMap`: Datos de configuración no sensibles
+- `ConfigMap`: Datos de configuraciÃ³n no sensibles
 - `Secret`: Datos sensibles encriptados en reposo
 - Montados como variables de entorno o archivos en contenedores
 
-## Mejores Prácticas
+## Mejores PrÃ¡cticas
 
-### Separación de Preocupaciones
-- El código no debe contener valores de configuración hardcodeados
+### SeparaciÃ³n de Preocupaciones
+- El cÃ³digo no debe contener valores de configuraciÃ³n hardcodeados
 - Usar valores por defecto solo para desarrollo local
-- Toda configuración específica de entorno viene del entorno de ejecución
+- Toda configuraciÃ³n especÃ­fica de entorno viene del entorno de ejecuciÃ³n
 
-### Validación de Configuración
-- Validar que todas las variables requeridas estén presentes al iniciar
+### ValidaciÃ³n de ConfiguraciÃ³n
+- Validar que todas las variables requeridas estÃ©n presentes al iniciar
 - Tipos correctos (string, int, boolean, URL)
-- Rangos válidos (puertos, timeouts, límites)
+- Rangos vÃ¡lidos (puertos, timeouts, lÃ­mites)
 
 ### No Exponer Secretos
 - Nunca commitear archivos `.env` con valores reales
@@ -89,21 +89,21 @@ La configuración incluye:
 - Secret scanning en CI para detectar credenciales expuestas
 
 ### Consistencia entre Entornos
-- Los entornos deben ser lo más similares posible
-- Diferencias solo en configuración (URLs, credenciales, escalas)
+- Los entornos deben ser lo mÃ¡s similares posible
+- Diferencias solo en configuraciÃ³n (URLs, credenciales, escalas)
 - Usar IaC para garantizar consistencia de infraestructura
 
-### Versionado de Configuración
-- Los archivos de configuración no sensibles van en control de versiones
+### Versionado de ConfiguraciÃ³n
+- Los archivos de configuraciÃ³n no sensibles van en control de versiones
 - Los secretos se gestionan por separado
-- Cambios de configuración pasan por revisión al igual que el código
+- Cambios de configuraciÃ³n pasan por revisiÃ³n al igual que el cÃ³digo
 
-## Ejemplo de aplicación
+## Ejemplo de aplicaciÃ³n
 
-Aplicación Node.js con configuración por entorno:
+AplicaciÃ³n Node.js con configuraciÃ³n por entorno:
 
 ```javascript
-// config.js - validación de variables de entorno
+// config.js - validaciÃ³n de variables de entorno
 const requiredEnv = ['DATABASE_URL', 'API_KEY', 'LOG_LEVEL', 'PORT'];
 
 for (const env of requiredEnv) {
@@ -143,6 +143,6 @@ FEATURE_NEW_CHECKOUT=false
 
 ## Enlaces
 
-- [[MOC - Operaciones y DevOps]]
-- [[Gestión de secretos]]
-- [[Contenedores e infraestructura como código]]
+- [[01-mapas/MOC - Operaciones y DevOps]]
+- [[GestiÃ³n de secretos]]
+- [[Contenedores e infraestructura como cÃ³digo]]

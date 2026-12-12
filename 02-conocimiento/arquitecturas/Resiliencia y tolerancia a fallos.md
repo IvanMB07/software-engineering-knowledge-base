@@ -1,13 +1,18 @@
 ---
 tipo: architecture
-ambitos: [arquitectura, distribuidos, observabilidad, devops]
+ambitos:
+  - arquitectura
+  - distribuidos
+  - observabilidad
+  - devops
 fuentes:
-  - "[[AWS Well-Architected - Reliability Pillar]]"
-  - "[[Microsoft Learn - Microservices architecture]]"
-  - "[[Microsoft Learn - Asynchronous messaging options]]"
+  - [[AWS Well-Architected - Reliability Pillar]]
+  - [[Microsoft Learn - Microservices architecture]]
+  - [[Microsoft Learn - Asynchronous messaging options]]
 estado: draft
 estilo: resiliencia
 ---
+
 
 # Resiliencia y tolerancia a fallos
 

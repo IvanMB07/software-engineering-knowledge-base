@@ -1,10 +1,7 @@
 ---
 tipo: practice
-ambitos:
-  - ia
-  - calidad
+ambitos: [ia, calidad]
 estado: draft
-version: "0.1.0"
 fuentes:
   - "[[IEEE Std 1012-2016]]"
   - "[[ISO/IEC 25010:2023]]"

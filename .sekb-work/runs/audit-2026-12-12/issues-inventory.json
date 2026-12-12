@@ -1,0 +1,893 @@
+[
+  {
+    "block": 5,
+    "file": "02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'persistencia' not in controlled vocabulary",
+    "current_value": "ambitos: [datos, persistencia, tecnologia]",
+    "correct_value": "ambitos: [datos, bases-de-datos, herramientas]",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/procedimientos/Migraciones de esquema.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'persistencia' not in controlled vocabulary",
+    "current_value": "ambitos: [datos, persistencia, operaciones]",
+    "correct_value": "ambitos: [datos, bases-de-datos, devops]",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/patrones/Caché.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'persistencia' not in controlled vocabulary",
+    "current_value": "ambitos: [datos, rendimiento, arquitectura]",
+    "correct_value": "ambitos: [datos, rendimiento, arquitectura]",
+    "severity": "Medium"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md",
+    "category": "version-field",
+    "problem": "Empty version string for technology type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/procedimientos/Migraciones de esquema.md",
+    "category": "version-field",
+    "problem": "Empty version string for procedure type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/conceptos/Modelado de datos.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 8-12: Codd 1970, Date, Elmasri, Silberschatz, Evans as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/ (e.g., [[Codd 1970 - A Relational Model...]])",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 8-13: Codd, Date, ISO/IEC 9075, Sadalage, Kleppmann, Documentación oficial as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/conceptos/Transacciones y consistencia.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 6-13: Gray & Reuter, ISO/IEC 9075, ISO-IEC 25010, SWEBOK, Brewer, Kleppmann, Pritchett as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/practicas/Índices y consultas.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 6-10: Silberschatz, ISO/IEC 9075, SWEBOK, Kleppmann, Documentación oficial as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/procedimientos/Migraciones de esquema.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 9-12: Fowler, Sadalage & Ambler, Humble & Farley, Documentación oficial as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/patrones/Caché.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes; some referenced sources may not exist in 03-fuentes/",
+    "current_value": "Lines 9-14: Kleppmann, Nygard, Fowler, Microsoft Learn, AWS Well-Architected, Documentación oficial as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/; verify sources exist",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/arquitecturas/Replicación y particionamiento.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes; some referenced sources may not exist in 03-fuentes/",
+    "current_value": "Lines 11-15: Kleppmann, Brewer, Amazon Dynamo, Google Spanner, Documentación oficial as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/; verify sources exist",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md",
+    "category": "fuentes-references",
+    "problem": "Inline text citations instead of wikilinks to source notes",
+    "current_value": "Lines 10-15: ISO/IEC 27001, GDPR, NIST, DAMA DMBOK, Kimball, Documentación de motores as plain text",
+    "correct_value": "Wikilinks to source notes in 03-fuentes/",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Verificación y validación.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely (required for quality-critical concept)",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to IEEE 1012, ISO-IEC 25010, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Calidad del software.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to ISO-IEC 25010, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Niveles y tipos de pruebas.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to IEEE 1012, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to IEEE 1012, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/principios/Diseño para la comprobabilidad.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to relevant sources",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Cobertura y límites de las métricas.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'metricas' not in controlled vocabulary",
+    "current_value": "ambitos: [calidad, metricas]",
+    "correct_value": "ambitos: [calidad, testing]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Cobertura y límites de las métricas.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to McCabe, Curtis, ISO-IEC 25010, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to ISO-IEC 25010, AWS Well-Architected, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Revisión de código.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to IEEE 1012, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/procedimientos/Integración continua y calidad automatizada.md",
+    "category": "version-field",
+    "problem": "Empty version string for procedure type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Verificación y validación.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Calidad del software.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/conceptos/Niveles y tipos de pruebas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/patrones/Dobles de prueba.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/principios/Diseño para la comprobabilidad.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]] and [[MOC - Diseño y Construcción]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]] and [[01-mapas/MOC - Diseño y Construcción]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Cobertura y límites de las métricas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Pruebas de rendimiento y seguridad.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]] and [[MOC - Seguridad]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]] and [[01-mapas/MOC - Seguridad]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/practicas/Revisión de código.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Calidad y Testing]] and [[MOC - Diseño y Construcción]]",
+    "correct_value": "[[01-mapas/MOC - Calidad y Testing]] and [[01-mapas/MOC - Diseño y Construcción]]",
+    "severity": "High"
+  },
+  {
+    "block": 6,
+    "file": "02-conocimiento/procedimientos/Integración continua y calidad automatizada.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]] and [[MOC - Calidad y Testing]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]] and [[01-mapas/MOC - Calidad y Testing]]",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/practicas/Modelado de amenazas.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'metodologias' used but note is in practicas/ not metodologias/; also 'seguridad' is valid",
+    "current_value": "ambitos: [\"seguridad\", \"metodologias\"]",
+    "correct_value": "ambitos: [\"seguridad\", \"patrones\"] or keep as-is since metodologias is in vocabulary",
+    "severity": "Low"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/practicas/Modelado de amenazas.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to OWASP, Microsoft, NIST, ISO 27001, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/principios/Principios de seguridad.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to OWASP, Saltzer & Schroeder, NIST, ISO 27002, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/tecnologias/Autenticación y autorización.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbitos 'tecnologias', 'autenticacion' not in controlled vocabulary",
+    "current_value": "ambitos: [\"tecnologias\", \"seguridad\", \"autenticacion\"]",
+    "correct_value": "ambitos: [\"herramientas\", \"seguridad\", \"apis\"]",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/tecnologias/Autenticación y autorización.md",
+    "category": "fuentes-references",
+    "problem": "Wikilinks to source notes that don't exist in 03-fuentes/ (RFC 6749, OWASP cheat sheets, NIST SP 800-63B)",
+    "current_value": "fuentes with wikilinks to non-existent source notes",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations with proper references",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/configuracion/Gestión de secretos.md",
+    "category": "fuentes-references",
+    "problem": "Wikilinks to source notes that don't exist in 03-fuentes/ (HashiCorp Vault, AWS Secrets Manager, OWASP cheat sheet)",
+    "current_value": "fuentes with wikilinks to non-existent source notes",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/practicas/Validación de entradas.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to OWASP cheat sheets, CWE-20, RFC 7159, Saltzer & Schroeder",
+    "severity": "Critical"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/practicas/Seguridad de dependencias y cadena de suministro.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'cadena suministro' not in controlled vocabulary",
+    "current_value": "ambitos: [\"seguridad\", \"cadena suministro\"]",
+    "correct_value": "ambitos: [\"seguridad\", \"integracion\", \"herramientas\"]",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/practicas/Seguridad de dependencias y cadena de suministro.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to OWASP, GitHub Advisory, NVD, CISA, SLSA, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/conceptos/Privacidad y minimización de datos.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'privacidad' not in controlled vocabulary",
+    "current_value": "ambitos: [\"fundamentos\", \"privacidad\", \"datos\"]",
+    "correct_value": "ambitos: [\"fundamentos\", \"seguridad\", \"datos\"]",
+    "severity": "High"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/conceptos/Privacidad y minimización de datos.md",
+    "category": "fuentes-references",
+    "problem": "Missing fuentes field entirely",
+    "current_value": "No fuentes field in frontmatter",
+    "correct_value": "fuentes with wikilinks to GDPR, NIST Privacy Framework, ISO 27701, OECD, CNIL, SWEBOK",
+    "severity": "Critical"
+  },
+  {
+    "block": 7,
+    "file": "02-conocimiento/procedimientos/Registro seguro y respuesta a incidentes.md",
+    "category": "fuentes-references",
+    "problem": "Wikilinks to source notes that don't exist in 03-fuentes/ (NIST SP 800-61 Rev. 2, ISO/IEC 27035, CIS Controls)",
+    "current_value": "fuentes with wikilinks to non-existent source notes",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Control de versiones y colaboración.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Pro Git Book, GitHub Flow Guide, GitFlow",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations with proper references",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Estrategias de branching y revisión.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Atlassian, Google Engineering Practices, Trunk Based Development",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Build, integración y despliegue continuos.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Martin Fowler, DORA, 12-Factor App",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/configuracion/Entornos y configuración.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to 12-Factor App, HashiCorp Vault, AWS Secrets Manager",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/tecnologias/Contenedores e infraestructura como código.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Docker, Kubernetes, Terraform, Argo CD",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Observabilidad logs, métricas y trazas.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to OpenTelemetry, Prometheus, Google SRE Book, Four Golden Signals",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/arquitecturas/Fiabilidad, disponibilidad y recuperación.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Google SRE Book, AWS Well-Architected, Chaos Engineering",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Gestión de cambios y releases.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to Semantic Versioning, Keep a Changelog, Google SRE Book, ITIL",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Incidentes y aprendizaje operativo.md",
+    "category": "fuentes-references",
+    "problem": "Inline URL citations instead of wikilinks to source notes; referenced sources don't exist in 03-fuentes/",
+    "current_value": "fuentes with URLs to NIST SP 800-61, ISO 27035, Google SRE Book, GDPR Article 33",
+    "correct_value": "Create source notes in 03-fuentes/ or use inline citations",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Build, integración y despliegue continuos.md",
+    "category": "version-field",
+    "problem": "Empty version string for procedure type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Gestión de cambios y releases.md",
+    "category": "version-field",
+    "problem": "Empty version string for procedure type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Control de versiones y colaboración.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Estrategias de branching y revisión.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Build, integración y despliegue continuos.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/configuracion/Entornos y configuración.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/tecnologias/Contenedores e infraestructura como código.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Observabilidad logs, métricas y trazas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/arquitecturas/Fiabilidad, disponibilidad y recuperación.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/procedimientos/Gestión de cambios y releases.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 8,
+    "file": "02-conocimiento/practicas/Incidentes y aprendizaje operativo.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/practicas/Trabajo en equipo y colaboración.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix and wrong MOC name",
+    "current_value": "[[MOC - Procesos, equipo y gestión]]",
+    "correct_value": "[[01-mapas/MOC - Gestión y Procesos]]",
+    "severity": "High"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/practicas/Gestión de riesgos.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix and wrong MOC name",
+    "current_value": "[[MOC - Procesos, equipo y gestión]]",
+    "correct_value": "[[01-mapas/MOC - Gestión y Procesos]]",
+    "severity": "High"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/practicas/Documentación técnica.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix and wrong MOC name",
+    "current_value": "[[MOC - Procesos, equipo y gestión]]",
+    "correct_value": "[[01-mapas/MOC - Gestión y Procesos]]",
+    "severity": "High"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/procedimientos/Revisiones y retrospectivas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix and wrong MOC name",
+    "current_value": "[[MOC - Gestión y Procesos]]",
+    "correct_value": "[[01-mapas/MOC - Gestión y Procesos]] (but file is named 'MOC - Gestión y Procesos.md')",
+    "severity": "Medium"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/practicas/Métricas de flujo y resultados.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix and wrong MOC name",
+    "current_value": "[[MOC - Procesos, equipo y gestión]]",
+    "correct_value": "[[01-mapas/MOC - Gestión y Procesos]]",
+    "severity": "High"
+  },
+  {
+    "block": 9,
+    "file": "02-conocimiento/procedimientos/Revisiones y retrospectivas.md",
+    "category": "version-field",
+    "problem": "Empty version string for procedure type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Lenguajes y paradigmas.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'tecnologias' not in controlled vocabulary",
+    "current_value": "ambitos: [\"tecnologias\", \"lenguajes\"]",
+    "correct_value": "ambitos: [\"herramientas\", \"lenguajes\"]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Lenguajes y paradigmas.md",
+    "category": "version-field",
+    "problem": "Empty version string for technology type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Frameworks y bibliotecas.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbitos 'tecnologias', 'frameworks' not in controlled vocabulary",
+    "current_value": "ambitos: [\"tecnologias\", \"frameworks\"]",
+    "correct_value": "ambitos: [\"herramientas\", \"patrones\"]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Frameworks y bibliotecas.md",
+    "category": "version-field",
+    "problem": "Empty version string for technology type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Herramientas de desarrollo.md",
+    "category": "version-field",
+    "problem": "Empty version string for tool type (versionable)",
+    "current_value": "version: \"\"",
+    "correct_value": "version: \"1.0\" or omit if not version-dependent",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Plataformas cloud.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'tecnologias' not in controlled vocabulary; 'cloud' is valid",
+    "current_value": "ambitos: [\"tecnologias\", \"cloud\"]",
+    "correct_value": "ambitos: [\"herramientas\", \"cloud\"]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Plataformas cloud.md",
+    "category": "version-field",
+    "problem": "Comment in YAML instead of proper version value or omission",
+    "current_value": "# version: no aplica una versión única; categoría multiproveedor...",
+    "correct_value": "Omit version field or use version: \"multi\"",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Sistemas de build y CI-CD.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'tecnologias' not in controlled vocabulary; 'devops' is valid",
+    "current_value": "ambitos: [\"herramientas\", \"devops\"]",
+    "correct_value": "ambitos: [\"herramientas\", \"devops\"] (herramientas is valid, devops is valid)",
+    "severity": "Low"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Sistemas de build y CI-CD.md",
+    "category": "version-field",
+    "problem": "Empty version string for tool type (versionable); comment in YAML instead of proper value",
+    "current_value": "version: \"\" and # version: no aplica...",
+    "correct_value": "Omit version field or use version: \"multi\"",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Herramientas de testing, observabilidad y seguridad.md",
+    "category": "version-field",
+    "problem": "Empty version string for tool type (versionable); comment in YAML instead of proper value",
+    "current_value": "version: \"\" and # version: no aplica...",
+    "correct_value": "Omit version field or use version: \"multi\"",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Lenguajes y paradigmas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Herramientas y Tecnologías]]",
+    "correct_value": "[[01-mapas/MOC - Herramientas y Tecnologías]]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Frameworks y bibliotecas.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link path - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Herramientas y Tecnologías]]",
+    "correct_value": "[[01-mapas/MOC - Herramientas y Tecnologías]]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Herramientas de desarrollo.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link paths - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Operaciones y DevOps]] and [[MOC - Herramientas y Tecnologías]]",
+    "correct_value": "[[01-mapas/MOC - Operaciones y DevOps]] and [[01-mapas/MOC - Herramientas y Tecnologías]]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/tecnologias/Plataformas cloud.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link paths - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Herramientas y Tecnologías]] and [[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Herramientas y Tecnologías]] and [[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Sistemas de build y CI-CD.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link paths - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Herramientas y Tecnologías]] and [[MOC - Operaciones y DevOps]]",
+    "correct_value": "[[01-mapas/MOC - Herramientas y Tecnologías]] and [[01-mapas/MOC - Operaciones y DevOps]]",
+    "severity": "High"
+  },
+  {
+    "block": 10,
+    "file": "02-conocimiento/herramientas/Herramientas de testing, observabilidad y seguridad.md",
+    "category": "internal-links",
+    "problem": "Incorrect MOC link paths - missing '01-mapas/' prefix",
+    "current_value": "[[MOC - Herramientas y Tecnologías]], [[MOC - Operaciones y DevOps]], [[MOC - Calidad y Testing]], [[MOC - Seguridad]]",
+    "correct_value": "All with [[01-mapas/...]] prefix",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Descubrimiento y análisis de requisitos.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field (practice is not versionable per metadata model)",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Diseño, modelado y arquitectura asistidos por IA.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Desarrollo, comprensión y refactorización de código.md",
+    "category": "vocabulary-compliance",
+    "problem": "Ámbito 'desarrollo' not in controlled vocabulary",
+    "current_value": "ambitos: [\"ia\", \"desarrollo\"]",
+    "correct_value": "ambitos: [\"ia\", \"programacion\"]",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Desarrollo, comprensión y refactorización de código.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Testing, verificación y aseguramiento de calidad.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Seguridad y análisis de vulnerabilidades.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Datos, documentación y gestión del conocimiento técnico.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/DevOps, observabilidad y operaciones.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Gestión de proyectos, planificación y colaboración.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 11,
+    "file": "02-conocimiento/practicas/Mantenimiento, modernización y evolución del software.md",
+    "category": "version-field",
+    "problem": "Arbitrary version for practice type (non-versionable should not have version)",
+    "current_value": "version: \"0.1.0\"",
+    "correct_value": "Omit version field",
+    "severity": "High"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/conceptos/Modelado de datos.md",
+    "category": "internal-links",
+    "problem": "References to notes that may not exist (e.g., 'Estado y concurrencia' in same directory)",
+    "current_value": "[[Estado y concurrencia]], [[Modelado y diseño de software]], etc.",
+    "correct_value": "Verify all linked notes exist in 02-conocimiento/",
+    "severity": "Medium"
+  },
+  {
+    "block": 5,
+    "file": "02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md",
+    "category": "internal-links",
+    "problem": "References to notes that may not exist (e.g., 'Caché' in patrones/, 'Replicación y particionamiento' in arquitecturas/)",
+    "current_value": "[[Caché]], [[Replicación y particionamiento]], etc.",
+    "correct_value": "Verify all linked notes exist with exact paths",
+    "severity": "Medium"
+  }
+]

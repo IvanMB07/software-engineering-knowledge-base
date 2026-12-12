@@ -1,12 +1,16 @@
 ---
 tipo: concept
-ambitos: [arquitectura, calidad, requisitos]
+ambitos:
+  - arquitectura
+  - calidad
+  - requisitos
 estado: draft
 fuentes:
-  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
-  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+  - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 ---
+
 
 # Atributos de calidad y trade-offs
 

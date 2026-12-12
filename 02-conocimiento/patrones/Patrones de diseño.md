@@ -2,7 +2,7 @@
 tipo: pattern
 ambitos:
   - patrones
-  - diseño
+  - diseno
 estado: draft
 fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
@@ -10,6 +10,7 @@ fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
 ---
+
 
 # Patrones de diseño
 

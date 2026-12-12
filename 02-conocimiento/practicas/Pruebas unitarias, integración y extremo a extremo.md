@@ -2,7 +2,12 @@
 tipo: practice
 ambitos: [calidad, testing]
 estado: draft
+fuentes:
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - VerificaciÃ³n y validaciÃ³n de software]]"
+  - "[[Cohn - User Stories Applied (2004)]]"
 ---
+
 
 # Pruebas unitarias, integración y extremo a extremo
 

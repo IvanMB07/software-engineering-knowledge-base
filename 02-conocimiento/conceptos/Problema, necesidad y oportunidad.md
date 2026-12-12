@@ -5,10 +5,11 @@ ambitos:
   - fundamentos
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[IEEE 610.12-1990 - Glosario de terminologÃ­a de IngenierÃ­a del Software]]
+  - [[ISO-IEC 12207 - Ciclo de vida del software]]
 ---
+
 
 # Problema, necesidad y oportunidad
 

@@ -1,7 +1,12 @@
 ---
 tipo: concept
-ambitos: ["fundamentos", "privacidad", "datos"]
+ambitos: [fundamentos, datos, seguridad]
 estado: draft
+fuentes:
+  - "[[GDPR - Reglamento General de Protección de Datos]]"
+  - "[[ISO-IEC 27701]]"
+  - "[[NIST Privacy Framework]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
 # Privacidad y Minimización de Datos

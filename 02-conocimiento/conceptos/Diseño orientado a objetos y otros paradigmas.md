@@ -1,7 +1,7 @@
 ---
 tipo: concept
 ambitos:
-  - diseño
+  - diseno
   - fundamentos
 estado: draft
 fuentes:
@@ -10,6 +10,7 @@ fuentes:
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
 ---
+
 
 # Diseño orientado a objetos y otros paradigmas
 

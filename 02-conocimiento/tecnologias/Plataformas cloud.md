@@ -1,9 +1,9 @@
 ---
 tipo: technology
-ambitos: ["tecnologias", "cloud"]
+ambitos:
+  - tecnologias
+  - cloud
 estado: draft
-version: ""
-# version: no aplica una versión única; categoría multiproveedor (cada servicio gestiona sus propias versiones)
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[ISO-IEC 25010 - Calidad de sistemas y software]]
@@ -14,6 +14,7 @@ fuentes:
   - [[HashiCorp Terraform Documentation]]
   - [[Kubernetes Documentation]]
 ---
+
 
 # Plataformas cloud
 

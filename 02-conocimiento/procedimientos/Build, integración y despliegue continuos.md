@@ -1,6 +1,9 @@
 ---
 tipo: procedure
-ambitos: ["operaciones", "devops"]
+ambitos:
+  - calidad
+  - devops
+  - infraestructura
 estado: draft
 fuentes:
   - "[[Continuous Integration - Martin Fowler]]"

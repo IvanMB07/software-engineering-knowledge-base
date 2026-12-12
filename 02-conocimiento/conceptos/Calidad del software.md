@@ -1,8 +1,15 @@
 ---
 tipo: concept
-ambitos: [calidad, fundamentos]
+ambitos:
+  - calidad
+  - fundamentos
 estado: draft
+fuentes:
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
+  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 ---
+
 
 # Calidad del software
 

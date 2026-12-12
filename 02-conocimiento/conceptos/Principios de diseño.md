@@ -1,7 +1,7 @@
 ---
 tipo: principle
 ambitos:
-  - diseño
+  - diseno
   - calidad
   - patrones
 estado: draft
@@ -12,6 +12,7 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Principios de diseño
 

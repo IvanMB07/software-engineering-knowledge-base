@@ -14,6 +14,7 @@ fuentes:
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
+
 # Evolución y mantenimiento del software
 
 La **evolución del software** es el proceso continuo de adaptación de un sistema tras su entrega inicial para corregir defectos, mejorar atributos de calidad, añadir funcionalidad, migrar plataformas o adaptarse a cambios en el entorno. El **mantenimiento** es el conjunto de actividades que sostienen la operatividad y relevancia del sistema durante su vida útil.

@@ -1,8 +1,10 @@
 ---
 tipo: procedure
-ambitos: [datos, persistencia, operaciones]
+ambitos:
+  - datos
+  - bases-de-datos
+  - devops
 estado: draft
-version: ""
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]
@@ -11,6 +13,7 @@ fuentes:
   - Humble & Farley, "Continuous Delivery" (2010)
   - Documentación oficial de herramientas de migración: Flyway, Liquibase, Alembic, Django migrations, Entity Framework Core migrations, Rails ActiveRecord migrations, Prisma Migrate.
 ---
+
 
 # Migraciones de esquema
 
@@ -61,5 +64,5 @@ Recuperación ante errores
 - [[Bases de datos relacionales y no relacionales]]
 - [[Índices y consultas]]
 - [[Modelado de datos]]
-- [[01-mapas/MOC - Datos y Persistencia]]
-- [[01-mapas/MOC - Operaciones y DevOps]]
+- [[MOC - Datos y Persistencia]]
+- [[MOC - Operaciones y DevOps]]

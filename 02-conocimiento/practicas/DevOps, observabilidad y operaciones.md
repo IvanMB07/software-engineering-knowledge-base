@@ -4,12 +4,12 @@ ambitos:
   - ia
   - devops
 estado: draft
-version: "0.1.0"
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[AWS Well-Architected - Reliability Pillar]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[ISO-IEC 12207 - Ciclo de vida del software]]
+  - [[AWS Well-Architected - Reliability Pillar]]
 ---
+
 
 # DevOps, observabilidad y operaciones
 

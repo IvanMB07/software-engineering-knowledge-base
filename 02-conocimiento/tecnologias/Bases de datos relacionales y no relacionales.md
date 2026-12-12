@@ -1,8 +1,10 @@
 ---
 tipo: technology
-ambitos: [datos, persistencia, tecnologia]
+ambitos:
+  - datos
+  - bases-de-datos
+  - tecnologias
 estado: draft
-version: ""
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - Codd, E. F. (1970). "A Relational Model of Data for Large Shared Data Banks". Communications of the ACM, 13(6), 377-387.
@@ -12,6 +14,7 @@ fuentes:
   - Kleppmann, M. Designing Data-Intensive Applications (2017).
   - Documentación oficial: PostgreSQL, MongoDB, Redis, Neo4j, Apache Cassandra.
 ---
+
 
 # Bases de datos relacionales y no relacionales
 
@@ -62,4 +65,4 @@ No es una decisión entre una sola familia: RDBMS, NoSQL (documento, clave-valor
 - [[Atributos de calidad y trade-offs]]
 - [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
-- [[01-mapas/MOC - Datos y Persistencia]]
+- [[MOC - Datos y Persistencia]]

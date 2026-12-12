@@ -3,7 +3,7 @@ tipo: principle
 ambitos:
   - fundamentos
   - arquitectura
-  - diseño
+  - diseno
   - gestion
 estado: draft
 fuentes:
@@ -13,6 +13,7 @@ fuentes:
   - "[[Curtis 1988 - Complexity Metrics]]"
   - "[[McCabe 1976 - A Complexity Measure]]"
 ---
+
 
 # Complejidad y gestión de la complejidad
 

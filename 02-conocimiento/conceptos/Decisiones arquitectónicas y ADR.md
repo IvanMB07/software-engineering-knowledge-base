@@ -8,6 +8,7 @@ fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
 ---
 
+
 # Decisiones arquitectónicas y ADR
 
 Una **decisión arquitectónica** selecciona una alternativa que condiciona la estructura, las propiedades o la evolución de un sistema. Un **Architecture Decision Record (ADR)** es un registro breve y versionado que conserva el contexto, la decisión y sus consecuencias.

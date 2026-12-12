@@ -1,6 +1,6 @@
 ---
 tipo: configuration
-ambitos: ["herramientas", "calidad"]
+ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
   - "[[HashiCorp Vault Documentation]]"

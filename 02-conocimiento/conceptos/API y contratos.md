@@ -1,16 +1,17 @@
 ---
 tipo: concept
 ambitos:
-  - diseño
+  - diseno
   - arquitectura
 estado: draft
 fuentes:
-  - "[[IEEE 1471 - Arquitectura de sistemas]]"
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
-  - "[[Yourdon y Constantine - Structured Design (1979)]]"
-  - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
+  - [[IEEE 1471 - Arquitectura de sistemas]]
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
+  - [[Yourdon y Constantine - Structured Design (1979)]]
+  - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 ---
+
 
 # API y contratos
 

@@ -1,8 +1,15 @@
 ---
 tipo: practice
-ambitos: ["seguridad", "cadena suministro"]
+ambitos:
+  - seguridad
 estado: draft
+fuentes:
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[OWASP Dependency-Check]]
+  - [[NIST SP 800-53]]
+  - [[SLSA Framework]]
 ---
+
 
 # Seguridad de Dependencias y Cadena de Suministro
 

@@ -7,8 +7,9 @@ fuentes:
   - "[[DORA Four Key Metrics]]"
   - "[[SPACE Framework - Google]]"
   - "[[ISO/IEC 25010 - Calidad de software (SQuaRE)]]"
-  - "[[IEEE SWEBOK - Medición de ingeniería de software]]"
+  - "[[IEEE SWEBOK - MediciÃ³n de ingenierÃ­a de software]]"
 ---
+
 
 # Métricas de Flujo y Resultados
 

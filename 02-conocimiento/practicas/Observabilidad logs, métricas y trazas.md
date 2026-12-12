@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["operaciones", "calidad"]
+ambitos: [devops, calidad]
 estado: draft
 fuentes:
   - "[[OpenTelemetry Documentation]]"
@@ -8,6 +8,7 @@ fuentes:
   - "[[Google SRE Book - Monitoring]]"
   - "[[The Four Golden Signals - SRE]]"
 ---
+
 
 # Observabilidad: Logs, Métricas y Trazas
 

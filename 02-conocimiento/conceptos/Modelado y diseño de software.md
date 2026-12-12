@@ -1,7 +1,7 @@
 ---
 tipo: concept
 ambitos:
-  - diseño
+  - diseno
   - fundamentos
 estado: draft
 fuentes:
@@ -11,6 +11,7 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
 ---
+
 
 # Modelado y diseño de software
 

@@ -1,13 +1,16 @@
 ---
 tipo: practice
-ambitos: ["operaciones", "gestion"]
+ambitos:
+  - devops
+  - gestion
 estado: draft
 fuentes:
-  - "[[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]"
-  - "[[ISO/IEC 27035 - Information security incident management]]"
-  - "[[Google SRE Book - Postmortem Culture]]"
-  - "[[GDPR Article 33 - Breach Notification]]"
+  - [[NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide]]
+  - [[ISO/IEC 27035 - Information security incident management]]
+  - [[Google SRE Book - Postmortem Culture]]
+  - [[GDPR Article 33 - Breach Notification]]
 ---
+
 
 # Incidentes y Aprendizaje Operativo
 
