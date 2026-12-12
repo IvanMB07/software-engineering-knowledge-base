@@ -7,6 +7,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
 aliases:
   - "SAFe"
   - "SAFe - Scaled Agile Framework"
@@ -39,7 +40,7 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 1. **Constitúa un equipo autoorganizado y multifuncional.** El equipo decide cómo organizar su trabajo y cuenta con todas las habilidades necesarias para entregar el incremento sin depender de fuera.
 2. **Fomenta la seguridad psicológica.** Los miembros pueden expresar dudas, errores y desacuerdos sin miedo a represalias (Proyecto Aristóteles de Google; Edmondson).
 3. **Define un team charter / working agreements.** Reglas explícitas de trabajo: horas core, canales de comunicación, definición de *done*, resolución de conflictos y cómo se toman las decisiones.
-4. **Utiliza el modelo de Tuckman como heurística de observación** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
+4. **Utiliza el modelo de Tuckman como heurística de observación ([[Tuckman 1965 - Developmental Sequence in Small Groups]])** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
 5. **Usa pair / mob programming.** Dos o más personas trabajan juntas en el mismo código para difundir conocimiento y mejorar la calidad.
 6. **Realiza code review colectivo.** Revisión de cambios por pares antes de fusionar; conocimiento compartido y detección temprana de defectos.
 7. **Mantén comunicación con propósito.** Reuniones breves y con objetivo (daily, refinamiento, revisión, retrospectiva); documentación de decisiones para evitar repetir debates.
