@@ -1,24 +1,20 @@
 ---
 tipo: procedure
-ambitos:
-  - calidad
-  - devops
-  - infraestructura
+ambitos: [calidad, devops, infraestructura]
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[AWS Well-Architected - Reliability Pillar]]"
-aliases:
-  - "Integración continua y calidad automatizada"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[IEEE 1012 - Verificación y validación de software]]
+  - [[ISO-IEC 12207 - Ciclo de vida del software]]
+  - [[Continuous Integration - Martin Fowler]]
+  - [[GitHub Actions Documentation]]
 ---
 
 # Integración continua y calidad automatizada
 
 ## Objetivo
 
-Automatizar la verificación de calidad en cada integración de código, para detectar defectos temprano, garantizar que la rama principal esté siempre en un estado verificable y desplegable, y reducir el ciclo de feedback entre la escritura de código y la detección de problemas. La integración continua (*CI*) combinada con calidad automatizada convierte la calidad en una propiedad medible y aplicable de forma sistemática, no puntual.
+Automatizar comprobaciones de calidad en los cambios de código para detectar defectos pronto, mantener la rama principal en un estado verificable y facilitar un ciclo de feedback corto entre la escritura de código y la detección de problemas. La integración continua (*CI*) combinada con calidad automatizada convierte la calidad en una propiedad medible y aplicable de forma sistemática, no puntual.
 
 ## Prerequisitos
 
@@ -29,7 +25,7 @@ Automatizar la verificación de calidad en cada integración de código, para de
 | **Suite de pruebas automatizadas** | Pruebas unitarias y de integración escritas y ejecutables sin intervención manual |
 | **Definición de hecho (*Definition of Done*)** | Incluye pruebas aprobadas, análisis estático aprobado y cobertura dentro del umbral |
 | **Entorno de compilación aislado** | Agentes o contenedores de CI con dependencias declaradas y reproducibles |
-| **Calidad gates definidos** | Umbrales de cobertura, complejidad, seguridad y errores permitidos documentados y acordados por el equipo |
+| **Quality gates definidos** | Umbrales de cobertura, complejidad, seguridad y errores permitidos documentados y acordados por el equipo |
 
 ## Pasos
 
