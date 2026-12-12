@@ -24,6 +24,11 @@ Define un modelo de calidad en uso compuesto por tres características y sus sub
 
 ## Afirmaciones respaldadas
 
+El modelo se organiza en tres características con estas subcaracterísticas:
+- **Beneficialness:** usability, accessibility y suitability.
+- **Freedom from risk:** freedom from economic risk, freedom from health risk, freedom from human life risk y freedom from environmental and societal risk.
+- **Acceptability:** experience, trustworthiness y compliance.
+
 - ISO/IEC 25019:2023 es el estándar SQuaRE dedicado al modelo de calidad en uso.
 - La evaluación de calidad en uso depende del contexto de uso especificado.
 - El modelo puede apoyar la definición de requisitos, objetivos de diseño, criterios de control y criterios de aceptación relacionados con la calidad en uso.
