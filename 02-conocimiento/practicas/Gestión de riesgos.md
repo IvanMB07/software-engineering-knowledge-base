@@ -7,6 +7,8 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+aliases:
+  - "Gestión de riesgos en proyectos de software"
 ---
 
 
