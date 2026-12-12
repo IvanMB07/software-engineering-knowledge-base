@@ -10,6 +10,7 @@ fuentes:
   - "[[SLSA Framework]]"
   - "[[NIST SP 800-218 - Secure Software Development Framework]]"
   - "[[SPDX Specification 3.0.1]]"
+  - "[[ISO-IEC 5962-2026 - SPDX Specification V3.0]]"
 ---
 
 
@@ -145,7 +146,7 @@ La seguridad de dependencias y de la cadena de suministro comprende las práctic
 - GitHub Advisory Database: https://github.com/advisories
 - NVD — National Vulnerability Database: https://nvd.nist.gov/
 - CISA Known Exploited Vulnerabilities Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-- **SBOM**: inventario de componentes y relaciones del software; SPDX es un estándar de intercambio de información BOM. Un SBOM no prueba por sí solo que los componentes sean seguros ni que el artefacto se haya construido de forma íntegra ([[SPDX Specification 3.0.1]]).
+- **SBOM**: inventario de componentes y relaciones del software; SPDX es un estándar de intercambio de información BOM (ISO/IEC 5962:2026 para SPDX 3.0). Un SBOM no prueba por sí solo que los componentes sean seguros ni que el artefacto se haya construido de forma íntegra ([[SPDX Specification 3.0.1]]).
 - **SLSA (Supply-chain Levels for Software Artifacts)**: https://slsa.dev/spec/v1.2/ — especificación con tracks de Build y Source y niveles progresivos para procedencia e integridad de artefactos. No es un formato SBOM; ambos controles son complementarios.
 - NIST SSDF (SP 800-218): https://csrc.nist.gov/pubs/sp/800/218/final
 - Saltzer and Schroeder - The Protection of Information in Computer Systems (1975)
