@@ -34,8 +34,8 @@ fuentes: []
 1. Completar la revisión semántica y técnica de las 58 notas de los bloques 5-11; la validación estructural y la resolución de referencias bibliográficas ya están automatizadas en CI.
 2. Completar la revisión técnica y editorial independiente de los bloques 5-11 y registrar evidencias por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
-4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
-5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
+4. Mantener las notas nuevas en `draft` hasta que exista una revisión editorial independiente y evidencia conservada.
+5. Completar la revisión editorial pendiente de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
 
 ## Criterios de actualización
 
@@ -54,6 +54,7 @@ fuentes: []
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
 | 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11. Se incorporó una prueba de referencias bibliográficas para las 95 notas de conocimiento; la CI valida 448 referencias, consistencia y estructura. La revisión semántica y editorial continúa pendiente. |
 | 2026-12-12 | Se corrigieron afirmaciones técnicas demasiado absolutas en datos, pruebas, seguridad, operaciones, procesos y uso de IA; se ampliaron las fichas de fuentes y se reconciliaron los informes históricos cuya evidencia de ejecución no está retenida. |
+| 2026-12-12 | Se integró el PR #15 en `main` mediante squash (`5e251bf`). Se eliminaron tres archivos Markdown vacíos duplicados de la raíz y la CI #695 pasó sobre el estado final de `main`. La revisión editorial independiente sigue pendiente. |
 
 ---
 
