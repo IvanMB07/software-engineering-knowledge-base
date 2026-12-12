@@ -8,7 +8,7 @@ revista: "IEEE Transactions on Software Engineering"
 volumen: 5
 numero: 2
 paginas: "96-104"
-fecha_publicacion: 1979-03-01
+fecha_publicacion: 1979-03
 doi: "10.1109/TSE.1979.234165"
 url: https://doi.org/10.1109/TSE.1979.234165
 fecha_consulta: 2026-12-12
