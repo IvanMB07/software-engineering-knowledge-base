@@ -89,9 +89,9 @@ La configuración incluye:
 - Secret scanning en CI para detectar credenciales expuestas
 
 ### Consistencia entre Entornos
-- Los entornos deben ser lo más similares posible
+- Mantener entornos comparables en configuración y dependencias, documentando las diferencias justificadas (por ejemplo, escala, datos y credenciales).
 - Diferencias solo en configuración (URLs, credenciales, escalas)
-- Usar IaC para garantizar consistencia de infraestructura
+- Usar IaC para reproducir infraestructura y reducir desviaciones de configuración; validar el estado real y revisar los cambios propuestos.
 
 ### Versionado de Configuración
 - Los archivos de configuración no sensibles van en control de versiones
