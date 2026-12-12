@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: [devops, calidad]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[OpenTelemetry Documentation]]"
   - "[[Prometheus Documentation]]"
