@@ -21,7 +21,7 @@ Las aplicaciones escriben y leen datos de forma concurrente, y las operaciones p
 
 ## Explicación
 
-Una transacción es una secuencia de operaciones sobre datos que se ejecuta como una unidad indivisible. Si todas sus operaciones tienen éxito, se confirma (commit) y sus efectos se vuelven permanentes; si cualquiera falla, se deshace (rollback) y el sistema vuelve al estado anterior, como si la transacción nunca hubiera existido.
+Una transacción es una secuencia de operaciones sobre datos que se ejecuta como una unidad indivisible. Si todas sus operaciones tienen éxito, se confirma (commit) y sus efectos quedan sujetos a las garantías de durabilidad configuradas por el motor; si una operación falla, la aplicación aborta la transacción (rollback) y se revierten sus cambios transaccionales en la base de datos. Los efectos externos —por ejemplo, un correo ya enviado— no se revierten automáticamente.
 
 Sus propiedades canónicas se resumen en ACID, desarrolladas en la literatura de procesamiento transaccional, por ejemplo Gray y Reuter (1992):
 
@@ -30,7 +30,7 @@ Sus propiedades canónicas se resumen en ACID, desarrolladas en la literatura de
 - **Aislamiento**: limita la interferencia entre transacciones concurrentes según el nivel elegido por el motor. La serialización estricta corresponde al nivel Serializable; niveles inferiores permiten determinados fenómenos de concurrencia.
 - **Durabilidad**: una vez confirmada (commit), la transacción sobrevive a fallos posteriores del sistema.
 
-SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TRANSACTION / BEGIN, COMMIT y ROLLBACK. El estándar define niveles de aislamiento y fenómenos de concurrencia; el comportamiento observable debe contrastarse con el motor y su implementación:
+SQL, especificado en la serie ISO/IEC 9075, proporciona sentencias como START TRANSACTION, COMMIT y ROLLBACK; muchos motores también admiten BEGIN como sintaxis propia. El estándar define niveles de aislamiento y fenómenos de concurrencia; el comportamiento observable debe contrastarse con el motor y su implementación:
 
 | Nivel de aislamiento | Lectura sucia | Lectura no repetible | Lectura fantasma |
 |---|---|---|---|
@@ -43,11 +43,11 @@ Mayor aislamiento reduce la concurrencia y puede aumentar deadlocks y el tiempo 
 
 La consistencia en ACID se refiere a preservar las restricciones e invariantes definidas por el esquema y la aplicación; no equivale por sí sola a un modelo de consistencia fuerte distribuida. En sistemas distribuidos, los modelos de consistencia describen qué valores pueden observar los clientes y en qué orden. CAP no significa que se elijan libremente dos de tres propiedades: durante una partición de red, las operaciones afectadas deben priorizar consistencia fuerte o disponibilidad de respuestas, según el diseño. BASE describe diseños que aceptan estados temporales y convergencia eventual para operaciones donde el dominio lo permite; no es una propiedad universal de NoSQL ni un sustituto general de ACID.
 
-En transacciones distribuidas, el commit en dos fases (2PC) usa un coordinador y participantes; el coordinador es un punto de bloqueo. Para flujos de larga duración, los patrones habituales son la saga (secuencia de transacciones locales con transacciones compensadoras), el outbox pattern y la idempotencia de operaciones.
+En transacciones distribuidas, el commit en dos fases (2PC) usa un coordinador y participantes; en el protocolo clásico, un fallo del coordinador durante la fase preparada puede bloquear a los participantes hasta recuperar el coordinador o resolver la transacción. Para flujos de larga duración, los patrones habituales son la saga (secuencia de transacciones locales con transacciones compensadoras), el outbox pattern y la idempotencia de operaciones.
 
 ## Ejemplo
 
-**Transferencia bancaria (atomicidad y consistencia):**
+**Transferencia bancaria (atomicidad y consistencia; ejemplo con sintaxis BEGIN):**
 
 ```sql
 BEGIN;
