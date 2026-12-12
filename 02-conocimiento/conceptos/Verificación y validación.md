@@ -5,7 +5,6 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
 ---
 
 # Verificación y validación
@@ -33,7 +32,7 @@ La verificación se realiza de forma continua en cada fase del ciclo de vida. No
 
 ### Validación
 
-La **validación** comprueba que el producto satisface las necesidades reales del usuario y de los stakeholders en su contexto de uso. Responde si el sistema entregado es el adecuado para el propósito previsto. Requiere un producto ejecutable (o prototipo) y un entorno cercano al real.
+La **validación** comprueba que el producto satisface las necesidades reales del usuario y de los stakeholders en su contexto de uso. Responde si el sistema entregado es el adecuado para el propósito previsto. Puede apoyarse en un producto ejecutable, un prototipo, un modelo, una maqueta u otra representación suficiente para evaluar la necesidad y el contexto de uso. El nivel de fidelidad y el entorno dependen de la pregunta de validación.
 
 Actividades típicas de validación:
 
@@ -46,16 +45,18 @@ Actividades típicas de validación:
 
 La verificación y la validación son actividades complementarias que pueden solaparse a lo largo del ciclo de vida. No existe una regla general por la que toda validación deba esperar a una verificación completa: prototipos, modelos y productos parciales pueden validarse frente a necesidades y escenarios de uso. Un producto puede cumplir su especificación y no resolver la necesidad real; también puede resultar útil en un contexto de uso aunque presente defectos de conformidad que deban corregirse.
 
-### Niveles de rigor (IEEE 1012)
+### Niveles de integridad y rigor (IEEE 1012-2024)
 
-El estándar IEEE 1012 define cuatro niveles de integridad según la consecuencia del fallo, que determinan la profundidad de las actividades V&V:
+IEEE 1012-2024 establece requisitos de proceso de V&V para distintos niveles de integridad y contempla un esquema de cuatro niveles. La asignación debe justificarse mediante el análisis de criticidad y riesgo del sistema o de sus elementos; no equivale a clasificar automáticamente sectores completos ni a aplicar una lista fija de técnicas por nivel. A mayor nivel de integridad, mayor rigor e intensidad de las tareas de V&V.
 
-| Nivel | Consecuencia de fallo | Ejemplos | Rigor V&V |
-|-------|----------------------|----------|-----------|
-| 1. Mínimo | Molestia, sin impacto seguridad/negocio | Herramientas internas, scripts | Revisiones informales, pruebas básicas |
-| 2. Bajo | Impacto operativo menor, coste limitado | Apps departamentales, reporting | Inspecciones + pruebas funcionales |
-| 3. Medio | Impacto negocio significativo, posible daño | Sistemas bancarios, e-commerce, salud no crítico | Inspecciones formales, cobertura alta, pruebas sistema |
-| 4. Alto | Pérdida de vida, daño ambiental, catástrofe financiera | Aeroespacial, médico, nuclear, automotriz | Análisis formal, model checking, pruebas exhaustivas, evidencia de auditoría |
+| Nivel | Interpretación relativa | Aplicación |
+|-------|------------------------|------------|
+| 1 | Menor rigor relativo dentro del esquema | Tareas y evidencia proporcionadas al riesgo asignado. |
+| 2 | Rigor superior al nivel 1 | Mayor profundidad de análisis, revisión y pruebas según las tareas aplicables. |
+| 3 | Rigor superior a los niveles 1 y 2 | Evidencia más exigente e independencia cuando lo requiera el proceso. |
+| 4 | Mayor rigor dentro del esquema | Máxima intensidad relativa de las tareas de V&V aplicables al elemento. |
+
+La tabla resume la relación ordinal entre niveles; no sustituye los criterios normativos de asignación ni la matriz de tareas del estándar.
 
 ## Ejemplo
 
@@ -63,7 +64,7 @@ Un equipo desarrolla un módulo de facturación. **Verificación**: revisan el c
 
 ## Límites y confusiones frecuentes
 
-- **Verificación â‰  Pruebas**: la verificación incluye revisiones estáticas, inspecciones y análisis estático, no solo pruebas dinámicas.
+- **Verificación ≠ pruebas**: la verificación incluye revisiones estáticas, inspecciones y análisis estático, no solo pruebas dinámicas.
 - **Validación no se hace solo al final**: aunque la validación del producto completo suele ocurrir cerca del final, la validación de requisitos y prototipos ocurre desde el inicio.
 - **Un producto verificado puede no ser válido**: cumplir la especificación no garantiza que resuelva el problema del usuario.
 - **V&V no elimina todos los defectos**: reduce el riesgo y la probabilidad de defectos, pero no garantiza ausencia total de errores.
@@ -85,21 +86,21 @@ flowchart LR
         A[Acceptance<br/>UAT aprobado]
     end
 
-    Verif -->|habilita| Valid
     R --> D --> C --> T
     U --> P --> A
+    R -. "criterios y necesidades" .-> U
+    D -. "validación iterativa" .-> P
 
     style Verif fill:#e3f2fd,stroke:#1565c0
     style Valid fill:#e8f5e9,stroke:#2e7d32
 ```
 
-**Flujo**: la verificación avanza de requisitos a pruebas, y su resultado habilita la validación, que confirma utilidad real.
+**Lectura del diagrama**: ambas líneas representan actividades complementarias que pueden solaparse y retroalimentarse durante el ciclo de vida; no describen una secuencia obligatoria en la que la verificación tenga que terminar antes de validar.
 
 ## Enlaces
 
 - [[01-mapas/MOC - Calidad y Testing]]
 - [[IEEE 1012 - Verificación y validación de software]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Calidad del software]]

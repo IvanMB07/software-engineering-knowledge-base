@@ -74,9 +74,9 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 - `hotfix/*`: Correcciones urgentes de producción
 
 ### Trunk-Based Development
-- Todos commitean a `main` varias veces al día
-- Feature flags para ocultar funcionalidad incompleta
-- Requiere automatización de pruebas muy madura
+- Integrar cambios pequeños y frecuentes directamente en trunk o mediante ramas de vida muy corta.
+- Utilizar feature flags para ocultar funcionalidad incompleta cuando sea necesario.
+- Requiere CI fiable, pruebas automatizadas y disciplina de integración; no exige que todos hagan push directo a `main` varias veces al día.
 
 ## Referencias
 

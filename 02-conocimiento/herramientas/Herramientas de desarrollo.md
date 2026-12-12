@@ -20,7 +20,7 @@ fuentes:
 
 ## Propósito
 
-Una **herramienta de desarrollo** es un programa o utilidad que ayuda a los ingenieros de software a escribir, depurar, construir, probar, versionar, desplegar y operar software. No es el producto final que entrega valor al usuario, sino un medio que multiplica la productividad, la calidad y la seguridad del equipo de desarrollo.
+Una **herramienta de desarrollo** es un programa o utilidad que ayuda a los ingenieros de software a escribir, depurar, construir, probar, versionar, desplegar y operar software. No es el producto final que entrega valor al usuario, sino un medio que puede apoyar la productividad, la calidad y la seguridad del equipo de desarrollo.
 
 La distinción con una **technology** (según la Guía de tipos de nota de SEKB) es que la herramienta es el instrumento usado por una persona o equipo, mientras que la technology es el lenguaje, plataforma o entorno subyacente.
 
@@ -80,7 +80,7 @@ La distinción con una **technology** (según la Guía de tipos de nota de SEKB)
 #### Calidad estática y linting
 
 - **ESLint / Prettier:** JavaScript/TypeScript.
-- **SonarQube / SonarCloud:** calidad estática multi-lenguaje.
+- **SonarQube / SonarQube Cloud:** análisis estático y calidad multi-lenguaje.
 - **PMD / Checkstyle:** Java.
 - **flake8 / black / mypy:** Python.
 - **golangci-lint:** Go.
@@ -112,7 +112,7 @@ Las herramientas deben configurarse como código, versionadas en control de vers
 - Archivos de lint y formato (`.eslintrc`, `.prettierrc`, `pyproject.toml`, `EditorConfig`) revisados en el repositorio.
 - Pipelines de CI definidos como YAML en Git (GitHub Actions, GitLab CI).
 - Lockfiles de dependencias (`package-lock.json`, `poetry.lock`, etc.) para builds reproducibles.
-- Pre-commit hooks (Husky/lint-staged) que ejecutan linters y formateadores antes de cada commit.
+- Pre-commit hooks (Husky/lint-staged) configurados para ejecutar linters y formateadores antes de los commits.
 - Variables de secreto fuera del código, mediante gestores de secretos o variables de entorno.
 
 ## Limitaciones

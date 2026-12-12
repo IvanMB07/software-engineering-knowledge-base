@@ -12,14 +12,14 @@ fuentes:
 
 ## Objetivo
 
-Crear, provisión y administrar los diferentes entornos donde se ejecuta el software (desarrollo, testing, staging, producción), separando la configuración del código para permitir cambios sin recompilar ni redeployar.
+Crear, aprovisionar y administrar los diferentes entornos donde se ejecuta el software (desarrollo, pruebas, staging y producción), separando la configuración del código para permitir cambios sin recompilar la aplicación.
 
 ## Tipos de Entornos
 
 ### Desarrollo (Development)
 - Entorno local del desarrollador
-- Datos de prueba, sin restricciones de seguridad estrictas
-- Cambios frecuentes, debugging habilitado
+- Datos sintéticos o anonimizados por defecto; no copiar datos de producción sin una justificación y controles adecuados.
+- Controles de acceso, secretos y aislamiento acordes al riesgo, aunque se habiliten herramientas de depuración.
 
 ### Testing / QA
 - Entorno para pruebas controladas
@@ -63,13 +63,13 @@ La configuración incluye:
 
 #### Gestor de Secretos Dedicado
 - HashiCorp Vault, AWS Secrets Manager, Azure Key Vault
-- Acceso controlado, auditoría, rotación automática
+- Acceso controlado y auditoría; la rotación puede automatizarse si el servicio, las credenciales y los consumidores están configurados para ello.
 - Recomendado para producción y credenciales sensibles
 
 #### Config Maps y Secrets (Kubernetes)
 - `ConfigMap`: Datos de configuración no sensibles
-- `Secret`: Datos sensibles encriptados en reposo
-- Montados como variables de entorno o archivos en contenedores
+- `Secret`: objeto para almacenar datos sensibles, codificados en Base64 en su representación. Base64 no es cifrado; el cifrado en reposo debe configurarse en el clúster y combinarse con RBAC restrictivo.
+- Pueden montarse como archivos o variables de entorno; evitar exponerlos en logs, imágenes o definiciones versionadas.
 
 ## Mejores Prácticas
 
@@ -104,20 +104,30 @@ Aplicación Node.js con configuración por entorno:
 
 ```javascript
 // config.js - validación de variables de entorno
-const requiredEnv = ['DATABASE_URL', 'API_KEY', 'LOG_LEVEL', 'PORT'];
+const requiredEnv = ['DATABASE_URL', 'API_KEY'];
 
 for (const env of requiredEnv) {
   if (!process.env[env]) {
-    console.error(`Falta variable de entorno requerida: ${env}`);
-    process.exit(1);
+    throw new Error(`Falta variable de entorno requerida: ${env}`);
   }
+}
+
+const port = process.env.PORT === undefined ? 3000 : Number(process.env.PORT);
+if (!Number.isInteger(port) || port < 1 || port > 65535) {
+  throw new Error('PORT debe ser un entero entre 1 y 65535');
+}
+
+const allowedLogLevels = new Set(['error', 'warn', 'info', 'http', 'verbose', 'debug', 'silly']);
+const logLevel = process.env.LOG_LEVEL || 'info';
+if (!allowedLogLevels.has(logLevel)) {
+  throw new Error('LOG_LEVEL no es válido');
 }
 
 module.exports = {
   databaseUrl: process.env.DATABASE_URL,
   apiKey: process.env.API_KEY,
-  logLevel: process.env.LOG_LEVEL || 'info',
-  port: parseInt(process.env.PORT) || 3000,
+  logLevel,
+  port,
   featureFlags: {
     newCheckoutFlow: process.env.FEATURE_NEW_CHECKOUT === 'true'
   }

@@ -84,18 +84,19 @@ Ejemplo de implementación
 
 ### Contexto: servicio de pedidos que depende de un servicio de pago externo
 
-**Implementación real (producción):**
+**Implementación real (producción, pseudocódigo de un adaptador):**
 
 ```typescript
 interface IPagoService {
   procesarPago(monto: number, moneda: string): Promise<ResultadoPago>;
 }
 
-class PagoServiceStripe implements IPagoService {
+class PagoServiceExterno implements IPagoService {
   async procesarPago(monto: number, moneda: string): Promise<ResultadoPago> {
-    // Llamada real a la API de Stripe (red, efectos secundarios, costoso)
-    const respuesta = await stripe.charges.create({ amount: monto, currency: moneda });
-    return { exitoso: respuesta.pagado, idTransaccion: respuesta.id };
+    // Pseudocódigo: invoca el SDK o API vigente del proveedor de pagos.
+    // La integración real debe seguir el flujo recomendado por ese proveedor.
+    const respuesta = await proveedorPagos.procesarPago({ monto, moneda });
+    return { exitoso: respuesta.estado === 'aprobado', idTransaccion: respuesta.id };
   }
 }
 
@@ -172,11 +173,15 @@ test('pasa el monto y la moneda al servicio de pago', async () => {
 
 ```typescript
 // Con una librería de mocks (estilo Jest)
-const mockPagoService = jest.fn<IPagoService>();
-mockPagoService.procesarPago.mockResolvedValue({ exitoso: true, idTransaccion: 'tx-mock' });
+const mockPagoService: jest.Mocked<IPagoService> = {
+  procesarPago: jest.fn().mockResolvedValue({
+    exitoso: true,
+    idTransaccion: 'tx-mock',
+  }),
+};
 
 test('delega el pago al servicio externo', async () => {
-  const servicio = new ServicioPedidos(mockPagoService as any);
+  const servicio = new ServicioPedidos(mockPagoService);
   await servicio.realizarPedido(50, 'USD');
   expect(mockPagoService.procesarPago).toHaveBeenCalledWith(50, 'USD');
   expect(mockPagoService.procesarPago).toHaveBeenCalledTimes(1);

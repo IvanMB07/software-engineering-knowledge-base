@@ -24,13 +24,13 @@ Cuándo aplicarla
 
 Cómo aplicarla
 
-1. **Crear índices en las columnas usadas en WHERE, JOIN, ORDER BY y GROUP BY.** Preferir B-tree para igualdad y rangos (el índice por defecto), hash para igualdad exacta, invertido/full-text para búsqueda de texto y geoespacial para ubicaciones.
+1. **Crear índices a partir de consultas reales** en WHERE, JOIN y ORDER BY. B-tree es una opción versátil para igualdad y rangos en muchos SGBD. Los índices hash solo deben considerarse cuando el motor los soporte y las mediciones justifiquen su uso; los índices invertidos/full-text y geoespaciales responden a otros operadores y motores.
 2. **Usar índices compuestos con el orden correcto de columnas.** El orden debe responder a los predicados y ordenaciones habituales: las columnas usadas con igualdad suelen preceder a las de rango u ordenación cuando ese patrón de consulta lo justifica. La selectividad influye en el coste estimado, pero no existe una regla universal de colocar siempre primero la columna más selectiva. Ejemplo: `CREATE INDEX idx_pedidos_cliente_fecha ON pedidos (cliente_id, fecha);` sirve para filtrar por `cliente_id` y por `cliente_id` + `fecha`, pero no suele usarse para consultas que solo filtran por `fecha`.
 3. **Usar columnas incluidas / covering index** para consultas que solo leen columnas indexadas (index-only scan), sin tocar la tabla. Ejemplo: `CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);`.
-4. **Verificar con el plan de ejecución** (`EXPLAIN` / `EXPLAIN ANALYZE`) para distinguir escaneo secuencial de escaneo por índice (index scan, index-only scan).
+4. **Verificar con el plan de ejecución** (`EXPLAIN` / `EXPLAIN ANALYZE`) para distinguir escaneo secuencial de escaneo por índice. `EXPLAIN ANALYZE` ejecuta la consulta: evaluar su coste y efectos antes de utilizarlo en operaciones costosas o con efectos secundarios.
 5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE YEAR(fecha) = 2026` impide usar el índice sobre `fecha`; usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
 6. **Evitar el problema N+1:** no ejecutar una consulta por cada fila de un resultado anterior; resolver con JOIN o carga anticipada (eager loading / batch).
-7. **Paginar por cursor/keyset en lugar de OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` escala mejor que `OFFSET 10000 LIMIT 20` en tablas grandes.
+7. **Valorar paginación por cursor/keyset frente a OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` puede evitar el coste de descartar muchas filas. El cursor debe reflejar un orden estable y único (por ejemplo, fecha más ID); no ofrece navegación arbitraria por número de página y debe considerar inserciones concurrentes.
 8. **No indexar cuando no compense:** tablas muy pequeñas o cargas dominadas por escrituras donde el coste de mantenimiento supera el beneficio. La cardinalidad por sí sola no determina si un índice compensa: evaluar distribución, selectividad, consultas y capacidades del motor. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
 9. **Revisar periódicamente:** el acceso a los datos cambia con el volumen y los patrones de uso; reajustar índices y consultas según evolución.
 
@@ -55,7 +55,7 @@ CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);
 **Plan de ejecución para detectar escaneo secuencial:**
 ```sql
 EXPLAIN ANALYZE SELECT * FROM pedidos WHERE cliente_id = 'x';
--- "Seq Scan on pedidos" → faltante de índice o selectividad baja
+-- "Seq Scan on pedidos" → puede indicar falta de índice, baja selectividad o que el escaneo secuencial es más barato; no es automáticamente un problema.
 -- "Index Scan using idx_pedidos_cliente_fecha" → índice usado
 ```
 
@@ -79,8 +79,10 @@ LIMIT 20;
 
 **Índice de texto completo (PostgreSQL GIN):**
 ```sql
-CREATE INDEX idx_productos_busqueda ON productos USING GIN (to_tsvector('espanol', nombre || ' ' || descripcion));
-SELECT * FROM productos WHERE to_tsquery('espanol', 'auriculares') @@ to_tsvector('espanol', nombre || ' ' || descripcion);
+CREATE INDEX idx_productos_busqueda ON productos USING GIN (to_tsvector('spanish', nombre || ' ' || descripcion));
+SELECT * FROM productos
+WHERE to_tsvector('spanish', nombre || ' ' || descripcion)
+      @@ plainto_tsquery('spanish', 'auriculares');
 ```
 
 **Problema N+1 (antipatrón):**
@@ -96,7 +98,7 @@ Señales de que funciona
 
 - Los planes de ejecución muestran index scan o index-only scan en lugar de seq scan para las consultas frecuentes.
 - Los tiempos de respuesta de lecturas filtradas disminuyen sin degradar inaceptablemente las escrituras.
-- El uso de disco por índices se mantiene controlado y el mantenimiento (REINDEX, vacúo) cabe en las ventanas disponibles.
+- El uso de disco por índices se mantiene controlado y el mantenimiento (REINDEX, VACUUM) cabe en las ventanas disponibles.
 - Desaparecen las consultas N+1 y las paginaciones OFFSET profundas en las rutas críticas.
 
 ## Enlaces

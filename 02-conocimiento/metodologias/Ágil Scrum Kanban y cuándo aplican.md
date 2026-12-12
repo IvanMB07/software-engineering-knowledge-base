@@ -28,7 +28,7 @@ Entregar valor temprano y frecuentemente mediante marcos ágiles ligeros, acepta
 
 **Ágil (Agile)** es un conjunto de valores y principios plasmados en el *Manifiesto Ágil* (2001): individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación de contratos; respuesta al cambio sobre seguimiento de un plan.
 
-**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* (típicamente 1-4 semanas), con tres responsabilidades (*Product Owner*, *Scrum Master* y *Developers*), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
+**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* (típicamente 1-4 semanas), con tres accountabilities (*Product Owner*, *Scrum Master* y *Developers*), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
 
 **Kanban** es un método de gestión de trabajo basado en visualizar el flujo (*kanban board*), limitar el trabajo en curso (*WIP limits*) y mejorar continuamente el *lead time* y *cycle time*, sin iteraciones fijas ni roles obligatorios.
 
@@ -37,7 +37,7 @@ Es importante porque:
 - Permite **entregar valor temprano y frecuentemente**, reduciendo el riesgo de construir lo incorrecto ([[Cohn - User Stories Applied (2004)]], [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
 - Acepta el **cambio de requisitos** como algo normal, no como excepción costosa ([[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
 - Mejora la **visibilidad y previsibilidad** del flujo de trabajo (Kanban) y el **compromiso del equipo** (Scrum).
-- Es el enfoque de desarrollo dominante en software moderno ([[PMBOK - Guía de los fundamentos para la dirección de proyectos]], dominio "Enfoque de desarrollo").
+- Es uno de varios enfoques utilizados en desarrollo de software; la elección depende del producto, el equipo, la incertidumbre y las restricciones del contexto.
 
 Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cambio y carecen de visibilidad sobre el progreso real.
 
@@ -72,8 +72,8 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 |-----------|-------|--------|--------------------|
 | **Cadencia** | Sprints fijos (1-4 sem) | Flujo continuo, sin iteraciones | Sprints opcionales + flujo Kanban |
 | **Responsabilidades** | Product Owner, Scrum Master y Developers | No prescribe roles específicos | Depende del diseño híbrido |
-| **Cambios mid-sprint** | No (backlog del sprint congelado) | Sí, en cualquier momento | Según política del equipo |
-| **Métrica principal** | Velocity (SP por sprint) | Lead time, Cycle time, Throughput | Combinación |
+| **Cambios durante el sprint** | No deben poner en peligro el Sprint Goal; el alcance puede aclararse y renegociarse entre Product Owner y Developers conforme se aprende | El flujo puede admitir cambios según las políticas explícitas y los límites WIP | Según las políticas acordadas |
+| **Seguimiento** | Progreso hacia el Sprint Goal; la velocidad puede apoyar previsiones del equipo, pero no es una métrica prescrita por Scrum | Lead time, cycle time, throughput, WIP y edad de los ítems | Combinación según el diseño |
 | **Planning** | Sprint Planning al inicio de cada sprint | Bajo demanda (cuando hay capacidad) | Híbrido |
 | **Mejor indicado para** | Productos con objetivo por iteración, equipos nuevos al ágil | Operaciones, soporte, mantenimiento, flujo continuo | Equipos que transitan de Scrum a Kanban o viceversa |
 
@@ -89,18 +89,18 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 
 ## Limitaciones
 
-- **Scrum no encaja en proyectos muy cortos**: el overhead de ceremonias no se amortiza en iniciativas de 1-2 semanas.
-- **Sprints fijos chocan con prioridades inestables**: si los requisitos cambian varias veces por semana, Kanban es más adecuado.
+- **Scrum puede resultar desproporcionado en iniciativas muy cortas**: valorar si el marco completo aporta más que una coordinación ligera.
+- **El trabajo urgente e interruptivo puede tensionar los sprints**: cuando las prioridades cambian continuamente, un flujo Kanban o una política explícita de cambios puede encajar mejor; no es una regla universal.
 - **Kanban no impone cadencia de entrega**: equipos sin disciplina pueden dilatar los entregables sin fecha fija.
 - **Los marcos ágiles no sustituyen las prácticas técnicas**: sin integración continua ni pruebas adecuadas, aumenta el riesgo de regresiones y el coste de coordinación al crecer el producto y el equipo.
 - **Requiere stakeholders disponibles y un Product Owner empoderado**: sin decisiones oportunas, el backlog se estanca.
-- **Escalar a varios equipos requiere frameworks adicionales**: SAFe, LeSS o Scrum of Scrums; Scrum y Kanban por sí solos no se escalan solos.
+- **La coordinación entre varios equipos requiere acuerdos adicionales**: dependencias, integración, objetivos y políticas de flujo; pueden utilizarse patrones o marcos de escalado si el contexto los justifica.
 
 ## Ejemplo práctico
 
 Una plataforma de comercio electrónico tiene dos equipos con contextos distintos:
 
-- **Equipo A (nuevas funcionalidades):** construye el checkout y el catálogo, con requisitos que cambian cada dos semanas. Adopta **Scrum**: sprints de 2 semanas, *Product Owner* define el *Product Backlog*, *Sprint Planning*, *Daily Scrum* de 15 min, *Sprint Review* con stakeholders y *Sprint Retrospective*. Su *velocity* se estabiliza en 28 puntos por sprint y entregan 3 versiones en un trimestre.
+- **Equipo A (nuevas funcionalidades):** construye el checkout y el catálogo, con requisitos que cambian cada dos semanas. Adopta **Scrum**: sprints de 2 semanas, *Product Owner* define el *Product Backlog*, *Sprint Planning*, *Daily Scrum* de 15 min, *Sprint Review* con stakeholders y *Sprint Retrospective*. Su velocidad histórica se estabiliza en 28 puntos por sprint y se utiliza únicamente para la previsión de ese equipo; no se compara con la de otros equipos. Entregan 3 versiones en un trimestre.
 - **Equipo B (plataforma y soporte):** recibe incidentes y solicitudes de infraestructura sin fecha fija. Adopta **Kanban**: tablero *To Do / Doing / Review / Done*, *WIP limit* de 3 por columna y mide *lead time*. Reduce el *lead time* promedio de 11 a 5 días en seis semanas, sin iteraciones fijas.
 
 Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders disponibles; Kanban conviene en operaciones, soporte y flujo continuo. Aplicar Scrum al Equipo B habría creado reuniones inútiles; aplicar Kanban al Equipo A habría dejado sin cadencia de entrega.

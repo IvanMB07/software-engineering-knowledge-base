@@ -4,6 +4,58 @@
 **Alcance:** 58 notas de conocimiento  
 **Estado de integridad:** metadatos y referencias bibliográficas validados por CI; revisión editorial independiente pendiente.
 
+## Primera pasada editorial — 2026-12-12
+
+Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 5-11. Esta pasada identifica y corrige defectos concretos, pero **no equivale a aprobación editorial completa**: las casillas de cierre permanecen sin marcar hasta terminar el contraste afirmación-fuente, la revisión exhaustiva de ejemplos, diagramas, límites y enlaces, y la decisión editorial final de cada nota.
+
+| Bloque | Notas leídas en primera pasada | Correcciones aplicadas en primera pasada | Estado de revisión completa |
+|---|---:|---|---|
+| 5 — Datos y persistencia | 8/8 | Modelo relacional y DDL, índices y consultas, transacciones, caché, retención y migraciones | Pendiente |
+| 6 — Verificación, pruebas y calidad | 10/10 | V&V, modelos ISO 25010/25019, ejemplo de integración, rendimiento/seguridad, revisión de código y umbrales de CI | Pendiente |
+| 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
+| 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
+| 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
+| 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
+| 11 — IA aplicada a la Ingeniería del Software | 9/9 | Requisitos, diseño, desarrollo, testing, seguridad, datos/documentación, DevOps, gestión y mantenimiento | Pendiente |
+
+### Hallazgos corregidos en esta pasada
+
+- **Transacciones:** el ejemplo de transferencia podía acreditar la cuenta destino aunque el débito no hubiera afectado ninguna fila. Se añadió la comprobación de filas afectadas y el rollback ante fallos.
+- **NoSQL y ACID:** se eliminó la generalización de que ACID sea propio de bases relacionales; el alcance de las transacciones depende del motor.
+- **Caché:** se separó la expiración TTL de las políticas de evicción.
+- **Replicación:** se precisaron el retardo de replicación, las condiciones necesarias para failover y los trade-offs de consistencia/latencia.
+- **Migraciones:** se acotó la regla de no modificar migraciones ya aplicadas a entornos compartidos.
+- **Verificación y validación:** se corrigió texto con mojibake, se eliminó una secuencia Mermaid que sugería que la verificación debe finalizar antes de validar y se precisó la interpretación de los niveles de integridad de IEEE 1012-2024.
+- **Calidad del software:** se separaron los modelos ISO/IEC 25010:2023 (calidad de producto) e ISO/IEC 25019:2023 (calidad en uso); se añadió la ficha de fuente primaria de ISO/IEC 25019.
+- **Pruebas E2E:** se corrigió el ejemplo Playwright para utilizar `expect(locator)` y la API de locators.
+- **Dobles de prueba:** se corrigieron el mock de Jest y el ejemplo de adaptador de pagos, evitando presentar una llamada antigua de Stripe como patrón actual.
+- **Revisión de código e integración continua:** se retiró el umbral universal de 400 líneas y se ajustaron los criterios de CI a la estrategia de ramas y a políticas de checks explícitas.
+- **Seguridad y privacidad:** se corrigió la expansión de PASTA, se separaron los factores de autenticación, se matizó el uso de SMS/PSTN, se precisó la gestión de secretos y Kubernetes Secrets, y se distinguieron allowlists, denylists y codificación de salida. Se corrigieron obligaciones RGPD, pseudonimización y referencias SLSA/SSDF.
+- **Entrega y operación:** se actualizaron las cinco métricas DORA, se matizaron RTO/RPO, disponibilidad, failover y reintentos, se corrigieron ejemplos de CI/CD y Docker y se aclaró el modelo de responsabilidad compartida cloud.
+- **Procesos y equipos:** se corrigieron las accountabilities de Scrum, el alcance del Sprint Backlog, el uso de velocity, la fórmula WSJF, RACI, el modelo de Tuckman y las referencias PMBOK/ISO.
+- **Tecnologías y herramientas:** se retiró HTML de la lista de lenguajes de programación, se precisaron los límites de observabilidad y cardinalidad, y se actualizaron nombres de herramientas y ejemplos de pipeline.
+- **IA aplicada:** se actualizaron estándares de requisitos y calidad, se añadieron controles de privacidad y procedencia, se aclaró que la confianza declarada por un modelo no está calibrada y se reforzó la revisión de pruebas, código, documentación y decisiones asistidas por IA.
+
+### Segunda pasada de precisión técnica — 2026-12-12
+
+Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor riesgo. No sustituye el contraste completo de cada nota con todas sus fuentes.
+
+- **Datos:** se completó el DDL de pedido/producto/línea de pedido; se corrigieron la configuración de búsqueda de texto de PostgreSQL, el ejemplo de bloqueo Redis, el alcance de borrado y pseudonimización y los límites de backup/recuperación.
+- **Calidad y pruebas:** se alineó el modelo de calidad en uso de ISO/IEC 25019:2023 con sus tres características; se corrigió el ejemplo de prueba de integración, se acotaron umbrales de CI y se aclaró el uso de EXPLAIN ANALYZE.
+- **Seguridad:** se corrigió el ejemplo de Vault GitHub Action y su autenticación OIDC, se matizó la biometría y las preguntas de seguridad, y se reforzaron los límites de logging de datos personales y financieros.
+- **Operación:** se separaron los Four Golden Signals de Google SRE de las cinco métricas DORA; se actualizó la inicialización de OpenTelemetry JS, se separaron liveness/readiness y se corrigieron SemVer y el ejemplo de publicación/despliegue CI/CD.
+- **Procesos:** se corrigió la composición del Cost of Delay en WSJF, se eliminó el doble cómputo de una historia en el plan de sprint y se matizó la trazabilidad bidireccional como requisito dependiente del riesgo y del contrato.
+- **Tecnologías:** se corrigieron distinciones de paradigmas y frameworks, se actualizó el nombre SonarQube Cloud y se aclaró la reproducibilidad de imágenes Docker y fragmentos Terraform.
+- **IA:** se actualizaron referencias de arquitectura, incidentes, requisitos, gestión y mantenimiento, y se reforzó la revisión humana de resultados y la gobernanza de datos. Se sustituyeron las referencias obsoletas de Code Climate Quality por Qlty y SWE-agent por mini-SWE-agent, distinguiendo el agente del benchmark SWE-bench.
+
+### Pendiente para las 58 notas leídas
+
+- Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
+- Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
+- Registrar hallazgos residuales y una decisión editorial por nota.
+
+Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marcarse como `validated` hasta completar el contraste afirmación-fuente, la comprobación técnica de ejemplos y la revisión editorial independiente.
+
 ## Criterios por nota
 
 - [x] Archivo presente y enlazado desde la navegación del bloque.

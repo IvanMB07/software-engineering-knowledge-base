@@ -26,11 +26,11 @@ Cómo aplicarla
 
 Integridad: aplicar restricciones de entidad (clave primaria), referencial (claves foráneas con acciones ON DELETE/UPDATE), de dominio (CHECK, tipos, rangos, unicidad); validar entrada en la capa de aplicación; usar checksums para integridad de archivos; envolver operaciones en transacciones para atomicidad.
 
-Retención: definir calendarios de retención por categoría de dato, considerando obligaciones legales (plazos mínimos y máximos). Gestionar legal hold (suspensión de borrado por litigio o auditoría). Archivar datos antiguos en almacenamiento frío. Anonimizar o pseudonimizar antes del borrado o reuso. Aplicar borrado seguro (sanitización, sobrescritura, destrucción de claves de cifrado) al eliminar.
+Retención: definir calendarios de retención por categoría de dato, considerando obligaciones legales (plazos mínimos y máximos). Gestionar legal hold (suspensión de borrado por litigio o auditoría). Archivar datos antiguos en almacenamiento frío. Anonimizar o pseudonimizar antes de un uso secundario cuando exista una base y justificación para conservar los datos; la seudonimización no elimina por sí sola el carácter personal. Si corresponde suprimirlos, eliminar los datos y las copias bajo control según la política de retención. Aplicar un método de disposición adecuado al medio y al alcance (sanitización, borrado criptográfico cuando todas las copias estén protegidas por las claves destruidas o destrucción física). Considerar réplicas, snapshots y copias de seguridad.
 
 Ciclo de vida: gobernar los estados —creación/ingesta, almacenamiento, uso/acceso, compartido, archivado y eliminación/destrucción—. Asignar roles (dueño de datos, data steward, custodio). Mantener trazabilidad y auditoría (quién, qué, cuándo).
 
-Clasificación de datos: clasificar en públicos, internos, confidenciales y restringidos; aplicar controles de acceso y cifrado asociados (en reposo y en tránsito), por ejemplo Row Level Security para aislar datos por cliente.
+Clasificación de datos: utilizar una taxonomía de clasificación definida por la organización (por ejemplo, público, interno, confidencial y restringido); aplicar controles de acceso y cifrado acordes (en reposo y en tránsito), por ejemplo Row Level Security para aislar datos por cliente.
 
 Copias de seguridad y recuperación: definir frecuencia de backup, retención de backups, punto de recuperación (RPO) y tiempo de recuperación (RTO); probar restauraciones periódicamente.
 
@@ -43,7 +43,7 @@ Ejemplos prácticos
 - GDPR derecho al olvido: script que anonimiza o borra datos de un `user_id` al recibir solicitud de supresión, salvo obligación legal de retención (facturas, contratos).
 - Sanitización de soportes: seleccionar y validar el método según el tipo de medio, la sensibilidad de los datos y la política aplicable, tomando como referencia NIST SP 800-88 Rev. 2 y los estándares que esta recomienda.
 - Clasificación y acceso: Row Level Security en PostgreSQL; cifrado de datos sensibles.
-- Backup: `pg_dump` diario + backup semanal completo, retención de backups 30 días, prueba de restauración trimestral.
+- Backup (valores ilustrativos): `pg_dump` diario, copia completa semanal, retención de 30 días y prueba de restauración trimestral. La frecuencia y retención reales deben derivarse del RPO/RTO, las obligaciones aplicables y el coste.
 - Archiving: mover filas antiguas a tabla de historial o almacenamiento frío (S3 Glacier) antes de eliminar de la tabla operativa.
 
 Señales de que funciona

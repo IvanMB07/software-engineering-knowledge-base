@@ -24,7 +24,7 @@ También debe aplicarse cuando se observe que el equipo empieza a "jugar" con la
 
 ## Cómo aplicarla
 
-1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; defectos por mil líneas de código; tiempo medio de detección y reparación (MTTR); tiempo de ejecución de la suite de pruebas.
+1. **Seleccionar métricas relevantes al contexto:** cobertura de líneas, ramas y funciones; complejidad ciclomática por método; duplicación de código; defectos por mil líneas de código; tiempo de detección y recuperación, con eventos de inicio y fin definidos; MTTR se utiliza con significados distintos (repair, resolve, recover); tiempo de ejecución de la suite de pruebas.
 
 2. **Establecer líneas base y umbrales realistas:** no perseguir una cobertura del 100 % de forma ciega. Definir umbrales mínimos por módulo o componente según criticidad, y aceptar zonas de menor cobertura en código de bajo riesgo o difícil de probar (interfaz de usuario, configuración, código generado).
 
@@ -53,6 +53,6 @@ También debe aplicarse cuando se observe que el equipo empieza a "jugar" con la
 - [[Dobles de prueba]]
 - [[Revisión de código]]
 - [[Integración continua y calidad automatizada]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[McCabe 1976 - A Complexity Measure]]
 - [[Curtis 1988 - Complexity Metrics]]

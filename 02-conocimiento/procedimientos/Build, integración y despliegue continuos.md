@@ -9,6 +9,7 @@ fuentes:
   - "[[Continuous Integration - Martin Fowler]]"
   - "[[The State of DevOps Report (DORA)]]"
   - "[[12-Factor App]]"
+  - "[[DORA Four Key Metrics]]"
 aliases:
   - "Build, integración y despliegue continuos"
 ---
@@ -30,8 +31,8 @@ Fusionar cambios de código frecuentemente en una rama compartida, verificando c
 
 ### Mejores Prácticas CI
 
-- **Commit frecuente**: Al menos una vez al día por desarrollador
-- **Build rápido**: El pipeline debe completarse en menos de 10 minutos
+- **Integración frecuente**: integrar cambios pequeños con frecuencia; el intervalo adecuado depende del tamaño del equipo, el riesgo y la estrategia de ramas.
+- **Feedback rápido**: mantener una duración que permita recibir feedback útil pronto; el objetivo temporal debe medirse y acordarse según la suite y el contexto, no asumirse como umbral universal.
 - **Rama principal desplegable**: mantener main en un estado desplegable como objetivo operativo; bloquear integraciones cuando fallen las comprobaciones críticas.
 - **Fallo rápido**: Si falla el build, parar y corregir antes de continuar
 - **Paralelismo**: Ejecutar pruebas independientes en paralelo para reducir tiempo
@@ -74,10 +75,12 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      # Ejemplo esquemático: fijar las acciones a versiones y SHA completos
+      # revisados según la política de cadena de suministro del repositorio.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - uses: actions/setup-node@<SHA_COMPLETO_VERIFICADO>
         with:
-          node-version: '20'
+          node-version: '24'
       - run: npm ci
       - run: npm test
       - run: npm run lint
@@ -85,29 +88,51 @@ jobs:
   build:
     needs: test
     runs-on: ubuntu-24.04
+    # Publicar solo desde eventos de confianza; no exponer credenciales a PRs de forks.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
     steps:
-      - uses: actions/checkout@v3
-      - run: docker build -t app:${{ github.sha }} .
+      # Ejemplo esquemático: fijar cada acción a un SHA completo verificado.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - run: docker build -t mi-registro/app:${{ github.sha }} .
+      # Autenticar aquí con OIDC/workload identity y el mecanismo específico del registro.
+      # El push no funcionará hasta configurar esa autenticación. mi-registro es placeholder.
       - run: docker push mi-registro/app:${{ github.sha }}
 
   deploy:
     needs: build
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
     steps:
+      # Configurar kubectl y el contexto del clúster mediante autenticación OIDC
+      # y la acción específica del proveedor antes de ejecutar el despliegue.
+      # En GitOps, actualizar el manifiesto versionado y dejar que Argo CD/Flux
+      # sincronice el estado deseado en lugar de mutar el clúster aquí.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - run: kubectl set image deployment/app app=mi-registro/app:${{ github.sha }}
 ```
 
-## Métricas Clave (DORA)
+## Métricas de rendimiento de entrega (DORA)
 
-- **Deployment Frequency**: Cuán seguido se despliega a producción
-- **Lead Time for Changes**: Tiempo desde commit hasta producción
-- **Change Failure Rate**: % de despliegues que fallan o requieren remediación
-- **Time to Restore Service**: Tiempo para recuperarse de una falla
+DORA utiliza cinco métricas agrupadas en throughput e inestabilidad:
+
+- **Change Lead Time**: tiempo desde el commit hasta el despliegue satisfactorio en producción.
+- **Deployment Frequency**: frecuencia con la que se despliegan cambios.
+- **Failed Deployment Recovery Time**: tiempo para recuperar el servicio tras un despliegue fallido que requiere intervención.
+- **Change Failure Rate**: proporción de despliegues que provocan degradación y requieren remediación.
+- **Deployment Rework Rate**: proporción de despliegues no planificados realizados para corregir bugs visibles para usuarios.
+
+Las definiciones operativas y ventanas de medición deben mantenerse consistentes; estas métricas no sustituyen métricas de fiabilidad o de experiencia de usuario.
 
 ## Referencias
 
 - [Continuous Integration - Martin Fowler](https://martinfowler.com/articles/continuousIntegration.html)
+- [DORA — Software delivery performance metrics](https://dora.dev/guides/dora-metrics/)
 - [Continuous Delivery - Jez Humble & David Farley](https://continuousdelivery.com/)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [The State of DevOps Report (DORA)](https://dora.dev/)
@@ -128,6 +153,7 @@ Equipo de desarrollo de microservicios:
 ## Enlaces
 
 - [[MOC - Operaciones y DevOps]]
+- [[DORA Four Key Metrics]]
 - [[Control de versiones y colaboración]]
 - [[Estrategias de branching y revisión]]
 - [[Contenedores e infraestructura como código]]

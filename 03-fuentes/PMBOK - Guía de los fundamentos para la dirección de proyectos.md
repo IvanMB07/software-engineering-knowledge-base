@@ -8,7 +8,7 @@ editorial: "Project Management Institute"
 anio_publicacion: 2025
 url: https://www.pmi.org/standards/pmbok
 fecha_consulta: 2026-12-12
-tipo_fuente: norma
+tipo_fuente: guia
 aliases:
   - "PMBOK - Guía de los fundamentos para la dirección de proyectos"
 ---

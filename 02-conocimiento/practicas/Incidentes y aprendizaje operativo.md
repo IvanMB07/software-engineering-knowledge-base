@@ -20,14 +20,16 @@ Detectar, responder, resolver y aprender de incidentes de seguridad o operaciona
 
 ## Clasificación de Incidentes
 
-### Por Severidad
+### Por severidad
 
-| Severidad | Definición | Tiempo de respuesta | Ejemplo |
+Los niveles SEV-1 a SEV-4 y sus tiempos de respuesta son un ejemplo de política interna, no una escala universal ni una exigencia de NIST. Cada organización debe definir umbrales, impacto, alcance, horarios de cobertura y escalado para sus servicios.
+
+| Severidad | Definición | Objetivo de respuesta ilustrativo | Ejemplo |
 |-----------|-----------|-------------------|---------|
-| Crítica (SEV-1) | Servicio completamente caído, impacto masivo en usuarios | Inmediato (15 min) | Caída de producción, breach de datos |
-| Alta (SEV-2) | Funcionalidad crítica degradada, muchos usuarios afectados | Rápido (1 hora) | API de pagos con errores intermitentes |
-| Media (SEV-3) | Funcionalidad menor afectada, pocos usuarios | Normal (4 horas) | Reporte de exportación fallando |
-| Baja (SEV-4) | Problema cosmético o de bajo impacto | Bajo (24 horas) | Error tipográfico en UI |
+| Crítica (SEV-1) | Servicio completamente caído o riesgo grave para datos/personas | Inmediato, según cobertura y plan de guardia (p. ej. 15 min) | Caída de producción, brecha de datos |
+| Alta (SEV-2) | Funcionalidad crítica degradada, muchos usuarios afectados | Prioritario (p. ej. 1 hora) | API de pagos con errores intermitentes |
+| Media (SEV-3) | Funcionalidad menor afectada, pocos usuarios | Según horario de soporte (p. ej. 4 horas) | Reporte de exportación fallando |
+| Baja (SEV-4) | Problema cosmético o de bajo impacto | Planificado (p. ej. 24 horas) | Error tipográfico en UI |
 
 ### Por Tipo
 
@@ -118,8 +120,8 @@ Pasos de respuesta:
 1. Verificar estado de la instancia RDS en consola AWS
 2. Revisar CloudWatch métricas: CPU, conexiones, IOPS
 3. Verificar si hay proceso bloqueado en BD
-4. Si la instancia está caída, iniciar failover a réplica
-5. Si hay procesos bloqueados, identificar y terminar consultas largas
+4. Si la instancia está caída, comprobar el estado de la réplica, su retraso, la consistencia de los datos y las condiciones del proveedor antes de ejecutar el failover autorizado.
+5. Si hay procesos bloqueados, identificar las consultas y evaluar su impacto; terminarlas solo siguiendo el procedimiento y la autorización definidos para el servicio.
 6. Monitorear recuperación y validar con tests de smoke
 
 Contactos:
@@ -136,7 +138,7 @@ Escalamiento:
 ### Métricas de Incidentes
 
 - **MTTD (Mean Time To Detect)**: Tiempo promedio para detectar un incidente
-- **MTTR (Mean Time To Resolve)**: Tiempo promedio para resolver un incidente
+- **Tiempo de resolución**: tiempo desde la declaración del incidente hasta que se considera resuelto según criterios documentados. Si se usa MTTR, indicar explícitamente si significa repair, response, resolve o recovery y mantener esa definición.
 - **Frecuencia de incidentes**: Número de incidentes por período
 - **Tasa de repetición**: % de incidentes que se repiten por misma causa
 
@@ -146,7 +148,7 @@ Escalamiento:
 2. **Responder**: Equipo responde y resuelve el incidente
 3. **Analizar**: Post-mortem identifica causa raíz y factores contribuyentes
 4. **Mejorar**: Acciones correctivas se implementan
-5. **Prevenir**: Cambios reducen probabilidad de recurrencia
+5. **Reducir la probabilidad de recurrencia**: implementar cambios correctivos y comprobar su eficacia.
 
 ### Cultura de Aprendizaje
 
@@ -157,8 +159,8 @@ Escalamiento:
 
 ## Notificación de Brechas de Seguridad (GDPR)
 
-- **72 horas**: Notificar a autoridad supervisora tras detectar breach de datos personales
-- **Sin demora indebida**: Notificar a afectados si el breach representa alto riesgo
+- **Notificación a la autoridad**: cuando la violación pueda entrañar un riesgo para los derechos y libertades, notificar sin dilación indebida y, cuando sea posible, dentro de las 72 horas desde que el responsable tenga constancia.
+- **Comunicación a las personas afectadas**: si es probable que la violación entrañe un alto riesgo, comunicarla sin dilación indebida, salvo las excepciones previstas en el RGPD.
 - **Contenido de notificación**: Naturaleza del breach, datos afectados, medidas tomadas, información de contacto
 
 ## Referencias
