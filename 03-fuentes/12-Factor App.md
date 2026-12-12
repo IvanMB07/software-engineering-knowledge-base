@@ -5,7 +5,7 @@ estado: draft
 autor: "Wiggins, A."
 titulo: "The Twelve-Factor App"
 url: https://12factor.net/
-fecha_publicacion: 2011-01
+anio_publicacion: 2011
 fecha_consulta: 2026-12-12
 tipo_fuente: methodology
 aliases:
