@@ -83,9 +83,8 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 
 ```javascript
 const winston = require('winston');
-const { uuidv4 } = require('uuid');
+const { v4: uuidv4 } = require('uuid');
 
-// Configuration de logger estructurado
 const logger = winston.createLogger({
   level: 'info',
   format: winston.format.json(),
@@ -96,103 +95,83 @@ const logger = winston.createLogger({
   ]
 });
 
-// Middleware de logging seguro
+// Middleware: genera un identificador propio y registra metadatos minimizados.
 app.use((req, res, next) => {
-  const correlationId = req.headers['x-correlation-id'] || uuidv4();
+  const correlationId = uuidv4();
+  const startedAt = Date.now();
   req.correlationId = correlationId;
-  
-  // Log de entrada de request (sin body sensible)
-  logger.info({
-    level: 'request',
-    correlationId,
-    method: req.method,
-    url: req.originalUrl,
-    ip: req.ip,
-    userAgent: req.get('User-Agent')
-  }, 'Request received');
-  
-  // Interceptar respuesta para logging seguro
-  const originalSend = res.send;
-  res.send = function(body) {
-    logger.info({
-      level: 'response',
+
+  res.on('finish', () => {
+    logger.info('http_request_completed', {
       correlationId,
       method: req.method,
-      url: req.originalUrl,
+      path: req.path, // Evita registrar query strings que pueden contener datos sensibles.
       statusCode: res.statusCode,
-      responseTime: Date.now() - req.startTime
-    }, 'Request completed');
-    return originalSend.call(this, body);
-  };
-  
+      durationMs: Date.now() - startedAt
+    });
+  });
+
+  res.setHeader('X-Correlation-ID', correlationId);
   next();
 });
 
-// Manejo de errores con logging seguro
+// Middleware de errores: registra una categoría, no el mensaje potencialmente sensible.
 app.use((err, req, res, next) => {
-  logger.error({
-    level: 'error',
+  logger.error('request_failed', {
     correlationId: req.correlationId,
-    message: err.message,
-    stack: process.env.NODE_ENV === 'development' ? err.stack : undefined
-  }, 'Error occurred');
-  
-  // No exponer stack traces ni detalles internos al cliente
-  res.status(500).json({ error: 'Internal server error' });
-  next();
+    errorType: err.name
+  });
+
+  if (res.headersSent) return next(err);
+  return res.status(500).json({ error: 'Internal server error' });
 });
 ```
+
+El ejemplo genera el identificador en el servidor. Si se decide aceptar un identificador recibido en una cabecera de un proxy de confianza, debe validarse su formato y longitud y el proxy debe eliminar valores enviados directamente por clientes. No registrar cuerpos, query strings ni cabeceras completas por defecto.
 
 ### Ejemplo en Python/FastAPI
 
 ```python
+import json
 import logging
-import uuid
 import time
-from fastapi import Request, HTTPException
-from typing import Dict
+import uuid
 
-# Configuración de logger estructurado
+from fastapi import Request
+
+logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("secure-service")
-logger.setLevel(logging.INFO)
 
-formatter = logging.Formatter(json.dumps({
-    "timestamp": "%(asctime)s",
-    "level": "%(levelname)s",
-    "correlation_id": "%(correlation_id)s",
-    "service": "%(service_name)s",
-    "message": "%(message)s"
-}))
-
-handler = logging.StreamHandler()
-handler.setFormatter(formatter)
-logger.addHandler(handler)
-
-# Middleware de logging
 @app.middleware("http")
 async def logging_middleware(request: Request, call_next):
     correlation_id = str(uuid.uuid4())
     request.state.correlation_id = correlation_id
-    
-    # Procesar request
-    start_time = time.time()
-    response = await call_next(request)
-    
-    # Log estructurado
-    process_time = time.time() - start_time
-    logger.info(
-        json.dumps({
+    started_at = time.perf_counter()
+
+    try:
+        response = await call_next(request)
+    except Exception as exc:
+        logger.error(json.dumps({
+            "event": "request_failed",
             "correlation_id": correlation_id,
-            "method": request.method,
             "path": request.url.path,
-            "status_code": response.status_code,
-            "process_time_ms": round(process_time * 1000, 2),
-            "client_host": request.client.host
-        })
-    )
-    
+            "error_type": type(exc).__name__
+        }))
+        raise
+
+    logger.info(json.dumps({
+        "event": "http_request_completed",
+        "correlation_id": correlation_id,
+        "method": request.method,
+        "path": request.url.path,
+        "status_code": response.status_code,
+        "duration_ms": round((time.perf_counter() - started_at) * 1000, 2)
+    }))
+    response.headers["X-Correlation-ID"] = correlation_id
     return response
 ```
+
+El ejemplo evita registrar el cuerpo de la petición, la cadena de consulta y la dirección IP del cliente. La configuración de producción debe definir además el destino, la rotación, el control de acceso y la retención de los logs.
 
 ## Respuesta a Incidentes (Incident Response)
 
@@ -241,7 +220,7 @@ Los pasos siguientes son una secuencia operativa ilustrativa que una organizaci�
 
 #### Paso 1: Detección y Alerta
 - Sistemas de monitoreo alertan sobre actividad sospechosa
-- Analyst review alerts for false positives
+- El analista revisa las alertas y descarta falsos positivos con criterios documentados.
 - Confirmar que es un incidente real vs. ruido
 
 #### Paso 2: Análisis Inicial
@@ -282,9 +261,9 @@ Los pasos siguientes son una secuencia operativa ilustrativa que una organizaci�
 - Cobertura de monitoreo
 
 ### Métricas de Respuesta
-- **Tiempo medio para responder (MTTR - Mean Time to Respond)**
-- **Tiempo medio para erradicar (MTTE - Mean Time to Eradicate)**
-- **Tiempo medio para recuperar (MTTR - Mean Time to Recover, different context)**
+- **Tiempo medio hasta la respuesta (MTTA o métrica equivalente definida por la organización)**.
+- **Tiempo medio hasta la contención** y **tiempo medio hasta la erradicación**, con eventos de inicio y fin definidos.
+- **Tiempo medio de recuperación (MTTR)**. Evitar reutilizar la misma sigla para responder, reparar y recuperar; documentar la definición utilizada.
 
 ### Métricas de Calidad
 - Tasa de incidentes recurrentes
