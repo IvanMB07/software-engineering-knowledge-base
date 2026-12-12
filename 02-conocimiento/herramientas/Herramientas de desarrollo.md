@@ -1,7 +1,8 @@
 ---
 tipo: tool
 ambitos: [herramientas, devops]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Continuous Integration - Martin Fowler]]"
