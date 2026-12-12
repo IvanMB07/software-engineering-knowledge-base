@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, frameworks, programacion]
+ambitos: [tecnologias, herramientas, programacion]
 estado: draft
 autor: "Django Software Foundation"
 titulo: "Django Documentation"
