@@ -19,7 +19,7 @@ Validar que el software cumple con los requisitos no funcionales de rendimiento 
 
 ## Cuándo aplicarla
 
-- **Pruebas de rendimiento:** antes de releases relevantes y tras cambios en rutas críticas, consultas de base de datos, integraciones o arquitectura. Pueden ejecutarse comprobaciones ligeras en CI y pruebas de carga completas en entornos representativos con una cadencia definida por riesgo y volumen.
+- **Pruebas de rendimiento:** antes de releases relevantes y tras cambios en rutas críticas, consultas de base de datos, integraciones o arquitectura. Pueden ejecutarse comprobaciones ligeras en CI y pruebas de carga completas en entornos representativos con una cadencia definida por riesgo y volumen. No ejecutar pruebas de estrés sobre producción sin un plan autorizado, límites de impacto y coordinación operativa.
 - **Pruebas de seguridad:** integrar controles durante el desarrollo, antes de releases y tras cambios sensibles (control de acceso, secretos, validación de entradas o dependencias). La frecuencia de análisis recurrentes debe definirse según exposición, criticidad y obligaciones aplicables.
 
 Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen requisitos de SLA de latencia o disponibilidad, o están expuestos a usuarios externos o Internet.
@@ -46,7 +46,7 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 
 ## Señales de que funciona
 
-- Las pruebas de rendimiento se ejecutan en cada pull request o release y fallan cuando hay regresiones significativas.
+- Las comprobaciones de rendimiento adecuadas al alcance del cambio se ejecutan en PR o release; las pruebas de carga completas siguen una cadencia basada en riesgo y capacidad del entorno.
 - Los tiempos de respuesta y el consumo de recursos se mantienen dentro de los SLA definidos bajo carga esperada.
 - Los avisos de dependencias se detectan, evalúan y priorizan antes de la release según exposición y criticidad; las excepciones y mitigaciones quedan documentadas.
 - Los controles de detección no identifican secretos conocidos en el repositorio ni en los artefactos; se mantienen mecanismos de respuesta ante posibles exposiciones.
@@ -61,5 +61,5 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 - [[Cobertura y límites de las métricas]]
 - [[Revisión de código]]
 - [[Integración continua y calidad automatizada]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[AWS Well-Architected - Reliability Pillar]]
