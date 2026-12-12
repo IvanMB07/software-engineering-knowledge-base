@@ -4,6 +4,7 @@ ambitos: [gestion, metodologias]
 estado: draft
 autor: "Norman L. Kerth"
 titulo: "Project Retrospectives: A Handbook for Team Reviews"
+url: https://www.dorsethouse.com/books/pr.html
 fecha_publicacion: 2001
 tipo_fuente: libro
 aliases:
