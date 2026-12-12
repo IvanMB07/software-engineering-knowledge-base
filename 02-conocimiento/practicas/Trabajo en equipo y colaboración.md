@@ -10,6 +10,14 @@ fuentes:
 aliases:
   - "SAFe"
   - "SAFe - Scaled Agile Framework"
+aliases:
+  - "Google - Proyecto Aristóteles / seguridad psicológica"
+  - "Edmondson - Teaming (1999/2012)"
+  - "Tuckman - etapas de desarrollo de equipos (1965)"
+  - "Skelton & Pais - Team Topologies (2019)"
+  - "Tuckman - etapas de desarrollo de equipos"
+  - "Team Topologies"
+  - "Lencioni - Las cinco disfunciones de un equipo"
 ---
 
 
