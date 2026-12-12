@@ -5,7 +5,7 @@ estado: draft
 autor: "OWASP GenAI Security Project"
 titulo: "OWASP GenAI LLM Top 10 2026"
 url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
-fecha_publicacion: 2026-08-04
+fecha_publicacion: 2026-08-03
 fecha_consulta: 2026-12-12
 tipo_fuente: security-guidance
 aliases:
@@ -17,7 +17,7 @@ aliases:
 
 ## Referencia bibliográfica
 
-OWASP GenAI Security Project. (2026). *OWASP GenAI LLM Top 10 2026*. Publicado el 4 de agosto de 2026.
+OWASP GenAI Security Project. (2026). *OWASP GenAI LLM Top 10 2026*. Publicado el 3 de agosto de 2026.
 
 ## Resumen
 
