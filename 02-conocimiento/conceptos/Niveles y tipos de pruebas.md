@@ -74,11 +74,12 @@ La pirámide de pruebas es una heurística que orienta la distribución relativa
 
 Un mismo tipo de prueba puede aplicarse en varios niveles. Por ejemplo:
 
-| Tipo | Nivel unitario | Nivel integración | Nivel sistema | Nivel aceptación |
-|------|---------------|-------------------|---------------|------------------|
-| Funcional | ✅ Lógica de una función | ✅ Flujo entre servicios | ✅ Característica completa | ✅ Historia de usuario |
-| No funcional | ⚠️ Limitado | ✅ Rendimiento de API | ✅ Carga del sistema | ✅ UX real |
-| Regresión | ✅ Suite unitaria | ✅ Suite de integración | ✅ Smoke test | ⚠️ Subconjunto crítico |
+| Tipo | Componente | Integración de componentes | Sistema | Integración de sistemas | Aceptación |
+|------|------------|--------------------------|---------|-------------------------|------------|
+| Funcional | Regla local | Contratos internos | Función completa | Contratos entre sistemas | Criterios de negocio |
+| No funcional | Propiedades locales medibles | Rendimiento/seguridad de interfaz | Carga, seguridad y usabilidad | Latencia y resiliencia entre sistemas | Adecuación al contexto |
+| Estructural | Ramas y condiciones | Cobertura de interacción | Estructura de componentes | Según arquitectura y técnica | Según técnica aplicable |
+| Relacionado con cambios | Confirmación y regresión | Regresión de interfaces | Regresión del sistema | Regresión de contratos | Regresión de flujos críticos |
 
 ## Ejemplo
 
@@ -103,34 +104,30 @@ Los tipos aplicados en este ejemplo incluyen pruebas funcionales (el cupón se a
 ```mermaid
 flowchart TD
     subgraph Niveles[Niveles de pruebas]
-        U[Unitaria]
-        I[Integración]
+        C[Componente]
+        CI[Integración de componentes]
         S[Sistema]
+        SI[Integración de sistemas]
         A[Aceptación]
     end
 
     subgraph Tipos[Tipos de pruebas]
         F[Funcional]
         NF[No funcional]
-        R[Regresión]
-        H[Humo]
-        P[Rendimiento]
-        Seg[Seguridad]
+        E[Estructural]
+        CH[Relacionado con cambios]
     end
 
-    Niveles -->|aplican| Tipos
+    subgraph Enfoques[Enfoques]
+        SM[Smoke]
+        EX[Exploratoria]
+    end
 
-    U --> F
-    U --> R
-    I --> F
-    I --> NF
-    I --> R
-    S --> F
-    S --> NF
-    S --> P
-    S --> Seg
-    A --> F
-    A --> H
+    Niveles -->|se combinan con| Tipos
+    S --> SM
+    SI --> SM
+    C --> EX
+    CI --> EX
 
     style U fill:#e3f2fd,stroke:#1565c0
     style I fill:#e3f2fd,stroke:#1565c0
