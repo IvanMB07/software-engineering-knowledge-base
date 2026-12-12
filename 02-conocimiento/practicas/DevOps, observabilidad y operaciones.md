@@ -8,6 +8,10 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[AWS Well-Architected - Reliability Pillar]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 aliases:
   - "Métricas DORA y SPACE"
   - "Métricas de calidad y DORA"
