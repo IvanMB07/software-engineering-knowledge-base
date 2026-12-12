@@ -2,14 +2,13 @@
 tipo: source
 ambitos: [herramientas, gestion]
 estado: draft
-autor: GitHub
+autor: "GitHub"
 titulo: "GitHub Flow"
-url: https://guides.github.com/introduction/flow/
-fecha_publicacion: 2024-01
+url: https://docs.github.com/en/get-started/using-github/github-flow
 fecha_consulta: 2026-12-12
 tipo_fuente: guide
 ---
 
 # GitHub Flow
 
-Guía oficial de GitHub para flujo de trabajo ligero basado en ramas: crear rama, hacer commits, abrir Pull Request, discutir y revisar, desplegar, mergear.
+Guía oficial de GitHub para un flujo de trabajo ligero basado en ramas y pull requests. Describe la creación de ramas, los cambios y commits, la solicitud y revisión de cambios, la integración y el cierre de la rama. Debe consultarse la versión vigente de la documentación para detalles de interfaz y políticas.
