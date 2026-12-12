@@ -3,10 +3,10 @@ tipo: procedure
 ambitos: [datos, bases-de-datos, devops]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC-IEEE 14764-2022]]
-  - [[Ambler y Sadalage - Refactoring Databases]]
-  - [[Continuous Delivery]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC-IEEE 14764-2022]]"
+  - "[[Ambler y Sadalage - Refactoring Databases]]"
+  - "[[Continuous Delivery]]"
 ---
 
 
