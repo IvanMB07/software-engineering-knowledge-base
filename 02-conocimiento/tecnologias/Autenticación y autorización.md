@@ -23,22 +23,25 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 
 ### Mecanismos Principales
 
-#### Autenticación Basada en Conocimiento
+#### Autenticación basada en conocimiento
 - **Contraseñas/PINs**: El método más común, vulnerable a phishing, reuse y fuerza bruta
 - **Patrones y respuestas de seguridad**: Menos seguras, a menudo como factor secundario
 
-#### Autenticación Basada en Poseción
-- **Tokens físicos**: Tarjetas inteligente, llaves USB (YubiKey, etc.)
-- **Dispositivos móviles**: Autenticación a través de SMS, notificaciones push
-- **Biometría física**: Huellas dactilares, reconocimiento facial, iris
+#### Autenticación basada en posesión
+- **Autenticadores físicos**: tarjetas inteligentes y llaves de seguridad, por ejemplo FIDO2.
+- **Dispositivos o aplicaciones autenticadoras**: dispositivos registrados que generan o aprueban desafíos criptográficos.
+- **SMS/PSTN**: canal restringido y menos resistente a phishing y ataques de redirección; no debe tratarse como equivalente a una llave de seguridad o a un autenticador criptográfico resistente al phishing.
 
-#### Autenticación Basada en Característica
-- **Biometría comportamental**: Patrón de escritura, dinámica de mouse
-- **Señales contextuales**: ubicación aproximada, dispositivo y patrones de uso como señales de riesgo; no sustituyen un factor de autenticación independiente.
+#### Autenticación basada en inherencia
+- **Biometría física**: huellas dactilares, reconocimiento facial o iris.
+- **Biometría comportamental**: patrones de escritura, dinámica de interacción u otras características de comportamiento, cuando se evalúen con controles apropiados.
+
+#### Señales contextuales
+- Ubicación aproximada, dispositivo y patrones de uso pueden alimentar una evaluación de riesgo adaptativa; por sí solos no constituyen un factor de autenticación independiente.
 
 ### Mejores Prácticas
 
-1. **Password Hashing**: Usar bcrypt, scrypt o Argon2; nunca almacenar en texto plano
+1. **Almacenamiento de contraseñas**: utilizar una función de derivación/hash específica para contraseñas, con sal única y parámetros de coste adecuados (por ejemplo, Argon2id, scrypt o bcrypt); no almacenar contraseñas en texto plano ni usar hashes rápidos genéricos.
 2. **Multi-Factor Authentication (MFA)**: Combinar al menos dos factores de categorías diferentes
 3. **Protección contra intentos automatizados**: rate limiting, demoras progresivas, detección de patrones y recuperación segura; evitar bloqueos permanentes que faciliten denegación de servicio.
 4. **Session Management**: IDs de sesión seguros, rotación, invalidación al logout
@@ -85,14 +88,14 @@ La autorización es el proceso de determinar si un usuario autenticado está per
 
 ### Mejores Prácticas
 
-1. **Verify on the server**: Nunca confiar en datos del cliente para autorización
+1. **Verificar en el servidor**: no confiar en datos enviados por el cliente para decidir autorizaciones.
 2. **Deny by default**: Acceso denegado a menos que se conceda explícitamente
 3. **Principle of Least Privilege**: Los usuarios tienen solo los permisos necesarios
 4. **Fine-grained control**: Controlar accesos a nivel de recurso/operación, no solo pantalla
-5. **Audit logging**: Registrar todos los intentos de acceso y decisiones
+5. **Registro de auditoría**: registrar decisiones de autorización y operaciones sensibles según el riesgo, sin incluir contraseñas, tokens ni otros secretos.
 6. **Regular review**: Revisar y actualizar permisos periódicamente
 
-### Patternes de Implementación
+### Patrones de implementación
 
 - **Authorization Middleware**: Capa centralizada que verifica permisos en todas las rutas
 - **Policy-Based Access Control**: Definir políticas reutilizables para decisiones
@@ -110,8 +113,8 @@ La autorización es el proceso de determinar si un usuario autenticado está per
 
 ### OAuth 2.0 y OpenID Connect
 
-- **OAuth 2.0**: Framework para autorización delegada
-- **OpenID Connect**: Capa de autenticación sobre OAuth 2.0
+- **OAuth 2.0**: marco de autorización delegada para obtener acceso limitado a recursos.
+- **OpenID Connect (OIDC)**: capa de identidad y autenticación construida sobre OAuth 2.0.
 - **Flujos comunes**: Authorization Code con PKCE para clientes interactivos; Client Credentials para comunicación servicio a servicio; Device Authorization cuando el dispositivo no puede realizar un login web convencional. El grant Resource Owner Password Credentials no debe utilizarse en diseños nuevos según la guía de seguridad vigente.
 
 ## Referencias
