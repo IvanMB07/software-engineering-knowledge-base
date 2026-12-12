@@ -215,8 +215,8 @@ jobs:
 
 ## Riesgos Específicos Notables
 
-- **event-stream (2018)**: Paquete malicioso en npm que comprometía billeteras de cryptocurrency
-- **ua-parser-js (2021)**: compromiso de versiones publicadas que distribuyeron código malicioso; comprobar el rango afectado y las versiones corregidas en el advisory correspondiente.
+- **event-stream / flatmap-stream (2018)**: se incorporó una dependencia maliciosa a event-stream 3.3.6; el advisory describe el paquete comprometido y el impacto sobre Copay. [GHSA-mh6f-8j2x-4483](https://github.com/advisories/GHSA-mh6f-8j2x-4483).
+- **ua-parser-js (2021)**: se publicaron versiones maliciosas 0.7.29, 0.8.0 y 1.0.0; consultar el advisory y comprobar el rango afectado antes de evaluar una instalación. [CVE-2021-4229 / GHSA-pjwm-rvh2-c87w](https://github.com/advisories/GHSA-pjwm-rvh2-c87w).
 - Eventos recurrentes en PyPI, RubyGems, Packagist
 
 ## Indicadores de Dependencias Sanas
