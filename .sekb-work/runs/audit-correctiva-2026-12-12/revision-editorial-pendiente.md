@@ -73,7 +73,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [x] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md (contraste de Gray/Reuter, Brewer, Pritchett, SQL/Foundation y DDIA; ajustadas garantías de durabilidad, 2PC y sintaxis del ejemplo).
 - [x] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md (contraste de SQL/Foundation, DDIA y PostgreSQL; matizados index-only scans, SARGability y EXPLAIN ANALYZE).
 - [x] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md (contraste de Ambler/Sadalage, Continuous Delivery, ISO 14764 y documentación oficial de Flyway; corregidos backup, undo, validate y repair).
-- [ ] **Caché** — 02-conocimiento/patrones/Caché.md
+- [x] **Caché** — 02-conocimiento/patrones/Caché.md (contraste de DDIA, Microsoft Cache-Aside y AWS Reliability; añadidos riesgos de write-behind, privacidad HTTP y expiración de locks).
 - [ ] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md
 - [ ] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
 
