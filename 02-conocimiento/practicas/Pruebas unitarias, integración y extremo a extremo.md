@@ -80,7 +80,7 @@ test('guarda un pedido y lo recupera de la base de datos', async () => {
 
 ### Pruebas de extremo a extremo (E2E)
 
-Una prueba E2E ejecuta un flujo completo de usuario contra el sistema integrado (frontend + backend + base de datos + servicios externos en entorno similar a producción).
+Una prueba E2E ejecuta un flujo completo de usuario contra el sistema integrado (por ejemplo, frontend, backend y persistencia) en un entorno representativo. Las dependencias externas pueden sustituirse por servicios de prueba controlados cuando el objetivo no requiera probarlas realmente.
 
 **Características:**
 - Valida el camino crítico desde la perspectiva del usuario.
@@ -88,19 +88,22 @@ Una prueba E2E ejecuta un flujo completo de usuario contra el sistema integrado 
 - Se ejecuta en entornos de preproducción o staging, y ocasionalmente en producción (smoke tests post-despliegue).
 - Número limitado: solo los flujos que generan valor o riesgo crítico.
 
-**Ejemplo (con Playwright/Cypress):**
+**Ejemplo (Playwright Test):**
 
-```javascript
+```typescript
+import { test, expect } from '@playwright/test';
+
 test('usuario completa una compra con cupón de descuento', async ({ page }) => {
+  // La configuración de Playwright define baseURL para esta ruta relativa.
   await page.goto('/productos');
-  await page.click('[data-testid="producto-42"]');
-  await page.click('[data-testid="agregar-al-carrito"]');
-  await page.click('[data-testid="ver-carrito"]');
-  await page.fill('[data-testid="cupon"]', 'DESCUENTO20');
-  await page.click('[data-testid="aplicar-cupon"]');
-  await page.expect('[data-testid="total"]').toContain('$80');
-  await page.click('[data-testid="finalizar-compra"]');
-  await page.expect('[data-testid="confirmacion"]').toBeVisible();
+  await page.getByTestId('producto-42').click();
+  await page.getByRole('button', { name: 'Agregar al carrito' }).click();
+  await page.getByRole('link', { name: 'Ver carrito' }).click();
+  await page.getByLabel('Cupón').fill('DESCUENTO20');
+  await page.getByRole('button', { name: 'Aplicar cupón' }).click();
+  await expect(page.getByTestId('total')).toContainText('80');
+  await page.getByRole('button', { name: 'Finalizar compra' }).click();
+  await expect(page.getByTestId('confirmacion')).toBeVisible();
 });
 ```
 
