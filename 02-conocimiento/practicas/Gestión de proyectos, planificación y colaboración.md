@@ -12,6 +12,8 @@ fuentes:
   - "[[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
   - "[[SAFe - Weighted Shortest Job First]]"
   - "[[Team Topologies - Skelton and Pais]]"
+  - "[[SAFe Framework - Agile Release Trains and PI Planning]]"
+  - "[[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]]"
   - "[[NIST AI RMF 1.0]]"
   - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
@@ -56,7 +58,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 - **Spike:** *time-box* de investigación ante incertidumbre técnica alta antes de estimar.
 - **Planificación de sprint:** selecciona trabajo según el Sprint Goal, la capacidad real, la disponibilidad y el historial de entrega del equipo. La velocidad se expresa por sprint y no debe multiplicarse linealmente por días disponibles sin un modelo validado.
 - **Planificación de releases:** define alcance y fecha con margen; comunica alcance variable, fecha fija o viceversa.
-- **PI Planning (SAFe):** alinea múltiples equipos en un *Program Increment* de 8-12 semanas ([[SAFe - Scaled Agile Framework]]).
+- **PI Planning (SAFe):** alinea múltiples equipos en un *Program Increment* de 8-12 semanas ([[SAFe Framework - Agile Release Trains and PI Planning]]).
 
 ### Mejores prácticas de priorización
 
@@ -69,7 +71,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 ### Mejores prácticas de colaboración
 
 1. **Equipo multifuncional y con autonomía suficiente:** reúne las habilidades necesarias para entregar valor y gestiona explícitamente las dependencias externas que no pueda absorber.
-2. **Seguridad psicológica:** los miembros expresan dudas, errores y desacuerdos sin miedo ([[Google - Proyecto Aristóteles / seguridad psicológica]], [[Edmondson - Teaming (1999/2012)]]).
+2. **Seguridad psicológica:** los miembros expresan dudas, errores y desacuerdos sin miedo ([[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]], [[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]]).
 3. **Team charter / acuerdos de trabajo:** reglas explícitas (horas core, canales, definición de *done*, resolución de conflictos, toma de decisiones).
 4. **Etapas de equipo (Tuckman):** forming, storming, norming, performing y adjourning; utilizar el modelo como heurística, no como secuencia universal o lineal ([[Tuckman 1965 - Developmental Sequence in Small Groups]])..
 5. **Pair / mob programming:** dos o más personas en el mismo código para difundir conocimiento y mejorar calidad.
