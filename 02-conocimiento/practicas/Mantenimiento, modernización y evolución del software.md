@@ -9,6 +9,8 @@ fuentes:
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[NIST SP 800-53]]"
+  - "[[OWASP Dependency-Check]]"
   - "[[NIST AI RMF 1.0]]"
   - "[[NIST AI 600-1 - Generative AI Profile]]"
   - "[[OWASP GenAI LLM Top 10 2026]]"
@@ -120,4 +122,4 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
 - [[Lehman 1985 - Laws of Software Evolution]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
