@@ -24,13 +24,13 @@ Los principios de seguridad son directrices generales que orientan el diseño, i
 
 ### 1. Principio de Mínimo Privilegio (PoLP)
 - Los componentes del sistema deben tener solo los permisos necesarios para funcionar
-- Reduce la superficie de ataque y el impacto de una compromisión
+- Reduce la superficie de ataque y el impacto de un compromiso de seguridad
 - Aplicar a usuarios, procesos, cuentas de servicio y permisos de acceso
 
-### 2. Fallo seguro (Fail Secure / Fail Closed)
-- Los componentes deben fallar de forma segura, no insegura
-- Cuando falla un componente, debería entrar en un estado seguro o seguro por defecto
-- Evitar revelar información sensible durante fallos
+### 2. Fallo seguro y denegación por defecto (Fail Secure / Fail Closed)
+- En controles de acceso, si no es posible verificar una autorización, la decisión habitual debe ser denegar el acceso.
+- Los errores no deben revelar información sensible ni dejar operaciones parcialmente autorizadas.
+- La respuesta ante fallos debe analizarse según el contexto: un cierre indiscriminado también puede crear riesgos de disponibilidad o seguridad física en sistemas críticos.
 
 ### 3. Profundidad en Capas (Defense in Depth)
 - Implementar múltiples capas de seguridad para protección
@@ -42,10 +42,10 @@ Los principios de seguridad son directrices generales que orientan el diseño, i
 - Configuraciones inseguras deben requerir esfuerzo explícito para habilitar
 - Los valores seguros deben ser los valores predeterminados
 
-### 5. Diseño para Fallar Seguro
-- Los mecanismos de recuperación deben mantener la seguridad
-- Los sistemas degradados deben mantener protecciones básicas
-- Evitar "fail-open" que abran acceso cuando fallan
+### 5. Recuperación y degradación segura
+- Los mecanismos de recuperación deben conservar los controles esenciales y limitar privilegios.
+- Los sistemas degradados deben definir qué funciones siguen disponibles y qué operaciones se suspenden.
+- Las excepciones de disponibilidad deben diseñarse explícitamente, registrarse y someterse al análisis de amenazas.
 
 ### 6. Aislamiento y Separación de Deberes
 - Separar funciones críticas para prevenir acciones maliciosas únicas
@@ -62,10 +62,10 @@ Los principios de seguridad son directrices generales que orientan el diseño, i
 - Menos código y componentes significa menos superficie de ataque
 - Evitar funcionalidades innecesarias
 
-### 9. Obscuridad No es Seguridad
-- No confiar en la secreto del diseño como medida de seguridad
-- La seguridad debe sostenerse incluso cuando el diseño es conocido
-- La obscuridad puede complementar pero nunca reemplazar controles reales
+### 9. La oscuridad del diseño no sustituye la seguridad
+- No depender del secreto del diseño como control principal.
+- Los controles deben seguir siendo eficaces aunque el diseño y la arquitectura sean conocidos.
+- Reducir la exposición de información operativa puede complementar otros controles, pero no sustituye autenticación, autorización, criptografía ni gestión de vulnerabilidades.
 
 ### 10. Mantenimiento y gestión de vulnerabilidades
 - La seguridad es un proceso, no un estado final
@@ -107,6 +107,6 @@ Los principios de seguridad son directrices generales que orientan el diseño, i
 
 Sistema de banca en línea:
 - **PoLP**: Microservicios de solo lectura tienen permisos solo lectura a BD
-- **Fail-Secure**: Fallo en servicio de sesión cierra sesión en lugar de mantener acceso
-- **Defense in Depth**: Firewall de red + WAF + validación entrada + encriptación datos
+- **Fail-secure**: si el servicio de autorización no puede validar una sesión, la operación protegida se deniega; el comportamiento de recuperación se define según el riesgo y la disponibilidad requerida
+- **Defense in Depth**: Firewall de red + WAF + validación entrada + cifrado de datos
 - **Secure by Default**: Nueva cuenta tiene configuración privada por defecto, no pública
