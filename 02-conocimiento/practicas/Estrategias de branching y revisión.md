@@ -30,12 +30,12 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 
 ### Trunk-Based Development
 - **Estructura**: Una sola rama principal (`main` o `trunk`)
-- **Flujo**: Todos commitean a trunk varias veces al día, ramas cort-lived (max 1-2 días)
+- **Flujo**: integrar cambios pequeños y frecuentes en trunk; cuando se usan ramas, mantenerlas de corta duración (por ejemplo, menos de uno o dos días como heurística, no como límite universal).
 - **Cuándo usar**: Equipos maduros con CI/CD avanzado, microservicios
 - **Ventajas**: Integración continua real, evita "merge hell"
 
 ### GitLab Flow
-- **Estructura**: `main` + ramas de entorno (`production`, `staging`, `development`)
+- **Estructura**: puede utilizar `main` junto con ramas de entorno (`production`, `staging`, `development`), según la variante y la estrategia de despliegue; no es una estructura obligatoria para todos los equipos.
 - **Cuándo usar**: Equipos con múltiples entornos de despliegue
 - **Ventajas**: Mapeo claro a entornos, releases controladas
 
@@ -44,7 +44,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 ### Pull Request / Merge Request
 - **Propósito**: Revisar cambios antes de integrarlos
 - **Elementos**: Descripción, linked issues, tests, checklist de revisión
-- **Revisores**: Al menos 1 revisor para cambios no triviales, 2+ para cambios críticos
+- **Revisores**: definir el número y la especialización de revisores según el riesgo, la criticidad y la política del repositorio; los cambios críticos pueden requerir revisión independiente adicional.
 
 ### Revisión por Pareja (Pair Programming)
 - Dos desarrolladores escriben código juntos en tiempo real
@@ -67,7 +67,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 
 ### Seguridad
 - ¿No hay credenciales o secretos hardcodeados?
-- ¿Se valida y sanitiza la entrada?
+- ¿Se validan las entradas y se aplican controles contextuales de salida (codificación, consultas parametrizadas o sanitización de HTML cuando corresponda)?
 - ¿Se respetan controles de acceso y autorización?
 
 ### Rendimiento
@@ -97,7 +97,7 @@ Equipo de 6 desarrolladores con GitHub Flow:
 
 1. `main` es la rama principal que el equipo procura mantener desplegable mediante CI, protección de rama y cambios pequeños.
 2. Cada funcionalidad va en rama `feature/descripcion-corta`
-3. PR requiere al menos 2 aprobaciones para cambios a `main`
+3. La política de ejemplo exige 2 aprobaciones para cambios a `main`; el número real debe ajustarse a la criticidad y a las reglas de protección del repositorio.
 4. CI ejecuta: lint, tests unitarios, tests de integración, análisis de seguridad
 5. Después del merge a `main`, CD despliega a producción automáticamente
 6. Ramas se borran después del merge para mantener limpieza
