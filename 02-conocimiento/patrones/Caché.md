@@ -20,7 +20,7 @@ Un sistema necesita atender solicitudes de lectura (o cómputo) más rápido de 
 
 Solución
 
-Introducir una capa de caché entre el consumidor y el origen de verdad, definida por ubicación, política de invalidación, estrategia de lectura y algoritmo de evicción. En cache-aside, el origen de datos sigue siendo la referencia autoritativa; por ello deben definirse la expiración, la invalidación y el comportamiento degradado cuando la caché no está disponible.
+Introducir una capa de caché entre el consumidor y el origen de verdad, definida por ubicación, política de invalidación, estrategia de lectura y algoritmo de evicción. En cache-aside, el origen de datos sigue siendo la referencia autoritativa; por ello deben definirse la expiración, la invalidación y el comportamiento degradado cuando la caché no está disponible. La expiración lógica al alcanzar el TTL no implica que todos los motores eliminen físicamente la entrada en ese mismo instante.
 
 Estructura
 
@@ -30,7 +30,7 @@ Estructura
 - Política de evicción cuando se llena: LRU, LFU, FIFO o aleatoria. La expiración por TTL es un mecanismo temporal complementario; no es, por sí sola, una política de selección de entradas para expulsar cuando se agota la capacidad.
 - Estrategia de lectura/escritura: cache-aside (lazy loading), read-through, write-through, write-behind (write-back), write-around.
 - Invalidación: explícita al escribir/actualizar, versión de clave, purga selectiva.
-- Métricas: hit ratio, miss ratio, latencia de hit/miss, uso de memoria, evictiones por segundo.
+- Métricas: hit ratio, miss ratio, latencia de hit/miss, uso de memoria, evicciones por segundo.
 
 Consecuencias
 
