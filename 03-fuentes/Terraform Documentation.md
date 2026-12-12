@@ -1,15 +1,16 @@
 ---
 tipo: source
-ambitos: [tecnologias, devops, infraestructura, herramientas]
+ambitos: [infraestructura, devops, herramientas]
 estado: draft
-autor: HashiCorp
+autor: "HashiCorp"
 titulo: "Terraform Documentation"
 url: https://developer.hashicorp.com/terraform/docs
-fecha_publicacion: 2024-01
 fecha_consulta: 2026-12-12
-tipo_fuente: documentation
+tipo_fuente: documentacion
+aliases:
+  - "Terraform"
 ---
 
 # Terraform Documentation
 
-Documentación oficial de Terraform: lenguaje HCL, proveedores, módulos, estado, CLI, y mejores prácticas para Infraestructura como Código.
+Documentación oficial de Terraform publicada por HashiCorp. Esta ficha identifica el portal del producto; las afirmaciones sobre HCL, proveedores, módulos o gestión del estado deben enlazar a las páginas concretas correspondientes.
