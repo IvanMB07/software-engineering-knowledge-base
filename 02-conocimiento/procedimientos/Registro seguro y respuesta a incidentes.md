@@ -4,7 +4,8 @@ ambitos:
   - devops
   - infraestructura
   - seguridad
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[NIST SP 800-61 Rev. 3]]"
   - "[[NIST SP 800-61 Rev. 2]]"
