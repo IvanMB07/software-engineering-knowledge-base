@@ -80,7 +80,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 ## Bloque 6 — Verificación, pruebas y calidad
 
 - [x] **Verificación y validación** — 02-conocimiento/conceptos/Verificación y validación.md (contraste de IEEE 1012-2024 y SWEBOK 4.0a; corregido ejemplo y revisada la interpretación de niveles de integridad).
-- [ ] **Calidad del software** — 02-conocimiento/conceptos/Calidad del software.md
+- [x] **Calidad del software** — 02-conocimiento/conceptos/Calidad del software.md (contraste de ISO/IEC 25010:2023, ISO/IEC 25019:2023 y SWEBOK; alineadas las nueve características de producto y las tres de calidad en uso con sus subcaracterísticas).
 - [ ] **Niveles y tipos de pruebas** — 02-conocimiento/conceptos/Niveles y tipos de pruebas.md
 - [ ] **Pruebas unitarias, integración y extremo a extremo** — 02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md
 - [ ] **Dobles de prueba** — 02-conocimiento/patrones/Dobles de prueba.md
