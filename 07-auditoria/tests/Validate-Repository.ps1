@@ -406,8 +406,12 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
 }
 
 if ($linkErrors.Count -gt 0) {
-    $details = $linkErrors -join [Environment]::NewLine
-    throw "Wikilink validation found $($linkErrors.Count) issue(s):$([Environment]::NewLine)$details"
+    Write-Output "WIKILINK_ERRORS_BEGIN"
+    foreach ($linkError in $linkErrors) {
+        Write-Output ("WIKILINK_ERROR" + [char]9 + $linkError)
+    }
+    Write-Output "WIKILINK_ERRORS_END"
+    throw "Wikilink validation found $($linkErrors.Count) issue(s). See WIKILINK_ERROR entries above."
 }
 
 # The 2011 product quality model is historical; the current source is 2023.
