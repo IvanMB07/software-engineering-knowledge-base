@@ -3,14 +3,14 @@ tipo: technology
 ambitos: [tecnologias, cloud]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[AWS Well-Architected - Reliability Pillar]]
-  - [[AWS Documentation]]
-  - [[Microsoft Azure Documentation]]
-  - [[Google Cloud Documentation]]
-  - [[Terraform Documentation]]
-  - [[Kubernetes Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
+  - "[[AWS Documentation]]"
+  - "[[Microsoft Azure Documentation]]"
+  - "[[Google Cloud Documentation]]"
+  - "[[Terraform Documentation]]"
+  - "[[Kubernetes Documentation]]"
 ---
 
 
