@@ -9,6 +9,8 @@ fuentes:
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
+aliases:
+  - "Refactoring"
 ---
 
 # Refactorización
