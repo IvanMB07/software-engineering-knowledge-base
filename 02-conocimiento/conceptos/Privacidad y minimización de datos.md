@@ -55,7 +55,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 - **Eliminación de identificadores**: Remover nombres, IDs, emails, números de teléfono
 - **Generalización**: Aumentar el rango de valores (ej. edad en rangos en lugar de exactos)
 - **Suppresión**: Remover completamente ciertos campos
-- **Limitación**: No combinar bases de datos para re-identificación
+- **Riesgo de vinculación:** evaluar si los datos pueden reidentificarse al combinarse con fuentes auxiliares; no asumir que eliminar identificadores directos garantiza anonimato.
 
 ### Pseudonimización
 - Reemplazar identificadores directos con seudónimos
@@ -67,7 +67,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 - **En tránsito**: utilizar versiones y configuraciones TLS mantenidas por el proveedor y la política criptográfica; TLS 1.2 o superior suele ser el mínimo operativo, con preferencia por TLS 1.3 cuando sea compatible.
 - **En reposo**: seleccionar algoritmos y tamaños de clave aprobados para el contexto, y proteger también copias de seguridad y exportaciones.
 - **Gestión de claves**: separar claves de los datos, limitar su acceso, registrar su uso y establecer procedimientos de rotación y recuperación.
-- **Algoritmos post-cuánticos**: Preparación para cripto del futuro
+- **Criptografía poscuántica:** planificar la transición hacia algoritmos normalizados y revisar dependencias y protocolos; no introducir algoritmos experimentales sin evaluación.
 
 ### Differential Privacy
 - Añadir ruido calibrado a resultados estadísticos para limitar la influencia de registros individuales.
@@ -98,12 +98,14 @@ Usuario → [Frontend] → [API Gateway] → [Auth Service] → [User Service] �
   Consent              Pseudonymization     Access Controls      Encryption
 ```
 
-### Zonas de Datos
+### Clasificación y zonas de datos
 
-- **Zona Pública**: Datos que pueden ser visibles públicamente
-- **Zona Confidencial**: Datos que requieren autenticación para acceder
-- **Zona Restringida**: Datos sensibles (salud, finanzas, biométricos)
-- **Zona Privada**: Datos bajo control estricto del usuario
+La siguiente taxonomía es un ejemplo de clasificación organizativa, no un estándar universal:
+
+- **Pública:** datos autorizados para difusión.
+- **Interna:** información de uso interno.
+- **Confidencial:** información con acceso limitado.
+- **Restringida:** datos de alta sensibilidad (por ejemplo, salud, finanzas o biométricos) con controles reforzados.
 
 ## Cumplimiento Regulatorio
 
