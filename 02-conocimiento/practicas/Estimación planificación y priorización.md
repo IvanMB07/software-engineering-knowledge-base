@@ -5,7 +5,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
-  - "[[PMBOK Guide Eighth Edition - PMI]]"
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SAFe - Weighted Shortest Job First]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
