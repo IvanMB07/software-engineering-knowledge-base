@@ -56,7 +56,7 @@ FROM deps AS builder
 COPY . .
 RUN npm run build
 
-// Utilizar el mismo digest verificado que en la etapa deps para builds reproducibles.
+# Utilizar el mismo digest verificado que en la etapa deps para builds reproducibles.
 FROM node:24-alpine AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
