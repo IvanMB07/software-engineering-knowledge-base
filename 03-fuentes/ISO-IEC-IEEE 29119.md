@@ -5,6 +5,8 @@ estado: draft
 autor: "ISO/IEC/IEEE"
 titulo: "ISO-IEC-IEEE 29119"
 tipo_fuente: standard
+aliases:
+  - "ISO/IEC/IEEE 29119"
 ---
 
 # ISO-IEC-IEEE 29119
