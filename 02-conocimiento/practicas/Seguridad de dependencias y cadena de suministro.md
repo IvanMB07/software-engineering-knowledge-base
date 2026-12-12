@@ -213,6 +213,8 @@ jobs:
         run: npm audit --audit-level=high
 ```
 
+El ejemplo presupone que el repositorio versiona un lockfile compatible con `npm ci` (por ejemplo, `package-lock.json`). Dependency Review necesita que el grafo de dependencias del repositorio esté habilitado; la acción analiza los cambios de dependencias del pull request, mientras que `npm audit` consulta los avisos aplicables al árbol resuelto.
+
 ## Riesgos Específicos Notables
 
 - **event-stream / flatmap-stream (2018)**: se incorporó una dependencia maliciosa a event-stream 3.3.6; el advisory describe el paquete comprometido y el impacto sobre Copay. [GHSA-mh6f-8j2x-4483](https://github.com/advisories/GHSA-mh6f-8j2x-4483).
