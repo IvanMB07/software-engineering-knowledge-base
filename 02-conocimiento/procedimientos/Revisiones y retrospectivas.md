@@ -35,7 +35,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 3. **Aplica una checklist estandarizada.** Listas de verificación por tipo de revisión (código, requisitos, seguridad, despliegue) reducen la variabilidad y el olvido.
 4. **Revisa el artefacto, no a la persona.** Formula observaciones sobre el trabajo, el contexto y las decisiones, no ataques personales. La *Prime Directive* de Norm Kerth invita a asumir que las personas actuaron con la información y el contexto disponibles y con intención de hacer lo mejor posible; es una pauta de facilitación, no una exención de responsabilidad.
 5. **Fundamenta hallazgos en datos.** Evidencia (logs, métricas, pruebas, defectos) sobre opiniones.
-6. **Acuerda acciones concretas.** Cada revisión termina con acciones, propietario y fecha de cierre; sin acciones no hay mejora.
+6. **Registra la decisión y las acciones necesarias.** Una revisión deja constancia de aprobación, rechazo o cambios pendientes; cuando haya acciones, asigna propietario y fecha de cierre.
 7. **Time-boxea.** Las revisiones largas pierden efectividad; preferir revisiones pequeñas y frecuentes.
 
 ### Para retrospectivas de equipo
@@ -53,12 +53,12 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 - Cada revisión de artefacto termina con aprobación documentada o lista de acciones pendientes antes del merge/despliegue.
 - Cada retrospectiva produce un conjunto pequeño y priorizado de acciones; limitarlo a tres puede utilizarse como heurística, no como máximo normativo.
 - Las acciones de mejora se verifican como cerradas en la siguiente cadencia de revisión o retrospectiva.
-- El equipo reporta detección temprana de defectos (coste de cambio reducido al revisar temprano).
+- El equipo observa tendencias de defectos detectados antes de integrar, defectos escapados y retrabajo; no atribuir causalidad a una práctica sin comparar datos y contexto.
 - Existen evidencias de revisión para auditorías y normas de ciclo de vida (ISO/IEC/IEEE 12207).
 
 ## Recuperación ante errores
 
-- **Retrospectiva sin acciones (reunión de quejas).** Reenfoca la siguiente retrospectiva en generar máximo 3 acciones con propietario y fecha; si el equipo pierde confianza, restaura la seguridad psicológica aplicando el Prime Directive.
+- **Retrospectiva sin acciones (reunión de quejas).** Reenfoca la siguiente retrospectiva en acordar un conjunto pequeño y priorizado de acciones con propietario y fecha; una a tres puede servir como heurística, no como máximo obligatorio. Si el equipo pierde confianza, trabaja sobre las condiciones de seguridad psicológica y aplica la Prime Directive como pauta de facilitación.
 - **Asignar culpas a individuos.** Detén la reunión, restablece el enfoque blameless (procesos y sistemas, no personas) y reanuda inspeccionando el artefacto o el proceso, no a la persona.
 - **Revisar solo el producto y nunca el proceso.** Introduce retrospectivas de proceso con la cadencia definida para romper la repetición de defectos de proceso sprint tras sprint.
 - **Acciones sin propietario ni fecha.** Asigna propietario y fecha de cierre a cada acción; las que no se cierran se revisan como bloqueo en la siguiente cadencia.
