@@ -115,9 +115,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: snyk/actions/node@<verified-version-or-commit-sha>
-        env:
-          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+      # Integrar la CLI o acción oficial de Snyk fijada a una versión verificada o SHA completo.
+      # Inyectar SNYK_TOKEN desde el gestor de secretos del entorno.
 ```
 
 ### 3. Observabilidad en producción
