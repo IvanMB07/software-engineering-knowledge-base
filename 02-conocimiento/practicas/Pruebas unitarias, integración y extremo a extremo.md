@@ -30,7 +30,7 @@ Verificar que el software funciona correctamente en tres escalas de granularidad
 Una prueba unitaria verifica una unidad de código aislada de sus dependencias.
 
 **Características:**
-- Ejecuta en milisegundos.
+- Suelen ejecutarse en milisegundos o en tiempos muy breves, según la unidad y el entorno.
 - Evita dependencias externas no controladas; cuando necesita interactuar con infraestructura, utiliza dobles o recursos aislados y reproducibles.
 - Usa dobles de prueba (stubs, mocks, fakes) para reemplazar dependencias externas.
 - Cada prueba debe expresar un comportamiento o escenario identificable y contener aserciones relevantes; pueden agruparse varias comprobaciones cuando forman parte de un mismo contrato.
@@ -71,10 +71,11 @@ Una prueba de integración verifica que dos o más componentes colaboran correct
 ```javascript
 test('guarda un pedido y lo recupera de la base de datos', async () => {
   const pedido = { clienteId: 1, items: [{ productoId: 42, cantidad: 2 }] };
-  await repositorioPedidos.guardar(pedido);
-  const recuperado = await repositorioPedidos.obtenerPorId(pedido.id);
+  const pedidoId = await repositorioPedidos.guardar(pedido);
+  const recuperado = await repositorioPedidos.obtenerPorId(pedidoId);
   expect(recuperado.clienteId).toBe(1);
-  expect(recuperado.items).toHaveLength(2);
+  expect(recuperado.items).toHaveLength(1);
+  expect(recuperado.items[0].cantidad).toBe(2);
 });
 ```
 
@@ -130,7 +131,7 @@ Cuando una unidad depende de servicios externos (base de datos, API de pago, cor
 ## Señales de que funciona
 
 - Las pruebas unitarias se ejecutan en menos de unos segundos por cambio de código.
-- Un cambio en un componente rompe solo las pruebas de ese componente y sus integraciones directas (no todo el suite).
+- Los fallos de una modificación pueden localizarse en las pruebas del componente afectado o en los contratos e integraciones que dependen de él.
 - Las pruebas E2E cubren los flujos críticos y fallan cuando esos flujos están realmente rotos.
 - El tiempo de ejecución del suite completo (unitarias + integración) permite ejecutarlo en cada pull request sin bloquear el flujo del equipo.
 - Un defecto encontrado en producción tiene una prueba correspondiente añadida al suite (regresión cubierta).
