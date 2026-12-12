@@ -21,7 +21,7 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 - **Superficie de ataque**: Las credenciales hardcodeadas son una de las vulnerabilidades más comunes
 - **Rotación y ciclo de vida**: algunos secretos tienen caducidad; la frecuencia de rotación debe responder al tipo de credencial, la exposición, la política y la capacidad de transición segura. Ante una filtración sospechada o confirmada, revocar o rotar con prioridad.
 - **Acceso distribuido**: Los microservicios y aplicaciones en la nube necesitan acceder a secretos de manera segura
-- **Conformidad**: Regulaciones como GDPR, HIPAA y PCI-DSS exigen manejo adecuado de datos sensibles
+- **Conformidad:** marcos como GDPR, HIPAA y PCI DSS pueden imponer obligaciones sobre protección y acceso a información sensible, según su ámbito de aplicación.
 - **Prevención de filtraciones**: Secretos expuestos en repositorios, logs o variables de entorno
 
 ## Desafíos Comunes
@@ -107,16 +107,21 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 ```yaml
 # Ejemplo conceptual - no usar secretos reales
 steps:
-  - name: Fetch database password
+  - name: Import database secret
+    id: fetch-secret
     uses: hashicorp/vault-action@<SHA_COMPLETO_VERIFICADO>
     with:
-      secret_path: database/credentials/app
-      # Configurar autenticación OIDC/workload identity y un rol de mínimo privilegio.
+      url: ${{ vars.VAULT_ADDR }}
+      method: jwt
+      role: github-actions-ci
+      secrets: |
+        secret/data/database/credentials password | DATABASE_PASSWORD
+      # Configurar la confianza OIDC en Vault y un rol de mínimo privilegio.
       # Sustituir el marcador por el SHA completo verificado de la versión elegida.
   
   - name: Run tests
     env:
-      DATABASE_PASSWORD: ${{ steps.fetch-secret.outputs.password }}
+      DATABASE_PASSWORD: ${{ steps.fetch-secret.outputs.DATABASE_PASSWORD }}
     run: ./run-tests.sh
 ```
 
@@ -145,7 +150,7 @@ Para una arquitectura de microservicios de comercio electrónico:
 **Implementación con HashiCorp Vault**:
 - Cada microservicio solicita sus secretos a través de su identidad de servicio
 - Vault otorga acceso solo a los secretos necesarios por servicio
-- Rotación automática de claves de base de datos cada 24 horas
+- Credenciales dinámicas de base de datos con TTL limitado cuando el motor y la aplicación lo soporten; si se utilizan credenciales estáticas, definir una cadencia de rotación basada en riesgo y probar la transición. No asumir que 24 horas es un intervalo universal.
 - Audit log registra cada petición de secreto
 
 **Políticas de ejemplo**:
@@ -163,7 +168,7 @@ path "secrets/payment-gateway/*" {
 
 - **HashiCorp Vault**: Enterprise-grade, multi-cloud
 - **AWS Secrets Manager**: Nativo AWS, gestión simplificada
-- **Azure Key Vault**: Nativo Azure, buena integración enternal
+- **Azure Key Vault**: servicio de gestión de secretos y claves integrado con Azure.
 - **Google Secret Manager**: Nativo GCP, API simple
 - **1Password Connect**: Para equipos pequeños a medianos
 - **Doppler**: Gestión de configuraciones multiplataforma
