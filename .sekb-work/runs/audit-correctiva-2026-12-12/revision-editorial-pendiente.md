@@ -68,7 +68,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 
 ## Bloque 5 — Datos y persistencia
 
-- [ ] **Modelado de datos** — 02-conocimiento/conceptos/Modelado de datos.md
+- [x] **Modelado de datos** — 02-conocimiento/conceptos/Modelado de datos.md (contraste de Codd 1970, SWEBOK 4.0a, DDIA y SQL/Foundation; DDL identificada como específica de PostgreSQL).
 - [ ] **Bases de datos relacionales y no relacionales** — 02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md
 - [ ] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md
 - [ ] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md
