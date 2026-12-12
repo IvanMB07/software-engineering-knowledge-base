@@ -59,7 +59,7 @@ NIST SP 800-61 Rev. 3 es la referencia vigente y sustituye a la Rev. 2, integran
 
 #### Contención
 - Acciones inmediatas para limitar el daño
-- Aislar sistemas afectados, bloquear IPs maliciosas, deshabilitar cuentas comprometidas
+- Aislar sistemas afectados, revocar o deshabilitar cuentas comprometidas y bloquear o limitar orígenes cuando la evidencia y la arquitectura lo permitan; conservar evidencias y evaluar efectos colaterales.
 - Preservar evidencias para análisis forense
 
 #### Erradicación
