@@ -10,7 +10,7 @@ fuentes:
   - "[[ISO-IEC-IEEE 29148-2018]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Cockburn - Writing Effective Use Cases (2000)]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
 ---
 
 
@@ -215,7 +215,7 @@ flowchart TD
 - [[ISO/IEC/IEEE 29148 - Especificación de requisitos de software]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[Definition of Done y Quality Gates]]
 - [[acuerdo de preparación del backlog (si el equipo lo utiliza)]]
 - [[BDD y Specification by Example]]
