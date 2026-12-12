@@ -99,7 +99,7 @@ Equipo de 6 desarrolladores con GitHub Flow:
 2. Cada funcionalidad va en rama `feature/descripcion-corta`
 3. La política de ejemplo exige 2 aprobaciones para cambios a `main`; el número real debe ajustarse a la criticidad y a las reglas de protección del repositorio.
 4. CI ejecuta: lint, tests unitarios, tests de integración, análisis de seguridad
-5. Después del merge a `main`, CD despliega a producción automáticamente
+5. Después del merge a `main`, el pipeline puede desplegar automáticamente o dejar el cambio listo para una aprobación de producción, según se haya adoptado Continuous Deployment o Continuous Delivery.
 6. Ramas se borran después del merge para mantener limpieza
 
 ## Enlaces
