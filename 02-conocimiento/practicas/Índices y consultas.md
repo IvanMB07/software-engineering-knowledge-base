@@ -31,7 +31,7 @@ Cómo aplicarla
 5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE YEAR(fecha) = 2026` impide usar el índice sobre `fecha`; usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
 6. **Evitar el problema N+1:** no ejecutar una consulta por cada fila de un resultado anterior; resolver con JOIN o carga anticipada (eager loading / batch).
 7. **Paginar por cursor/keyset en lugar de OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` escala mejor que `OFFSET 10000 LIMIT 20` en tablas grandes.
-8. **No indexar cuando no compense:** tablas muy pequeñas, columnas con baja cardinalidad sin filtro selectivo (género, estado booleano) salvo índices parciales o bitmap, y tablas con escritura masiva y pocas lecturas. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
+8. **No indexar cuando no compense:** tablas muy pequeñas o cargas dominadas por escrituras donde el coste de mantenimiento supera el beneficio. La cardinalidad por sí sola no determina si un índice compensa: evaluar distribución, selectividad, consultas y capacidades del motor. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
 9. **Revisar periódicamente:** el acceso a los datos cambia con el volumen y los patrones de uso; reajustar índices y consultas según evolución.
 
 Ejemplos prácticos:
