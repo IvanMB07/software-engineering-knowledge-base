@@ -6,7 +6,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[McCabe 1976 - A Complexity Measure]]"
-  - "[[Curtis 1988 - Complexity Metrics]]"
+  - "[[Curtis et al. 1979 - Complexity Metrics]]"
 ---
 
 
@@ -55,4 +55,4 @@ También debe aplicarse cuando se observe que el equipo empieza a "jugar" con la
 - [[Integración continua y calidad automatizada]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[McCabe 1976 - A Complexity Measure]]
-- [[Curtis 1988 - Complexity Metrics]]
+- [[Curtis et al. 1979 - Complexity Metrics]]
