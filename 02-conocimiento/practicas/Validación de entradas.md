@@ -12,7 +12,7 @@ fuentes:
 
 ## Qué es
 
-La validación de entradas comprueba que los datos recibidos por un sistema cumplen los formatos, rangos, tipos y restricciones esperados antes de que la aplicación los procese. Es una medida de robustez y seguridad que reduce la entrada de datos inesperados y complementa controles específicos frente a ataques. No sustituye autorización, codificación de salida, parametrización de consultas, límites de recursos ni controles de ejecución.
+La validación de entradas comprueba que los datos recibidos por un sistema cumplen los formatos, rangos, tipos y restricciones sintácticas y semánticas esperados antes de que la aplicación los procese. Es una medida de robustez y seguridad que reduce datos inesperados, pero no sustituye autorización, codificación contextual de salida, consultas parametrizadas, canonicalización, límites de recursos ni controles de ejecución.
 
 ## Objetivo
 
@@ -30,11 +30,12 @@ El objetivo principal es rechazar o gestionar datos malformados e inesperados en
 - **Requisito**: implementar validación del servidor aunque exista validación en el cliente, porque esta última puede eludirse.
 - **Implementación**: validar entradas de API, formularios, mensajes, ficheros y datos recibidos de otros componentes cuando crucen un límite de confianza.
 
-### Validación en Capas
-1. **Entrada de red**: Formato, tipo, rango básico
-2. **Entrada de negocio**: Reglas de negocio específicas, lógica de validación
-3. **Entrada de persistencia**: Formato compatible con esquema de base de datos
-4. **Salida**: aplicar serialización y codificación contextual al generar la respuesta; esto es un control separado de la validación de entradas.
+### Capas de validación de entradas
+1. **Entrada de red**: límites de tamaño, formato, tipo y estructura del protocolo.
+2. **Entrada de negocio**: reglas semánticas del dominio, permisos y consistencia entre campos.
+3. **Entrada de persistencia**: restricciones compatibles con el esquema y las invariantes de almacenamiento.
+
+La codificación y serialización de salida se aplican en el punto de generación de la respuesta y son controles distintos de la validación de entradas.
 
 ## Técnicas de Validación
 
@@ -75,14 +76,14 @@ El objetivo principal es rechazar o gestionar datos malformados e inesperados en
 
 La validación puede rechazar formatos inesperados, pero la defensa principal al insertar datos en HTML, atributos, JavaScript o URL es la codificación de salida contextual. Una política CSP puede aportar defensa adicional.
 - Scripts maliciosos inyectados en salida al usuario
-- Validación de contenido HTML, atributos, URLs
-- **Encoding** apropiado en salida
+- Sanitización con una biblioteca mantenida cuando el producto admita HTML enriquecido.
+- Codificación contextual en el punto de salida; no insertar datos no confiables directamente en HTML, atributos, JavaScript o CSS.
 
 ### Path Traversal
 
 Además de validar entradas, resolver y canonicalizar la ruta y comprobar que el resultado permanece dentro del directorio permitido. Las listas de bloqueo basadas solo en cadenas son frágiles.
 - Acceso no autorizado a archivos fuera del directorio esperado
-- Validación de rutas, uso de paths absolutos, denegación de "../"
+- Resolver y canonicalizar la ruta, comprobar que permanece bajo el directorio autorizado y aplicar permisos mínimos; bloquear la cadena `../` por sí sola no es una defensa suficiente.
 
 ### Buffer Overflow
 
@@ -133,10 +134,10 @@ La validación de tamaño y formato reduce algunas entradas costosas, pero debe 
 - Número de elementos en arrays/objetos
 - Prevención de DoS por datos excesivos
 
-### 8. Encoding y Escape
-- **Encoding** HTML entities en salida
-- URL encoding para parámetros en queries
-- **Parameterized queries** para bases de datos (prevenir SQL injection)
+### 8. Codificación contextual y consultas seguras
+- Aplicar codificación específica del contexto al insertar datos no confiables en HTML, atributos, JavaScript, CSS o URL.
+- Codificar componentes de URL según el componente y el protocolo; la codificación URL no sustituye validación ni autorización.
+- Utilizar consultas parametrizadas para valores SQL y listas permitidas para elementos estructurales que no admitan parámetros.
 
 ## Patrones de Implementación
 
