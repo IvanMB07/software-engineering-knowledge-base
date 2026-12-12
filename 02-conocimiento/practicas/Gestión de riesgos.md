@@ -51,7 +51,7 @@ Gestionar de forma sistemática los eventos inciertos que pueden afectar los obj
 - **SWEBOK Guide v4.0 (IEEE):** KA Software Engineering Management — gestión de riesgos del proyecto (identificación, análisis, control, monitoreo). Fuente: `03-fuentes/SWEBOK Guide v4.0 - IEEE Computer Society.md`.
 - **Cynefin (Snowden, 2002):** clasifica el contexto (obvio, complicado, complejo, caótico, desorden) para decidir cómo gestionar la incertidumbre y el riesgo.
 - **Pre-mortem (Klein, 2007):** ejercicio de "imagina que el proyecto fracasó, ¿qué lo causó?" para identificar riesgos antes de empezar.
-- **ISO/IEC 27005 / NIST SP 800-30:** gestión de riesgos de seguridad de la información.
+- **NIST SP 800-30:** guía de evaluación de riesgos para sistemas de información y organizaciones; adaptar su uso al contexto y a la edición citada. Fuente: `03-fuentes/NIST SP 800-30.md`.
 
 ### Ejemplo de aplicación
 
