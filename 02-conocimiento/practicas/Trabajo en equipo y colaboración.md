@@ -3,7 +3,7 @@ tipo: practice
 ambitos: ["gestion"]
 estado: draft
 fuentes:
-  - "[[PMBOK - Guía de los fundamentos para la direcciÃ³n de proyectos]]"
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
