@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [fundamentos, terminologia]
+ambitos: [fundamentos, fundamentos]
 estado: draft
 aliases:
   - "IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software"
