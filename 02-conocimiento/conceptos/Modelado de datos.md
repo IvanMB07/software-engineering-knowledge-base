@@ -6,7 +6,7 @@ fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]
   - [[Kleppmann - Designing Data-Intensive Applications]]
-  - [[ISO-IEC 9075-1 2023 - SQL Framework]]
+  - [[ISO-IEC 9075-2 2023 - SQL Foundation]]
 ---
 
 # Modelado de datos
