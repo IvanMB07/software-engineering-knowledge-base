@@ -3,10 +3,10 @@ tipo: practice
 ambitos: [datos, bases-de-datos, rendimiento]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 9075-2 2023 - SQL Foundation]]
-  - [[Kleppmann - Designing Data-Intensive Applications]]
-  - [[PostgreSQL Documentation - Indexes and EXPLAIN]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[PostgreSQL Documentation - Indexes and EXPLAIN]]"
 ---
 
 # Índices y consultas
