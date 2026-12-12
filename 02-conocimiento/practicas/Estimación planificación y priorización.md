@@ -8,8 +8,8 @@ fuentes:
   - "[[SAFe - Weighted Shortest Job First]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
 ---
 
 # Estimación, planificación y priorización
@@ -135,7 +135,7 @@ Resultado: el scope más valioso (pagos + email + PDF) se entrega en los primero
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[CMMI v2.0 - Marco de madurez]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[CMMI v3.0 - Marco de madurez]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[Ciclo de desarrollo y modelos de proceso]]
 - [[Ágil, Scrum, Kanban y cuándo aplican]]
