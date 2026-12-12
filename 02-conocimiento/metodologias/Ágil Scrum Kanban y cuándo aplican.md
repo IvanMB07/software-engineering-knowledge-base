@@ -92,7 +92,7 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 - **Scrum no encaja en proyectos muy cortos**: el overhead de ceremonias no se amortiza en iniciativas de 1-2 semanas.
 - **Sprints fijos chocan con prioridades inestables**: si los requisitos cambian varias veces por semana, Kanban es más adecuado.
 - **Kanban no impone cadencia de entrega**: equipos sin disciplina pueden dilatar los entregables sin fecha fija.
-- **Ningún marco ágil compensa prácticas técnicas débiles**: sin integración continua ni pruebas automáticas, la velocidad decae cuanto más se escala.
+- **Los marcos ágiles no sustituyen las prácticas técnicas**: sin integración continua ni pruebas adecuadas, aumenta el riesgo de regresiones y el coste de coordinación al crecer el producto y el equipo.
 - **Requiere stakeholders disponibles y un Product Owner empoderado**: sin decisiones oportunas, el backlog se estanca.
 - **Escalar a varios equipos requiere frameworks adicionales**: SAFe, LeSS o Scrum of Scrums; Scrum y Kanban por sí solos no se escalan solos.
 
