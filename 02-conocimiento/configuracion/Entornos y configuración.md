@@ -1,7 +1,8 @@
 ---
 tipo: configuration
 ambitos: ["herramientas", "calidad"]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[12-Factor App]]"
   - "[[HashiCorp Vault Documentation]]"
