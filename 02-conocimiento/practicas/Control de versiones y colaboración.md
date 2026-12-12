@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: [herramientas, gestion]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Pro Git Book]]"
   - "[[Git Hash Function Transition]]"
