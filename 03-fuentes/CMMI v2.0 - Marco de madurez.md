@@ -9,6 +9,8 @@ estado: deprecated
 
 # CMMI v2.0 - Marco de madurez
 
+> **Estado histórico:** CMMI V2.0 fue sustituido por CMMI V3.0, publicado el 6 de abril de 2023. Para información vigente, consulta [[CMMI v3.0 - Marco de madurez]].
+
 **Referencia completa**: CMMI® V2.0 *Capability Maturity Model Integration* (DEV, SVC, SPP)
 
 **Organismo**: CMMI Institute (anteriormente SEI, Carnegie Mellon University)
