@@ -41,7 +41,7 @@ Empaquetar aplicaciones y dependencias en unidades portables y aisladas que se e
 3. **Usuario no root**: `USER node` en lugar de ejecutar como root
 4. **Multi-stage builds**: Separar etapas de build y runtime para reducir tamaño final
 5. **.dockerignore**: Excluir archivos innecesarios (node_modules, .git, archivos locales)
-6. **Health checks**: `HEALTHCHECK` para monitoreo de estado del contenedor
+6. **Health checks**: `HEALTHCHECK` para Docker y runtimes compatibles; Kubernetes utiliza sus propias probes (`startupProbe`, `readinessProbe` y `livenessProbe`), que deben configurarse en los manifiestos.
 
 ### Ejemplo Dockerfile
 
@@ -82,6 +82,15 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 - **Revisión**: PR para cambios de infraestructura, como con código de aplicación
 - **Reproducibilidad**: aprovisionar entornos de forma repetible; el tiempo de creación depende del tamaño, los proveedores y las dependencias externas.
 - **Documentación**: el código declara el estado deseado y sus parámetros; no sustituye la documentación del propósito, las decisiones, los riesgos y los procedimientos operativos.
+
+### Seguridad y operación de IaC
+
+- **Estado remoto**: almacenar el state en un backend remoto con cifrado, control de acceso y bloqueo de concurrencia; el state puede contener valores sensibles.
+- **Secrets**: no versionar state, credenciales ni archivos locales con secretos. Marcar una salida como `sensitive` oculta su valor en determinadas salidas, pero no cifra el state.
+- **Mínimo privilegio**: utilizar identidades de corta duración y permisos limitados por entorno y recurso.
+- **Revisión**: generar y revisar el plan antes de aplicar cambios; ejecutar `apply` desde una identidad y pipeline autorizados.
+- **Reproducibilidad**: fijar versiones de providers y módulos y versionar `.terraform.lock.hcl`; revisar actualizaciones de forma deliberada.
+- **Drift**: detectar diferencias entre el estado declarado y la infraestructura real y resolverlas mediante un cambio revisado.
 
 ### Herramientas IaC
 
