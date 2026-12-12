@@ -1,15 +1,15 @@
 ---
 tipo: source
-ambitos: [devops, devops, gestion]
+ambitos: [devops, gestion]
 estado: draft
-autor: "Beyer, B., Jones, C., Petoff, J., Murphy, N."
+autor: "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)"
 titulo: "Site Reliability Engineering — Chapter: Release Engineering"
 url: https://sre.google/sre-book/release-engineering/
-fecha_publicacion: 2016-03
+anio_publicacion: 2016
 fecha_consulta: 2026-12-12
-tipo_fuente: book
+tipo_fuente: libro
 ---
 
-# Google SRE Book - Release Engineering
+# Google SRE Book — Release Engineering
 
-Capítulo sobre ingeniería de releases: build, branch, deploy, configuración, y automatización de la cadena de suministro de software.
+Capítulo de *Site Reliability Engineering: How Google Runs Production Systems* sobre ingeniería de releases. Trata la gestión de builds, ramas, despliegues, configuración y automatización, con énfasis en la fiabilidad del proceso de entrega.
