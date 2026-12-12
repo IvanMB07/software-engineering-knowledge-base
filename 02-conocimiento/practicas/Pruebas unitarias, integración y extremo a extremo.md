@@ -3,11 +3,11 @@ tipo: practice
 ambitos: [calidad, testing]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISTQB Foundation Level]]
-  - [[Jest Documentation]]
-  - [[Playwright Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISTQB Foundation Level]]"
+  - "[[Jest Documentation]]"
+  - "[[Playwright Documentation]]"
 ---
 
 
