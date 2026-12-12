@@ -6,7 +6,7 @@ fuentes:
   - "[[OpenTelemetry Documentation]]"
   - "[[Prometheus Documentation]]"
   - "[[Google SRE Book - Monitoring]]"
-  - "[[The Four Golden Signals - SRE]]"
+  - "[[Google SRE Book - Monitoring]]"
 aliases:
   - "Observabilidad: logs, métricas y trazas"
 ---
