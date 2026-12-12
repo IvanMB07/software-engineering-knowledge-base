@@ -5,9 +5,9 @@ ambitos:
   - distribuidos
   - evolucion
 fuentes:
-  - [[Microsoft Learn - Architecture styles]]
-  - [[Microsoft Learn - Microservices architecture]]
-  - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
+  - "[[Microsoft Learn - Architecture styles]]"
+  - "[[Microsoft Learn - Microservices architecture]]"
+  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
 estado: draft
 estilo:
   - monolito
