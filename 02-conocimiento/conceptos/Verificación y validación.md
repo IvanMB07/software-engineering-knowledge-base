@@ -60,7 +60,7 @@ La tabla resume la relación ordinal entre niveles; no sustituye los criterios n
 
 ## Ejemplo
 
-Un equipo desarrolla un módulo de facturación. **Verificación**: revisan el código contra la especificación de cálculo de impuestos, ejecutan pruebas unitarias que confirman que `calcularImpuesto(monto, tasa)` devuelve el valor esperado, y hacen code review para verificar que no hay vulnerabilidades evidentes. **Validación**: un usuario real prueba el flujo completo de facturación en un entorno de preproducción y confirma que los importes, descuentos y facturas generadas coinciden con lo que espera del negocio. La verificación puede pasar (el código cumple la espec) pero la validación puede fallar (el usuario necesita redondear diferente o mostrar desgloses que la espec no contemplaba).
+Un equipo desarrolla un módulo de facturación. **Verificación**: revisan el código contra la especificación de cálculo de impuestos, ejecutan pruebas unitarias que confirman que `calcularImpuesto(monto, tasa)` devuelve el valor esperado, y hacen code review para verificar que no hay vulnerabilidades evidentes. **Validación**: un usuario real prueba el flujo completo de facturación en un entorno de preproducción y confirma que los importes, descuentos y facturas generadas coinciden con lo que espera del negocio. La verificación puede pasar (el código cumple la especificación) pero la validación puede fallar (el usuario necesita redondear diferente o mostrar desgloses que la espec no contemplaba).
 
 ## Límites y confusiones frecuentes
 
