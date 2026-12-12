@@ -92,8 +92,8 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 
 ## Bloque 7 — Seguridad, privacidad y confianza
 
-- [ ] **Modelado de amenazas** — 02-conocimiento/practicas/Modelado de amenazas.md
-- [ ] **Principios de seguridad** — 02-conocimiento/principios/Principios de seguridad.md
+- [x] **Modelado de amenazas** — 02-conocimiento/practicas/Modelado de amenazas.md (contraste de OWASP Threat Modeling, Microsoft TMT, NIST SP 800-30, ISO 27001 y SWEBOK; referencias metodológicas normalizadas).
+- [x] **Principios de seguridad** — 02-conocimiento/principios/Principios de seguridad.md (contraste de Saltzer/Schroeder, NIST SP 800-53, ISO 27001 y SWEBOK; eliminado alias OWASP incorrecto).
 - [ ] **Autenticación y autorización** — 02-conocimiento/tecnologias/Autenticación y autorización.md
 - [ ] **Gestión de secretos** — 02-conocimiento/configuracion/Gestión de secretos.md
 - [ ] **Validación de entradas** — 02-conocimiento/practicas/Validación de entradas.md
