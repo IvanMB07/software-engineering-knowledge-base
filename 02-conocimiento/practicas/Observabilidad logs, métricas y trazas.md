@@ -143,7 +143,7 @@ Endpoints para que el orquestador y el balanceador de carga conozcan el estado d
 
 Microservicio de pagos con observabilidad completa:
 
-1. **Logs estructurados**: Cada request genera log JSON con `correlationId`, `userId`, `paymentId`, `monto`, `estado`
+1. **Logs estructurados**: cada request genera un log JSON con `correlationId`, referencia seudonimizada del sujeto cuando sea necesaria, operación, estado y duración; no registrar importes, datos de pago ni identificadores personales directos por defecto.
 2. **Métricas Prometheus**: `payments_total`, `payments_errors_total`, `payment_duration_seconds`
 3. **Trazas OpenTelemetry**: Cada pago tiene un trace que atraviesa API Gateway → Payment Service → Fraud Service → External Gateway → Database
 4. **Dashboards Grafana**: Volumen de pagos, tasa de error, latencia p95
