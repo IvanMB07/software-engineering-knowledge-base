@@ -48,7 +48,7 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 
 1. **Human-in-the-loop:** un humano revisa y aprueba todo caso, oráculo y sugerencia de corrección generado por IA antes de pasar a CI.
 2. **Shift-left:** generar pruebas desde requisitos/historias de usuario (IEEE 830, BDD/Gherkin) y contratos (OpenAPI) en las fases más tempranas.
-3. **Pirámide de pruebas:** muchas pruebas unitarias (rápidas, aisladas), suficientes de integración (contratos, bases de datos), pocas E2E (flujos críticos únicamente).
+3. **Pirámide de pruebas:** muchas pruebas unitarias (rápidas, aisladas), suficientes de integración (contratos, bases de datos), una suite E2E más reducida y enfocada en flujos representativos o de alto riesgo; el tamaño depende de arquitectura, coste y riesgo.
 4. **Determinismo:** las pruebas generadas por IA deben ser ejecutables de forma determinista; fijar versiones, semillas y entornos, y versionarlas junto al código.
 5. **Trazabilidad bidireccional:** cada requisito crítico tiene ≥ 1 caso de prueba y cada prueba se traza a un requisito.
 6. **Calidad como puerta en CI/CD:** análisis estático → pruebas unitarias → integración → validación en staging → canary en producción.
