@@ -10,7 +10,6 @@ fuentes:
   - "[[NIST SP 800-53]]"
   - "[[Saltzer and Schroeder 1975]]"
 aliases:
-  - "OWASP - Open Web Application Security Project"
 ---
 
 
