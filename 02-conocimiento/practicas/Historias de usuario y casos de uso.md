@@ -6,11 +6,11 @@ ambitos:
   - analisis
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 830 - Especificación de requisitos de software]]
-  - [[Cohn - User Stories Applied (2004)]]
-  - [[Cockburn - Writing Effective Use Cases (2000)]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[Cohn - User Stories Applied (2004)]]"
+  - "[[Cockburn - Writing Effective Use Cases (2000)]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
 
