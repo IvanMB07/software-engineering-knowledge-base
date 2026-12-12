@@ -3,12 +3,12 @@ tipo: architecture
 ambitos: [datos, arquitectura, distribuidos]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[Kleppmann - Designing Data-Intensive Applications]]
-  - [[Brewer 2000 - Towards Robust Distributed Systems]]
-  - [[DeCandia et al 2007 - Dynamo]]
-  - [[Corbett et al 2012 - Spanner]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[Brewer 2000 - Towards Robust Distributed Systems]]"
+  - "[[DeCandia et al 2007 - Dynamo]]"
+  - "[[Corbett et al 2012 - Spanner]]"
 ---
 
 # Replicación y particionamiento
