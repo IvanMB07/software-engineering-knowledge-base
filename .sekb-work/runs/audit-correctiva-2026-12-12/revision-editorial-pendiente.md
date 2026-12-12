@@ -6,12 +6,17 @@
 
 ## Primera pasada editorial — 2026-12-12
 
-Se ha realizado una primera lectura de contenido de las 18 notas de los bloques 5 y 6. Esta pasada identifica y corrige defectos concretos, pero **no equivale a aprobación editorial completa**: las casillas de cierre permanecen sin marcar hasta terminar el contraste afirmación-fuente, la revisión de ejemplos, diagramas y límites, y la validación final de cada nota.
+Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 5-11. Esta pasada identifica y corrige defectos concretos, pero **no equivale a aprobación editorial completa**: las casillas de cierre permanecen sin marcar hasta terminar el contraste afirmación-fuente, la revisión exhaustiva de ejemplos, diagramas, límites y enlaces, y la decisión editorial final de cada nota.
 
-| Bloque | Notas leídas | Correcciones aplicadas en esta pasada | Estado de revisión completa |
+| Bloque | Notas leídas en primera pasada | Correcciones aplicadas en primera pasada | Estado de revisión completa |
 |---|---:|---|---|
 | 5 — Datos y persistencia | 8/8 | Transacciones, caché, replicación/particionamiento y migraciones | Pendiente |
-| 6 — Verificación, pruebas y calidad | 10/10 | Verificación y validación, modelo de calidad ISO, ejemplo Playwright, dobles de prueba, revisión de código e integración continua | Pendiente |
+| 6 — Verificación, pruebas y calidad | 10/10 | Verificación y validación, modelos ISO, ejemplos Playwright/Jest y guía de CI/revisión | Pendiente |
+| 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
+| 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
+| 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
+| 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
+| 11 — IA aplicada a la Ingeniería del Software | 9/9 | Requisitos, diseño, desarrollo, testing, seguridad, datos/documentación, DevOps, gestión y mantenimiento | Pendiente |
 
 ### Hallazgos corregidos en esta pasada
 
@@ -26,13 +31,13 @@ Se ha realizado una primera lectura de contenido de las 18 notas de los bloques 
 - **Dobles de prueba:** se corrigieron el mock de Jest y el ejemplo de adaptador de pagos, evitando presentar una llamada antigua de Stripe como patrón actual.
 - **Revisión de código e integración continua:** se retiró el umbral universal de 400 líneas y se ajustaron los criterios de CI a la estrategia de ramas y a políticas de checks explícitas.
 
-### Pendiente para las 18 notas leídas
+### Pendiente para las 58 notas leídas
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las 40 notas restantes de los bloques 7-11 todavía no han pasado por esta primera lectura editorial en esta ejecución.
+Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marcarse como `validated` hasta completar el contraste afirmación-fuente, la comprobación técnica de ejemplos y la revisión editorial independiente.
 
 ## Criterios por nota
 
