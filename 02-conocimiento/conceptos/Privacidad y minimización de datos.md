@@ -1,7 +1,8 @@
 ---
 tipo: concept
 ambitos: [fundamentos, datos, seguridad]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[GDPR - Reglamento General de Protección de Datos]]"
   - "[[ISO-IEC 27701]]"
