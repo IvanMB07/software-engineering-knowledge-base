@@ -9,7 +9,7 @@ fuentes:
   - [[Gamma et al. (1994) - Design Patterns: Elements of Reusable Object-Oriented Software]]
   - [[Fowler, M. - Inversion of Control Containers and the Dependency Injection pattern]]
   - [[Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
-  - [[OWASP Dependency-Check / npm audit]]
+  - [[OWASP Dependency-Check]]
   - [[Cockburn, A. - Hexagonal Architecture]]
 aliases:
   - "Documentación oficial: React, Angular, Spring Boot, Django, Express, FastAPI"
