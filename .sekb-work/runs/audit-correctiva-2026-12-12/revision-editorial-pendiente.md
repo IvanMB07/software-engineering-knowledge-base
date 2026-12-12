@@ -79,7 +79,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 
 ## Bloque 6 — Verificación, pruebas y calidad
 
-- [ ] **Verificación y validación** — 02-conocimiento/conceptos/Verificación y validación.md
+- [x] **Verificación y validación** — 02-conocimiento/conceptos/Verificación y validación.md (contraste de IEEE 1012-2024 y SWEBOK 4.0a; corregido ejemplo y revisada la interpretación de niveles de integridad).
 - [ ] **Calidad del software** — 02-conocimiento/conceptos/Calidad del software.md
 - [ ] **Niveles y tipos de pruebas** — 02-conocimiento/conceptos/Niveles y tipos de pruebas.md
 - [ ] **Pruebas unitarias, integración y extremo a extremo** — 02-conocimiento/practicas/Pruebas unitarias, integración y extremo a extremo.md
