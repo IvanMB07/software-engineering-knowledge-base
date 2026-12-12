@@ -20,8 +20,9 @@ Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
 - [[Pruebas de rendimiento y seguridad]] ✅
 - [[Revisión de código]] ✅
 - [[Integración continua y calidad automatizada]] ✅
-- [[Manejo de errores]] ✅
 
 ## Véase también
 
+- [[Manejo de errores]] (relacionado desde Diseño y Construcción).
+- [[MOC - Diseño y Construcción]]
 - [[Mapa de cobertura de Ingeniería del Software#6-verificación-pruebas-y-calidad]]
