@@ -223,7 +223,7 @@ Las notas de los bloques 5-9 (43 en total) han completado el contraste de fuente
 
 **Fuentes contrastadas:** ISO/IEC/IEEE 12207:2026, CMMI v3.0, PMBOK Guide 8.ª edición, ISO 31000:2018, Scrum Guide 2020, Kanban Guide 2025, SAFe, LeSS, Tuckman, Team Topologies 2.ª edición, Edmondson, Lencioni, DORA, SWEBOK v4, ISO/IEC/IEEE 29148:2018 e ISO/IEC 25010:2023.
 
-**Verificación automatizada:** workflow `Documentation and audit` #49009559194, resultado `success` sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+**Verificación automatizada:** workflow `Documentation and audit` #49009879776, resultado `success` sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
