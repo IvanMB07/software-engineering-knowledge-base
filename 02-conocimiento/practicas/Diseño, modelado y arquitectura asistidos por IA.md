@@ -4,7 +4,7 @@ ambitos: [ia, arquitectura]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC-IEEE 42010-2022 - Arquitectura de sistemas y software]]"
+  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripción de arquitectura]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
@@ -95,7 +95,7 @@ Preguntas abiertas: ...
 ## Enlaces
 
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO-IEC-IEEE 42010-2022 - Arquitectura de sistemas y software]]
+- [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripción de arquitectura]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
