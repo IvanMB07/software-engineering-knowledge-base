@@ -1,7 +1,8 @@
 ---
 tipo: configuration
 ambitos: [herramientas, seguridad]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[HashiCorp Vault Documentation]]"
   - "[[AWS Secrets Manager Documentation]]"
