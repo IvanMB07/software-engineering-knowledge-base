@@ -46,7 +46,7 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 - **INFO**: Eventos normales de operación
 - **WARN**: Situaciones inusuales pero no críticas
 - **ERROR**: Fallos de operación que afectan funcionalidad
-- **CRITICAL/FATAL**: Fallos graves que requieren atención inmediata
+- **CRITICAL/FATAL**: fallos graves que requieren atención inmediata; los nombres y umbrales de severidad dependen del sistema de logging y de la política operativa.
 
 #### 4. Consistencia y Ubicación
 - Logging centralizado cuando sea posible
@@ -62,7 +62,7 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 ### Datos que deben excluirse de los logs
 
 - Contraseñas y credenciales en texto plano
-- Números de tarjetas de crédito o CNPJ/CPF
+- Números de tarjetas de pago y números de documento o identificadores nacionales
 - Direcciones completas, teléfonos, emails de usuarios
 - Tokens de acceso, refresh tokens, secretos cryptográficos
 - Datos de tarjetas de credenciales de servicio
@@ -247,7 +247,7 @@ Los pasos siguientes son una secuencia operativa ilustrativa que una organizaci�
 - Gradual retorno a operación normal
 
 #### Paso 6: Post-Incidente
-- Reunión de post-mortem (within 1-2 weeks)
+- Revisión posterior dentro del plazo definido por la política de incidentes, cuando la contención y preservación de evidencias permitan un análisis útil.
 - Documentación completa del incidente
 - Actualización de planes de respuesta
 - Comunicación a stakeholders afectados
@@ -275,7 +275,7 @@ Los pasos siguientes son una secuencia operativa ilustrativa que una organizaci�
 ### Plataformas SIEM
 - **Splunk**: Análisis y correlación de logs a gran escala
 - **ELK Stack** (Elasticsearch, Logstash, Kibana): Código abierto
-- **Sentinel**: Azure native SIEM
+- **Microsoft Sentinel**: servicio SIEM/SOAR de Microsoft.
 - **QRadar**: IBM Security QRadar
 - **Splunk SOAR**: Automatización de respuestas
 
@@ -283,16 +283,17 @@ Los pasos siguientes son una secuencia operativa ilustrativa que una organizaci�
 - **Volatility**: Análisis de memoria volátil
 - **Wireshark**: Análisis de tráfico de red
 - **Sleuth Kit**: Análisis de sistemas de archivos
-- **Procdump**: Volcado de memoria para análisis
+- **ProcDump (Sysinternals)**: captura de volcados de proceso para análisis controlado.
 
 ### Plataformas de Automatización
-- **Phantom / Demisto (Cortex XSOAR)**: Playbooks de respuesta automatizada
+- **Splunk SOAR (antes Phantom)** y **Cortex XSOAR (antes Demisto)**: plataformas de automatización y orquestación de respuestas.
 - **Swimlane**: Workflow de seguridad
 - **TheHive**: Open source platform de incidentes
 
 ## Referencias
 
-- NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
+- NIST SP 800-61 Rev. 3 - Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- NIST SP 800-61 Rev. 2 - Computer Security Incident Handling Guide (referencia histórica): https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
 - ISO/IEC 27035: https://www.iso.org/standard/62201.html - Information security incident management
 - CIS Critical Security Controls, Control 17: Incident Response: https://www.ciscontrols.org/
 - OWASP Incident Response: https://owasp.org/www-project-incident-response/
@@ -308,15 +309,15 @@ Para una plataforma SaaS empresarial:
 1. **Log structure**: En este ejemplo se utilizan logs estructurados con timestamp, level, service, correlation_id, message, un identificador de usuario seudónimo y endpoint.
 2. **Sensitive data filtering**: Middleware que excluye secretos y minimiza o enmascara datos personales y financieros antes de registrar eventos.
 3. **Log retention**: Definir plazos diferenciados según finalidad, sensibilidad, requisitos legales y necesidad operativa; evitar retención indefinida sin una base y justificación documentadas.
-4. **Alerting**: Umbrales automáticos: >5 errores 500 en 1 min, tasa de login fallida >100/hr, exportación de datos inusual
+4. **Alerting (valores ilustrativos)**: definir umbrales para errores 500, fallos de login y exportaciones inusuales a partir del volumen, la línea base, el riesgo y la capacidad del equipo; las cifras deben calibrarse y no copiarse como umbrales universales.
 
 ### Plan de respuesta a incidentes
 
-1. **Preparación**: Equipo CSIRT trimestral, playbooks documentados, lista de contactos actualizada
+1. **Preparación**: equipo CSIRT definido, playbooks documentados, lista de contactos actualizada y ejercicios de simulación con una cadencia proporcional al riesgo (por ejemplo, trimestral).
 2. **Identificación**: SIEM detecta patrón de exfiltración de datos, alerta generada
-3. **Contención**: Bloquear IP sospechosa, invalidar tokens API, aislar base de datos
-4. **Erradicación**: Identificar vulnerabilidad explotada, aplicar parche, rotar todas las credenciales
-5. **Recuperación**: Restaurar desde backup del día anterior, validar integridad, monitorear 48h
+3. **Contención**: bloquear o limitar el origen cuando la evidencia y la arquitectura lo permitan, invalidar tokens comprometidos y aislar componentes afectados mediante una decisión coordinada; no depender únicamente del bloqueo de IP.
+4. **Erradicación**: identificar la vulnerabilidad explotada, aplicar la corrección y rotar o revocar credenciales afectadas y otras que puedan haberse expuesto.
+5. **Recuperación**: seleccionar un punto de restauración que satisfaga el RPO y sea anterior a la posible persistencia del atacante; validar integridad y consistencia, recuperar de forma gradual y monitorizar según el plan de recuperación.
 6. **Lecciones learned**: Post-mortem con equipo, actualizar reglas de detección, mejorar logging
 
 ### Dashboard de operaciones
