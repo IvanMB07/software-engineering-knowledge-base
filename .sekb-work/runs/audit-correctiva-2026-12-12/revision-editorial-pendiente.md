@@ -14,7 +14,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 | 6 — Verificación, pruebas y calidad | 10/10 | Revisión técnica y editorial cerrada; normas, ejemplos, métricas, diagramas y enlaces contrastados | **Validado (10/10)** |
 | 7 — Seguridad, privacidad y confianza | 8/8 | Revisión técnica y editorial cerrada; estándares, ejemplos, referencias legales y controles de seguridad contrastados | **Validado (8/8)** |
 | 8 — Entrega, operación y evolución | 9/9 | Revisión técnica y editorial cerrada; ejemplos de pipeline, observabilidad, IaC, fiabilidad, releases e incidentes contrastados | **Validado (9/9)** |
-| 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
+| 9 — Procesos, equipos y gestión | 8/8 | Revisión técnica y editorial cerrada; modelos, estándares, métricas y prácticas de gestión contrastados | **Validado (8/8)** |
 | 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
 | 11 — IA aplicada a la Ingeniería del Software | 9/9 | Requisitos, diseño, desarrollo, testing, seguridad, datos/documentación, DevOps, gestión y mantenimiento | Pendiente |
 
@@ -66,13 +66,13 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
-### Pendiente para las 23 notas restantes (bloques 9-11)
+### Pendiente para las 15 notas restantes (bloques 10-11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las notas de los bloques 5-8 (35 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 23 notas de los bloques 9-11 siguen en `draft` hasta completar esos mismos criterios.
+Las notas de los bloques 5-9 (43 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 15 notas de los bloques 10-11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -194,16 +194,38 @@ Las notas de los bloques 5-8 (35 en total) han completado el contraste de fuente
 
 **Alcance de la aprobación:** cubre las nueve notas de conocimiento del bloque 8. No declara validados los bloques 9-11 ni sustituye la revisión global del repositorio.
 
-## Bloque 9 — Procesos, equipo y gestión
+## Bloque 9 — Procesos, equipo y gestión (cerrado el 2026-12-12)
 
-- [ ] **Ciclo de desarrollo y modelos de proceso** — 02-conocimiento/metodologias/Ciclo de desarrollo y modelos de proceso.md
-- [ ] **Ágil Scrum Kanban y cuándo aplican** — 02-conocimiento/metodologias/Ágil Scrum Kanban y cuándo aplican.md
-- [ ] **Estimación planificación y priorización** — 02-conocimiento/practicas/Estimación planificación y priorización.md
-- [ ] **Trabajo en equipo y colaboración** — 02-conocimiento/practicas/Trabajo en equipo y colaboración.md
-- [ ] **Gestión de riesgos** — 02-conocimiento/practicas/Gestión de riesgos.md
-- [ ] **Documentación técnica** — 02-conocimiento/practicas/Documentación técnica.md
-- [ ] **Revisiones y retrospectivas** — 02-conocimiento/procedimientos/Revisiones y retrospectivas.md
-- [ ] **Métricas de flujo y resultados** — 02-conocimiento/practicas/Métricas de flujo y resultados.md
+- [x] **Ciclo de desarrollo y modelos de proceso** — 02-conocimiento/metodologias/Ciclo de desarrollo y modelos de proceso.md
+- [x] **Ágil Scrum Kanban y cuándo aplican** — 02-conocimiento/metodologias/Ágil Scrum Kanban y cuándo aplican.md
+- [x] **Estimación planificación y priorización** — 02-conocimiento/practicas/Estimación planificación y priorización.md
+- [x] **Trabajo en equipo y colaboración** — 02-conocimiento/practicas/Trabajo en equipo y colaboración.md
+- [x] **Gestión de riesgos** — 02-conocimiento/practicas/Gestión de riesgos.md
+- [x] **Documentación técnica** — 02-conocimiento/practicas/Documentación técnica.md
+- [x] **Revisiones y retrospectivas** — 02-conocimiento/procedimientos/Revisiones y retrospectivas.md
+- [x] **Métricas de flujo y resultados** — 02-conocimiento/practicas/Métricas de flujo y resultados.md
+
+### Cierre editorial — Bloque 9
+
+**Resultado:** validado; 8/8 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Se actualizaron las referencias del ciclo de vida a ISO/IEC/IEEE 12207:2026 y CMMI v3.0; se mantuvieron PMBOK Guide 8.ª edición e ISO 31000:2018 con sus límites y estado de revisión.
+- Se alineó Scrum con la Scrum Guide 2020: sprint de un mes o menos, Product Backlog no limitado a historias de usuario, INVEST como heurística y velocity como métrica opcional, no prescrita.
+- Se corrigió Cost of Delay para distinguirlo de WSJF; se conservaron los cálculos ilustrativos y la separación entre Story Points y horas.
+- Se revisaron RACI, Tuckman y Team Topologies; se corrigieron los límites entre SAFe y LeSS, se retiró la atribución errónea del modelo GRPI y se añadieron fuentes para seguridad psicológica y disfunciones de equipo.
+- Se matizó la aplicación de métodos ágiles en entornos regulados y proyectos breves; se aclaró que la trazabilidad y documentación se adaptan al riesgo, contrato y norma aplicable.
+- Se actualizó gestión de riesgos con CMMI v3.0, ISO 12207:2026, PMBOK 8 e ISO 31000; se precisó que matrices de riesgo son ordinales y que ROAM no sustituye la respuesta ni la aceptación formal.
+- Se corrigió la guía de documentación: se sustituyó IEEE 830 por ISO/IEC/IEEE 29148:2018, se actualizó el ciclo de vida y se matizaron trazabilidad, Definition of Done y documentación regulatoria.
+- Se revisaron las retrospectivas: la Prime Directive como pauta de facilitación, acciones pequeñas como heurística y no como máximo normativo, y decisiones de revisión con evidencia.
+- Se alinearon las métricas DORA con las cinco métricas actuales y se revisaron Little's Law, SLE, cycle time, WIP y el modelo de calidad ISO/IEC 25010:2023.
+- Se repararon tres wikilinks rotos detectados en una nota del bloque 11 (SAFe y seguridad psicológica). La reparación de enlaces no supone validar el contenido de esa nota.
+
+**Fuentes contrastadas:** ISO/IEC/IEEE 12207:2026, CMMI v3.0, PMBOK Guide 8.ª edición, ISO 31000:2018, Scrum Guide 2020, Kanban Guide 2025, SAFe, LeSS, Tuckman, Team Topologies 2.ª edición, Edmondson, Lencioni, DORA, SWEBOK v4, ISO/IEC/IEEE 29148:2018 e ISO/IEC 25010:2023.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49009559194, resultado `success` sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
 ## Bloque 10 — Tecnologías y herramientas
 
