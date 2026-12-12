@@ -48,7 +48,7 @@ Ejemplo de implementación
 - Django: decorador `cache_page`, `cache.set`/`cache.get` y configuración de `CACHES` (LocMem, Redis, Memcached).
 - ASP.NET Core: `IMemoryCache.Set`/`Get` con `MemoryCacheEntryOptions` (`SlidingExpiration`, `AbsoluteExpiration`).
 - Hibernate: second-level cache sobre entidades (`@Cacheable`, ehcache/Infinispan).
-- Mitigación de cache stampede: `SET lock:NX` por clave al recalcular, expiración con jitter aleatorio y actualización en fondo.
+- Mitigación de cache stampede: adquirir un bloqueo por clave con token único y expiración (por ejemplo, `SET lock:product:42 <token> NX PX 10000` en Redis), liberar solo si el token coincide y combinar con jitter o actualización en segundo plano. El TTL limita bloqueos abandonados; el diseño debe considerar carreras y fallos.
 
 ## Enlaces
 
