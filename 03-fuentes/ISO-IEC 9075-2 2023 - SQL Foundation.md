@@ -17,7 +17,7 @@ aliases:
 
 ## Referencia bibliográfica
 
-ISO/IEC 9075-2:2023, Information technology — Database languages SQL — Part 2: Foundation (SQL/Foundation), sexta edición, junio de 2023. El registro oficial también identifica la corrección técnica ISO/IEC 9075-2:2023/Cor 1:2026, publicada en agosto de 2026.
+ISO/IEC 9075-2:2023, Information technology — Database languages SQL — Part 2: Foundation (SQL/Foundation), sexta edición, junio de 2023. Existe una corrección técnica posterior, ISO/IEC 9075-2:2023/Cor 1:2026, aplicable a esta edición y registrada en una ficha separada.
 
 ## Resumen
 
@@ -27,7 +27,7 @@ Parte de la serie ISO/IEC 9075 que especifica la sintaxis y semántica fundament
 
 - ISO/IEC 9075-2:2023 es la sexta edición publicada en junio de 2023.
 - La norma especifica sintaxis y semántica de SQL para definir y modificar estructuras y restricciones de integridad, y para operar sobre datos SQL.
-- La corrección ISO/IEC 9075-2:2023/Cor 1:2026 se publicó en agosto de 2026.
+- La corrección técnica aplicable a esta edición se registra en [[ISO-IEC 9075-2 2023 Cor 1 2026 - SQL Foundation Technical Corrigendum]].
 
 ## Límites
 
