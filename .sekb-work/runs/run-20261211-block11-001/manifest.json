@@ -49,7 +49,10 @@
       "id": "ia-001",
       "title": "Descubrimiento y análisis de requisitos",
       "type": "practice",
-      "ambitos": ["ia", "requisitos"],
+      "ambitos": [
+        "ia",
+        "requisitos"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -66,7 +69,10 @@
       "id": "ia-002",
       "title": "Diseño, modelado y arquitectura asistidos por IA",
       "type": "practice",
-      "ambitos": ["ia", "arquitectura"],
+      "ambitos": [
+        "ia",
+        "arquitectura"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -83,7 +89,10 @@
       "id": "ia-003",
       "title": "Desarrollo, comprensión y refactorización de código",
       "type": "practice",
-      "ambitos": ["ia", "desarrollo"],
+      "ambitos": [
+        "ia",
+        "desarrollo"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -100,7 +109,10 @@
       "id": "ia-004",
       "title": "Testing, verificación y aseguramiento de calidad",
       "type": "practice",
-      "ambitos": ["ia", "calidad"],
+      "ambitos": [
+        "ia",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -117,7 +129,10 @@
       "id": "ia-005",
       "title": "Seguridad y análisis de vulnerabilidades",
       "type": "practice",
-      "ambitos": ["ia", "seguridad"],
+      "ambitos": [
+        "ia",
+        "seguridad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -134,7 +149,10 @@
       "id": "ia-006",
       "title": "Datos, documentación y gestión del conocimiento técnico",
       "type": "practice",
-      "ambitos": ["ia", "datos"],
+      "ambitos": [
+        "ia",
+        "datos"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -151,7 +169,10 @@
       "id": "ia-007",
       "title": "DevOps, observabilidad y operaciones",
       "type": "practice",
-      "ambitos": ["ia", "operaciones"],
+      "ambitos": [
+        "ia",
+        "operaciones"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -168,7 +189,10 @@
       "id": "ia-008",
       "title": "Gestión de proyectos, planificación y colaboración",
       "type": "practice",
-      "ambitos": ["ia", "gestion"],
+      "ambitos": [
+        "ia",
+        "gestion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -185,7 +209,10 @@
       "id": "ia-009",
       "title": "Mantenimiento, modernización y evolución del software",
       "type": "practice",
-      "ambitos": ["ia", "evolucion"],
+      "ambitos": [
+        "ia",
+        "evolucion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -198,5 +225,19 @@
       "correction_cycles": 1,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json",
+      "report.md"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses and any review scores are preserved as recorded, but the referenced execution artifacts are not present in the repository tree. The historical research, audit and review results therefore cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }
