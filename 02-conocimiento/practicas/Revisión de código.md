@@ -13,7 +13,7 @@ fuentes:
 
 ## Objetivo
 
-Garantizar que cada cambio integrado al código base cumpla con los estándares de calidad, legibilidad, seguridad y diseño del equipo, mediante una revisión sistemática realizada por uno o más pares antes de la fusión (*merge*). La revisión de código (*code review*, *pull request review*) deteja defectos, propaga conocimiento, homogénea el estilo y protege el sistema contra regresiones y deuda técnica.
+Establecer una revisión sistemática de cambios antes de integrarlos, para evaluar su adecuación a los estándares de calidad, legibilidad, seguridad y diseño del equipo. La revisión de código (*code review*, *pull request review*) ayuda a detectar defectos, compartir conocimiento, mantener coherencia y reducir el riesgo de regresiones y deuda técnica.
 
 ## Cuándo aplicarla
 
