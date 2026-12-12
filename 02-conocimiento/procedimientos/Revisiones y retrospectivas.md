@@ -6,10 +6,10 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Kerth - Project Retrospectives]]"
+  - "[[Derby Larsen Horowitz - Agile Retrospectives Second Edition]]"
 ---
 
 
@@ -41,7 +41,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 ### Para retrospectivas de equipo
 
 1. **Fija una cadencia.** En Scrum, al final del sprint; en Kanban u operaciones, establece una frecuencia que permita inspeccionar el flujo sin imponer iteraciones artificiales (por ejemplo, cada una o dos semanas como punto de partida).
-2. **Aplica el marco de 5 fases (Derby & Larsen).** 1) Preparar el escenario, 2) Recopilar datos, 3) Generar ideas, 4) Decidir qué hacer, 5) Cerrar la retrospectiva.
+2. **Utiliza como guía el flujo de cinco pasos de Derby y Larsen.** 1) Preparar el escenario (*set the stage*), 2) Recopilar datos (*gather data*), 3) Generar insights (*generate insights*), 4) Decidir qué hacer (*decide what to do*), 5) Cerrar la retrospectiva (*close the retrospective*). Es una estructura de facilitación adaptable, no una secuencia normativa.
 3. **Limita las acciones.** Como heurística, limitar el número de acciones simultáneas (por ejemplo, una a tres) y asignar un propietario a cada una.
 4. **Haz un post-mortem blameless tras incidentes severos.** Cronología, causa raíz, factores contribuyentes, acciones.
 5. **Rota el facilitador.** Evita dependencia de una sola persona.
@@ -83,7 +83,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 
 Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos semanas.
 
-**Retrospectiva de fin de sprint (5 fases, Derby & Larsen):**
+**Retrospectiva de fin de sprint (cinco pasos, Derby y Larsen):**
 
 1. **Preparar el escenario:** el facilitador recuerda el Prime Directive y establece el objetivo: mejorar la fluidez del sprint sin asignar culpas.
 2. **Recopilar datos:** el equipo revisa el tablero y observa que 4 de 8 historias quedaron en "Revisión" al final del sprint y 2 defectos escaparon a producción.
@@ -104,6 +104,5 @@ Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos 
 - [[Incidentes y aprendizaje operativo]]
 - [[Métricas de flujo y resultados]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[IEEE 1074 - Procesos de ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v2.0 - Marco de madurez]]
