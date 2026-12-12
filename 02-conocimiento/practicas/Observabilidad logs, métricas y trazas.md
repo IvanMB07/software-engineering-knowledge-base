@@ -6,7 +6,6 @@ fuentes:
   - "[[OpenTelemetry Documentation]]"
   - "[[Prometheus Documentation]]"
   - "[[Google SRE Book - Monitoring]]"
-  - "[[Google SRE Book - Monitoring]]"
 aliases:
   - "Observabilidad: logs, métricas y trazas"
 ---
@@ -43,7 +42,7 @@ Eventos discretos con timestamp que registran algo que ocurrió en el sistema.
 }
 ```
 
-**Principios de logging seguro**: excluir secretos, contraseñas, tokens y datos de pago; minimizar los datos personales y seudonimizar identificadores cuando exista una necesidad operativa justificada.
+**Principios de logging seguro**: excluir secretos, contraseñas, tokens y datos de pago; minimizar datos personales y utilizar referencias seudonimizadas solo cuando exista una necesidad operativa justificada. La seudonimización no convierte los datos en anónimos.
 
 ### Métricas
 
@@ -55,11 +54,11 @@ Datos numéricos agregados a lo largo del tiempo que representan el estado del s
 3. **Histogramas**: Distribución de valores (tiempo de respuesta, tamaño de payload)
 4. **Resúmenes**: Percentiles calculados (p50, p95, p99 de latencia)
 
-**Métricas clave (Los Cuatro Pilares de DORA)**:
-- Latencia: Tiempo de respuesta del sistema
-- Tráfico: Demanda sobre el sistema (requests por segundo)
-- Errores: Tasa de fallos (errores 5xx, excepciones no capturadas)
-- Saturación: Qué tan lleno está el sistema (CPU, memoria, disco, conexiones DB)
+**Métricas clave (Four Golden Signals de Google SRE)**:
+- Latencia: tiempo de respuesta del sistema.
+- Tráfico: demanda sobre el sistema (por ejemplo, solicitudes por segundo).
+- Errores: proporción o número de solicitudes fallidas.
+- Saturación: presión sobre recursos limitados (CPU, memoria, disco, conexiones).
 
 ### Trazas Distribuidas (Distributed Tracing)
 
@@ -77,18 +76,18 @@ Seguimiento de una solicitud a través de múltiples servicios en una arquitectu
 
 ```javascript
 // Ejemplo con OpenTelemetry (Node.js)
-const { NodeTracerProvider } = require('@opentelemetry/sdk-trace-node');
+const { NodeSDK } = require('@opentelemetry/sdk-node');
 const { ConsoleSpanExporter } = require('@opentelemetry/sdk-trace-base');
-const { SimpleSpanProcessor } = require('@opentelemetry/sdk-trace-base');
+const { trace } = require('@opentelemetry/api');
 
-const provider = new NodeTracerProvider();
-provider.addSpanProcessor(new SimpleSpanProcessor(new ConsoleSpanExporter()));
-provider.register();
+// Exporter de consola solo para desarrollo; en producción, configurar OTLP.
+const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });
+sdk.start();
 
-const tracer = provider.getTracer('mi-servicio');
+const tracer = trace.getTracer('mi-servicio');
 const span = tracer.startSpan('procesar-pedido');
 span.setAttribute('pedido.id', '123');
-span.setAttribute('usuario.id', '456');
+span.setAttribute('usuario.ref', 'ref-pseudonimizada');
 // ... lógica ...
 span.end();
 ```
@@ -97,6 +96,7 @@ span.end();
 
 ```javascript
 // Winston con formato JSON estructurado
+const winston = require('winston');
 const logger = winston.createLogger({
   level: 'info',
   format: winston.format.combine(
@@ -111,15 +111,15 @@ const logger = winston.createLogger({
   ]
 });
 
-logger.info('Pedido procesado', { pedidoId: '123', monto: 99.99, usuarioId: '456' });
+logger.info('Pedido procesado', { pedidoRef: 'ref-pseudonimizada', estado: 'completado' });
 ```
 
 ### Health Checks
 
 Endpoints para que el orquestador y el balanceador de carga conozcan el estado del servicio:
-- **Liveness probe**: ¿Está vivo el contenedor? (reiniciar si no responde)
-- **Readiness probe**: ¿Está listo para recibir tráfico? (quitar del balanceador si no)
-- **Startup probe**: ¿Terminó de inicializar? (evitar tráfico durante arranque)
+- **Liveness probe**: ¿sigue funcionando el proceso? No debe fallar solo porque una dependencia externa esté temporalmente caída.
+- **Readiness probe**: ¿puede atender tráfico ahora? Puede comprobar dependencias necesarias y retirar la instancia del balanceador si no está lista.
+- **Startup probe**: ¿terminó de inicializar? Permite retrasar las comprobaciones de liveness/readiness durante el arranque.
 
 ## Plataformas de Observabilidad
 
@@ -145,8 +145,8 @@ Microservicio de pagos con observabilidad completa:
 2. **Métricas Prometheus**: `payments_total`, `payments_errors_total`, `payment_duration_seconds`
 3. **Trazas OpenTelemetry**: Cada pago tiene un trace que atraviesa API Gateway → Payment Service → Fraud Service → External Gateway → Database
 4. **Dashboards Grafana**: Volumen de pagos, tasa de error, latencia p95
-5. **Alertas**: Si tasa de error > 1% por 5 minutos, notificar al equipo de guardia
-6. **Health check**: Endpoint `/health` que verifica conectividad con BD y pasarela de pagos
+5. **Alertas (umbral ilustrativo)**: si la tasa de error supera el 1 % durante 5 minutos, notificar al equipo de guardia; ajustar umbral, ventana y severidad al SLO y al volumen del servicio.
+6. **Health checks**: `/health/live` comprueba el proceso sin depender de servicios externos; `/health/ready` valida las dependencias necesarias para atender tráfico, como BD o pasarela, con timeouts y criterios definidos.
 
 ## Enlaces
 
