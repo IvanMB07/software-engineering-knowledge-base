@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [seguridad, operaciones, devops]
+ambitos: [seguridad, devops, devops]
 estado: draft
 autor: NIST
 titulo: "NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide"
