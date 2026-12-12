@@ -19,7 +19,7 @@ Replicación y particionamiento son decisiones de arquitectura de datos distribu
 
 Estructura y componentes
 
-Replicación: mantenimiento de copias de un mismo conjunto lógico de datos en múltiples nodos, con un mecanismo de propagación de cambios. En replicación asíncrona, las copias pueden diferir temporalmente por el retardo de propagación; la convergencia depende del protocolo y de la resolución de conflictos. Modelo más común: líder (primario) que acepta escrituras y seguidores (réplicas) que las consumen. Escrituras síncronas (aguarda confirmación de réplicas antes de confirmar) o asíncronas (retardo de replicación). Incluye conmutación por fallo (failover) cuando el líder cae.
+Replicación: mantenimiento de copias de un mismo conjunto lógico de datos en múltiples nodos, con un mecanismo de propagación de cambios. En replicación asíncrona, las copias pueden diferir temporalmente por el retardo de propagación; la convergencia depende del protocolo y de la resolución de conflictos. Modelo más común: líder (primario) que acepta escrituras y seguidores (réplicas) que las consumen. Escrituras síncronas (esperan las confirmaciones requeridas por la política del motor —por ejemplo, de una o varias réplicas— antes de confirmar) o asíncronas (el líder confirma sin esperar a todas las réplicas y puede existir retardo de replicación). Incluye conmutación por fallo (failover) cuando el líder cae.
 
 Particionamiento (sharding): división de un conjunto de datos en particiones (shards) distribuidas en varios nodos, según una clave de partición y un esquema de asignación (rango, hash o directorio). Cada partición es un subconjunto independiente de los datos; una consulta puede afectar a una partición o requerir scatter-gather entre varias.
 
@@ -35,7 +35,7 @@ Disponibilidad y tolerancia a fallos (ISO/IEC 25010, fiabilidad): la replicació
 
 Decisiones y restricciones
 
-Elegir modelo de replicación (líder único, multi-líder, líderless) según requisitos de escritura y lectura. Elegir modo síncrono o asíncrono según tolerancia al retardo de replicación y necesidad de consistencia fuerte. Elegir clave de partición y esquema (rango/hash/directorio) para evitar particiones calientes y sesgo de datos. Planificar reequilibrado y resharding al añadir o quitar nodos. Definir niveles de consistencia y quorum de lectura/escritura. Prever conmutación por fallo y recuperación del líder, incluyendo mitigación de split brain.
+Elegir modelo de replicación (líder único, multi-líder, líderless) según requisitos de escritura y lectura. Elegir modo síncrono o asíncrono según tolerancia a pérdida de escrituras confirmadas, retardo de replicación, disponibilidad y latencia; definir explícitamente cuántas confirmaciones exige el motor. Elegir clave de partición y esquema (rango/hash/directorio) para evitar particiones calientes y sesgo de datos. Planificar reequilibrado y resharding al añadir o quitar nodos. Definir niveles de consistencia y quorum de lectura/escritura. Prever conmutación por fallo y recuperación del líder, incluyendo mitigación de split brain.
 
 Cuándo evitarla o reconsiderarla: conjuntos de datos pequeños que caben razonablemente en un único nodo; cargas dominadas por consultas globales que requieren JOINs entre particiones; o requisitos simultáneos de consistencia fuerte, baja latencia y alta disponibilidad que no puedan satisfacerse con el protocolo y la infraestructura disponibles. La consistencia fuerte no excluye por sí sola la replicación o el particionamiento, pero puede imponer costes de coordinación y latencia.
 
