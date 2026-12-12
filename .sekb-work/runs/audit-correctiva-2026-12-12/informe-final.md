@@ -21,7 +21,7 @@ El repositorio contiene actualmente:
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #654 pasó las comprobaciones de YAML (incluida la detección de claves duplicadas), referencias bibliográficas, consistencia del repositorio y auditoría estructural. Las últimas correcciones de contenido y documentación posteriores a esa ejecución activan una nueva ejecución CI; su resultado debe comprobarse antes de integrar la rama.
+La ejecución CI #669 pasó las comprobaciones de YAML (incluida la detección de claves duplicadas), referencias bibliográficas, consistencia del repositorio y auditoría estructural. Las últimas correcciones de contenido y documentación posteriores a esa ejecución activan una nueva ejecución CI; su resultado debe comprobarse antes de integrar la rama.
 
 ## 2. Alcance y trabajo realizado
 
