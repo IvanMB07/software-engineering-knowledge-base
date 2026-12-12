@@ -8,6 +8,7 @@ fuentes:
   - "[[ISTQB Foundation Level]]"
   - "[[Jest Documentation]]"
   - "[[Playwright Documentation]]"
+  - "[[Ham Vocke - The Practical Test Pyramid]]"
 ---
 
 
@@ -15,7 +16,7 @@ fuentes:
 
 ## Objetivo
 
-Verificar que el software funciona correctamente en tres escalas de granularidad: unidad individual (función o clase), colaboración entre componentes y flujo completo de usuario. El objetivo es detectar defectos pronto, reducir el riesgo de regresiones y aportar evidencia para desplegar con confianza.
+Verificar el comportamiento de unidades, las interacciones entre componentes y los recorridos completos de usuario. El objetivo es detectar defectos pronto, reducir el riesgo de regresiones y aportar evidencia para decisiones de entrega.
 
 ## Cuándo aplicarla
 
@@ -69,6 +70,7 @@ Una prueba de integración verifica que dos o más componentes colaboran correct
 **Ejemplo (JavaScript/TypeScript con base de datos real en contenedor):**
 
 ```javascript
+// En el setup del test, repositorioPedidos usa una base de datos desechable y aislada.
 test('guarda un pedido y lo recupera de la base de datos', async () => {
   const pedido = { clienteId: 1, items: [{ productoId: 42, cantidad: 2 }] };
   const pedidoId = await repositorioPedidos.guardar(pedido);
@@ -110,13 +112,13 @@ test('usuario completa una compra con cupón de descuento', async ({ page }) => 
 
 ### Estrategia combinada (pirámide de pruebas)
 
-| Capa | Cantidad | Velocidad | Confianza | Mantenimiento |
-|------|----------|-----------|-----------|---------------|
-| Unitarias | Muchas | Muy rápida | Media (isolada) | Bajo |
-| Integración | Medianas | Rápida | Alta (interfaces) | Medio |
-| E2E | Pocas | Lenta | Muy alta (flujo real) | Alto |
+| Capa | Cantidad orientativa | Velocidad relativa | Alcance de evidencia | Mantenimiento |
+|------|---------------------|-------------------|---------------------|---------------|
+| Unitarias | Muchas | Muy rápida | Comportamiento de una unidad aislada | Bajo por prueba, puede crecer con el volumen |
+| Integración | Intermedias | Media | Contratos y colaboración con dependencias | Medio |
+| E2E | Pocas y críticas | Lenta | Recorridos integrados desde la perspectiva del usuario | Alto |
 
-Regla práctica: escribir muchas pruebas unitarias para lógica interna, suficientes pruebas de integración para verificar contratos entre componentes, y pocas pruebas E2E solo para flujos críticos de negocio.
+Regla práctica orientativa, no proporción obligatoria: escribir pruebas de componente para la lógica interna, pruebas de integración para los límites relevantes y pruebas E2E para un conjunto reducido de flujos críticos. Ajustar la distribución a arquitectura, riesgos y coste de mantenimiento.
 
 ### Dobles de prueba en pruebas unitarias y de integración
 
@@ -130,11 +132,11 @@ Cuando una unidad depende de servicios externos (base de datos, API de pago, cor
 
 ## Señales de que funciona
 
-- Las pruebas unitarias se ejecutan en menos de unos segundos por cambio de código.
+- Las pruebas unitarias ofrecen feedback suficientemente rápido para ejecutarse con frecuencia; el límite temporal concreto es un objetivo del equipo, no un umbral universal.
 - Los fallos de una modificación pueden localizarse en las pruebas del componente afectado o en los contratos e integraciones que dependen de él.
 - Las pruebas E2E cubren los flujos críticos y fallan cuando esos flujos están realmente rotos.
 - El tiempo de ejecución del suite completo (unitarias + integración) permite ejecutarlo en cada pull request sin bloquear el flujo del equipo.
-- Un defecto encontrado en producción tiene una prueba correspondiente añadida al suite (regresión cubierta).
+- Los defectos reproducibles encontrados en producción se convierten, cuando es viable, en pruebas de regresión para reducir la posibilidad de repetición.
 
 ## Enlaces
 
