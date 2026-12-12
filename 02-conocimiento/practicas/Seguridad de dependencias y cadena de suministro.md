@@ -4,10 +4,10 @@ ambitos:
   - seguridad
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[OWASP Dependency-Check]]
-  - [[NIST SP 800-53]]
-  - [[SLSA Framework]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[OWASP Dependency-Check]]"
+  - "[[NIST SP 800-53]]"
+  - "[[SLSA Framework]]"
 ---
 
 
