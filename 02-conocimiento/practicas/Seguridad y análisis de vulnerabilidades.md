@@ -3,11 +3,14 @@ tipo: practice
 ambitos: [ia, seguridad]
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[Modelado de amenazas]]"
-  - "[[Seguridad de dependencias y cadena de suministro]]"
-  - "[[Validación de entradas]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[IEEE 1012 - Verificación y validación de software]]
+  - [[NIST SP 800-30]]
+  - [[NIST SP 800-53]]
+  - [[OWASP ZAP Documentation]]
+  - [[OWASP Input Validation Cheat Sheet]]
+  - [[OWASP Dependency-Check]]
+  - [[SLSA Framework]]
 ---
 
 # Seguridad y análisis de vulnerabilidades con IA
