@@ -49,7 +49,7 @@ Medir cómo se mueve el trabajo a través del sistema de entrega (métricas de f
 | **SPACE — Google Research** | Productividad de desarrolladores | Satisfacción y bienestar, desempeño, actividad, comunicación y colaboración, eficiencia y flujo. Evita reducir productividad a una sola métrica. https://queue.acm.org/detail.cfm?id=3454124 |
 | **OKRs / métricas de resultado (outcome)** | Gestión por objetivos | Objetivos cualitativos + resultados clave medibles (impacto, uso, satisfacción). |
 | **HEART — Google** | Experiencia de usuario | Happiness, Engagement, Adoption, Retention, Task success (métricas de resultado sobre el usuario). |
-| **ISO/IEC 25010:2023 (SQuaRE)** | Calidad de producto | Modelo de nueve características (adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety); sirve para definir objetivos y medidas contextualizadas, no es un catálogo universal de métricas. [[ISO-IEC 25010-2023 - Modelo de calidad del producto]] |
+| **ISO/IEC 25010:2023 (SQuaRE)** | Calidad de producto | Modelo de nueve características (adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety (seguridad operacional)); sirve para definir objetivos y medidas contextualizadas, no es un catálogo universal de métricas. [[ISO-IEC 25010-2023 - Modelo de calidad del producto]] |
 | **IEEE SWEBOK Guide v4.0** | Ingeniería de software | Áreas de medición y gestión de ingeniería de software; consultar la edición citada y el contexto de la métrica. [[SWEBOK Guide v4.0 - IEEE Computer Society]] |
 
 ### Ejemplo de aplicación
