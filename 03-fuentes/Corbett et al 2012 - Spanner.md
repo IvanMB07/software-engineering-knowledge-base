@@ -4,7 +4,7 @@ ambitos: [datos, distribuidos, arquitectura]
 estado: draft
 autor: "James C. Corbett et al."
 titulo: "Spanner: Google's Globally-Distributed Database"
-url: https://static.googleusercontent.com/media/research.google.com/en/us/archive/spanner-osdi2012.pdf
+url: https://www.usenix.org/conference/osdi12/technical-sessions/presentation/corbett
 anio_publicacion: 2012
 fecha_consulta: 2026-12-12
 tipo_fuente: conference-paper
