@@ -301,32 +301,57 @@ function Get-NormalizedNoteKey {
             [void]$builder.Append($character)
         }
     }
-    return ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
+    $normalized = ([regex]::Replace($builder.ToString().ToLowerInvariant(), '[^a-z0-9]+', '-')).Trim('-')
+    # Spanish conjunctions are often omitted in human-authored Obsidian slugs.
+    return ([regex]::Replace($normalized, '-y-', '-'))
 }
 
-# Index note basenames, frontmatter titles and H1 headings as valid targets.
+# Index note basenames, frontmatter titles, aliases and H1 headings as valid targets.
 $noteAliasIndex = @{}
 foreach ($markdownFile in $allMarkdown) {
     $aliases = [System.Collections.Generic.List[string]]::new()
     $aliases.Add($markdownFile.BaseName)
     $noteContent = Get-Content -LiteralPath $markdownFile.FullName -Raw
+
+    # Frontmatter title fields used by SEKB source records.
     if ($noteContent -match '(?m)^titulo:\s*(.+?)\s*$') {
         $aliases.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+    }
+    # Obsidian aliases: support both inline arrays and YAML block lists.
+    if ($noteContent -match '(?ms)^---\s*\r?\n(.*?)\r?\n---') {
+        $frontmatter = $matches[1]
+        if ($frontmatter -match '(?m)^aliases:\s*\[(.*?)\]\s*$') {
+            foreach ($alias in [regex]::Matches($matches[1], '(["''])(.*?)\1|([^,]+)')) {
+                $value = if ($alias.Groups[2].Success) { $alias.Groups[2].Value } else { $alias.Groups[3].Value }
+                if (-not [string]::IsNullOrWhiteSpace($value)) { $aliases.Add($value.Trim()) }
+            }
+        }
+        $insideAliases = $false
+        foreach ($line in ($frontmatter -split '\r?\n')) {
+            if ($line -match '^aliases:\s*$') { $insideAliases = $true; continue }
+            if ($insideAliases -and $line -match '^\s+-\s*(.+?)\s*$') {
+                $aliases.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+                continue
+            }
+            if ($insideAliases -and $line -notmatch '^\s') { $insideAliases = $false }
+        }
     }
     if ($noteContent -match '(?m)^#\s+(.+?)\s*$') {
         $aliases.Add($matches[1].Trim())
     }
-    foreach ($aliasValue in $aliases) {
+
+    foreach ($aliasValue in ($aliases | Select-Object -Unique)) {
         $key = Get-NormalizedNoteKey $aliasValue
+        if ([string]::IsNullOrWhiteSpace($key)) { continue }
         if (-not $noteAliasIndex.ContainsKey($key)) {
             $noteAliasIndex[$key] = [System.Collections.Generic.List[System.IO.FileInfo]]::new()
         }
-        if (-not ($noteAliasIndex[$key].FullName -contains $markdownFile.FullName)) {
+        $existingPaths = @($noteAliasIndex[$key] | ForEach-Object { $_.FullName })
+        if ($markdownFile.FullName -notin $existingPaths) {
             $noteAliasIndex[$key].Add($markdownFile)
         }
     }
 }
-
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     $sourcePath = Join-Path $root $relativePath
     if (-not (Test-Path -LiteralPath $sourcePath)) {
