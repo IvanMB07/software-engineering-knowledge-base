@@ -309,7 +309,38 @@ foreach ($markdownFile in $allMarkdown) {
     if (-not $frontmatterMatch.Success) { continue }
     $frontmatter = $frontmatterMatch.Groups[1].Value
     $scopeValues = [System.Collections.Generic.List[string]]::new()
-    if ($frontmatter -match '(?m)^ambitos:\s*\[(.*?)\]\s*$linkErrors = [System.Collections.Generic.List[string]]::new()
+    if ($frontmatter -match '(?m)^ambitos:\s*\[(.*?)\]\s*$') {
+        foreach ($scope in ($matches[1] -split ',')) {
+            $value = $scope.Trim().Trim([char]34).Trim([char]39)
+            if (-not [string]::IsNullOrWhiteSpace($value)) { $scopeValues.Add($value) }
+        }
+    } elseif ($frontmatter -match '(?m)^ambitos:\s*$') {
+        $insideScopes = $false
+        foreach ($line in ($frontmatter -split '\r?\n')) {
+            if ($line -match '^ambitos:\s*$') { $insideScopes = $true; continue }
+            if ($insideScopes -and $line -match '^\s+-\s*(.+?)\s*$') {
+                $scopeValues.Add($matches[1].Trim().Trim([char]34).Trim([char]39))
+                continue
+            }
+            if ($insideScopes -and $line -notmatch '^\s') { $insideScopes = $false }
+        }
+    }
+    foreach ($scope in $scopeValues) {
+        if ($scope -notin $allowedScopes) {
+            $metadataErrors.Add("Unknown ambito '$scope': $relative")
+        }
+    }
+}
+if ($encodingErrors.Count -gt 0) {
+    $encodingErrors | ForEach-Object { Write-Output ("ENCODING_ERROR" + [char]9 + $_) }
+    throw "Encoding validation found $($encodingErrors.Count) issue(s)."
+}
+if ($metadataErrors.Count -gt 0) {
+    $metadataErrors | ForEach-Object { Write-Output ("METADATA_ERROR" + [char]9 + $_) }
+    throw "Controlled vocabulary validation found $($metadataErrors.Count) issue(s)."
+}
+
+$linkErrors = [System.Collections.Generic.List[string]]::new()
 
 function Get-NormalizedNoteKey {
     param([string]$Name)
