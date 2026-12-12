@@ -15,7 +15,7 @@ fuentes:
 
 ## Qué es
 
-Un **lenguaje de programación** es un lenguaje formal compuesto por reglas sintácticas y semánticas que permite a un ser humano expresar instrucciones que una máquina pueda ejecutar. Actúa como intermediario entre el pensamiento del programador y la arquitectura del computador (procesador, memoria, instrucciones de bajo nivel).
+Un **lenguaje de programación** es un lenguaje formal con reglas sintácticas y semánticas para expresar algoritmos, datos y operaciones. Un compilador, intérprete o entorno de ejecución traduce o evalúa esas expresiones para que el sistema pueda ejecutarlas.
 
 Un **paradigma de programación** es un estilo o modelo fundamental de construcción de software: un conjunto de principios, técnicas y patrones que definen cómo se estructura el código, cómo se modelan los datos y el comportamiento, y cómo se componen las soluciones.
 
@@ -23,7 +23,7 @@ Un **paradigma de programación** es un estilo o modelo fundamental de construcc
 
 - Determina cómo se modela el problema y cómo se organiza el código (legibilidad, mantenibilidad, reutilización).
 - Influye en las herramientas disponibles (compiladores, intérpretes, IDEs, linters, gestores de paquetes).
-- Afecta al rendimiento, la concurrencia, la depuración y la facilidad de prueba del software.
+- Sus características, el compilador o intérprete y el runtime influyen en el rendimiento, la concurrencia, la depuración y la facilidad de prueba.
 - Es una decisión de ingeniería con efectos duraderos: cambiar de lenguaje o paradigma en medio de un proyecto es costoso.
 
 El SWEBOK Guide v4.0 sitúa los lenguajes y la construcción de software dentro del conocimiento básico de ingeniería del software, conectando la elección de lenguaje con el diseño, la construcción y la verificación del software.
@@ -37,7 +37,7 @@ El SWEBOK Guide v4.0 sitúa los lenguajes y la construcción de software dentro 
 | **Imperativo / procedural** | Describir el programa como una secuencia de instrucciones que modifican el estado. | Usar funciones para modularizar, evitar variables globales, limitar efectos secundarios, elegir nombres expresivos. | C, Pascal, BASIC, Go (en parte) |
 | **Orientado a objetos (OOP)** | Modelar el dominio como objetos con estado y comportamiento; encapsular datos. | Favorecer composición sobre herencia, aplicar SOLID, programar a interfaces no a implementaciones, encapsular estado. | Java, C#, C++, Python, Ruby |
 | **Funcional** | Calcular como evaluación de funciones matemáticas; inmutabilidad y funciones de primera clase. | Preferir inmutabilidad, funciones puras, recursión/iteración de orden superior, evitar efectos secundarios. | Haskell, Scala, Clojure, Elixir, F# |
-| **Declarativo** | Especificar qué resultado se desea, no cómo calcularlo paso a paso. | Separar lógica de control de la consulta, usar expresiones sobre sentencias, dejar la optimización al motor. | SQL, HTML, Prolog |
+| **Declarativo** | Especificar qué resultado se desea, no cómo calcularlo paso a paso. | Separar la intención de los detalles de ejecución y aprovechar el motor o sistema que interpreta la declaración. | SQL, Prolog |
 | **Orientado a aspectos** | Separar preocupaciones transversales (logging, seguridad, transacciones) de la lógica de negocio. | Aislar aspectos en módulos propios, usar tejido (weaving) explícito y documentado. | AspectJ |
 | **Lógico** | Programar como deducción sobre hechos y reglas. | Definir hechos y reglas claros, dejar la resolución al motor de inferencia. | Prolog |
 
@@ -47,7 +47,7 @@ El SWEBOK Guide v4.0 sitúa los lenguajes y la construcción de software dentro 
 - **Lenguajes orientados a objetos:** Java (empresa, Android), C# (.NET), C++ (sistemas de alto rendimiento), Python (generalista, datos, IA).
 - **Lenguajes funcionales:** Haskell (pureza académica), Scala (JVM, datos, concurrency), Elixir (Erlang VM, sistemas distribuidos), F# (.NET).
 - **Lenguajes de scripting/dinámicos:** JavaScript/TypeScript (web), Python, Ruby, PHP.
-- **Lenguajes de consulta declarativos:** SQL (relacionales).
+- **Lenguajes de consulta declarativos:** SQL (relacionales). HTML es un lenguaje de marcado, no un lenguaje de programación general.
 - **Tipado estático vs dinámico:** TypeScript sobre JavaScript, Kotlin sobre Java, Python con type hints.
 
 **Herramientas del ecosistema de lenguaje:** compiladores (gcc, clang, javac, dotnet), intérpretes (CPython, Node.js), gestores de paquetes (npm, pip, Maven, NuGet, Cargo), linters y formateadores (ESLint, Prettier, black, gofmt), IDEs (IntelliJ, VS Code, Eclipse).
