@@ -3,7 +3,8 @@ tipo: methodology
 ambitos:
   - gestion
   - metodologias
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[Cohn - User Stories Applied (2004)]]"
