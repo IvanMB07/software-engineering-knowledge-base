@@ -6,8 +6,8 @@ fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
   - "[[DORA Four Key Metrics]]"
   - "[[SPACE Framework - Google]]"
-  - "[[ISO/IEC 25010 - Calidad de software (SQuaRE)]]"
-  - "[[IEEE SWEBOK - MediciÃ³n de ingenierÃ­a de software]]"
+  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
 
