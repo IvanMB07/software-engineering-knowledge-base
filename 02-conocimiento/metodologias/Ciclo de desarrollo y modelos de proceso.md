@@ -10,6 +10,7 @@ fuentes:
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[PMBOK Guide Eighth Edition - PMI]]"
 ---
 
 # Ciclo de desarrollo y modelos de proceso
@@ -25,17 +26,17 @@ Un **ciclo de desarrollo de software** es la secuencia de actividades que lleva 
 Es importante porque:
 
 - Define **quién hace qué, cuándo y con qué criterios de entrada/salida**, reduciendo improvisación y trabajo duplicado.
-- Establece **puntos de control (gates)** donde se verifica calidad, alcance y riesgos antes de avanzar.
+- Puede definir **puntos de control (gates)** donde se revisan calidad, alcance y riesgos antes de avanzar; no todos los enfoques ágiles requieren gates formales.
 - Permite **adaptar el rigor al contexto**: un sistema médico crítico no se construye igual que un MVP de consumidor.
 - Proporciona un **lenguaje común** entre equipo, stakeholders, auditores y proveedores, clave para trazabilidad y cumplimiento (ISO/IEC 12207, IEEE 1074, CMMI).
 
-Sin un modelo de proceso explícito, los proyectos caen en caos, *scope creep*, entregas tardías y calidad impredecible ([[SWEBOK Guide v4.0 - IEEE Computer Society]], [[ISO-IEC 12207 - Ciclo de vida del software]]).
+Sin un modelo de proceso suficientemente explícito, el equipo puede perder visibilidad sobre responsabilidades, criterios y dependencias; el grado de formalización debe adaptarse al contexto ([[SWEBOK Guide v4.0 - IEEE Computer Society]], [[ISO-IEC 12207 - Ciclo de vida del software]]).
 
 El alcance abarca la elección del modelo de ciclo de vida, su documentación en el *Software Development Plan (SDP)* o *Team Working Agreement*, la definición de criterios de entrada y salida por fase, y la mejora continua del proceso.
 
 ## Principios
 
-1. **Definir antes de ejecutar**: elegir el modelo de ciclo de vida y documentarlo en el *SDP* o *Team Working Agreement* antes de escribir código ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
+1. **Acordar cómo se trabajará**: seleccionar y documentar el modelo de ciclo de vida y los acuerdos de equipo necesarios antes de iniciar las actividades; el artefacto y su profundidad dependen del proyecto ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
 2. **Adaptar al riesgo y contexto** (*tailoring*): la profundidad de cada proceso es proporcional al riesgo del proyecto ([[ISO-IEC 12207 - Ciclo de vida del software]]).
 3. **Criterios de entrada y salida explícitos**: cada fase tiene *entry criteria* y *exit criteria* (Definition of Ready / Definition of Done) que ayudan a evaluar si existen condiciones suficientes para avanzar ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
 4. **Retroalimentación y mejora continua**: inspeccionar el proceso y adaptarlo (retrospectivas, gate reviews, *process improvement* en CMMI).
@@ -45,7 +46,7 @@ El alcance abarca la elección del modelo de ciclo de vida, su documentación en
 
 | Modelo | Tipo | Secuencia | Cuándo aplicar | Referencia |
 |--------|------|-----------|----------------|------------|
-| **Cascada (Waterfall)** | Predictivo | Lineal, fases sin solapamiento | Requisitos estables, regulado, bajo cambio | [[IEEE 1074 - Procesos de ciclo de vida del software]], [[ISO-IEC 12207 - Ciclo de vida del software]] |
+| **Cascada (Waterfall)** | Predictivo | Fases principalmente secuenciales, con revisiones y posibles retornos | Requisitos relativamente estables y cambios controlados | [[IEEE 1074 - Procesos de ciclo de vida del software]], [[ISO-IEC 12207 - Ciclo de vida del software]] |
 | **V-Modelo** | Predictivo | Línea en V: verificación y validación paralelas a desarrollo | Sistemas críticos, seguridad, alta calidad requerida | [[IEEE 1074 - Procesos de ciclo de vida del software]] |
 | **Espiral** | Iterativo + riesgo | Ciclos repetidos con análisis de riesgo en cada uno | Proyectos grandes, alto riesgo, prototipado | [[SWEBOK Guide v4.0 - IEEE Computer Society]] |
 | **Iterativo/Incremental** | Iterativo | Ciclos que entregan funcionalidad parcial creciente | Requisitos parcialmente conocidos | [[SWEBOK Guide v4.0 - IEEE Computer Society]] |
@@ -79,7 +80,7 @@ Una startup de tecnología financiera necesita lanzar una app de pagos móvil en
 
 - **Planeación**: redacta un *Team Working Agreement* de dos páginas (sprints de 2 semanas; *Definition of Ready*: historia INVEST con criterios de aceptación; *Definition of Done*: código revisado, pruebas aprobadas y desplegado a *staging*).
 - **Ejecución**: 5 sprints; el *Product Backlog* se prioriza cada viernes; en el *Sprint Review* del mes 1 los stakeholders detectan una falla de seguridad en el flujo de pago y se corrige antes de construir el resto sobre ella.
-- **Resultado**: MVP entregado en 11 semanas con 4 releases incrementales; 0 defectos críticos en producción en el primer mes; el equipo sabe quién hace qué y cuándo.
+- **Resultado ilustrativo**: el escenario plantea un MVP en 11 semanas y cuatro releases incrementales; las cifras de defectos y plazo son supuestos del ejemplo, no resultados empíricos ni objetivos universales.
 
 *Contraste*: si el producto fuera software de un dispositivo médico regulado, el mismo equipo elegiría el **V-Modelo** con verificación y validación paralelas y documentación de cumplimiento upfront, aceptando mayor rigidez a cambio de trazabilidad regulatoria.
 
