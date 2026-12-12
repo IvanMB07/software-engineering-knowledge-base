@@ -4,9 +4,9 @@ ambitos:
   - fundamentos
 estado: draft
 fuentes:
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[IEEE 1471 - Arquitectura de sistemas]]
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 1471 - Arquitectura de sistemas]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
 
