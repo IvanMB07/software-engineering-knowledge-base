@@ -1,14 +1,19 @@
 ---
 tipo: source
-ambitos: [fundamentos, arquitectura, herramientas]
+ambitos: [devops, testing, operaciones]
 estado: draft
 autor: "Jez Humble y David Farley"
-titulo: "Continuous Delivery"
-tipo_fuente: book
+titulo: "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
+editorial: "Addison-Wesley Professional"
+fecha_publicacion: 2010
+isbn: "9780321601919"
+url: https://www.informit.com/store/continuous-delivery-reliable-software-releases-through-9780321601919
+tipo_fuente: libro
 aliases:
+  - "Continuous Delivery"
   - "Continuous Delivery - Jez Humble y David Farley"
 ---
 
-# Continuous Delivery
+# Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation
 
-Referencia bibliográfica identificada en la documentación del repositorio. La ficha conserva los datos bibliográficos disponibles; los detalles editoriales y la paginación quedan pendientes de completar con una fuente primaria.
+Primera edición de la obra de Jez Humble y David Farley, publicada por Addison-Wesley Professional en julio de 2010. ISBN-13: 9780321601919. Existe una segunda edición posterior; las referencias derivadas deben especificar la edición utilizada para evitar mezclar contenido y paginación.
