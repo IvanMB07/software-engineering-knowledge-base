@@ -12,11 +12,11 @@ fuentes:
 
 ## Qué es
 
-La validación de entradas es el proceso de asegurar que los datos entrantes a un sistema de software cumplan con los formatos, rangos, tipos y restricciones esperados antes de ser procesados por la lógica del aplicación. Es una medida de robustez y seguridad que reduce la entrada de datos inesperados y complementa controles específicos frente a ataques. No sustituye autorización, codificación de salida, parametrización de consultas, límites de recursos ni controles de ejecución.
+La validación de entradas comprueba que los datos recibidos por un sistema cumplen los formatos, rangos, tipos y restricciones esperados antes de que la aplicación los procese. Es una medida de robustez y seguridad que reduce la entrada de datos inesperados y complementa controles específicos frente a ataques. No sustituye autorización, codificación de salida, parametrización de consultas, límites de recursos ni controles de ejecución.
 
 ## Objetivo
 
-El objetivo principal es rechazar datos malformados, maliciosos o inesperados en los límites del sistema, evitando que lleguen a la lógica de negocio, bases de datos o sistemas externos. Una validación adecuada protege contra inyecciones, corrupción de datos, denial of service y comportamientos inesperados.
+El objetivo principal es rechazar o gestionar datos malformados e inesperados en los límites del sistema y reducir el riesgo de que afecten a la lógica de negocio, bases de datos o servicios externos. La validación es un control complementario: las inyecciones, XSS, path traversal y agotamiento de recursos requieren además controles específicos como consultas parametrizadas, codificación contextual, canonicalización, cuotas y límites de tasa.
 
 ## Tipos de Validación
 
