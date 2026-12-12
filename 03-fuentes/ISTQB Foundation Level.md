@@ -6,6 +6,8 @@ autor: "ISTQB"
 titulo: "ISTQB Foundation Level"
 url: https://www.istqb.org/certifications/certified-tester-foundation-level
 tipo_fuente: certification
+aliases:
+  - "ISTQB Foundation Level"
 ---
 
 # ISTQB Foundation Level
