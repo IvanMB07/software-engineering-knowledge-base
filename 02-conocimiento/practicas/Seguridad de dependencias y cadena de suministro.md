@@ -11,6 +11,7 @@ fuentes:
   - "[[NIST SP 800-218 - Secure Software Development Framework]]"
   - "[[SPDX Specification 3.0.1]]"
   - "[[ISO-IEC 5962-2026 - SPDX Specification V3.0]]"
+  - "[[GitHub Actions - Secure Use and Dependency Review]]"
 ---
 
 
