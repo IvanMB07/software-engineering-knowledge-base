@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [operaciones, gestion, devops]
+ambitos: [devops, gestion, devops]
 estado: draft
 autor: "Beyer, B., Jones, C., Petoff, J., Murphy, N."
 titulo: "Site Reliability Engineering — Chapter: Postmortem Culture"
