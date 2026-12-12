@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [herramientas, tecnologias]
+ambitos: [testing, herramientas]
 estado: draft
 autor: "Jest"
 titulo: "Jest Documentation"
@@ -11,4 +11,4 @@ tipo_fuente: documentacion
 
 # Jest Documentation
 
-Documentación oficial de Jest. Fuente de referencia para el uso, configuración y operación de la herramienta.
+Documentación oficial de Jest. Esta ficha identifica la documentación primaria del framework de pruebas; las afirmaciones técnicas derivadas deben enlazar a páginas concretas y verificarse contra la versión consultada.
