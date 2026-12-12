@@ -11,6 +11,8 @@ fuentes:
   - [[ISO-IEC 12207 - Ciclo de vida del software]]
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[CMMI v2.0 - Marco de madurez]]
+aliases:
+  - "Metodologías ágiles vs predictivas"
 ---
 
 # Ágil, Scrum, Kanban y cuándo aplican
