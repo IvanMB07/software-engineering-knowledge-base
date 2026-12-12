@@ -4,7 +4,7 @@ ambitos: [herramientas, devops]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
   - "[[GitHub Actions Documentation]]"
   - "[[GitLab CI-CD Documentation]]"
@@ -65,8 +65,6 @@ on:
 
 permissions:
   contents: read
-  packages: write
-  id-token: write
 
 env:
   REGISTRY: ghcr.io
@@ -91,7 +89,7 @@ jobs:
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - uses: docker/setup-buildx-action@<SHA_COMPLETO_VERIFICADO>
       - uses: docker/login-action@<SHA_COMPLETO_VERIFICADO>
         with:
@@ -108,6 +106,10 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
+    environment: staging
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       # Autenticar antes con Azure mediante OIDC/workload identity.
@@ -116,6 +118,10 @@ jobs:
           client-id: ${{ secrets.AZURE_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - uses: azure/aks-set-context@<SHA_COMPLETO_VERIFICADO>
+        with:
+          resource-group: ${{ secrets.AKS_RESOURCE_GROUP }}
+          cluster-name: ${{ secrets.AKS_CLUSTER_NAME }}
       - uses: azure/k8s-deploy@<SHA_COMPLETO_VERIFICADO>
         with:
           namespace: staging
