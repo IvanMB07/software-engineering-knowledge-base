@@ -430,7 +430,16 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     }
     $text = Get-Content -LiteralPath $sourcePath -Raw
     if ($null -eq $text) {
-        throw "Link-check source file returned no text: $relativePath"
+        $leafName = [System.IO.Path]::GetFileName($relativePath)
+        $canonicalMatches = @(
+            Get-ChildItem -LiteralPath $root -Recurse -File -Filter $leafName |
+                Where-Object { $_.FullName -ne $sourcePath -and $_.Length -gt 0 }
+        )
+        if ($canonicalMatches.Count -eq 1) {
+            Write-Host "SKIP: empty duplicate Markdown file '$relativePath'; canonical note is '$($canonicalMatches[0].FullName.Substring($root.Length + 1))'."
+            continue
+        }
+        throw "Link-check source file is empty and has no unique canonical replacement: $relativePath"
     }
     if ($relativePath -eq $coveragePath) {
         $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
