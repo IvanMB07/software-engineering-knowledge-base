@@ -15,7 +15,7 @@ fuentes:
 
 ## Objetivo
 
-Verificar que el software funciona correctamente en tres escalas de granularidad: unidad individual (función o clase), colaboración entre componentes y flujo completo de usuario. El objetivo es detectar defectos temprano, garantizar que los cambios no introduzcan regresiones y proporcionar confianza para desplegar con frecuencia.
+Verificar que el software funciona correctamente en tres escalas de granularidad: unidad individual (función o clase), colaboración entre componentes y flujo completo de usuario. El objetivo es detectar defectos pronto, reducir el riesgo de regresiones y aportar evidencia para desplegar con confianza.
 
 ## Cuándo aplicarla
 
@@ -31,7 +31,7 @@ Una prueba unitaria verifica una unidad de código aislada de sus dependencias.
 
 **Características:**
 - Ejecuta en milisegundos.
-- No toca red, sistema de archivos ni base de datos reales.
+- Evita dependencias externas no controladas; cuando necesita interactuar con infraestructura, utiliza dobles o recursos aislados y reproducibles.
 - Usa dobles de prueba (stubs, mocks, fakes) para reemplazar dependencias externas.
 - Cada prueba debe expresar un comportamiento o escenario identificable y contener aserciones relevantes; pueden agruparse varias comprobaciones cuando forman parte de un mismo contrato.
 - Independiente: el orden de ejecución no afecta el resultado.
