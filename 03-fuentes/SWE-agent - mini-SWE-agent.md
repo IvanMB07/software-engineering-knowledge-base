@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [desarrollo]
+ambitos: [ia]
 estado: draft
 autor: "SWE-agent research team"
 titulo: "mini-SWE-agent"
