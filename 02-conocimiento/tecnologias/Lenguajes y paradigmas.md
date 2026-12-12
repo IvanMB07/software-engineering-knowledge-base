@@ -24,7 +24,7 @@ Un **paradigma de programación** es un estilo o modelo fundamental de construcc
 - Determina cómo se modela el problema y cómo se organiza el código (legibilidad, mantenibilidad, reutilización).
 - Influye en las herramientas disponibles (compiladores, intérpretes, IDEs, linters, gestores de paquetes).
 - Sus características, el compilador o intérprete y el runtime influyen en el rendimiento, la concurrencia, la depuración y la facilidad de prueba.
-- Es una decisión de ingeniería con efectos duraderos: cambiar de lenguaje o paradigma en medio de un proyecto es costoso.
+- Es una decisión de ingeniería con efectos duraderos: cambiar de lenguaje o paradigma en medio de un proyecto puede resultar costoso y requiere evaluar migración, compatibilidad, formación y mantenimiento.
 
 El SWEBOK Guide v4.0 sitúa los lenguajes y la construcción de software dentro del conocimiento básico de ingeniería del software, conectando la elección de lenguaje con el diseño, la construcción y la verificación del software.
 
@@ -46,7 +46,7 @@ El SWEBOK Guide v4.0 sitúa los lenguajes y la construcción de software dentro 
 - **Lenguajes imperativos/procedurales:** C (sistemas, embebido), Go (servidores, cloud-native).
 - **Lenguajes orientados a objetos:** Java (empresa, Android), C# (.NET), C++ (sistemas de alto rendimiento), Python (generalista, datos, IA).
 - **Lenguajes funcionales:** Haskell (pureza académica), Scala (JVM, datos, concurrency), Elixir (Erlang VM, sistemas distribuidos), F# (.NET).
-- **Lenguajes de scripting/dinámicos:** JavaScript/TypeScript (web), Python, Ruby, PHP.
+- **Lenguajes de scripting/dinámicos:** JavaScript, Python, Ruby y PHP. TypeScript añade un sistema de tipos estático gradual sobre JavaScript.
 - **Lenguajes de consulta declarativos:** SQL (relacionales). HTML es un lenguaje de marcado, no un lenguaje de programación general.
 - **Tipado estático vs dinámico:** TypeScript añade tipado estático gradual a JavaScript; Kotlin y Java son lenguajes estáticamente tipados del ecosistema JVM; Python permite anotaciones de tipos y análisis estático opcional.
 
