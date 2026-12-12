@@ -20,8 +20,8 @@ function Assert-NotContains {
 # Coverage is presence/integration, not editorial approval.
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 |'
 Assert-Contains '00-inicio/Plan de trabajo y seguimiento.md' '| **4** | Arquitectura de software | 🔄 En progreso | 10/10 |'
-Assert-Contains 'README.md' 'Block 4 (Software architecture) has all 10 of 10 topics documented and linked'
-Assert-Contains 'README.es.md' 'tiene documentados y enlazados sus 10 subtemas'
+Assert-Contains 'README.md' 'Blocks 3 and 4 each have all 10 topics integrated'
+Assert-Contains 'README.es.md' 'Los bloques 3 y 4 tienen integrados sus 10 subtemas cada uno'
 
 # All versioned OpenCode agent definitions must be valid JSON.
 $agentFiles = Get-ChildItem (Join-Path $root '.opencode/agents') -Filter '*.json' -File
