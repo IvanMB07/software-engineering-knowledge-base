@@ -9,7 +9,7 @@ fuentes:
   - [[Fowler, M. - Continuous Integration y Feature Branching]]
   - [[Forsgren, Humble, Kim - Accelerate: The Science of Lean Software and DevOps]]
   - [[Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube]]
-  - [[OWASP Dependency-Check / npm audit]]
+  - [[OWASP Dependency-Check]]
   - [[12-Factor App]]
 aliases:
   - "Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
