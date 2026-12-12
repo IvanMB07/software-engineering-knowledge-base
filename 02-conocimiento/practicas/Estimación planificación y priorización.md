@@ -53,14 +53,14 @@ Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de comp
 - **Release Planning**: definir alcance y fecha de release con margen; comunicar alcance variable, fecha fija o viceversa.
 - **PI Planning (SAFe)**: alinear múltiples equipos en un *Program Increment* de 8-12 semanas.
 - **Rolling wave**: planificar con detalle el corto plazo y a alto nivel el largo plazo ([[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
-- **Definition of Ready**: un ítem solo entra al sprint si cumple criterios mínimos (INVEST, ACs claros, estimado).
+- **Definition of Ready (opcional):** acuerdo de equipo para decidir cuándo un ítem está suficientemente preparado (por ejemplo, INVEST, criterios de aceptación y dependencias identificadas); no es un artefacto prescrito por Scrum.
 
 ### Mejores prácticas de priorización
 
 - **WSJF**: `Cost of Delay relativo / tamaño o duración relativa del trabajo`. En SAFe, el Cost of Delay considera valor de usuario/negocio, criticidad temporal y reducción de riesgo u oportunidad habilitada. Mayor puntuación relativa implica mayor prioridad dentro del backlog evaluado ([[SAFe - Weighted Shortest Job First]]).
-- **MoSCoW**: Must / Should / Could / Won't have. Técnica de priorización para acordar alcance y releases; documentar quién decide y qué significa cada categoría..
+- **MoSCoW**: Must / Should / Could / Won't have. Técnica de priorización para acordar alcance y releases; documentar quién decide y qué significa cada categoría.
 - **Kano**: clasificar atributos según su relación con la satisfacción del cliente (básicos, de desempeño y atractivos); requiere investigación con usuarios y no sustituye la priorización económica.
-- **Cost of Delay**: `CoD = coste de no tener la feature por unidad de tiempo × tiempo de retraso`; prioridad = CoD / duración.
+- **Cost of Delay**: estimación del coste de retrasar una entrega durante un periodo definido. La fórmula simplificada `coste por unidad de tiempo × retraso` es una aproximación; WSJF utiliza una puntuación relativa de Cost of Delay dividida por tamaño o duración relativa.
 - **Matriz Valor vs Esfuerzo**: quick wins (alto valor, bajo esfuerzo) primero; evitar bajo valor, alto esfuerzo.
 
 ### Técnicas y marcos relevantes
@@ -98,7 +98,7 @@ Antes de estimar "Integración con pasarela de pagos" (13 SP), el equipo acuerda
 
 El *Product Owner* calcula WSJF:
 
-| Historia | Valor negocio | Reducción riesgo | Habilitación | Tamaño (SP) | WSJF |
+| Historia | Valor usuario/negocio | Criticidad temporal | Reducción de riesgo / oportunidad habilitada | Tamaño (SP) | WSJF |
 |----------|---------------|------------------|--------------|-------------|------|
 | Generar PDF | 8 | 3 | 2 | 5 | 2.6 |
 | Enviar email | 7 | 2 | 1 | 3 | 3.3 |
@@ -110,14 +110,14 @@ Orden por WSJF: Enviar email (3.3) → Pasarela pagos (2.75) → Generar PDF (2.
 
 **Paso 3: Planificación** (4 sprints)
 
-Capacidad del equipo: ~40 SP por sprint (velocidad histórica).
+Capacidad ilustrativa del equipo: ~16 SP por sprint (velocidad histórica del propio equipo).
 
 | Sprint | Contenido (SP) | Objetivo |
 |--------|----------------|----------|
-| Sprint 1 | Enviar email (3) + Generar PDF (5) + parte Pasarela (8) = 16 | Base de facturación |
-| Sprint 2 | Pasarela pagos (resto 8) + Recordatorio (8) = 16 | Cobro y recordatorios |
-| Sprint 3 | Historial (5) + pruebas integración (8) + buffer (3) = 16 | Consolidación |
-| Sprint 4 | Buffer, pruebas UAT, despliegue a producción = 16 | Release para feria |
+| Sprint 1 | Enviar email (3) + Generar PDF (5) + spike de pasarela (time-box de 2 días, no estimado en SP) = 8 SP; reservar capacidad restante | Base de facturación y reducción de incertidumbre |
+| Sprint 2 | Pasarela de pagos (8) + Recordatorio (8) = 16 SP | Cobro y recordatorios |
+| Sprint 3 | Historial (5) + pruebas de integración (8) + buffer (3) = 16 SP | Consolidación |
+| Sprint 4 | UAT, estabilización y despliegue; completar el trabajo restante priorizado hasta la capacidad disponible | Release para feria |
 
 Resultado: el scope más valioso (pagos + email + PDF) se entrega en los primeros 2 sprints, dejando margen para imprevistos en los últimos 2.
 
@@ -125,8 +125,8 @@ Resultado: el scope más valioso (pagos + email + PDF) se entrega en los primero
 
 - Los compromisos de alcance y fecha se basan en estimaciones del equipo y velocidad histórica, no en deseos.
 - Las estimaciones usan unidades relativas (Story Points) y no se convierten directamente a horas.
-- El backlog está priorizado por valor (WSJF/MoSCoW/Cost of Delay), no por criterios subjetivos.
-- Existe *Definition of Ready* y los ítems entran al sprint solo si cumplen criterios mínimos.
+- El backlog está priorizado mediante criterios explícitos (WSJF/MoSCoW/Cost of Delay) y decisiones transparentes, no por una puntuación automática sin contexto.
+- Si el equipo utiliza *Definition of Ready*, los ítems entran al sprint cuando cumplen los criterios acordados; no se presenta como requisito de Scrum.
 - La velocidad real del equipo se usa para proyectar sprints futuros y se re-estima/re-prioriza continuamente.
 - Hay margen de contingencia y *rolling wave* para la incertidumbre de largo plazo.
 
