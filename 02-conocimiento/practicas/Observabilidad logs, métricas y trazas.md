@@ -8,7 +8,7 @@ fuentes:
   - "[[Google SRE Book - Monitoring]]"
   - "[[The Four Golden Signals - SRE]]"
 aliases:
-  - "Observabilidad: logs, mÃ©tricas y trazas"
+  - "Observabilidad: logs, métricas y trazas"
 ---
 
 
