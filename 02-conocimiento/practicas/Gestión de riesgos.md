@@ -6,8 +6,8 @@ fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[ISO 31000-2018 - Gestión del riesgo]]"
   - "[[NIST SP 800-30]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 aliases:
   - "Gestión de riesgos en proyectos de software"
@@ -36,7 +36,7 @@ Gestionar de forma sistemática los eventos inciertos que pueden afectar los obj
 4. **Asigna un propietario y umbrales a cada riesgo.** Cada riesgo tiene un responsable y triggers (indicadores) que disparan la respuesta cuando se activan.
 5. **Define estrategias de respuesta.** Para amenazas: evitar, mitigar, transferir (seguros, subcontratación) o aceptar; para oportunidades: explotar, compartir, mejorar o aceptar. Escala/agudiza al nivel superior cuando supera la autoridad del equipo.
 6. **Prepara planes de contingencia y fallback.** Qué hacer si el riesgo se materializa, aprobado con antelación.
-7. **Aplica un enfoque basado en riesgo.** La profundidad de cada proceso es proporcional al riesgo del proyecto; evita burocracia innecesaria en proyectos de bajo riesgo (ISO/IEC 12207).
+7. **Aplica un enfoque basado en riesgo.** La profundidad de cada proceso es proporcional al riesgo del proyecto; evita burocracia innecesaria en proyectos de bajo riesgo (ISO/IEC/IEEE 12207:2026).
 8. **Monitoriza y revisa constantemente.** Revisa riesgos en planificación, daily, revisión de sprint y retrospectiva; cierra los que ya no aplican y abre los nuevos.
 9. **Ordena el trabajo considerando la exposición al riesgo.** Puedes utilizar un backlog ajustado por riesgo y, en contextos SAFe, la categorización ROAM (Resolved, Owned, Accepted, Mitigated) como mecanismo de seguimiento. ROAM no sustituye el análisis, la respuesta ni la aceptación formal del riesgo.
 
@@ -44,9 +44,9 @@ Gestionar de forma sistemática los eventos inciertos que pueden afectar los obj
 
 - **PMBOK Guide, 8.ª edición (PMI, 2025):** edición publicada más reciente según el catálogo oficial consultado; incluye siete dominios de desempeño, entre ellos riesgo, y enfatiza la adaptación al contexto. La séptima edición (2021) es una referencia histórica útil para su principio de riesgo y el dominio de incertidumbre, pero no debe presentarse como la edición actual. Fuente: `03-fuentes/PMBOK - Guía de los fundamentos para la dirección de proyectos.md`.
 - **PMBOK 6.ª edición (PMI, 2017, histórica):** describe siete procesos de gestión de riesgos del proyecto. Mantener esta referencia solo cuando se explique ese modelo de procesos histórico, no como estructura vigente de la guía.
-- **ISO/IEC 12207:** procesos del ciclo de vida que incluyen actividades de gestión del riesgo; adaptar el alcance y las evidencias a la edición citada. Fuente: `03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md`.
+- **ISO/IEC/IEEE 12207:2026:** procesos del ciclo de vida que incluyen actividades de gestión del riesgo; adaptar el alcance y las evidencias a la edición citada. Fuente: `03-fuentes/ISO-IEC-IEEE 12207-2026.md`.
 - **ISO 31000:2018 (ISO):** principios, marco y directrices para integrar la gestión del riesgo en la gobernanza y las actividades de la organización. Es una guía no certificable por sí misma; consultar el estado de revisión antes de citarla como edición vigente. Fuente: `03-fuentes/ISO 31000-2018 - Gestión del riesgo.md`.
-- **CMMI v2.0:** área de práctica RSKM (Risk Management), niveles de capacidad 2-3. Fuente: `03-fuentes/CMMI v2.0 - Marco de madurez.md`.
+- **CMMI v3.0:** utilizar el área de práctica de gestión de riesgos y oportunidades según el dominio y la vista aplicables; no trasladar automáticamente las etiquetas y niveles de capacidad de CMMI v2.0. Fuente: `03-fuentes/CMMI v3.0 - Marco de madurez.md`.
 - **SWEBOK Guide v4.0 (IEEE):** KA Software Engineering Management — gestión de riesgos del proyecto (identificación, análisis, control, monitoreo). Fuente: `03-fuentes/SWEBOK Guide v4.0 - IEEE Computer Society.md`.
 - **Cynefin (Snowden, 2002):** clasifica el contexto (obvio, complicado, complejo, caótico, desorden) para decidir cómo gestionar la incertidumbre y el riesgo.
 - **Pre-mortem (Klein, 2007):** ejercicio de "imagina que el proyecto fracasó, ¿qué lo causó?" para identificar riesgos antes de empezar.
@@ -77,6 +77,6 @@ El registro se revisa en cada planificación de sprint. Tras el *spike* de cumpl
 - [[MOC - Gestión y Procesos]]
 - [[Estimación, planificación y priorización]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[ISO-IEC-IEEE 12207-2026]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
