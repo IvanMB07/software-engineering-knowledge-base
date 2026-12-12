@@ -36,7 +36,7 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 
 ### Mejores Prácticas Docker
 
-1. **Imágenes base oficiales y mantenidas**: `node:20-alpine`, no `node:latest`
+1. **Imágenes base oficiales y mantenidas**: `node:<LTS-major>-alpine` con versión y digest fijados; evitar etiquetas flotantes como `latest` en builds reproducibles.
 2. **Imágenes slim/distroless**: Menos superficie de ataque, menos vulnerabilidades
 3. **Usuario no root**: `USER node` en lugar de ejecutar como root
 4. **Multi-stage builds**: Separar etapas de build y runtime para reducir tamaño final
