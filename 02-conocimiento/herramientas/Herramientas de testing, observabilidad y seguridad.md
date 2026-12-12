@@ -3,17 +3,17 @@ tipo: tool
 ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[OWASP ZAP Documentation]]
-  - [[OpenTelemetry Documentation]]
-  - [[Prometheus Documentation]]
-  - [[Grafana Documentation]]
-  - [[Jest Documentation]]
-  - [[Playwright Documentation]]
-  - [[HashiCorp Vault Documentation]]
-  - [[Snyk Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[OWASP ZAP Documentation]]"
+  - "[[OpenTelemetry Documentation]]"
+  - "[[Prometheus Documentation]]"
+  - "[[Grafana Documentation]]"
+  - "[[Jest Documentation]]"
+  - "[[Playwright Documentation]]"
+  - "[[HashiCorp Vault Documentation]]"
+  - "[[Snyk Documentation]]"
 ---
 
 
