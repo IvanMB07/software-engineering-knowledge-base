@@ -4,7 +4,6 @@ ambitos: [calidad, fundamentos]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[ISO-IEC 25019-2023 - Modelo de calidad en uso]]"
 aliases:
@@ -41,12 +40,12 @@ Cada característica se descompone en subcaracterísticas que pueden especificar
 
 ### Calidad de producto y calidad en uso
 
-ISO/IEC 25010:2023 define el modelo de calidad del producto software mediante nueve características. La calidad en uso se trata en un modelo separado, ISO/IEC 25019:2023, que evalúa la calidad cuando un producto o sistema se utiliza en un contexto de uso especificado.
+ISO/IEC 25010:2023 define el modelo de calidad del producto software mediante nueve características. La calidad en uso se trata en un modelo separado, ISO/IEC 25019:2023, que define tres características de calidad en uso: beneficialness, freedom from risk y acceptability, con subcaracterísticas propias para evaluar el producto o sistema en un contexto especificado.
 
 | Modelo | Norma | Qué evalúa |
 |--------|-------|-----------|
 | **Calidad de producto** | ISO/IEC 25010:2023 | Propiedades del producto software, como adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety. |
-| **Calidad en uso** | ISO/IEC 25019:2023 | Resultados y características de calidad que experimentan los stakeholders al utilizar el producto en un contexto de uso especificado. |
+| **Calidad en uso** | ISO/IEC 25019:2023 | Tres características: beneficialness (incluye usabilidad, accesibilidad y adecuación), freedom from risk y acceptability (incluye experiencia, confianza y cumplimiento). |
 
 Un producto puede presentar buenas propiedades internas y, aun así, ofrecer una experiencia deficiente o no adaptarse al contexto real. Ambos modelos son complementarios, pero no deben atribuirse a la misma edición de ISO/IEC 25010.
 
@@ -106,12 +105,10 @@ flowchart TD
         F9[Safety]
     end
 
-    subgraph CalidadUso[Calidad en uso]
-        U1[Eficacia]
-        U2[Productividad]
-        U3[Satisfacción]
-        U4[Libertad de riesgo]
-        U5[Cobertura del contexto]
+    subgraph CalidadUso[Calidad en uso<br/>ISO/IEC 25019:2023]
+        U1[Beneficialness<br/>usabilidad, accesibilidad, adecuación]
+        U2[Freedom from risk]
+        U3[Acceptability<br/>experiencia, confianza, cumplimiento]
     end
 
     subgraph Contexto[Contexto de uso]
