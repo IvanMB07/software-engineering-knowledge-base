@@ -2,7 +2,8 @@
 tipo: practice
 ambitos:
   - gestion
-estado: draft
+estado: validated
+revisado: 2026-12-12
 aliases:
   - "Estimación, planificación y priorización"
 fuentes:
