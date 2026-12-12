@@ -59,7 +59,7 @@ El registro seguro (secure logging) y la respuesta a incidentes son componentes 
 - Identificadores de request/correlation ID para rastrear flujos distribuidos
 - Identificación de servicio/instancia para microservicios
 
-### Qué Nunca Debe Ir en un Log
+### Datos que deben excluirse de los logs
 
 - Contraseñas y credenciales en texto plano
 - Números de tarjetas de crédito o CNPJ/CPF
@@ -137,7 +137,7 @@ app.use((err, req, res, next) => {
     stack: process.env.NODE_ENV === 'development' ? err.stack : undefined
   }, 'Error occurred');
   
-  // Nunca enviar stack trace al cliente
+  // No exponer stack traces ni detalles internos al cliente
   res.status(500).json({ error: 'Internal server error' });
   next();
 });
