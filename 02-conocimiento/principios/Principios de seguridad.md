@@ -18,7 +18,7 @@ aliases:
 
 ## Qué son
 
-Los principios de seguridad son directrices universales y verdades fundamentales que guían el diseño, implementación y evaluación de sistemas de software seguros. A diferencia de las prácticas específicas que pueden variar por contexto, los principios son atemporales y aplicables independientemente de la tecnología, dominio o dominio de aplicación. Sirven como base para tomar decisiones de diseño que priorizan la seguridad como propiedad intrínseca del sistema.
+Los principios de seguridad son directrices generales que orientan el diseño, implementación y evaluación de sistemas de software. Ofrecen criterios reutilizables para tomar decisiones, pero su aplicación concreta depende del contexto, el modelo de amenazas, las obligaciones y los trade-offs del sistema.
 
 ## Principios Fundamentales
 
@@ -38,7 +38,7 @@ Los principios de seguridad son directrices universales y verdades fundamentales
 - Incluir seguridad perimetral, de red, de aplicación y de datos
 
 ### 4. Seguridad por Defecto (Secure by Default)
-- El sistema debe ser seguro "out of the box"
+- El sistema debería ofrecer una configuración inicial segura ("secure by default")
 - Configuraciones inseguras deben requerir esfuerzo explícito para habilitar
 - Los valores seguros deben ser los valores predeterminados
 
