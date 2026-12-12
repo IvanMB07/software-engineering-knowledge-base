@@ -46,7 +46,7 @@ Mantener un conjunto de artefactos escritos que describan el software, su arquit
 - **Docs as Code:** documentación tratada como código (Markdown en repositorio, revisión por pares, CI/CD, versionado con releases).
 - **ADR — Architecture Decision Records (Nygard, 2011):** formato estándar para registrar decisiones arquitectónicas; fuente: `03-fuentes/Nygard - Documenting Architecture Decisions.md`.
 - **Modelo C4 (Simon Brown):** niveles de diagrama de arquitectura de software (contexto, contenedores, componentes, código) para documentación de arquitectura.
-- **ISO/IEC/IEEE 12207:2026:** proceso de soporte Documentación — define qué documentar, plan de documentación y responsabilidades; fuente: `03-fuentes/ISO-IEC 12207 - Ciclo de vida del software.md`.
+- **ISO/IEC/IEEE 12207:2026:** proceso de soporte Documentación — define qué documentar, plan de documentación y responsabilidades; fuente: `03-fuentes/ISO-IEC-IEEE 12207-2026.md`.
 - **ISO/IEC/IEEE 42010:2022:** descripción de arquitectura de sistemas de software (partes interesadas, preocupaciones, puntos de vista, razonamiento de decisiones); fuente: `03-fuentes/ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura.md`.
 - **IEEE 1074:** procesos de ciclo de vida del software, con documentación asociada a cada proceso y entregables del plan de desarrollo de software (SDP); fuente: `03-fuentes/IEEE 1074 - Procesos de ciclo de vida del software.md`.
 - **ISO/IEC/IEEE 29148:2018:** ingeniería de requisitos y contenido de la información de requisitos; es la referencia posterior para especificación de requisitos. IEEE 830 se conserva como antecedente histórico, no como guía actual principal; fuente: `03-fuentes/ISO-IEC-IEEE 29148-2018.md`.
@@ -66,11 +66,11 @@ Un equipo desarrolla una plataforma de reservas de citas médicas.
 
 - El conocimiento no reside solo en unas pocas personas (bus factor bajo); nuevos miembros se incorporan rápidamente.
 - Las decisiones de arquitectura quedan registradas en ADR y no se repiten debates ya resueltos.
-- La documentación se actualiza en el mismo cambio que el código; no hay documentación desfasada.
+- La documentación afectada se actualiza junto con el cambio de código; los desajustes detectados se registran y corrigen según su impacto.
 - Cada funcionalidad terminada cumple la Definition of Done con su documentación asociada (API, README, operativa).
 - Existe trazabilidad bidireccional entre requisitos, diseño, código, pruebas y operación.
 - Los runbooks reducen el tiempo de resolución de incidentes en producción.
-- En sistemas regulados, la documentación supera auditorías de cumplimiento.
+- En sistemas regulados, los artefactos y evidencias exigidos están disponibles y pueden verificarse durante las auditorías aplicables.
 
 ## Enlaces
 
