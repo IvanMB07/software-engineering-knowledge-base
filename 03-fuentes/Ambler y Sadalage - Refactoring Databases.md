@@ -4,7 +4,7 @@ ambitos: [datos, bases-de-datos, mantenimiento]
 estado: draft
 autor: "Scott W. Ambler y Pramod J. Sadalage"
 titulo: "Refactoring Databases: Evolutionary Database Design"
-url: https://www.pearson.com/en-us/subject-catalog/p/Ambler-Refactoring-Databases-Evolutionary-Database-Design-paperback/P200000009235
+url: https://www.pearson.com/en-us/subject-catalog/p/refactoring-databases-evolutionary-database-design/P200000009235
 anio_publicacion: 2006
 fecha_consulta: 2026-12-12
 tipo_fuente: book
