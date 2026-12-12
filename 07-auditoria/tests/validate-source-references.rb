@@ -24,7 +24,7 @@ def normalize(value)
        .downcase
        .gsub(/[^a-z0-9]+/, "-")
        .gsub(/-y-/, "-")
-       .gsub(/\A-| -|\z/, "")
+       .gsub(/\A-|-+\z/, "")
 end
 
 source_files = Dir.glob(File.join(SOURCE_ROOT, "**", "*.md")).sort
