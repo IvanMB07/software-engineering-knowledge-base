@@ -1,6 +1,6 @@
 ---
 tipo: tool
-ambitos: [herramientas, calidad]
+ambitos: [herramientas, calidad, seguridad, devops]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
@@ -29,10 +29,10 @@ Este concepto agrupa tres familias de herramientas que ayudan a evaluar la corre
 
 Son importantes porque:
 
-- Calidad predecible: las pruebas automatizadas detectan regresiones antes de que lleguen al usuario.
+- Feedback de calidad: las pruebas automatizadas pueden detectar regresiones antes de que lleguen al usuario, según su alcance, datos y oráculos.
 - Operabilidad: sin observabilidad, un fallo en producción es una caja negra; con métricas, logs y trazas, el equipo puede diagnosticar y actuar rápidamente.
 - Seguridad proactiva: detectar vulnerabilidades durante el desarrollo suele facilitar una corrección más temprana; el coste real depende de la exposición, el impacto y el momento de detección.
-- Cumplimiento: muchas regulaciones exigen registros de auditoría, cifrado y controles de acceso verificables.
+- Cumplimiento: determinadas normas y regulaciones exigen controles y evidencias concretos (por ejemplo, registros, cifrado o gestión de accesos); las obligaciones dependen del sector, la jurisdicción y el alcance del sistema.
 
 ### Observabilidad vs monitorización
 
@@ -65,10 +65,10 @@ La observabilidad requiere instrumentación y contexto suficiente para investiga
 
 ### Seguridad
 
-- Ejecutar análisis estático de código (SAST) en CI (SonarQube, CodeQL, ESLint, Bandit).
+- Ejecutar SAST en CI (CodeQL, SonarQube, Semgrep, Bandit). Linters como ESLint, con reglas de seguridad, complementan estos controles, pero no sustituyen por sí solos a SAST.
 - Escanear dependencias en busca de vulnerabilidades conocidas (SCA: Snyk, Dependabot, OWASP Dependency-Check, npm audit, pip-audit, cargo audit).
 - Escanear imágenes de contenedor (Trivy, Grype, Clair).
-- Analizar infraestructura como código (tfsec, Checkov).
+- Analizar infraestructura como código (Trivy config, Checkov). tfsec se integró en Trivy; comprobar el estado de mantenimiento de herramientas antes de adoptarlas.
 - Gestionar secretos de forma centralizada (HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, Google Secret Manager, SOPS).
 - Ejecutar pruebas de seguridad dinámica (DAST: OWASP ZAP, Burp Suite).
 
@@ -81,6 +81,9 @@ La observabilidad requiere instrumentación y contexto suficiente para investiga
 name: Test
 
 on: [push, pull_request]
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -105,9 +108,16 @@ name: Security
 
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   sast:
     runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
     steps:
       - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - uses: github/codeql-action/init@<SHA_COMPLETO_VERIFICADO>
@@ -115,10 +125,15 @@ jobs:
       - uses: github/codeql-action/analyze@<SHA_COMPLETO_VERIFICADO>
   sca:
     runs-on: ubuntu-24.04
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
-      # Integrar la CLI o acción oficial de Snyk fijada a una versión verificada o SHA completo.
-      # Inyectar SNYK_TOKEN desde el gestor de secretos del entorno.
+      # Requiere Snyk CLI fijada en devDependencies y package-lock.json versionado.
+      - name: SCA with Snyk
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+        run: npx --no-install snyk test --all-projects --severity-threshold=high
 ```
 
 ### 3. Observabilidad en producción
@@ -174,7 +189,7 @@ Los dashboards en **Grafana** muestran:
 - Falsos positivos en análisis estático y SCA que requieren revisión manual.
 - Necesidad de mantener actualizadas las reglas de seguridad y los escáneres.
 - Complejidad de gestionar secretos en entornos distribuidos y multicloud.
-- Las pruebas E2E son lentas y costosas; deben usarse con moderación (pirámide de pruebas).
+- Las pruebas E2E pueden ser más lentas y costosas; la pirámide de pruebas es una heurística para equilibrar feedback y coste, no una proporción obligatoria para todos los sistemas.
 
 ## Alternativas
 
