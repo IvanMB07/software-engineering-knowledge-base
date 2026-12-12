@@ -4,7 +4,7 @@ ambitos: [datos, bases-de-datos, distribuidos]
 estado: draft
 autor: "Jim Gray y Andreas Reuter"
 titulo: "Transaction Processing: Concepts and Techniques"
-url: https://shop.elsevier.com/books/transaction-processing/gray/978-0-08-051955-5
+url: https://www.educate.elsevier.com/book/details/9780080519555
 anio_publicacion: 1992
 fecha_consulta: 2026-12-12
 tipo_fuente: book
