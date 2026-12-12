@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [seguridad, operaciones, devops]
+ambitos: [seguridad, devops, devops]
 estado: draft
 autor: Center for Internet Security
 titulo: "CIS Critical Security Controls (CIS Controls) v8"
