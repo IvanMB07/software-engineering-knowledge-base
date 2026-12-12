@@ -35,7 +35,7 @@ Tipos de doble de prueba (taxonomía de Gerard Meszaros):
 
 | Tipo | Propósito | Comportamiento típico |
 |------|-----------|-----------------------|
-| **Dummy** | Se pasa pero nunca se usa | Objeto sin comportamiento (p. ej., `null` o objeto relleno en una firma de método). |
+| **Dummy** | Se pasa pero nunca se usa | Objeto sin comportamiento, utilizado para satisfacer una firma; usar `null` solo si el contrato y el lenguaje lo permiten. |
 | **Stub** | Proporciona respuestas controladas | Devuelve datos preparados; la prueba no verifica cómo se llamó. |
 | **Spy** | Registra llamadas para verificar | Como un stub, pero además guarda qué métodos se invocaron y con qué argumentos (verificación posterior). |
 | **Mock** | Verifica interacciones | Se configuran expectativas de llamadas; falla si no ocurren como se espera. |
@@ -87,6 +87,11 @@ Ejemplo de implementación
 **Implementación real (producción, pseudocódigo de un adaptador):**
 
 ```typescript
+interface ResultadoPago {
+  exitoso: boolean;
+  idTransaccion?: string;
+}
+
 interface IPagoService {
   procesarPago(monto: number, moneda: string): Promise<ResultadoPago>;
 }
@@ -188,7 +193,7 @@ test('delega el pago al servicio externo', async () => {
 });
 ```
 
-**Fake (implementación en memoria, útil para pruebas de integración):**
+**Fake (implementación en memoria, útil para pruebas de colaboración con el servicio simulado; no sustituye una prueba contra el proveedor real):**
 
 ```typescript
 class PagoServiceFake implements IPagoService {
