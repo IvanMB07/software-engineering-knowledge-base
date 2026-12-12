@@ -17,9 +17,9 @@ fuentes: []
 | **2** | Problemas, requisitos y producto | ✅ Completo | 9/9 | MOC y mapa de cobertura completados. |
 | **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 | Todas las notas están integradas; la auditoría estructural automatizada pasa en CI. La validación editorial del contenido sigue pendiente; las notas conservan estado `draft`. |
 | **4** | Arquitectura de software | 🔄 En progreso | 10/10 | Los diez subtemas tienen nota y enlace en el MOC y el mapa. Las notas nuevas permanecen en `draft` hasta completar revisión editorial independiente. |
-| **5** | Datos y persistencia | 🔄 En revisión | 8/8 | Notas presentes; falta cerrar revisión editorial y reconciliar la trazabilidad del run. |
-| **6** | Verificación, pruebas y calidad | 🔄 En revisión | 10/10 | Notas presentes; el manifiesto conserva fases de investigación pendientes y requiere reconciliación. |
-| **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Integración documentada; pendiente auditoría semántica y editorial global. |
+| **5** | Datos y persistencia | 🔄 En revisión | 8/8 | Notas presentes; referencias a fuentes validadas por CI; falta revisión semántica y editorial independiente. |
+| **6** | Verificación, pruebas y calidad | 🔄 En revisión | 10/10 | Notas presentes; referencias a fuentes validadas por CI; manifiesto histórico incompleto y revisión semántica/editorial pendiente. |
+| **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Notas y referencias estructurales validadas; revisión semántica/editorial pendiente y evidencias históricas no retenidas. |
 | **8** | Entrega, operación y evolución | 🔄 En revisión | 9/9 | Integración documentada; pendiente auditoría semántica y editorial global. |
 | **9** | Procesos, equipo y gestión | 🔄 En revisión | 8/8 | Integración documentada; pendiente auditoría semántica y editorial global. |
 | **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Integración documentada; pendiente auditoría semántica y editorial global. |
@@ -31,7 +31,7 @@ fuentes: []
 
 ## Siguiente paso
 
-1. Cerrar la auditoría de integridad de los bloques 5-11: revisar las 58 notas, sus fuentes, metadatos y relaciones semánticas; resolver las discrepancias detectadas en los informes y manifiestos.
+1. Completar la revisión semántica y técnica de las 58 notas de los bloques 5-11; la validación estructural y la resolución de referencias bibliográficas ya están automatizadas en CI.
 2. Completar la revisión técnica y editorial independiente de los bloques 5-11 y registrar evidencias por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
 4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
@@ -52,7 +52,8 @@ fuentes: []
 | 2026-12-09 | Se integraron seis notas del Bloque 3 y una nota del Bloque 4; el mapa de cobertura refleja esos avances. |
 | 2026-12-11 | Se completó la integración de los diez subtemas del Bloque 3. La cobertura 10/10 indica presencia e integración, no validación editorial: las notas siguen en `draft`. |
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
-| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11. La revisión estructural automatizada pasa en CI; la auditoría semántica y editorial continúa pendiente. |
+| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11. Se incorporó una prueba de referencias bibliográficas para las 95 notas de conocimiento; la CI valida 448 referencias, consistencia y estructura. La revisión semántica y editorial continúa pendiente. |
+| 2026-12-12 | Se corrigieron afirmaciones técnicas demasiado absolutas en datos, pruebas, seguridad, operaciones, procesos y uso de IA; se ampliaron las fichas de fuentes y se reconciliaron los informes históricos cuya evidencia de ejecución no está retenida. |
 
 ---
 
