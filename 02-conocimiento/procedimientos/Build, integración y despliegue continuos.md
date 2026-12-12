@@ -89,11 +89,15 @@ jobs:
     needs: test
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v3
-      - run: docker build -t app:${{ github.sha }} .
-      # Antes del push, autenticar contra el registro mediante identidad de workload
-      # y credenciales de corta duración. mi-registro es un placeholder.
-      - run: docker push mi-registro/app:${{ github.sha }}
+      # Publicar solo desde eventos de confianza; no exponer credenciales a PRs de forks.
+      if: github.event_name == 'push'
+      steps:
+        # Ejemplo esquemático: fijar cada acción a un SHA completo verificado.
+        - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+        - run: docker build -t mi-registro/app:${{ github.sha }} .
+        # Autenticar aquí con OIDC/workload identity y el mecanismo específico del registro.
+        # El push no funcionará hasta configurar esa autenticación. mi-registro es placeholder.
+        - run: docker push mi-registro/app:${{ github.sha }}
 
   deploy:
     needs: build
@@ -112,7 +116,7 @@ DORA utiliza cinco métricas agrupadas en throughput e inestabilidad:
 - **Change Lead Time**: tiempo desde el commit hasta el despliegue satisfactorio en producción.
 - **Deployment Frequency**: frecuencia con la que se despliegan cambios.
 - **Failed Deployment Recovery Time**: tiempo para recuperar el servicio tras un despliegue fallido que requiere intervención.
-- **Change Fail Rate**: proporción de despliegues que provocan degradación y requieren remediación.
+- **Change Failure Rate**: proporción de despliegues que provocan degradación y requieren remediación.
 - **Deployment Rework Rate**: proporción de despliegues no planificados realizados para corregir bugs visibles para usuarios.
 
 Las definiciones operativas y ventanas de medición deben mantenerse consistentes; estas métricas no sustituyen métricas de fiabilidad o de experiencia de usuario.
