@@ -8,6 +8,7 @@ fuentes:
   - "[[GDPR - Reglamento General de Protección de Datos]]"
   - "[[NIST SP 800-53]]"
   - "[[NIST SP 800-88 Rev 2 - Guidelines for Media Sanitization]]"
+  - "[[PostgreSQL Documentation - Table Partitioning]]"
   - "[[DAMA-DMBOK 2nd Edition]]"
   - "[[Kimball et al 2008 - Data Warehouse Lifecycle Toolkit]]"
 ---
