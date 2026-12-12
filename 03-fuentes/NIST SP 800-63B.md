@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, seguridad, autenticacion]
+ambitos: [tecnologias, seguridad, seguridad]
 estado: draft
 autor: NIST
 titulo: "NIST SP 800-63B — Digital Identity Guidelines: Authentication and Lifecycle Management"
