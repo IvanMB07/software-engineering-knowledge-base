@@ -5,7 +5,7 @@ estado: draft
 autor: "Jim Gray y Andreas Reuter"
 titulo: "Transaction Processing: Concepts and Techniques"
 url: https://shop.elsevier.com/books/transaction-processing/gray/978-0-08-051955-5
-anio_publicacion: 1993
+anio_publicacion: 1992
 fecha_consulta: 2026-12-12
 tipo_fuente: book
 aliases:
@@ -16,7 +16,7 @@ aliases:
 
 ## Referencia bibliográfica
 
-Gray, J. y Reuter, A. (1993). *Transaction Processing: Concepts and Techniques*. Morgan Kaufmann. ISBN 978-1-55860-190-1.
+Gray, J. y Reuter, A. (1992). *Transaction Processing: Concepts and Techniques*. Morgan Kaufmann.
 
 ## Resumen
 
