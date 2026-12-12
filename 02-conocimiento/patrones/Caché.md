@@ -36,7 +36,7 @@ Consecuencias
 
 Positivas: menor latencia, menor carga sobre el origen de verdad, menor coste de cómputo repetido, mejor experiencia de usuario y mayor escalabilidad.
 
-Negativas / riesgos: datos obsoletos (consistencia eventual), complejidad de la invalidación, cache stampede / thundering herd cuando muchas peticiones fallan al mismo tiempo, consumo de memoria, fallo del caché (requiere degradación graceful para no bloquear la aplicación) y una dependencia operativa adicional.
+Negativas / riesgos: datos obsoletos (consistencia eventual), complejidad de la invalidación, cache stampede / thundering herd cuando muchas peticiones fallan al mismo tiempo, consumo de memoria, fallo del caché (requiere degradación graceful para no bloquear la aplicación) y una dependencia operativa adicional. Write-behind añade riesgo de pérdida de escrituras aún no persistidas si falla la caché antes de vaciar el buffer; requiere garantías de durabilidad y recuperación apropiadas.
 
 Mitigaciones: bloqueo por clave al recalcular, expiración con jitter aleatorio, actualización en fondo, monitoreo del hit ratio y circuit breaker o degradación graceful si el caché no está disponible.
 
@@ -44,11 +44,11 @@ Ejemplo de implementación
 
 - Redis con TTL: `SET user:42 "{...}" EX 300`; lectura con `GET user:42`.
 - Patrón cache-aside en la aplicación: consultar caché; si miss, consultar la base de datos, escribir el resultado en caché con TTL y devolverlo.
-- HTTP/CDN: cabecera `Cache-Control: public, max-age=3600`; distribución en borde con CloudFront o Cloudflare.
+- HTTP/CDN: cabecera `Cache-Control: public, max-age=3600` solo para respuestas realmente públicas y compartibles; para respuestas personalizadas o sensibles, elegir `private` o `no-store` según el caso. Distribución en borde con CloudFront o Cloudflare.
 - Django: decorador `cache_page`, `cache.set`/`cache.get` y configuración de `CACHES` (LocMem, Redis, Memcached).
 - ASP.NET Core: `IMemoryCache.Set`/`Get` con `MemoryCacheEntryOptions` (`SlidingExpiration`, `AbsoluteExpiration`).
 - Hibernate: second-level cache sobre entidades (`@Cacheable`, ehcache/Infinispan).
-- Mitigación de cache stampede: adquirir un bloqueo por clave con token único y expiración (por ejemplo, `SET lock:product:42 <token> NX PX 10000` en Redis), liberar solo si el token coincide y combinar con jitter o actualización en segundo plano. El TTL limita bloqueos abandonados; el diseño debe considerar carreras y fallos.
+- Mitigación de cache stampede: adquirir un bloqueo por clave con token único y expiración (por ejemplo, `SET lock:product:42 <token> NX PX 10000` en Redis), liberar solo si el token coincide y combinar con jitter o actualización en segundo plano. El TTL limita bloqueos abandonados, pero puede expirar mientras el trabajo sigue activo; considerar renovación de lease o fencing tokens en operaciones largas, además de carreras y fallos.
 
 ## Enlaces
 
