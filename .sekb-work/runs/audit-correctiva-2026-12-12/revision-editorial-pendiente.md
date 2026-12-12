@@ -46,7 +46,7 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 - **Operación:** se separaron los Four Golden Signals de Google SRE de las cinco métricas DORA; se actualizó la inicialización de OpenTelemetry JS, se separaron liveness/readiness y se corrigieron SemVer y el ejemplo de publicación/despliegue CI/CD.
 - **Procesos:** se corrigió la composición del Cost of Delay en WSJF, se eliminó el doble cómputo de una historia en el plan de sprint y se matizó la trazabilidad bidireccional como requisito dependiente del riesgo y del contrato.
 - **Tecnologías:** se corrigieron distinciones de paradigmas y frameworks, se actualizó el nombre SonarQube Cloud y se aclaró la reproducibilidad de imágenes Docker y fragmentos Terraform.
-- **IA:** se actualizaron referencias de arquitectura, incidentes, requisitos, gestión y mantenimiento, y se reforzó la revisión humana de resultados y la gobernanza de datos.
+- **IA:** se actualizaron referencias de arquitectura, incidentes, requisitos, gestión y mantenimiento, y se reforzó la revisión humana de resultados y la gobernanza de datos. Se sustituyeron las referencias obsoletas de Code Climate Quality por Qlty y SWE-agent por mini-SWE-agent, distinguiendo el agente del benchmark SWE-bench.
 
 ### Pendiente para las 58 notas leídas
 
