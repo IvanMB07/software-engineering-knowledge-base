@@ -52,7 +52,7 @@ fuentes: []
 | 2026-12-09 | Se integraron seis notas del Bloque 3 y una nota del Bloque 4; el mapa de cobertura refleja esos avances. |
 | 2026-12-11 | Se completó la integración de los diez subtemas del Bloque 3. La cobertura 10/10 indica presencia e integración, no validación editorial: las notas siguen en `draft`. |
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
-| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11 y se automatizó la validación de referencias. CI #791 validó 95 notas de conocimiento y 496 wikilinks, además de YAML, consistencia y auditoría estructural. |
+| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11 y se automatizó la validación de referencias. CI #869 validó 95 notas de conocimiento y 492 wikilinks, además de YAML, consistencia y auditoría estructural. |
 | 2026-12-12 | Se completó una primera lectura editorial de las 58 notas y se corrigieron afirmaciones, ejemplos, referencias y metadatos en los siete bloques. La revisión afirmación-fuente y la aprobación editorial independiente siguen pendientes; las notas permanecen en `draft`. |
 
 ---
