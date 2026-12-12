@@ -4,7 +4,7 @@ ambitos:
   - fundamentos
   - metodologias
   - gestion
-estado: draft
+estado: deprecated
 ---
 
 # CMMI v2.0 - Marco de madurez
