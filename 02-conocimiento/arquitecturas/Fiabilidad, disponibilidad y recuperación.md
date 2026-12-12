@@ -57,7 +57,7 @@ Diseñar el sistema para que funcione dentro de condiciones especificadas, mante
 
 ### Escalado Horizontal
 - Agregar más instancias para aumentar capacidad
-- Cada instancia es independiente (stateless)
+- Preferir instancias de aplicación sin estado (*stateless*) para facilitar escalado; los componentes con estado requieren almacenamiento compartido o replicado, coordinación y estrategias específicas de consistencia.
 - Auto-scaling basado en métricas (CPU, memoria, cola de mensajes)
 
 ## Recuperación ante Desastres (DR)
@@ -90,7 +90,7 @@ Práctica de experimentar intencionalmente con fallos en un sistema para constru
 ### Principios
 
 1. **Construir un estado estable hipotético**: Definir cómo se ve el sistema cuando funciona normalmente
-2. **Hipótesis**: El sistema continuará funcionando cuando inyectamos un fallo específico
+2. **Hipótesis**: ante el fallo inyectado, el sistema mantendrá el comportamiento de estado estable definido (por ejemplo, latencia y tasa de error dentro de límites acordados) y se recuperará dentro del objetivo establecido.
 3. **Inyectar fallos del mundo real**: Fallos de instancia, latencia de red, errores de servicio, etc.
 4. **Validar o refutar**: Comparar el comportamiento real con el estado estable esperado
 5. **Automatizar con límites**: programar experimentos repetibles después de validar hipótesis, alcance, blast radius, observabilidad, abort conditions y procedimientos de recuperación. No ejecutar experimentos en producción sin autorización y controles adecuados.
