@@ -1,11 +1,11 @@
 ---
 tipo: practice
-ambitos: [datos, persistencia]
+ambitos: [datos, datos]
 estado: draft
 fuentes:
   - Silberschatz, A., Korth, H. & Sudarshan, S. Database System Concepts. Estructuras de índice (B-tree, hash, bitmap), procesamiento de consultas y optimizador.
   - ISO/IEC 9075 (SQL). Lenguaje de consulta y definición de índices (CREATE INDEX).
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]] — diseño y operación de software; acceso eficiente a datos. Nota: sección exacta no re-verificada contra el texto completo de v4.0.
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]] — diseno y operación de software; acceso eficiente a datos. Nota: sección exacta no re-verificada contra el texto completo de v4.0.
   - Kleppmann, M. Designing Data-Intensive Applications (2017). Estructuras de índice (B-tree, LSM-tree, invertido, espacial), planes de ejecución y trade-offs de escritura.
   - Documentación oficial: PostgreSQL (CREATE INDEX, EXPLAIN/ANALYZE, índices GIN/GiST/BRIN), MySQL (índices B-tree, covering indexes), MongoDB (índices de campo, compuesto, texto, geoespacial).
 ---
