@@ -122,7 +122,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 - Completar la revisión semántica y editorial independiente de las 58 notas. El seguimiento nota a nota está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Revisar las 37 notas anteriores incluidas en el diff de la rama y confirmar que las modificaciones de navegación y metadatos son las esperadas.
-- Incorporar el único commit de `main` que todavía no está en la rama. Ese commit de sincronización añade tres archivos Markdown vacíos en la raíz, con nombres duplicados de notas que ya existen bajo `02-conocimiento/conceptos/`; deben eliminarse como artefactos vacíos tras reconciliar la historia.
+- Reconciliar el único commit de `main` que estaba ausente de la rama. Añadí y eliminé deliberadamente en la rama los tres archivos Markdown vacíos de la raíz, de modo que el diff del PR los elimina como artefactos de sincronización duplicados y conserva las notas canónicas bajo `02-conocimiento/conceptos/`.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
