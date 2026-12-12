@@ -3,9 +3,9 @@ tipo: pattern
 ambitos: [datos, rendimiento, arquitectura]
 estado: draft
 fuentes:
-  - [[Kleppmann - Designing Data-Intensive Applications]]
-  - [[Microsoft Learn - Cache-Aside Pattern]]
-  - [[AWS Well-Architected - Reliability Pillar]]
+  - "[[Kleppmann - Designing Data-Intensive Applications]]"
+  - "[[Microsoft Learn - Cache-Aside Pattern]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
 ---
 
 # Caché
