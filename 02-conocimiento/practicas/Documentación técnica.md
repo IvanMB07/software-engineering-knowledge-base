@@ -7,8 +7,8 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
-  - "[[ISO-IEC-IEEE 29148-2018 - Ingeniería de requisitos]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 ---
 
@@ -81,5 +81,5 @@ Un equipo desarrolla una plataforma de reservas de citas médicas.
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[IEEE 830 - Especificación de requisitos de software]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
