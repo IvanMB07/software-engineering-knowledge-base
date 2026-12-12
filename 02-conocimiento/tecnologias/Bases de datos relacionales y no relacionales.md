@@ -1,18 +1,14 @@
 ---
 tipo: technology
-ambitos:
-  - datos
-  - bases-de-datos
-  - tecnologias
+ambitos: [datos, bases-de-datos, tecnologias]
 estado: draft
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - Codd, E. F. (1970). "A Relational Model of Data for Large Shared Data Banks". Communications of the ACM, 13(6), 377-387.
-  - Date, C. J. An Introduction to Database Systems.
-  - ISO/IEC 9075 (SQL).
-  - Sadalage, P. & Fowler, M. NoSQL Distilled (2012).
-  - Kleppmann, M. Designing Data-Intensive Applications (2017).
-  - Documentación oficial: PostgreSQL, MongoDB, Redis, Neo4j, Apache Cassandra.
+  - [[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]
+  - [[ISO-IEC 9075-1 2023 - SQL Framework]]
+  - [[Kleppmann - Designing Data-Intensive Applications]]
+  - [[DeCandia et al 2007 - Dynamo]]
+  - [[Corbett et al 2012 - Spanner]]
 ---
 
 
@@ -20,16 +16,16 @@ fuentes:
 
 Qué es
 
-**Bases de datos relacionales (RDBMS):** sistemas de gestión de datos basados en el modelo relacional de Codd (1970), donde los datos se organizan en relaciones (tablas) de tuplas (filas) sobre atributos (columnas), se consultan con SQL (ISO/IEC 9075) y garantizan propiedades ACID en transacciones. Tienen esquema predefinido validado por el gestor y escalan principalmente de forma vertical, con réplicas de lectura para escala de consultas.
+**Bases de datos relacionales (RDBMS):** sistemas que representan los datos mediante relaciones y ofrecen un modelo declarativo para consultarlos y modificarlos. Los motores SQL suelen proporcionar transacciones y restricciones de integridad; el nivel de aislamiento, la durabilidad y las garantías concretas dependen del motor, su configuración y el tipo de almacenamiento. El esquema puede declararse y hacerse cumplir mediante el gestor, aunque existen mecanismos de evolución y flexibilidad.
 
-**Bases de datos no relacionales (NoSQL):** almacenes que no se basan en el modelo relacional ni en SQL como idioma principal. Se agrupan en cuatro familias según su modelo de datos:
+**Bases de datos no relacionales (NoSQL):** conjunto heterogéneo de almacenes cuyo modelo principal no es el relacional clásico. La etiqueta no determina por sí sola el lenguaje de consulta, el esquema, las garantías transaccionales ni la consistencia. Se suelen distinguir estas familias según su modelo de datos:
 
 - **Documento**: documentos semiestructurados (JSON/BSON) con esquema flexible. Útiles para catálogos, perfiles y contenidos de atributos variables.
 - **Clave-valor**: pares clave → valor, lecturas y escrituras masivas por clave. Útiles para sesiones, caché y contadores.
 - **Columna ancha (wide-column)**: datos organizados por familias de columnas, optimizados para escritura masiva y lecturas por rangos de filas. Útiles para series de tiempo y analítica ligera.
 - **Grafo**: nodos y relaciones como ciudadanos de primera clase. Útiles para redes sociales, detección de fraude y recomendación.
 
-La distinción no es excluyente: políglotía, NewSQL y capas SQL sobre almacenes NoSQL son patrones habituales. NoSQL suele priorizar escalado horizontal y consistencia eventual o ajustable (BASE), aunque los gestores modernos ya admiten transacciones ACID dentro de límites definidos.
+La distinción no es excluyente: una solución puede combinar varios almacenes (persistencia políglota), y algunos motores no relacionales ofrecen transacciones ACID, consultas declarativas o consistencia fuerte dentro de límites definidos. El escalado horizontal y la consistencia eventual son opciones de diseño presentes en algunos sistemas, no propiedades universales de NoSQL.
 
 Usos
 
@@ -44,8 +40,7 @@ La elección no es binaria y depende de criterios como estructura de datos, volu
 Versiones relevantes
 
 - ISO/IEC 9075: estándar del lenguaje SQL y semántica de transacciones (COMMIT/ROLLBACK, niveles de aislamiento).
-- MongoDB: transacciones de documento único desde el inicio y transacciones multi-documento desde la versión 4.0.
-- Las capacidades de los gestores (transacciones, índices, lenguaje de consulta) evolucionan rápido; deben verificarse contra la versión concreta en uso (PostgreSQL, MongoDB, Redis, Neo4j, Apache Cassandra).
+- Las capacidades de cada gestor (transacciones, índices, lenguaje de consulta y niveles de consistencia) dependen del producto y de su versión; deben contrastarse con la documentación oficial antes de tomar decisiones.
 
 Integración
 
