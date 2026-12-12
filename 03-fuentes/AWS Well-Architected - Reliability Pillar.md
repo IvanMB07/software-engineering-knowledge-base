@@ -11,6 +11,9 @@ titulo: Reliability Pillar — AWS Well-Architected Framework
 url: https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/
 fecha_consulta: 2026-12-11
 tipo_fuente: official_documentation
+aliases:
+  - "AWS Well-Architected Framework - Reliability"
+  - "AWS Well-Architected Framework — Reliability Pillar"
 ---
 
 # AWS Well-Architected — Reliability Pillar
