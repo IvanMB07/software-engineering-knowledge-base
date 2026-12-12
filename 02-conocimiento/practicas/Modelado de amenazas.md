@@ -29,9 +29,9 @@ El modelado de amenazas es un proceso estructurado para identificar, comprender 
 
 1. Enfoque en el sistema completo, no solo el código
 2. Pensamiento del atacante para anticipar vectores
-3. Cobertura completa (amenazas físicas, lógicas, humanas)
+3. Considerar amenazas físicas, lógicas, humanas y de la cadena de suministro según el alcance y el contexto
 4. Proceso iterativo que evoluciona con el sistema
-5. Accionable: deben proponarse mitigaciones concretas
+5. Accionable: registrar mitigaciones, responsables, riesgo residual y decisiones de aceptación
 
 ## Mejores Prácticas
 
@@ -54,4 +54,4 @@ El modelado de amenazas es un proceso estructurado para identificar, comprender 
 
 Para una aplicación web de comercio electrónico:
 - Amenazas identificadas: spoofing en autenticación, tampering en datos de pedidos, information disclosure en detalles de tarjetas
-- Mitigaciones: MFA, firma de datos, encriptación en tránsito, limitación de tasa, principio de mínimo privilegio
+- Mitigaciones: MFA, integridad/autenticidad de mensajes donde corresponda, cifrado en tránsito, límites de tasa y mínimo privilegio
