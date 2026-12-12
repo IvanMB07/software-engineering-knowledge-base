@@ -27,7 +27,7 @@ Antes de elegir un gestor de almacenamiento o escribir consultas, un equipo debe
 
 Objetivo principal: que los datos persistan de forma correcta, comprensible y mantenible, desacoplando las reglas del negocio de la tecnología de persistencia.
 
-Bloques de construcción: entidad, atributo, relación, cardinalidad (1:1, 1:N, N:M), clave primaria, clave foránea y restricciones de integridad. La normalización (1FN, 2FN, 3FN) reduce la redundancia; la desnormalización se justifica en lecturas frecuentes o almacenes analíticos.
+Bloques de construcción: entidad, atributo, relación, cardinalidad (1:1, 1:N, N:M), clave primaria, clave foránea y restricciones de integridad. La normalización (especialmente 2FN y 3FN) ayuda a reducir determinadas redundancias y anomalías de actualización; la desnormalización puede justificarse por patrones de lectura medidos o en almacenes analíticos.
 
 El modelo de datos no es el modelo de dominio (DDD, bounded context): un mismo concepto del negocio ("Producto") puede modelarse distinto en Facturación (precio e impuestos) que en Inventario (SKU y stock). Las notaciones habituales son el diagrama Entidad-Relación y el diagrama de clases UML.
 
@@ -59,6 +59,14 @@ CREATE TABLE pedido (
     cliente_id    UUID NOT NULL REFERENCES cliente(cliente_id),
     estado        TEXT NOT NULL CHECK (estado IN ('borrador','pagado','enviado','cancelado')),
     total         NUMERIC(12,2) NOT NULL CHECK (total >= 0)
+);
+
+CREATE TABLE linea_pedido (
+    pedido_id     UUID NOT NULL REFERENCES pedido(pedido_id),
+    producto_id   UUID NOT NULL REFERENCES producto(producto_id),
+    cantidad      INTEGER NOT NULL CHECK (cantidad > 0),
+    precio_unitario NUMERIC(12,2) NOT NULL CHECK (precio_unitario >= 0),
+    PRIMARY KEY (pedido_id, producto_id)
 );
 ```
 
