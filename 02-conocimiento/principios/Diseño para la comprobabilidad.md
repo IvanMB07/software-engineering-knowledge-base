@@ -6,6 +6,8 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
+aliases:
+  - "IEEE Std 1012-2016"
 ---
 
 
