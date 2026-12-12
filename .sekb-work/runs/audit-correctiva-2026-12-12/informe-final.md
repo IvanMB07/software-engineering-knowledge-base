@@ -17,7 +17,7 @@ El repositorio contiene actualmente:
 | Notas de los bloques 5-11 | 58 |
 | Fichas de fuentes | 148 |
 | Referencias bibliográficas wikilink validadas | 492 |
-| Archivos Markdown con frontmatter YAML comprobado | 273 |
+| Archivos Markdown con frontmatter YAML comprobado | 282 |
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
@@ -114,7 +114,7 @@ No se han cambiado retroactivamente fases incompletas a completadas.
 
 ## 5. Cambios fuera del alcance directo
 
-La comparación de árboles Git con `main` (no de historiales de commits) identifica un conjunto acotado de archivos con diferencias reales de contenido. La rama de auditoría tiene un historial divergente por la integración previa mediante squash en `main`; para evitar arrastrar cientos de commits ya representados en el árbol principal, la integración final se preparará en una rama nueva basada en `main`, copiando únicamente los archivos cuyo contenido difiere y los nuevos registros de fuentes. Esta estrategia conserva los cambios reales sin duplicar el historial.
+La comparación de árboles Git por SHA de blob con `main` identifica **68 archivos modificados, 9 añadidos y ninguno eliminado**: 58 notas de conocimiento de los bloques 5-11, 4 fichas de fuentes existentes, 2 README, 1 MOC, 1 plan de trabajo y 2 artefactos de auditoría. Los 9 archivos añadidos son nuevas fichas de fuentes. La rama de auditoría tiene un historial divergente por la integración previa mediante squash en `main`; para evitar arrastrar cientos de commits ya representados en el árbol principal, la integración final se preparará en una rama nueva basada en `main`, copiando únicamente estos 77 archivos con diferencias reales. Esta estrategia conserva los cambios de contenido sin duplicar el historial.
 
 La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de fuentes, pruebas y evidencias de ejecución.
 
@@ -122,8 +122,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 - Completar la revisión semántica y editorial independiente de las 58 notas. La primera pasada de lectura de contenido cubre 58/58 notas de los bloques 5-11 y ha generado correcciones concretas en los siete bloques. Las 58 siguen pendientes de contraste afirmación-fuente exhaustivo, revisión final de ejemplos/diagramas y decisión editorial independiente. El seguimiento nota a nota está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
-- Revisar las 37 notas anteriores incluidas en el diff de la rama y confirmar que las modificaciones de navegación y metadatos son las esperadas.
-- Reconciliar el único commit de `main` que estaba ausente de la rama. El workflow reconoce los tres archivos Markdown vacíos de la raíz únicamente cuando existe una nota canónica no vacía con el mismo nombre; tras integrar la rama, eliminarlos de `main` en un commit de limpieza.
+- Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
