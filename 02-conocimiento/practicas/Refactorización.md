@@ -1,7 +1,7 @@
 ---
 tipo: practice
 ambitos:
-  - diseÃ±o
+  - diseño
   - mantenimiento
   - calidad
 estado: draft
