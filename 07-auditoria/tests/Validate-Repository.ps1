@@ -312,8 +312,8 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $baseName = [System.IO.Path]::GetFileName($candidate)
         $matchesByName = @($allMarkdown | Where-Object { $_.Name -ieq $baseName })
         if ($matchesByName.Count -eq 0) {
-            # Obsidian resolves note links by basename and supports normalized
-            # wikilinks (for example, "modelado-y-diseno-de-software").
+            # Obsidian links may use normalized targets and a human-readable
+            # alias. Resolve the alias against the actual note basename too.
             $normalizeNoteName = {
                 param([string]$Name)
                 $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name).Normalize([Text.NormalizationForm]::FormD)
@@ -329,6 +329,13 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
             $matchesByName = @($allMarkdown | Where-Object {
                 (& $normalizeNoteName $_.Name) -eq $normalizedTarget
             })
+            if ($matchesByName.Count -eq 0 -and $match.Groups[1].Value.Contains('|')) {
+                $alias = ($match.Groups[1].Value -split '\|', 2)[1].Trim()
+                $normalizedAlias = & $normalizeNoteName $alias
+                $matchesByName = @($allMarkdown | Where-Object {
+                    (& $normalizeNoteName $_.Name) -eq $normalizedAlias
+                })
+            }
         }
         if ($matchesByName.Count -eq 0) {
             throw "Broken wikilink in $relativePath : [[$target]]"
