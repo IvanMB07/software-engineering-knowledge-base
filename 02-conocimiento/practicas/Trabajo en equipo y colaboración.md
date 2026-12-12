@@ -6,7 +6,7 @@ fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC-IEEE 12207-2026]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
   - "[[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
   - "[[Team Topologies - Skelton and Pais]]"
