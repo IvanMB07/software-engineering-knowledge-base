@@ -429,6 +429,9 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         throw "Link-check source file is missing: $relativePath"
     }
     $text = Get-Content -LiteralPath $sourcePath -Raw
+    if ($null -eq $text) {
+        throw "Link-check source file returned no text: $relativePath"
+    }
     if ($relativePath -eq $coveragePath) {
         $block3Start = $text.IndexOf('## 3. Diseño y construcción de software')
         $block4Start = $text.IndexOf('## 4. Arquitectura de software')
