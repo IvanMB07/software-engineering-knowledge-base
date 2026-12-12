@@ -6,6 +6,8 @@ fuentes:
   - "[[RFC 6749 - The OAuth 2.0 Framework]]"
   - "[[RFC 9700 - Best Current Practice for OAuth 2.0 Security]]"
   - "[[OWASP Authentication Cheat Sheet]]"
+  - "[[OWASP Password Storage Cheat Sheet]]"
+  - "[[OpenID Connect Core 1.0]]"
   - "[[NIST SP 800-63B - Digital Identity Guidelines]]"
 ---
 
@@ -42,11 +44,11 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 
 ### Mejores Prácticas
 
-1. **Almacenamiento de contraseñas**: utilizar una función de derivación/hash específica para contraseñas, con sal única y parámetros de coste adecuados (por ejemplo, Argon2id, scrypt o bcrypt); no almacenar contraseñas en texto plano ni usar hashes rápidos genéricos.
+1. **Almacenamiento de contraseñas:** utilizar una función de derivación específica, sal única y parámetros de coste adecuados; OWASP recomienda Argon2id para nuevos sistemas y contempla scrypt, bcrypt o PBKDF2 según compatibilidad y cumplimiento. No almacenar contraseñas en texto plano ni usar hashes rápidos genéricos.
 2. **Multi-Factor Authentication (MFA):** combinar factores de categorías diferentes y priorizar autenticadores resistentes al phishing para accesos de alto riesgo.
 3. **Protección contra intentos automatizados**: rate limiting, demoras progresivas, detección de patrones y recuperación segura; evitar bloqueos permanentes que faciliten denegación de servicio.
 4. **Session Management**: IDs de sesión seguros, rotación, invalidación al logout
-5. **Política de contraseñas:** longitud adecuada, comparación con listas de contraseñas comprometidas y ausencia de reglas de composición arbitrarias; no exigir cambios periódicos sin evidencia de compromiso, salvo obligación específica aplicable.
+5. **Política de contraseñas (NIST SP 800-63B-4):** exigir al menos 15 caracteres para contraseñas usadas como único factor; pueden admitirse al menos 8 cuando formen parte de MFA. Permitir longitudes máximas de al menos 64 caracteres, bloquear contraseñas comunes o comprometidas, no imponer reglas de composición y no exigir cambios periódicos; forzar cambio si hay evidencia de compromiso.
 6. **Mitigación de automatización**: rate limiting, monitorización y controles adaptativos; CAPTCHA puede añadirse como señal o barrera complementaria.
 
 ### Errores Comunes
@@ -115,7 +117,7 @@ La autorización es el proceso de determinar si un usuario autenticado está per
 ### OAuth 2.0 y OpenID Connect
 
 - **OAuth 2.0**: marco de autorización delegada para obtener acceso limitado a recursos.
-- **OpenID Connect (OIDC)**: capa de identidad y autenticación construida sobre OAuth 2.0.
+- **OpenID Connect (OIDC):** capa de identidad y autenticación construida sobre OAuth 2.0; el ID Token comunica afirmaciones de autenticación y no debe confundirse con un access token ([[OpenID Connect Core 1.0]]).
 - **Flujos comunes**: Authorization Code con PKCE para clientes interactivos; Client Credentials para comunicación servicio a servicio; Device Authorization cuando el dispositivo no puede realizar un login web convencional. El grant Resource Owner Password Credentials no debe utilizarse en diseños nuevos según la guía de seguridad vigente.
 
 ## Referencias
@@ -134,7 +136,7 @@ Sistema de gestión de proyectos empresarial:
 **Autenticación**:
 - Usuario ingresa usuario + contraseña
 - Sistema verifica contra LDAP/Active Directory
-- MFA opcional para administradores: token + huella dactilar
+- MFA obligatorio para administradores: llave FIDO2/passkey con verificación local del usuario (PIN o biometría compatible).
 
 **Autorización**:
 - **Usuario estándar**: Puede crear y editar sus propios proyectos
