@@ -42,9 +42,9 @@ Producto 1:N Línea de pedido
 Pedido N:M Producto (a través de Línea de pedido)
 ```
 
-Claves: `cliente_id` (PK de Cliente), `pedido_id` (PK de Pedido, FK `cliente_id` en Pedido), `producto_id` (PK de Producto).
+Claves: `cliente_id` (PK de Cliente), `pedido_id` (PK de Pedido), `producto_id` (PK de Producto); `pedido.cliente_id`, `linea_pedido.pedido_id` y `linea_pedido.producto_id` son claves foráneas.
 
-**DDL derivada del modelo lógico (SQL):**
+**DDL derivada del modelo lógico (dialecto PostgreSQL):**
 
 ```sql
 CREATE TABLE cliente (
