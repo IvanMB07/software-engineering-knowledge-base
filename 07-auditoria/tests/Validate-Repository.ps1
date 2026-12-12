@@ -332,6 +332,16 @@ foreach ($markdownFile in $allMarkdown) {
         }
     }
 }
+
+if ($encodingErrors.Count -gt 0) {
+    $encodingErrors | ForEach-Object { Write-Output ("ENCODING_ERROR" + [char]9 + $_) }
+    throw "Encoding validation found $($encodingErrors.Count) issue(s)."
+}
+if ($metadataErrors.Count -gt 0) {
+    $metadataErrors | ForEach-Object { Write-Output ("METADATA_ERROR" + [char]9 + $_) }
+    throw "Controlled vocabulary validation found $($metadataErrors.Count) issue(s)."
+}
+
 $linkErrors = [System.Collections.Generic.List[string]]::new()
 
 function Get-NormalizedNoteKey {
