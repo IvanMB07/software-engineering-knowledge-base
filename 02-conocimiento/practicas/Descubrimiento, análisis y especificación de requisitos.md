@@ -7,7 +7,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 830 - EspecificaciÃ³n de requisitos de software]]"
+  - "[[IEEE 830 - Especificación de requisitos de software]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
 aliases:
