@@ -6,9 +6,9 @@ ambitos:
   - arquitectura
 estado: draft
 fuentes:
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]"
 ---
 
 
