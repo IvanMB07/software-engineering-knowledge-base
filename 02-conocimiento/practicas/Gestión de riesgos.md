@@ -8,6 +8,7 @@ fuentes:
   - "[[NIST SP 800-30]]"
   - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[CMMI v3.0 - Marco de madurez]]"
+  - "[[SAFe Framework - Agile Release Trains and PI Planning]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
 aliases:
   - "Gestión de riesgos en proyectos de software"
@@ -58,7 +59,7 @@ Un equipo desarrolla una API de pagos con un proveedor externo nuevo. Riesgos id
 
 1. **Proveedor no cumple el SLA.** Probabilidad media, impacto alto → **Mitigar:** cláusula SLA contractual, proveedor alternativo identificado, circuit breaker en la integración.
 2. **No cumplimiento de PCI-DSS.** Probabilidad baja, impacto crítico → **Mitigar/evitar:** evaluación de cumplimiento con experto externo y *spike* de 2 semanas antes de construir la integración.
-3. **Un solo desarrollador conoce el módulo de pagos (bus factor 1).** Probabilidad media, impacto alto → **Mitigar:** pair programming semanal y documentación del módulo para que al menos 3 personas lo mantengan.
+3. **Un solo desarrollador conoce el módulo de pagos (bus factor 1).** Probabilidad media, impacto alto → **Mitigar:** pair programming y documentación del módulo; comprobar mediante una tarea de mantenimiento que otras personas pueden asumirlo. El objetivo de que tres personas lo mantengan es una meta ilustrativa, no un resultado automático.
 
 El registro se revisa en cada planificación de sprint. Tras el *spike* de cumplimiento, el riesgo 2 se cierra (Resolved). El riesgo 1 se mantiene abierto con seguimiento mensual del SLA del proveedor.
 
