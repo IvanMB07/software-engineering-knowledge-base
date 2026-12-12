@@ -10,7 +10,7 @@ fuentes:
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[McCabe 1976 - A Complexity Measure]]"
-  - "[[Curtis 1988 - Complexity Metrics]]"
+  - "[[Curtis et al. 1979 - Complexity Metrics]]"
   - "[[Martin - The Clean Architecture]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
   - "[[NIST AI 600-1 - Generative AI Profile]]"
@@ -96,7 +96,7 @@ Validación: ejecutar suite de pruebas antes y después
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
 - [[McCabe 1976 - A Complexity Measure]]
-- [[Curtis 1988 - Complexity Metrics]]
+- [[Curtis et al. 1979 - Complexity Metrics]]
 - [[Martin - The Clean Architecture]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 - [[Refactorización]]
