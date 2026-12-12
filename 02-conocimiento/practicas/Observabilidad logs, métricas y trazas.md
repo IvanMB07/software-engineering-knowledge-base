@@ -79,12 +79,16 @@ Seguimiento de una solicitud a través de múltiples servicios en una arquitectu
 ```javascript
 // Ejemplo con OpenTelemetry (Node.js)
 const { NodeSDK } = require('@opentelemetry/sdk-node');
-const { ConsoleSpanExporter } = require('@opentelemetry/sdk-trace-base');
+const { ConsoleSpanExporter } = require('@opentelemetry/sdk-trace');
 const { trace } = require('@opentelemetry/api');
 
+// Inicializar antes de cargar los módulos de la aplicación.
 // Exporter de consola solo para desarrollo; en producción, configurar OTLP.
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });
 sdk.start();
+process.on('SIGTERM', async () => {
+  await sdk.shutdown();
+});
 
 const tracer = trace.getTracer('mi-servicio');
 const span = tracer.startSpan('procesar-pedido');
