@@ -1,7 +1,8 @@
 ---
 tipo: architecture
 ambitos: [arquitectura, distribuidos]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Google SRE Book - Reliability]]"
   - "[[AWS Well-Architected - Reliability Pillar]]"
