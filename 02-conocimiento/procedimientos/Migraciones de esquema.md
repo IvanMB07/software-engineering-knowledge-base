@@ -21,7 +21,7 @@ Prerequisitos
 - Acceso al motor de base de datos con privilegios para ejecutar DDL.
 - Repositorio de control de versiones donde vive el código de la aplicación, para versionar el esquema junto al código.
 - Herramienta de migraciones instalada (Flyway, Liquibase, Alembic, Django migrations, Entity Framework Core migrations, Rails ActiveRecord migrations, Prisma Migrate) o scripts SQL versionados equivalente.
-- Copia de seguridad verificada del entorno destino antes de aplicar cualquier cambio.
+- Copia de seguridad verificada o estrategia de recuperación probada antes de cambios destructivos o migraciones de datos; evaluar el mecanismo apropiado para cada cambio y no asumir que una copia de seguridad basta por sí sola.
 - Entorno de prueba aislado (staging/integración) que refleje la estructura y, idealmente, el volumen de producción.
 
 Pasos
@@ -43,7 +43,7 @@ Verificación
 - El esquema destino coincide con el estado esperado (tablas, columnas, índices, restricciones, vistas).
 - La aplicación y sus consultas funcionan contra el nuevo esquema sin errores.
 - Los datos existentes se conservaron y el backfill, si procedía, se completó correctamente.
-- Una instalación limpia puede reconstruirse aplicando la secuencia completa de migraciones en orden, y cada entorno registra qué versiones se han aplicado.
+- Una instalación limpia puede reconstruirse aplicando la secuencia completa de migraciones en orden; cada entorno registra las versiones aplicadas y se valida la compatibilidad con los datos y la aplicación.
 
 Recuperación ante errores
 
