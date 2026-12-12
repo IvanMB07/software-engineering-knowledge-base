@@ -20,7 +20,7 @@ Qué es
 
 **Bases de datos no relacionales (NoSQL):** conjunto heterogéneo de almacenes cuyo modelo principal no es el relacional clásico. La etiqueta no determina por sí sola el lenguaje de consulta, el esquema, las garantías transaccionales ni la consistencia. Se suelen distinguir estas familias según su modelo de datos:
 
-- **Documento**: documentos semiestructurados (JSON/BSON) con esquema flexible. Útiles para catálogos, perfiles y contenidos de atributos variables.
+- **Documento**: documentos semiestructurados (JSON/BSON) con esquema flexible y posibilidad de validación de estructura. Útiles para catálogos, perfiles y contenidos de atributos variables.
 - **Clave-valor**: pares clave → valor, lecturas y escrituras masivas por clave. Útiles para sesiones, caché y contadores.
 - **Columna ancha (wide-column)**: datos organizados por familias de columnas, optimizados para escritura masiva y lecturas por rangos de filas. Útiles para series de tiempo y analítica ligera.
 - **Grafo**: nodos y relaciones como ciudadanos de primera clase. Útiles para redes sociales, detección de fraude y recomendación.
@@ -29,10 +29,10 @@ La distinción no es excluyente: una solución puede combinar varios almacenes (
 
 Usos
 
-- RDBMS: datos con integridad crítica y relaciones estructuradas (por ejemplo, transferencias bancarias), esquema estable y consistencia fuerte.
-- Documento: catálogos, perfiles de usuario y contenidos cuyos atributos varían, sin necesidad de esquemas predefinidos.
+- RDBMS: datos con relaciones estructuradas, restricciones referenciales y transacciones que requieren garantías de aislamiento y consistencia definidas por el motor. También puede utilizarse para esquemas que evolucionan.
+- Documento: catálogos, perfiles y contenidos con atributos variables, cuando el modelo documental y las consultas encajen con el dominio; la flexibilidad de esquema no implica ausencia de validación.
 - Clave-valor: sesiones de usuario, caché y contadores de alto volumen por clave.
-- Columna ancha: series de tiempo y analítica ligera con escritura masiva y lecturas por rangos.
+- Columna ancha: cargas distribuidas con grandes volúmenes de escritura y consultas diseñadas alrededor de claves de partición y rangos; la idoneidad para series temporales depende del motor y del patrón de acceso.
 - Grafo: redes sociales, detección de fraude y sistemas de recomendación donde las relaciones son centrales.
 
 La elección no es binaria y depende de criterios como estructura de datos, volumen, concurrencia, consistencia requerida y patrones de consulta.
