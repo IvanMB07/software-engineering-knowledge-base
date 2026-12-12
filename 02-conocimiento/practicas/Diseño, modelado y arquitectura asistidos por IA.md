@@ -16,6 +16,9 @@ fuentes:
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
   - "[[Brooks 1986 - No Silver Bullet]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Diseño, modelado y arquitectura asistidos por IA
