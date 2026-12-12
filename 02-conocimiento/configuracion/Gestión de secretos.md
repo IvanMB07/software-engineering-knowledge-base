@@ -118,6 +118,7 @@ steps:
       url: ${{ vars.VAULT_ADDR }}
       method: jwt
       role: github-actions-ci
+      exportEnv: true
       secrets: |
         secret/data/database/credentials password | DATABASE_PASSWORD
       # Configurar la confianza OIDC en Vault y un rol de mínimo privilegio.
