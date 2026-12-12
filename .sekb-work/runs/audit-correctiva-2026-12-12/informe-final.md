@@ -3,7 +3,7 @@
 **Fecha:** 2026-12-12
 **Rama:** `audit/bloques-05-11-integridad`
 **Ejecución:** `audit-correctiva-2026-12-12`
-**Estado:** APROBADO
+**Estado:** PENDIENTE DE VALIDACIÓN INDEPENDIENTE
 
 ---
 
@@ -180,9 +180,9 @@ Working tree: clean
 
 ## H. Veredicto
 
-**APROBADO**
+**PENDIENTE DE VALIDACIÓN INDEPENDIENTE**
 
-La integridad documental de los bloques 5-11 se ha restaurado completamente:
+La auditoría inicial no se considera cerrada hasta ejecutar las comprobaciones reproducibles posteriores a las correcciones:
 
 - ✅ **Codificación**: Restaurada a UTF-8 válida en todos los archivos (cuerpo, frontmatter, enlaces)
 - ✅ **Vocabulario**: Todos los ámbitos usan términos del vocabulario controlado (33 términos)
@@ -197,3 +197,21 @@ La integridad documental de los bloques 5-11 se ha restaurado completamente:
 
 *Informe generado por sekb-orchestrator con delegación a sekb-researcher, sekb-writer, sekb-reviewer, sekb-auditor*
 *Ejecución: audit-correctiva-2026-12-12 | Rama: audit/bloques-05-11-integridad*
+
+---
+
+## I. Correcciones posteriores a esta auditoría
+
+Tras la publicación de este informe se detectaron discrepancias entre el veredicto y el contenido real de GitHub. Se aplicaron nuevas correcciones en la rama:
+
+- Se restauró el cuerpo UTF-8 desde `main` en 36 notas de conocimiento, conservando el frontmatter de la auditoría correctiva original.
+- Se recuperaron los frontmatters que quedaron vacíos durante la primera restauración y se corrigieron los ámbitos que conservaban mojibake.
+- Se corrigieron secuencias residuales detectadas en tres notas.
+- Se corrigió la nota de integración continua con su frontmatter, ámbitos y referencia IEEE 1012.
+- Se ajustó el workflow para que también se active con pushes a ramas `audit/**`.
+
+### Estado de verificación posterior
+
+Estas modificaciones se han publicado en la rama. No se ha podido ejecutar una nueva ejecución de GitHub Actions desde esta sesión; por tanto, no se declara que las pruebas del repositorio hayan pasado después de estos cambios. La comprobación automatizada completa de codificación, metadatos, fuentes y wikilinks sigue pendiente.
+
+**Veredicto actualizado: PENDIENTE DE VALIDACIÓN INDEPENDIENTE.**
