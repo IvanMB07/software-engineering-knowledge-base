@@ -9,6 +9,8 @@ fuentes:
   - "[[Continuous Integration - Martin Fowler]]"
   - "[[The State of DevOps Report (DORA)]]"
   - "[[12-Factor App]]"
+aliases:
+  - "Build, integraciÃ³n y despliegue continuos"
 ---
 
 # Build, Integración y Despliegue Continuos (CI/CD)
