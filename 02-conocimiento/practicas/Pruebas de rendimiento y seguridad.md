@@ -42,7 +42,9 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 3. **Pruebas dinámicas (*DAST*):** lanzar ataques controlados contra la aplicación en ejecución (inyección, autenticación rota, configuración insegura de cabeceras HTTP).
 4. **Pruebas de autenticación y autorización:** verificar que los controles de acceso se aplican en todos los endpoints, que las sesiones se invalidan correctamente y que no hay escalada de privilegios.
 5. **Validación de entradas y salida:** comprobar saneamiento de datos de usuario, codificación de salida y protección contra ataques de inyección.
-6. **Revisar configuración y secretos:** asegurar que no hay credenciales en el código, que se usan variables de entorno o gestores de secretos, y que las cabeceras de seguridad están configuradas.
+6. **Revisar configuración y secretos:** comprobar que no hay credenciales en el código ni en las imágenes; inyectar secretos desde un gestor aprobado o el almacén seguro de CI. Las variables de entorno pueden ser un mecanismo de entrega, pero no sustituyen la gestión de secretos y deben protegerse frente a exposición en procesos y logs. Revisar también las cabeceras de seguridad.
+
+Las herramientas automatizadas de SAST, SCA y DAST aportan señales parciales; no sustituyen el modelado de amenazas, la revisión de diseño ni las pruebas manuales especializadas cuando el riesgo lo requiere.
 
 ## Señales de que funciona
 
