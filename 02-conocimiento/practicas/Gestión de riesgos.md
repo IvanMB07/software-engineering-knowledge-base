@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: ["gestion"]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[ISO 31000-2018 - Gestión del riesgo]]"
