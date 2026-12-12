@@ -14,7 +14,7 @@ aliases:
 
 # Calidad del software
 
-> La **calidad del software** es el grado en que un sistema, componente o proceso cumple con los requisitos explícitos (declarados y acordados) y los requisitos implícitos (necesidades no declaradas pero esperadas por los usuarios y stakeholders). No es una propiedad única ni un número, sino un conjunto de atributos evaluables que deben priorizarse según el contexto.
+> La **calidad del software** es el grado en que un producto, sistema o componente de software cumple con los requisitos explícitos (declarados y acordados) y los requisitos implícitos (necesidades no declaradas pero esperadas por los usuarios y stakeholders). No es una propiedad única ni un número, sino un conjunto de atributos evaluables que deben priorizarse según el contexto.
 
 ## Contexto
 
