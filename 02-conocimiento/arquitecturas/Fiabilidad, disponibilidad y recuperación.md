@@ -150,9 +150,9 @@ Sistema de e-commerce con alta disponibilidad:
 7. **Respaldos**: Snapshots diarios de BD, respaldos semanales de configuración
 8. **RTO objetivo**: menos de 30 minutos ante un fallo de zona completa.
 9. **RPO objetivo**: menos de 15 minutos de pérdida de datos.
+10. **Chaos engineering**: pruebas de inyección de fallos en staging con una cadencia definida por riesgo y capacidad de recuperación.
 
 Estos valores son objetivos de diseño del ejemplo, no garantías. Deben comprobarse mediante ejercicios de recuperación que incluyan dependencias, capacidad, integridad de datos y tiempos reales.
-10. **Chaos engineering**: Pruebas mensuales de inyección de fallos en staging
 
 ## Enlaces
 
