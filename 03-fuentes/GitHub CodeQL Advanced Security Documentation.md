@@ -9,6 +9,7 @@ fecha_consulta: 2026-12-12
 tipo_fuente: documentacion
 aliases:
   - "GitHub CodeQL Advanced Security Documentation"
+  - "GitHub CodeQL / Advanced Security"
 ---
 
 # GitHub CodeQL and Advanced Security Documentation
