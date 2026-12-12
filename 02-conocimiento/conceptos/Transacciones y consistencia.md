@@ -52,13 +52,24 @@ En transacciones distribuidas, el commit en dos fases (2PC) usa un coordinador y
 
 ```sql
 BEGIN;
-UPDATE cuenta SET saldo = saldo - 100.00 WHERE cuenta_id = 'A' AND saldo >= 100.00;
-UPDATE cuenta SET saldo = saldo + 100.00 WHERE cuenta_id = 'B';
--- si la segunda sentencia falla:
-ROLLBACK;   -- el débito y el crédito de esta transacción se deshacen juntos
--- si todo sale bien:
+UPDATE cuenta
+SET saldo = saldo - 100.00
+WHERE cuenta_id = 'A' AND saldo >= 100.00;
+
+-- La aplicación comprueba que se haya actualizado exactamente una fila.
+-- Si no es así, ejecuta ROLLBACK y comunica saldo insuficiente o cuenta inexistente.
+
+UPDATE cuenta
+SET saldo = saldo + 100.00
+WHERE cuenta_id = 'B';
+
+-- La aplicación comprueba también que se haya actualizado exactamente una fila.
+-- Si no es así, ejecuta ROLLBACK para deshacer el débito.
+
 COMMIT;
 ```
+
+El ejemplo omite el tratamiento de errores propio del lenguaje o driver utilizado. La comprobación del número de filas afectadas es necesaria: sin ella, una cuenta de origen inexistente o con saldo insuficiente podría no generar el débito y aun así permitir el crédito.
 
 La restricción `saldo >= 100.00` es la regla de integridad que la transacción debe preservar.
 
@@ -89,7 +100,7 @@ Opcional: añadir un diagrama del flujo commit/rollback, una tabla de fenómenos
 ## Enlaces
 
 - [[Estado y concurrencia]] — concurrencia, sincronización, bloqueos y race conditions; la base sobre la que se implementa el aislamiento.
-- [[Bases de datos relacionales y no relacionales]] (datos-002) — nota de esta misma ejecución; ACID es propio de relacional y opcional/parcial en NoSQL.
+- [[Bases de datos relacionales y no relacionales]] — algunas bases NoSQL implementan transacciones ACID con alcances y límites propios; no debe asumirse que ACID sea exclusivo de los motores relacionales ni que todos los productos NoSQL ofrezcan las mismas garantías.
 - [[Índices y consultas]] (datos-004) — nota futura; las transacciones afectan a lecturas y planes de ejecución (aislamiento de lecturas).
 - [[Replicación y particionamiento]] (datos-007) — nota futura; consistencia entre réplicas (síncrona vs asíncrona).
 - [[Manejo de errores]] — transacciones fallidas, rollback, reintentos y compensaciones como manejo de errores de persistencia.
