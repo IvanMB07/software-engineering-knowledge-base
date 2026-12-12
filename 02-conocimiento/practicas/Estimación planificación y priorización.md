@@ -4,11 +4,11 @@ ambitos:
   - gestion
 estado: draft
 fuentes:
-  - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-  - [[Cohn - User Stories Applied (2004)]]
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[CMMI v2.0 - Marco de madurez]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
+  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[Cohn - User Stories Applied (2004)]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
 ---
 
 # Estimación, planificación y priorización
