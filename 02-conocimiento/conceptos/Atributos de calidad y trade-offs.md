@@ -92,7 +92,7 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 - [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y restricciones]]
 - [[Requisitos funcionales y no funcionales]]
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 - [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
 - [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
