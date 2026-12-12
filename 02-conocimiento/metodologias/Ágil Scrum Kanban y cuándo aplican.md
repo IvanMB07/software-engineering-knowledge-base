@@ -15,6 +15,7 @@ fuentes:
   - "[[Scrum Guide 2020]]"
   - "[[Kanban Guide May 2025]]"
 aliases:
+  - "Ágil, Scrum, Kanban y cuándo aplican"
   - "Metodologías ágiles vs predictivas"
 ---
 
