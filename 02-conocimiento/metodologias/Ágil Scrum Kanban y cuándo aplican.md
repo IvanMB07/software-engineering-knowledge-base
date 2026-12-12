@@ -28,7 +28,7 @@ Entregar valor temprano y frecuentemente mediante marcos ágiles ligeros, acepta
 
 **Ágil (Agile)** es un conjunto de valores y principios plasmados en el *Manifiesto Ágil* (2001): individuos e interacciones sobre procesos y herramientas; software funcionando sobre documentación extensiva; colaboración con el cliente sobre negociación de contratos; respuesta al cambio sobre seguimiento de un plan.
 
-**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* (típicamente 1-4 semanas), con tres accountabilities (*Product Owner*, *Scrum Master* y *Developers*), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
+**Scrum** es un framework ágil ligero basado en iteraciones fijas llamadas *sprints* de un mes o menos; una duración de una a cuatro semanas es una práctica habitual, no un rango obligatorio. Define tres accountabilities (*Product Owner*, *Scrum Master* y *Developers*), eventos (*Sprint Planning*, *Daily Scrum*, *Sprint Review*, *Sprint Retrospective*) y artefactos (*Product Backlog*, *Sprint Backlog*, *Incremento*).
 
 **Kanban** es un método de gestión de trabajo basado en visualizar el flujo (*kanban board*), limitar el trabajo en curso (*WIP limits*) y mejorar continuamente el *lead time* y *cycle time*, sin iteraciones fijas ni roles obligatorios.
 
@@ -79,12 +79,12 @@ Sin un marco ágil explícito, los equipos entregan valor tarde, resisten el cam
 
 ## Artefactos
 
-- **Product Backlog**: lista priorizada de historias de usuario (INVEST) con criterios de aceptación.
+- **Product Backlog**: lista ordenada de elementos de trabajo; las historias de usuario son una técnica frecuente e INVEST una heurística, no un requisito de Scrum.
 - **Sprint Backlog** y objetivo del sprint: trabajo comprometido para la iteración.
 - **Incremento**: software potencialmente entregable al final de cada sprint.
 - **Definition of Done**: criterios compartidos de cuándo un ítem está completo.
 - **Tablero Kanban** y límites de WIP: visualización del flujo y cuellos de botella.
-- Métricas: *velocity*, *lead time*, *cycle time*, *throughput*.
+- Métricas opcionales: *velocity*, *lead time*, *cycle time* y *throughput*. Scrum no prescribe velocity como métrica; no comparar equipos ni usarla como medida individual de productividad.
 - Actas de *retrospective* con acciones de mejora concretas y medibles.
 
 ## Limitaciones
@@ -114,13 +114,13 @@ Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders di
 
 ### Cuándo NO aplicar Ágil puro
 
-- Requisitos fijos y regulatorios estrictos (validación upfront obligatoria): usar V-modelo o híbrido.
+- Cuando la regulación exige evidencias, trazabilidad o aprobaciones específicas, puede adoptarse un enfoque predictivo o híbrido, o adaptar Agile para satisfacer esos controles; no existe una incompatibilidad automática entre Agile y entornos regulados.
 - Equipo distribuido con husos horarios incompatibles para ceremonias síncronas: usar Kanban asíncrono.
-- Proyecto muy corto (1-2 semanas): el overhead de ceremonias no se amortiza.
+- En proyectos muy breves, valorar prácticas ligeras y reducir ceremonias que no aporten valor; uno o dos semanas es un ejemplo orientativo, no un umbral universal.
 
 ## Roles y responsabilidades
 
-- **Product Owner**: define y prioriza el *Product Backlog* con historias de usuario (INVEST) y criterios de aceptación claros; maximiza el valor del producto.
+- **Product Owner**: gestiona y ordena el *Product Backlog* para maximizar el valor. Puede utilizar historias de usuario y criterios de aceptación; INVEST es una heurística de refinamiento, no una exigencia de Scrum.
 - **Scrum Master**: facilita eventos Scrum, elimina impedimentos y vela por el cumplimiento del marco y los principios ágiles.
 - **Equipo de desarrollo**: autoorganizado, estima y ejecuta el *Sprint Backlog*, entrega el *Incremento* al final de cada sprint.
 - **Stakeholders**: participan en el *Sprint Review* para validar el valor entregado y aportar feedback.
@@ -128,7 +128,7 @@ Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders di
 ## Señales de que funciona
 
 - Entregas incrementales frecuentes con software funcionando al final de cada sprint.
-- *Product Backlog* visible, priorizado y con historias INVEST y criterios de aceptación claros.
+- *Product Backlog* visible y ordenado, con elementos suficientemente claros para que el equipo pueda inspeccionarlos y seleccionarlos; los criterios de aceptación e INVEST son técnicas útiles, no reglas del Scrum Guide.
 - *Daily Scrum* de 15 min enfocado en sincronización, no en resolución de problemas.
 - *Sprint Review* con stakeholders reales que validan el valor entregado.
 - *Retrospective* al final de cada sprint con mejoras concretas y medibles.
