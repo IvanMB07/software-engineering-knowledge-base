@@ -10,7 +10,7 @@ fuentes:
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
   - "[[SAFe - Weighted Shortest Job First]]"
-  - "[[Skelton & Pais - Team Topologies (2019)]]"
+  - "[[Team Topologies - Skelton and Pais]]"
   - "[[NIST AI RMF 1.0]]"
   - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
@@ -77,7 +77,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 8. **Habilidades en T:** profundidad en una especialidad más amplitud para colaborar en otras áreas.
 9. **RACI:** define Responsible (ejecuta), Accountable (responde por el resultado y toma la decisión final), Consulted (aporta criterio) e Informed (recibe información) para cada actividad o decisión relevante.
 10. **Retrospectivas:** el equipo inspecciona su forma de trabajar y acuerda mejoras concretas cada iteración.
-11. **Team Topologies:** tipos de equipo (stream-aligned, enabling, complicated-subsystem, platform) y límites de carga cognitiva ([[Skelton & Pais - Team Topologies (2019)]]).
+11. **Team Topologies:** tipos de equipo (stream-aligned, enabling, complicated-subsystem, platform) y límites de carga cognitiva ([[Team Topologies - Skelton and Pais]]).
 
 ### Enfoques de IA
 
