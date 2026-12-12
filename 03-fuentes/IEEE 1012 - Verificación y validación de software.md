@@ -6,7 +6,7 @@ ambitos:
   - testing
 estado: draft
 aliases:
-  - "IEEE 1012 - VerificaciÃ³n y validaciÃ³n de software"
+  - "IEEE 1012 - Verificación y validación de software"
   - "IEEE Std 1012-2016"
 ---
 
