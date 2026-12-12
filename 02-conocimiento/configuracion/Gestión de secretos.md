@@ -19,7 +19,7 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 ## Por qué es crítica
 
 - **Superficie de ataque**: Las credenciales hardcodeadas son una de las vulnerabilidades más comunes
-- **Rotación y ciclo de vida**: Los secretos caducan y deben rotarse regularmente
+- **Rotación y ciclo de vida**: algunos secretos tienen caducidad; la frecuencia de rotación debe responder al tipo de credencial, la exposición, la política y la capacidad de transición segura. Ante una filtración sospechada o confirmada, revocar o rotar con prioridad.
 - **Acceso distribuido**: Los microservicios y aplicaciones en la nube necesitan acceder a secretos de manera segura
 - **Conformidad**: Regulaciones como GDPR, HIPAA y PCI-DSS exigen manejo adecuado de datos sensibles
 - **Prevención de filtraciones**: Secretos expuestos en repositorios, logs o variables de entorno
@@ -46,10 +46,10 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 #### External Secret Management
 - Almacenamiento en HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, Google Secret Manager
 - Acceso a través de APIs o sidecar containers
-- Rotación automática y gestión de versiones
+- Rotación automática y gestión de versiones cuando el servicio y su configuración lo soporten
 
 #### Cloud-Native Solutions
-- Kubernetes Secrets (basic, pero limitado)
+- Kubernetes Secrets: los valores se representan codificados en Base64, lo que no equivale a cifrado; configurar cifrado en reposo, RBAC restrictivo y controles de acceso al API server.
 - AWS Secrets Manager integración con ECS/EKS
 - Azure Managed Identities for service-to-service authentication
 
@@ -83,7 +83,7 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 
 ### 5. Encriptación en reposo y en tránsito
 - Proteger los secretos en reposo mediante algoritmos aprobados y gestión de claves acorde con la política criptográfica de la organización.
-- Transporte seguro (TLS 1.2+) cuando se accede a los secretos
+- Transporte seguro mediante TLS 1.2 o TLS 1.3 según la política criptográfica; preferir TLS 1.3 cuando sea compatible.
 - Rotación de claves de encriptación del propio almacén
 
 ### 6. Acceso basado en identidad
@@ -108,10 +108,11 @@ La gestión de secretos se refiere al proceso de manejar de manera segura inform
 # Ejemplo conceptual - no usar secretos reales
 steps:
   - name: Fetch database password
-    uses: hashicorp/vault-action@main
+    uses: hashicorp/vault-action@<SHA_COMPLETO_VERIFICADO>
     with:
       secret_path: database/credentials/app
-      token: ${{ secrets.VAULT_TOKEN }}
+      # Configurar autenticación OIDC/workload identity y un rol de mínimo privilegio.
+      # Sustituir el marcador por el SHA completo verificado de la versión elegida.
   
   - name: Run tests
     env:
