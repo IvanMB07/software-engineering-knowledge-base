@@ -4,7 +4,6 @@ ambitos: ["gestion"]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
-  - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[ISO 31000-2018 - Gestión del riesgo]]"
   - "[[NIST SP 800-30]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
