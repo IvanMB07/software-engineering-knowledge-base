@@ -175,14 +175,14 @@ Escalamiento:
 
 Plataforma SaaS con incidente de salida:
 
-**Incidente**: API Gateway devolviendo errores 502 durante 45 minutos
+**Incidente**: API Gateway devolviendo errores 502 durante 22 minutos
 
-**Detección**: Alertas de Prometheus (tasa de error > 5%) + reporte de usuarios
+**Detección**: alertas de Prometheus (tasa de error > 5 %, umbral ilustrativo calibrado al servicio) y reporte de usuarios
 
 **Respuesta**:
 1. Ingeniero de guardia recibe alerta a las 14:03
 2. Abre canal #incidentes en Slack, declara SEV-2
-3. Identifica que el problema es en el servicio de autenticación
+3. Identifica que el problema está en el servicio de autenticación
 4. Hace rollback a versión anterior del servicio de auth a las 14:18
 5. Servicio se recupera gradualmente, tasa de error vuelve a cero a las 14:25
 
