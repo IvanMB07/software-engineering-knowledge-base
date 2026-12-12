@@ -1,5 +1,10 @@
 ---
 
+aliases:
+  - "Definition of Done y Quality Gates"
+  - "Definition of Ready"
+  - "BDD y Specification by Example"
+  - "Gestión de riesgos en proyectos de software"
 ---
 
 
