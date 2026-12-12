@@ -9,7 +9,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC-IEEE 29148-2018]]"
   - "[[ISO-IEC-IEEE 12207-2026]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
@@ -159,7 +159,7 @@ flowchart TD
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC-IEEE 29148-2018]]
 - [[ISO-IEC-IEEE 12207-2026]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Definition of Done y Quality Gates]]
