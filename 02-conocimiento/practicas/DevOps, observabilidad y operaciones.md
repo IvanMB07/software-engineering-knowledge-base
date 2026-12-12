@@ -12,7 +12,7 @@ fuentes:
   - "[[NIST AI 600-1 - Generative AI Profile]]"
   - "[[OWASP GenAI LLM Top 10 2026]]"
   - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
-  - "[[DORA Four Key Metrics]]"
+  - "[[DORA Software Delivery Performance Metrics]]"
 aliases:
   - "Métricas DORA y SPACE"
   - "Métricas de calidad y DORA"
