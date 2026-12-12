@@ -21,10 +21,10 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 
 ### Dependencia del Software Moderno
 
-- **Proyectos promedio**: Usan 100-300+ dependencias directas e indirectas
+- **Número de dependencias**: varía ampliamente según el lenguaje, el gestor de paquetes, la arquitectura y el tamaño del proyecto; debe medirse en cada repositorio.
 - **Cadena de suministro**: Cada dependencia trae sus propias dependencias (transitivas)
 - **Superficie de ataque**: Cada dependencia es un potencial vector de ataque
-- **Vulnerabilidades conocidas**: CVE's publicadas regularmente en todas las capas
+- **Vulnerabilidades conocidas**: avisos y CVE publicados en distintos ecosistemas y capas.
 
 ### Riesgos Principales
 
@@ -32,7 +32,7 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 2. **Vulnerabilidades no parcheadas**: Dependencias con CVE's conocidas sin actualizar
 3. **Dependencias abandonadas**: Proyectos sin mantenimiento activo
 4. **Licencias incompatibles**: Riesgos legales y de seguridad por uso indebido
-5. ** Ataques de tipo "dependency confusion"**: Publicación de versiones maliciosas con nombres similares
+5. **Ataques de tipo dependency confusion**: resolución de un paquete desde un registro no confiable debido a colisiones o ambigüedades de nombres y prioridades de registro.
 6. **Transitivas ocultas**: Dependencias de dependencias no visibles o documentadas
 
 ## Mejores Prácticas
@@ -101,19 +101,19 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 - **OWASP Dependency-Check**: Open source scanning
 
 ### Python
-- **pip-audit**: Built-in for Python vulnerabilities
+- **pip-audit**: herramienta externa para auditar dependencias Python frente a avisos conocidos.
 - **Safety**: Check dependencies against known vulnerabilities
 - **pipenv/safety**: Integration with package managers
 - **PyPI security advisories**: Official advisories
 
 ### Java
-- **Maven Central Security**: Vulnerability data
+- **OWASP Dependency-Check / OSV**: herramientas y bases de datos para relacionar componentes con avisos conocidos; verificar el soporte del ecosistema y la cobertura del escáner.
 - **OWASP Dependency-Check**: Java scanning
 - **Snyk**: Multi-language support
 - **GitHub Advisory Detection**: For GitHub repositories
 
 ### Node.js with Docker
-- **FROM node:lts-alpine**: Usar imágenes oficiales y mantenidas
+- **Imágenes base**: preferir imágenes oficiales y mantenidas; para builds reproducibles, fijar una versión concreta y, cuando proceda, el digest de la imagen. Etiquetas móviles como `lts-alpine` pueden cambiar con el tiempo.
 - **Slim images**: Menos capas, superficie de ataque reducida
 - **Distroless images**: Sin shell, solo la aplicación
 - **Image scanning**: Trivy, Hadolint, container-scanning
@@ -140,10 +140,10 @@ La seguridad de dependencias y la cadena de suministro abarca las prácticas y m
 - OWASP Dependency-Check: https://owasp.org/www-project-dependency-check/
 - OWASP Supply Chain Security: https://owasp.org/www-project-supply-chain-security/
 - GitHub Advisory Database: https://github.com/advisories
-- NVD - National Vulnerability Database: https://nvlpubs.nist.gov/nistpubs/NIST.NVD
+- NVD — National Vulnerability Database: https://nvd.nist.gov/
 - CISA Known Exploited Vulnerabilities Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-- SLSA (Software Bill of Materials): https://slsa.dev/ - Nivel 0-4 para integridad de builds
-- CISA SSDF: https://www.cisa.gov/ssfd
+- SLSA (Supply-chain Levels for Software Artifacts): https://slsa.dev/spec/v1.2/ — especificación con tracks de Build y Source y niveles progresivos para procedencia e integridad de artefactos. No es un formato SBOM; los SBOM son inventarios de componentes y pueden complementar la procedencia SLSA.
+- NIST SSDF (SP 800-218): https://csrc.nist.gov/pubs/sp/800/218/final
 - Saltzer and Schroeder - The Protection of Information in Computer Systems (1975)
 
 ## Ejemplo de Aplicación
@@ -168,7 +168,7 @@ Para una aplicación Node.js con múltiples dependencias:
 
 ### Flujo de trabajo con Dependabot
 1. Dependabot analiza package.json y lock file
-2. Detecta que mongoose 6.0.4 tiene CVE-2024-XXXX (critical)
+2. Detecta un aviso de seguridad aplicable a la versión instalada de una dependencia (identificador y severidad obtenidos del advisory real; no utilizar identificadores de ejemplo como si fueran CVE publicados).
 3. Abre PR con mongoose actualizado a 6.7.0
 4. CI ejecuta tests para verificar compatibilidad
 5. Después de approval, merge actualiza producción
