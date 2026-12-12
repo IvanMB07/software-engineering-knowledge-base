@@ -217,5 +217,5 @@ flowchart TD
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Definition of Done y Quality Gates]]
-- [[Definition of Ready]]
+- [[acuerdo de preparación del backlog (si el equipo lo utiliza)]]
 - [[BDD y Specification by Example]]
