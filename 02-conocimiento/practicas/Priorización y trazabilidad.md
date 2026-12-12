@@ -8,7 +8,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC-IEEE 29148-2018]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
@@ -158,7 +158,7 @@ flowchart TD
 - [[Complejidad y gestión de la complejidad]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC-IEEE 29148-2018]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
