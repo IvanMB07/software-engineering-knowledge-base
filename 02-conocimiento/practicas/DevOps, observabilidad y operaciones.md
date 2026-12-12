@@ -5,9 +5,9 @@ ambitos:
   - devops
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[AWS Well-Architected - Reliability Pillar]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
 aliases:
   - "Métricas DORA y SPACE"
   - "Métricas de calidad y DORA"
