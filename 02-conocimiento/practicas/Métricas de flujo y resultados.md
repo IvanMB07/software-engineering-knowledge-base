@@ -17,6 +17,15 @@ fuentes:
 
 Medir cómo se mueve el trabajo a través del sistema de entrega (métricas de flujo) y el impacto real del software entregado (métricas de resultado), para obtener previsibilidad, detectar cuellos de botella, mejorar continuamente con evidencia, alinear equipo y negocio, evitar métricas de vanidad y gestionar el riesgo de la entrega.
 
+## Definiciones operativas
+
+- **Lead time de cliente:** tiempo desde que se solicita el trabajo hasta que se entrega.
+- **Cycle time:** tiempo desde que el equipo inicia el trabajo hasta que lo completa. El punto de inicio y fin debe definirse de forma consistente.
+- **Throughput:** número de elementos completados por unidad de tiempo.
+- **WIP:** elementos cuyo trabajo se ha iniciado y aún no se ha completado.
+- **SLE:** expectativa probabilística basada en la distribución histórica del tiempo de ciclo o de entrega.
+- **DORA change lead time:** métrica distinta del lead time de Kanban; mide desde el commit hasta que el cambio se despliega correctamente en producción, según la definición de DORA.
+
 ## Cuándo aplicarla
 
 - Cuando el equipo necesite responder "¿cuándo estará listo?" con datos históricos en lugar de estimaciones subjetivas (SLE).
