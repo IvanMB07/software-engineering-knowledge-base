@@ -3,10 +3,10 @@ tipo: pattern
 ambitos: [calidad, testing]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[Meszaros 2007 - xUnit Test Patterns]]
-  - [[Fowler 2007 - Mocks Aren't Stubs]]
-  - [[ISTQB Foundation Level]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[Meszaros 2007 - xUnit Test Patterns]]"
+  - "[[Fowler 2007 - Mocks Aren't Stubs]]"
+  - "[[ISTQB Foundation Level]]"
 ---
 
 # Dobles de prueba
