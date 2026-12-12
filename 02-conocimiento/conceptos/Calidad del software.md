@@ -129,7 +129,6 @@ flowchart TD
 ## Enlaces
 
 - [[MOC - Calidad y Testing]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[ISO-IEC 25019-2023 - Modelo de calidad en uso]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
