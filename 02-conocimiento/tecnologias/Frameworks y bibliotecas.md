@@ -1,7 +1,8 @@
 ---
 tipo: technology
 ambitos: [tecnologias, herramientas]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Design Patterns- Elements of Reusable Object-Oriented Software]]"
