@@ -56,9 +56,9 @@ Planificar, aprobar, implementar y revisar cambios en el software y su infraestr
 
 | Tipo | Formato | Descripción | Ejemplo |
 |------|---------|-------------|---------|
-| Major | X.0.0 | Cambios significativos, posibles breaking changes | 2.0.0 → 3.0.0 |
-| Minor | 0.X.0 | Nuevas funcionalidades compatibles hacia atrás | 2.1.0 → 2.2.0 |
-| Patch | 0.0.X | Correcciones de errores, parches de seguridad | 2.1.1 → 2.1.2 |
+| Major | X.0.0 | Cambios incompatibles con la API pública | 2.4.1 → 3.0.0 |
+| Minor | X.Y.0 | Funcionalidad nueva compatible hacia atrás | 2.4.1 → 2.5.0 |
+| Patch | X.Y.Z+1 | Correcciones compatibles hacia atrás | 2.4.1 → 2.4.2 |
 | Hotfix | No es una categoría SemVer | Corrección urgente de un problema que requiere un flujo acelerado | Despliegue fuera del ciclo habitual |
 
 ## Versionado Semántico (SemVer)
