@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, seguridad, autenticacion]
+ambitos: [tecnologias, seguridad, seguridad]
 estado: draft
 autor: IETF
 titulo: "RFC 6749 — The OAuth 2.0 Authorization Framework"
