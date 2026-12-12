@@ -305,7 +305,11 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     # Ignore literal wikilink examples inside fenced and inline code.
     $fence = [char]96
     $fenceToken = [string]::new($fence, 3)
-    $fencePattern = '(?ms)^\s*' + [regex]::Escape($fenceToken) + '[^\r\n]*\r?\n.*?^\s*' + [regex]::Escape($fenceToken) + '\s*    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
+    $fencePattern = '(?ms)^\s*' + [regex]::Escape($fenceToken) + '[^\r\n]*\r?\n.*?^\s*' + [regex]::Escape($fenceToken) + '\s*$'
+    $text = [regex]::Replace($text, $fencePattern, '')
+    $inlineCodePattern = '(?<!`)' + [regex]::Escape([string]$fence) + '[^`\r\n]+' + [regex]::Escape([string]$fence) + '(?!`)'
+    $text = [regex]::Replace($text, $inlineCodePattern, ' ')
+    foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
         $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
         # A link beginning with # is a valid heading reference in the current note.
         if ($linkTarget.StartsWith('#')) { continue }
