@@ -215,7 +215,7 @@ flowchart LR
 **Interpretación**: La zona verde (cohesión funcional + acoplamiento por datos/mensaje) es el objetivo de diseño. La zona roja indica deuda estructural que encarece cambios y testing.
 
 ## Enlaces
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Límites, módulos y dependencias]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
@@ -228,6 +228,6 @@ flowchart LR
 - [[Microservicios]]
 - [[Patrones de arquitectura modular]]
 - [[Métricas de calidad de código]]
-- [[refactorizacion|Refactorización]]
-- [[principios-de-diseno|Principios de diseño]]
+- [[Refactorización]]
+- [[Principios de diseño]]
 - [[Inmutabilidad]]
