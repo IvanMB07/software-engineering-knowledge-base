@@ -105,4 +105,4 @@ Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos 
 - [[Métricas de flujo y resultados]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC-IEEE 12207-2026]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[CMMI v3.0 - Marco de madurez]]
