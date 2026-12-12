@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [calidad, producto]
+ambitos: [calidad, gestion]
 estado: draft
 autor: ISO/IEC
 titulo: "ISO/IEC 25019:2023 — Quality-in-use model"
