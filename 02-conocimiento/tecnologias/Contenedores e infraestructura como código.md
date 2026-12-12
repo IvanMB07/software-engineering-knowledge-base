@@ -13,7 +13,7 @@ fuentes:
 
 ## Objetivo
 
-Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisladas que se ejecutan de manera consistente en cualquier entorno, y definir y gestionar infraestructura mediante archivos de configuración versionables.
+Empaquetar aplicaciones y dependencias en unidades portables y aisladas que se ejecutan de forma consistente entre entornos compatibles (kernel, arquitectura y runtime), y definir y gestionar infraestructura mediante archivos de configuración versionables.
 
 ## Contenedores
 
@@ -56,6 +56,7 @@ FROM deps AS builder
 COPY . .
 RUN npm run build
 
+// Utilizar el mismo digest verificado que en la etapa deps para builds reproducibles.
 FROM node:24-alpine AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
@@ -90,6 +91,8 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 - **Pulumi**: Lenguajes generales (TypeScript, Python, Go, C#)
 
 ### Ejemplo Terraform
+
+Fragmento ilustrativo: el bloque de provider, la autenticación y el backend remoto se configuran según la organización y el entorno.
 
 ```hcl
 variable "ami_id" {
