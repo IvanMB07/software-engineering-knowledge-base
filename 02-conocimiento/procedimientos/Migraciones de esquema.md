@@ -7,6 +7,7 @@ fuentes:
   - "[[ISO-IEC-IEEE 14764-2022]]"
   - "[[Ambler y Sadalage - Refactoring Databases]]"
   - "[[Continuous Delivery]]"
+  - "[[Redgate Flyway - Migrations and Undo]]"
 ---
 
 
@@ -49,7 +50,7 @@ Recuperación ante errores
 
 - Si una migración falla a mitad, revisar la tabla de historial y los logs para identificar qué versión falló.
 - Ejecutar el paso `down`/`rollback` si está definido y es seguro; de lo contrario, restaurar desde la copia de seguridad previa.
-- La disponibilidad de migraciones `undo` depende de la edición y versión de la herramienta; comprobar la documentación y licencia vigentes. Si no existe reversión automatizada, preparar una migración correctiva hacia delante o un procedimiento de restauración probado.
+- En Flyway, la documentación consultada indica que `undo` está disponible en Teams y requiere un script de reversión correspondiente. No está incluido en Community; verificar la edición y versión contratadas antes de depender de esa capacidad. Si no existe reversión automatizada, preparar una migración correctiva hacia delante o un procedimiento de restauración probado.
 - Usar `flyway repair`/`validate` (o el equivalente de la herramienta) para detectar migraciones no aplicadas o checksums alterados antes de volver a ejecutar.
 - No modificar una migración que ya se haya aplicado en algún entorno compartido; crear una nueva migración que corrija el estado y mantenga el historial reproducible.
 
