@@ -1,7 +1,8 @@
 ---
 tipo: technology
 ambitos: [infraestructura, devops]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Docker Documentation]]"
   - "[[Kubernetes Documentation]]"
