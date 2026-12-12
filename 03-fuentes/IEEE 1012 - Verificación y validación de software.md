@@ -16,4 +16,4 @@ aliases:
 
 # IEEE 1012-2024 — Verification and Validation
 
-Edición vigente del estándar IEEE para procesos de verificación y validación de sistemas, software y hardware. Publicada el 22 de agosto de 2025, sustituye a IEEE 1012-2016. Define procesos de V&V a lo largo del ciclo de vida, aplicables a productos desarrollados, mantenidos o reutilizados.
+Edición vigente del estándar IEEE para procesos de verificación y validación de sistemas, software y hardware. Publicada el 22 de agosto de 2025, sustituye a IEEE 1012-2016. Define procesos de V&V a lo largo del ciclo de vida, aplicables a productos desarrollados, mantenidos o reutilizados. Establece tareas mínimas asociadas a un esquema de cuatro niveles de integridad; la asignación de niveles determina el rigor e intensidad de las tareas de V&V.
