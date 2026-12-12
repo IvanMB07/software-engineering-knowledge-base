@@ -8,7 +8,8 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
+  - "[[Kerth - Project Retrospectives]]"
 ---
 
 
@@ -32,14 +33,14 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 1. **Selecciona el artefacto y el tipo de revisión.** Código (pull request), requisitos, diseño, arquitectura, seguridad o revisión de release antes del despliegue a producción.
 2. **Prepara con antelación.** Los participantes leen el artefacto o reúnen datos antes de la reunión; la reunión sirve para discutir y decidir, no para leer por primera vez.
 3. **Aplica una checklist estandarizada.** Listas de verificación por tipo de revisión (código, requisitos, seguridad, despliegue) reducen la variabilidad y el olvido.
-4. **Revisa el artefacto, no a la persona.** Crítica al trabajo, nunca al individuo. Aplica el *Prime Directive* de Norm Kerth: todos hicieron lo mejor que pudieron con la información que tenían en ese momento.
+4. **Revisa el artefacto, no a la persona.** Formula observaciones sobre el trabajo, el contexto y las decisiones, no ataques personales. La *Prime Directive* de Norm Kerth invita a asumir que las personas actuaron con la información y el contexto disponibles y con intención de hacer lo mejor posible; es una pauta de facilitación, no una exención de responsabilidad.
 5. **Fundamenta hallazgos en datos.** Evidencia (logs, métricas, pruebas, defectos) sobre opiniones.
 6. **Acuerda acciones concretas.** Cada revisión termina con acciones, propietario y fecha de cierre; sin acciones no hay mejora.
 7. **Time-boxea.** Las revisiones largas pierden efectividad; preferir revisiones pequeñas y frecuentes.
 
 ### Para retrospectivas de equipo
 
-1. **Fija una cadencia.** Al final de cada sprint en Scrum, o cada 1-2 semanas en Kanban/operaciones.
+1. **Fija una cadencia.** En Scrum, al final del sprint; en Kanban u operaciones, establece una frecuencia que permita inspeccionar el flujo sin imponer iteraciones artificiales (por ejemplo, cada una o dos semanas como punto de partida).
 2. **Aplica el marco de 5 fases (Derby & Larsen).** 1) Preparar el escenario, 2) Recopilar datos, 3) Generar ideas, 4) Decidir qué hacer, 5) Cerrar la retrospectiva.
 3. **Limita las acciones.** Como heurística, limitar el número de acciones simultáneas (por ejemplo, una a tres) y asignar un propietario a cada una.
 4. **Haz un post-mortem blameless tras incidentes severos.** Cronología, causa raíz, factores contribuyentes, acciones.
@@ -50,7 +51,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 ## Verificación
 
 - Cada revisión de artefacto termina con aprobación documentada o lista de acciones pendientes antes del merge/despliegue.
-- Cada retrospectiva produce como máximo 3 acciones de mejora con propietario y fecha de cierre.
+- Cada retrospectiva produce un conjunto pequeño y priorizado de acciones; limitarlo a tres puede utilizarse como heurística, no como máximo normativo.
 - Las acciones de mejora se verifican como cerradas en la siguiente cadencia de revisión o retrospectiva.
 - El equipo reporta detección temprana de defectos (coste de cambio reducido al revisar temprano).
 - Existen evidencias de revisión para auditorías y normas de ciclo de vida (ISO/IEC/IEEE 12207).
@@ -75,7 +76,7 @@ Inspeccionar artefactos de trabajo y el propio proceso del equipo para detectar 
 
 - **El Prime Directive no elimina la responsabilidad individual por negligencia grave o conducta intencional; aplica a errores de juicio en contexto, no a incumplimientos deliberados.**
 - **Las retrospectivas no sustituyen a las revisiones de artefactos:** inspeccionan el proceso, no validan la corrección de un artefacto específico.
-- **Un máximo de 3 acciones por retrospectiva puede quedarse corto tras incidentes complejos; prioriza las de mayor impacto y deja el resto para la siguiente cadencia.**
+- **Un límite de tres acciones puede quedarse corto tras incidentes complejos; prioriza las de mayor impacto y registra el resto para revisiones posteriores.**
 - **Requiere datos fiables:** sin métricas, logs o registros de defectos, las decisiones se basan en opiniones y el riesgo de acciones erróneas aumenta.
 
 ## Ejemplo práctico
@@ -93,7 +94,7 @@ Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos 
    - Acción 3: programar un post-mortem blameless de los 2 defectos en producción (propietario: dueño del incidente, cierre: 3 días).
 5. **Cerrar la retrospectiva:** se acuerda verificar las 3 acciones en la retrospectiva del siguiente sprint.
 
-**Resultado:** en el siguiente sprint, todas las historias pasan revisión a tiempo y los defectos en producción se reducen a cero. Las acciones se marcan como cerradas en el tablero.
+**Resultado hipotético:** en el siguiente sprint, el equipo espera reducir la acumulación en revisión y los defectos escapados. La mejora debe comprobarse con datos; no se presupone que los defectos lleguen a cero. Las acciones se marcan como cerradas cuando existe evidencia.
 
 ## Enlaces
 
