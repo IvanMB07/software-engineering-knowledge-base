@@ -122,8 +122,7 @@ steps:
       # Sustituir el marcador por el SHA completo verificado de la versión elegida.
   
   - name: Run tests
-    env:
-      # vault-action exporta DATABASE_PASSWORD al entorno por defecto (exportEnv=true).
+    # vault-action exporta DATABASE_PASSWORD al entorno por defecto (exportEnv=true).
     run: ./run-tests.sh
 ```
 
