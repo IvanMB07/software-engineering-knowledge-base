@@ -3,7 +3,8 @@ tipo: practice
 ambitos:
   - devops
   - gestion
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[NIST SP 800-61 Rev. 3]]"
   - "[[ISO/IEC 27035 - Information security incident management]]"
