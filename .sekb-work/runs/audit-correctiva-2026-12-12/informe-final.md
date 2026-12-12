@@ -21,7 +21,7 @@ El repositorio contiene actualmente:
 | Notas revisadas por la auditoría estructural básica | 317 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #49009559194, sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`, pasó las comprobaciones de YAML (302 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 517 wikilinks), consistencia del repositorio y auditoría estructural (317 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49009879776, sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`, pasó las comprobaciones de YAML (302 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 517 wikilinks), consistencia del repositorio y auditoría estructural (317 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -93,7 +93,7 @@ La ejecución CI #49009559194, sobre el commit `37263970ee26b718e35d98005a4bb428
 - Se repararon tres wikilinks rotos detectados en una nota del bloque 11 (SAFe y seguridad psicológica). La reparación de enlaces no supone validar el contenido de esa nota.
 - Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
-**Verificación automatizada:** workflow `Documentation and audit` #49009559194, resultado `success` sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+**Verificación automatizada:** workflow `Documentation and audit` #49009879776, resultado `success` sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 9. No declara validados los bloques 10-11 ni sustituye la revisión global del repositorio.
 
@@ -155,7 +155,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #49009559194:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 517 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49009879776:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 517 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
 **Pendiente:** validar las 15 notas de los bloques 10-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
