@@ -1,13 +1,11 @@
 ---
 tipo: concept
-ambitos:
-  - calidad
-  - testing
+ambitos: [calidad, testing]
 estado: draft
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
+  - [[ISTQB Foundation Level]]
 ---
 
 
