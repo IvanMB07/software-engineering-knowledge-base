@@ -18,9 +18,9 @@ fuentes:
 
 ## Qué es
 
-Una **plataforma cloud** es un conjunto de servicios de computación (proceso, almacenamiento, redes, bases de datos, análisis, identidad, seguridad y gestión) ofrecidos bajo demanda a través de Internet por un proveedor externo, con modelos de consumo medido, suscripción o capacidad reservada, sin que el cliente tenga que poseer ni operar el hardware físico subyacente.
+Una **plataforma cloud** es un conjunto de servicios de computación (proceso, almacenamiento, redes, bases de datos, análisis, identidad, seguridad y gestión) ofrecidos bajo demanda a través de una red por un proveedor o una organización. Puede utilizar modelos de consumo medido, suscripción o capacidad reservada, sin que el consumidor tenga que poseer ni operar directamente el hardware físico subyacente.
 
-Es importante porque traslada el modelo de infraestructura de **costo fijo y capacidad estática** (comprar y mantener servidores propios) a un modelo de **costo variable y capacidad elástica**. Esto puede permitir a las organizaciones:
+Es importante porque puede trasladar parte de la inversión y operación de capacidad propia a modelos de consumo y capacidad elástica. No elimina los costes fijos: las reservas, los compromisos mínimos y los recursos infrautilizados pueden generar costes recurrentes. Esto puede permitir a las organizaciones:
 
 - Aprovisionar recursos en minutos en lugar de adquirir hardware y capacidad con plazos más largos.
 - Escalar horizontalmente cuando el servicio y la arquitectura estén configurados para ello; el coste depende del consumo, las reservas, el tráfico y los recursos infrautilizados.
@@ -36,7 +36,7 @@ Desde el punto de vista de ingeniería de software, el cloud cambia el límite e
 |--------|------------------------|------------------------|---------------|
 | **IaaS** (Infraestructura como servicio) | Máquinas virtuales, almacenamiento en bloques, redes | SO, middleware, runtime, aplicaciones, datos | Migración de servidores físicos, cargas de control total |
 | **PaaS** (Plataforma como servicio) | Plataforma de desarrollo y ejecución (runtime, middleware, SO) | Aplicaciones y datos | Aplicaciones web y APIs sin gestionar servidores |
-| **SaaS** (Software como servicio) | Aplicación completa lista para usar | Configuración y uso | Correo, CRM, herramientas de colaboración |
+| **SaaS** (Software como servicio) | Aplicación completa lista para usar | Configuración, identidades, datos y uso conforme al servicio contratado | Correo, CRM, herramientas de colaboración |
 
 ### Modelos de despliegue
 
