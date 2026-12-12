@@ -9,6 +9,10 @@ fuentes:
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[Lehman 1985 - Laws of Software Evolution]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 aliases:
   - "Arquitectura evolutiva y fitness functions"
   - "Estrategias de migración: Strangler Fig, Expand-Contract"
