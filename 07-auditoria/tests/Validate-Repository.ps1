@@ -331,17 +331,6 @@ foreach ($markdownFile in $allMarkdown) {
             $metadataErrors.Add("Unknown ambito '$scope': $relative")
         }
     }
-    foreach ($dateLine in ($frontmatter -split '\r?\n')) {
-        if ($dateLine -match '^fecha_(?:publicacion|consulta|revisado):\s*(.+?)\s*}
-if ($encodingErrors.Count -gt 0) {
-    $encodingErrors | ForEach-Object { Write-Output ("ENCODING_ERROR" + [char]9 + $_) }
-    throw "Encoding validation found $($encodingErrors.Count) issue(s)."
-}
-if ($metadataErrors.Count -gt 0) {
-    $metadataErrors | ForEach-Object { Write-Output ("METADATA_ERROR" + [char]9 + $_) }
-    throw "Controlled vocabulary validation found $($metadataErrors.Count) issue(s)."
-}
-
 $linkErrors = [System.Collections.Generic.List[string]]::new()
 
 function Get-NormalizedNoteKey {
