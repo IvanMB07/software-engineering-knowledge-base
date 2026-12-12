@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [seguridad, desarrollo]
+ambitos: [seguridad, programacion]
 estado: draft
 autor: "National Institute of Standards and Technology (NIST)"
 titulo: "NIST SP 800-218 — Secure Software Development Framework (SSDF) Version 1.1"
