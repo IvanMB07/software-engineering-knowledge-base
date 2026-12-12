@@ -6,6 +6,7 @@ fuentes:
   - "[[HashiCorp Vault Documentation]]"
   - "[[AWS Secrets Manager Documentation]]"
   - "[[OWASP Secrets Management Cheat Sheet]]"
+  - "[[NIST SP 800-57 Part 1 Rev 5]]"
 aliases:
   - "Gestión de secretos"
 ---
@@ -138,7 +139,7 @@ steps:
 - Google Secret Manager Documentation: https://cloud.google.com/secret-manager
 - OWASP Secrets Management Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
 - CNCF Secret Management Landscape: https://landscape.cncf.io/management-category?category=secret-management
-- NIST SP 800-57 Guidelines for Key Management: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r4.pdf
+- NIST SP 800-57 Guidelines for Key Management: [[NIST SP 800-57 Part 1 Rev 5]]
 
 ## Ejemplo de Aplicación
 
