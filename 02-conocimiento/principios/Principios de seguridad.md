@@ -5,10 +5,10 @@ ambitos:
   - calidad
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 27001]]
-  - [[NIST SP 800-53]]
-  - [[Saltzer and Schroeder 1975]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 27001]]"
+  - "[[NIST SP 800-53]]"
+  - "[[Saltzer and Schroeder 1975]]"
 aliases:
   - "OWASP - Open Web Application Security Project"
 ---
