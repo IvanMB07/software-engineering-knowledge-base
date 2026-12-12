@@ -5,7 +5,7 @@ ambitos:
   - calidad
 estado: draft
 aliases:
-  - "IEEE 830 - EspecificaciÃ³n de requisitos de software"
+  - "IEEE 830 - Especificación de requisitos de software"
 ---
 
 # IEEE 830 - Especificación de requisitos de software
