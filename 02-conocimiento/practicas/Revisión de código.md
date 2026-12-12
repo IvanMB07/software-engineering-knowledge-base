@@ -25,11 +25,11 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 
 1. **Definir una definición de revisión (*Definition of Done* del PR):** criterios claros sobre qué se revisa (funcionalidad, pruebas, legibilidad, seguridad, documentación, rendimiento) y qué se considera aprobatorio.
 2. **Mantener los PR pequeños y enfocados:** dividir cambios independientes y facilitar que el revisor comprenda el propósito, el diseño y los riesgos. No existe un límite universal de líneas que determine la calidad de una revisión; la complejidad, el contexto y la capacidad de inspección importan más que un umbral aislado.
-3. **Asignar revisores adecuados:** al menos un revisor con conocimiento del área modificada; para cambios críticos, dos revisores o un experto (*tech lead*, arquitecto).
+3. **Asignar revisores adecuados:** definir el número y la especialización según la política del repositorio y el riesgo; los cambios críticos pueden requerir revisión independiente adicional.
 4. **Usar una plantilla de PR:** descripción del cambio, motivo, pruebas realizadas, capturas o enlaces relevantes, y lista de verificación (*checklist*) de revisión.
 5. **Revisar por capas:** diseño y arquitectura, lógica de negocio, pruebas (unitarias, integración, e2e), seguridad, legibilidad y mantenibilidad, documentación y comentarios.
 6. **Comentar de forma constructiva:** enfocarse en el código y en los objetivos del producto, no en la persona; usar tono respetuoso y ofrecer alternativas concretas.
-7. **Verificar que las pruebas acompañan al cambio:** cada funcionalidad nueva o modificación debe incluir pruebas que la cubran; los casos límite deben estar contemplados.
+7. **Verificar la evidencia de pruebas:** los cambios de comportamiento deben incluir pruebas relevantes y considerar casos límite; para cambios sin comportamiento ejecutable, justificar qué validación corresponde.
 8. **Aprobar o solicitar cambios:** el autor debe resolver los comentarios antes del *merge*; los cambios solicitados deben revisarse nuevamente si afectan la lógica.
 9. **Fusionar solo tras aprobación:** ninguna integración a la rama principal sin la aprobación requerida y las pruebas del pipeline pasando.
 
