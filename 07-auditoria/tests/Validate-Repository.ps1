@@ -284,6 +284,7 @@ $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
 # Validate the complete vault graph, not only the notes changed in this audit.
 $linkCheckPaths += $allMarkdown | ForEach-Object { $_.FullName.Substring($root.Length + 1) }
+$linkErrors = [System.Collections.Generic.List[string]]::new()
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     $sourcePath = Join-Path $root $relativePath
     if (-not (Test-Path -LiteralPath $sourcePath)) {
@@ -307,7 +308,7 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         if ($linkTarget.StartsWith('#')) { continue }
         $target = ($linkTarget -split '#')[0].Trim()
         if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
-            throw "Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]"
+            $linkErrors.Add("Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]")
         }
         $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
         if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
@@ -342,12 +343,17 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
             }
         }
         if ($matchesByName.Count -eq 0) {
-            throw "Broken wikilink in $relativePath : [[$target]]"
+            $linkErrors.Add("Broken wikilink in $relativePath : [[$target]]")
         }
         if ($matchesByName.Count -gt 1) {
-            throw "Ambiguous wikilink in $relativePath : [[$target]]"
+            $linkErrors.Add("Ambiguous wikilink in $relativePath : [[$target]]")
         }
     }
+}
+
+if ($linkErrors.Count -gt 0) {
+    $details = $linkErrors -join [Environment]::NewLine
+    throw "Wikilink validation found $($linkErrors.Count) issue(s):$([Environment]::NewLine)$details"
 }
 
 # The 2011 product quality model is historical; the current source is 2023.
