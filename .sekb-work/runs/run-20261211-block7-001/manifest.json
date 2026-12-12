@@ -49,7 +49,10 @@
       "id": "seg-001",
       "title": "Modelado de amenazas",
       "type": "practice",
-      "ambitos": ["seguridad", "metodologias"],
+      "ambitos": [
+        "seguridad",
+        "metodologias"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -68,7 +71,10 @@
       "id": "seg-002",
       "title": "Principios de seguridad",
       "type": "principle",
-      "ambitos": ["arquitectura", "calidad"],
+      "ambitos": [
+        "arquitectura",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -87,7 +93,11 @@
       "id": "seg-003",
       "title": "Autenticación y autorización",
       "type": "technology",
-      "ambitos": ["tecnologias", "seguridad", "autenticacion"],
+      "ambitos": [
+        "tecnologias",
+        "seguridad",
+        "autenticacion"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -106,7 +116,10 @@
       "id": "seg-004",
       "title": "Gestión de secretos",
       "type": "configuration",
-      "ambitos": ["herramientas", "calidad"],
+      "ambitos": [
+        "herramientas",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -125,7 +138,10 @@
       "id": "seg-005",
       "title": "Validación de entradas",
       "type": "practice",
-      "ambitos": ["calidad", "seguridad"],
+      "ambitos": [
+        "calidad",
+        "seguridad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -144,7 +160,10 @@
       "id": "seg-006",
       "title": "Seguridad de dependencias y cadena de suministro",
       "type": "practice",
-      "ambitos": ["seguridad", "cadena suministro"],
+      "ambitos": [
+        "seguridad",
+        "cadena suministro"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -163,7 +182,11 @@
       "id": "seg-007",
       "title": "Privacidad y minimización de datos",
       "type": "concept",
-      "ambitos": ["fundamentos", "privacidad", "datos"],
+      "ambitos": [
+        "fundamentos",
+        "privacidad",
+        "datos"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -182,7 +205,11 @@
       "id": "seg-008",
       "title": "Registro seguro y respuesta a incidentes",
       "type": "procedure",
-      "ambitos": ["operaciones", "devops", "seguridad"],
+      "ambitos": [
+        "operaciones",
+        "devops",
+        "seguridad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -197,5 +224,19 @@
       "correction_cycles": 0,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json",
+      "report.md"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses are preserved as recorded. The referenced execution artifacts are not present in the repository tree, so the historical research, audit and review results cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }
