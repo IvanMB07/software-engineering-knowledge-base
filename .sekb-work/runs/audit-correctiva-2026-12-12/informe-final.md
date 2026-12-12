@@ -3,7 +3,7 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** integridad estructural y bibliográfica validada; revisión editorial independiente y fusión pendientes.
+**Estado:** integración en `main` completada; integridad estructural y bibliográfica validada; revisión editorial independiente pendiente.
 
 ## 1. Resumen ejecutivo
 
@@ -21,7 +21,7 @@ El repositorio contiene actualmente:
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #669 pasó las comprobaciones de YAML (incluida la detección de claves duplicadas), referencias bibliográficas, consistencia del repositorio y auditoría estructural. Las últimas correcciones de contenido y documentación posteriores a esa ejecución activan una nueva ejecución CI; su resultado debe comprobarse antes de integrar la rama.
+La ejecución CI #695, ejecutada sobre `main` después de la integración y la limpieza, pasó las comprobaciones de YAML (incluida la detección de claves duplicadas), referencias bibliográficas, consistencia del repositorio y auditoría estructural. Las últimas correcciones de contenido y documentación posteriores a esa ejecución activan una nueva ejecución CI; su resultado debe comprobarse antes de integrar la rama.
 
 ## 2. Alcance y trabajo realizado
 
@@ -129,6 +129,6 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 **Aprobado:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 479 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica.
 
-**Pendiente:** validación semántica y editorial independiente nota a nota, conservación de evidencia reproducible para las ejecuciones históricas e integración final con `main`.
+**Pendiente:** validación semántica y editorial independiente nota a nota y recuperación de evidencia reproducible para las ejecuciones históricas. La integración con `main` está completada.
 
 Las notas nuevas mantienen el estado `draft`. No se declara completo ningún bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
