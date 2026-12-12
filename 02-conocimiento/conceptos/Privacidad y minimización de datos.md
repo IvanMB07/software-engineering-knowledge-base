@@ -20,7 +20,7 @@ La privacidad en ingeniería del software comprende cómo un sistema recoge, uti
 ### Declaración Oficial (GDPR)
 
 Según el Reglamento General de Protección de Datos (GDPR) de la UE:
-> "The controller shall obtain and process personal data which are adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed" (Artículo 5.1.c).
+> El tratamiento debe limitarse a datos «adecuados, pertinentes y limitados a lo necesario» para los fines (artículo 5.1.c, traducción del RGPD).
 
 ### Principios y controles relacionados con la minimización
 
@@ -45,7 +45,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
    - Auditoría de accesos y operaciones sobre datos personales
 
 5. **Limitación de Exposición**: Datos minimizados en todos los entornos
-   - Datos de prueba/anonimizados en entornos no producción
+   - Preferir datos sintéticos en entornos no productivos. Si se usan datos anonimizados, comprobar el riesgo de reidentificación; los datos seudonimizados siguen siendo datos personales y requieren controles.
    - Encriptación de datos en tránsito y en reposo
    - Pseudonimización cuando sea posible
 
@@ -84,7 +84,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 
 ### Diseño desde el Inicio (Privacy by Design)
 
-1. **Identificación de datos personales**: Mapeo de todos los datos PII que fluyen por el sistema
+1. **Identificación de datos personales**: mapear los datos personales que fluyen por el sistema y los roles que intervienen. PII es un término utilizado en marcos estadounidenses; el RGPD utiliza el concepto de dato personal.
 2. **Mapa de flujos**: Documentar cómo se mueven los datos entre componentes
 3. **Base jurídica y transparencia**: identificar la base jurídica aplicable a cada finalidad y explicar el tratamiento. El consentimiento es una de las posibles bases jurídicas, no un requisito universal para todo tratamiento.
 4. **Puntos de eliminación**: Designar dónde se pueden eliminar/anonimizar datos
@@ -117,22 +117,22 @@ La siguiente taxonomía es un ejemplo de clasificación organizativa, no un est�
    - Responsable del tratamiento vs. Encargado del tratamiento
    - Designación de DPO (Data Protection Officer) en ciertos casos
 
-2. **CCPA/CPRA (California)**: California Consumer Privacy Act
-   - Derechos de consumidores californianos
-   - Obligaciones de businesses que recolectan datos de residentes de CA
-   - Derechos y opciones de privacidad, incluidos los mecanismos de exclusión de la venta o compartición de información personal en los supuestos cubiertos por la normativa aplicable.
+2. **CCPA/CPRA (California)**: California Consumer Privacy Act, modificada por California Privacy Rights Act.
+   - Derechos de consumidores y residentes cubiertos por la normativa.
+   - Sus obligaciones se aplican a empresas que cumplen los criterios de ámbito y umbrales legales; no a cualquier empresa que trate datos de una persona residente en California.
+   - Incluye mecanismos de exclusión de la venta o compartición de información personal en los supuestos cubiertos.
 
 3. **HIPAA (EE.UU.)**: Health Insurance Portability and Accountability Act
    - Datos de salud protegidos (PHI)
-   - Requerimientos para entidades cubiertas y associates
+   - Requisitos para *covered entities* y *business associates* dentro del ámbito de HIPAA.
    - Breach notification rules
 
-4. **LGPD (Brasil)**: Lei General de Protección de Datos
+4. **LGPD (Brasil)**: Lei Geral de Proteção de Dados Pessoais
    - Modelo similar a GDPR para Brasil
    - Derechos similares y bases legales para procesamiento
 
 5. **PIPEDA (Canadá)**: Personal Information Protection and Electronic Documents Act
-   - Principios de protección de información en sector privado
+   - Principios de protección de información en actividades comerciales y determinados ámbitos federales; revisar también las leyes provinciales sustancialmente similares y la aplicabilidad concreta.
 
 ### Principios Cruzados
 
@@ -209,8 +209,8 @@ def create_user(user: UserCreate):
 ## Referencias
 
 - GDPR Official Text: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679
-- NIST Privacy Framework: https://www.nist.gov/privacy-framework
-- ISO/IEC 27701: https://www.iso.org/standard/68170.html - Extensión de ISO 27001 para PII
+- NIST Privacy Framework 1.1 (diciembre de 2026): https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final. La versión 1.0 (2020) es antecedente histórico.
+- ISO/IEC 27701:2025: https://www.iso.org/standard/27701 — estándar de sistema de gestión de información de privacidad (PIMS), edición independiente publicada en octubre de 2025; puede integrarse con ISO/IEC 27001, pero ya no es una mera extensión de la edición 2019.
 - OECD Guidelines on Privacy and Data Protection: https://www.oecd.org/internet/privacy/
 - CNIL (French Data Protection Authority) Guidelines: https://www.cnil.fr/
 - SWEBOK Section 13: Software Security - Privacy: https://sebokwiki.org/wiki/Software_Security
@@ -224,14 +224,17 @@ Para una aplicación de redes sociales:
 - **No solicitado**: Estado civil, ocupación, intereses políticos, ubicación GPS a menos que sea funcionalidad central
 
 ### Pseudonimización en acción
+
+La seudonimización reduce la vinculación directa, pero los datos siguen siendo personales cuando pueden atribuirse a una persona mediante información adicional; proteger por separado la tabla de correspondencia o la clave.
+
 - IDs de usuario: `user_5f3a2b1c` en lugar de `12345`
 - En comentarios y metadata: Usar seudónimos en lugar de nombres reales
 - Datos públicamente visibles: Solo lo que el usuario decide compartir
 
 ### Retención y eliminación
-- Política: Datos de cuenta inactivos (>2 años sin login) se anonimizan automáticamente
-- Funcionalidad: "Borrar mi cuenta" elimina datos personales y pseudonimiza contribuciones
-- Logs: Datos de usuario en logs se hash antes de almacenar
+- Política: definir el plazo de conservación por finalidad, base jurídica, obligaciones aplicables y necesidad operativa; no utilizar dos años como plazo universal. Al vencer el plazo, ejecutar un proceso revisado de supresión o anonimización.
+- Funcionalidad: "Borrar mi cuenta" inicia un flujo que identifica los datos y sistemas afectados, evalúa obligaciones de conservación y excepciones, y aplica supresión o anonimización cuando corresponda. Las contribuciones solo se conservan seudonimizadas si existe base jurídica y no permiten reidentificación razonable.
+- Logs: minimizar identificadores; cuando sea necesario correlacionar eventos, usar seudonimización mediante HMAC con clave protegida y rotación planificada. Un hash simple de identificadores previsibles puede revertirse mediante ataques de diccionario y no equivale a anonimización.
 
 ### Transparencia
 - Política de privacidad clara en el onboarding
