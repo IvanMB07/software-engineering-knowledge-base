@@ -32,13 +32,13 @@ Eventos discretos con timestamp que registran algo que ocurrió en el sistema.
 **Estructura recomendada (JSON estructurado)**:
 ```json
 {
-  "timestamp": "2024-01-15T10:30:00.123Z",
+  "timestamp": "2026-12-12T10:30:00.123Z",
   "level": "ERROR",
   "service": "payment-service",
   "correlationId": "req-abc123",
-  "message": "Payment processing failed",
-  "error": { "code": "INSUFFICIENT_FUNDS", "stack": "..." },
-  "userId": "user-456"
+  "message": "Falló el procesamiento del pago",
+  "error": { "code": "INSUFFICIENT_FUNDS", "stackTraceRef": "restricted-trace-ref" },
+  "userRef": "pseudonymized-user-ref"
 }
 ```
 
@@ -50,7 +50,7 @@ Datos numéricos agregados a lo largo del tiempo que representan el estado del s
 
 **Tipos de métricas**:
 1. **Contadores (Counter)**: Valor que solo aumenta (total de requests, total de errores)
-2. **Jauges (Gauge)**: Valor que puede subir o bajar (memoria usada, conexiones activas)
+2. **Gauges (medidores)**: valores que pueden subir o bajar (memoria utilizada, conexiones activas).
 3. **Histogramas**: Distribución de valores (tiempo de respuesta, tamaño de payload)
 4. **Resúmenes**: Percentiles calculados (p50, p95, p99 de latencia)
 
@@ -79,22 +79,23 @@ Seguimiento de una solicitud a través de múltiples servicios en una arquitectu
 ```javascript
 // Ejemplo con OpenTelemetry (Node.js)
 const { NodeSDK } = require('@opentelemetry/sdk-node');
-const { ConsoleSpanExporter } = require('@opentelemetry/sdk-trace');
+const { ConsoleSpanExporter } = require('@opentelemetry/sdk-trace-base');
 const { trace } = require('@opentelemetry/api');
 
 // Inicializar antes de cargar los módulos de la aplicación.
 // Exporter de consola solo para desarrollo; en producción, configurar OTLP.
 const sdk = new NodeSDK({ traceExporter: new ConsoleSpanExporter() });
 sdk.start();
-process.on('SIGTERM', async () => {
-  // Cerrar antes el servidor HTTP y otros recursos de la aplicación.
-  await sdk.shutdown();
-  process.exit(0);
+process.once('SIGTERM', () => {
+  // server es el servidor HTTP de la aplicación; detener la entrada de tráfico primero.
+  server.close(async () => {
+    await sdk.shutdown(); // vacía y cierra los exporters antes de que el proceso termine.
+  });
 });
 
 const tracer = trace.getTracer('mi-servicio');
 const span = tracer.startSpan('procesar-pedido');
-span.setAttribute('pedido.id', '123');
+span.setAttribute('pedido.ref', 'ref-pseudonimizada');
 span.setAttribute('usuario.ref', 'ref-pseudonimizada');
 // ... lógica ...
 span.end();
@@ -109,14 +110,12 @@ const logger = winston.createLogger({
   level: 'info',
   format: winston.format.combine(
     winston.format.timestamp(),
-    winston.format.errors({ stack: true }),
     winston.format.json()
   ),
   defaultMeta: { service: 'api-service' },
-  transports: [
-    new winston.transports.Console(),
-    new winston.transports.File({ filename: 'app.log' })
-  ]
+  // En contenedores, escribir a stdout y centralizar la recogida; añadir un
+  // destino de archivo solo con rotación, permisos y retención configurados.
+  transports: [new winston.transports.Console()]
 });
 
 logger.info('Pedido procesado', { pedidoRef: 'ref-pseudonimizada', estado: 'completado' });
