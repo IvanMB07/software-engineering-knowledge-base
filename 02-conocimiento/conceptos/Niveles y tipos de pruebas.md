@@ -30,7 +30,7 @@ Los niveles de pruebas se organizan por granularidad, desde el componente más p
 | **Pruebas de sistema** | El sistema completo e integrado | Verificar que el sistema cumple los requisitos funcionales y no funcionales | QA / Analistas de pruebas |
 | **Pruebas de aceptación** | El sistema desde la perspectiva del usuario/stakeholder | Verificar que el sistema cumple las necesidades del negocio y está listo para entregar | Usuarios / Product Owner / QA |
 
-Los niveles no son excluyentes: un mismo sistema puede requerir pruebas en todos los niveles. Cada nivel detecta defectos distintos y a diferente coste: un defecto encontrado en pruebas unitarias es mucho más barato de corregir que uno encontrado en aceptación o producción.
+Los niveles no son excluyentes: un mismo sistema puede requerir pruebas en todos los niveles. Cada nivel detecta defectos distintos y a diferente coste: detectar un defecto en una fase temprana suele reducir el coste de diagnóstico y corrección frente a descubrirlo en aceptación o producción; el efecto depende del tipo de defecto y del sistema.
 
 ### Tipos de pruebas
 
@@ -40,9 +40,9 @@ Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independi
 |------|-----------|---------|
 | **Funcional** | Qué hace el sistema (requisitos funcionales) | "El usuario puede añadir un producto al carrito" |
 | **No funcional** | Cómo lo hace (rendimiento, seguridad, usabilidad, fiabilidad) | "La página carga en menos de 2 segundos" |
-| **Regresión** | Que cambios nuevos no rompan lo que ya funcionaba | Ejecutar el suite de pruebas tras cada release |
+| **Regresión** | Comprobar que un cambio no altera comportamientos existentes de forma no deseada | Ejecutar pruebas relevantes tras cambios y en los puntos del pipeline definidos por el riesgo |
 | **Humo (smoke)** | Funcionalidad crítica tras un nuevo build | "El sistema arranca y el login funciona" |
-| **Exploratoria** | Descubrimiento de defectos sin casos predefinidos | Tester navega libremente buscando comportamientos inesperados |
+| **Exploratoria** | Diseñar, ejecutar y adaptar pruebas mientras se aprende sobre el producto | Sesión guiada por una misión o *charter*, registrando observaciones y hallazgos |
 | **Rendimiento** | Comportamiento bajo carga | "El sistema soporta 1000 usuarios concurrentes" |
 | **Seguridad** | Protección frente a amenazas y vulnerabilidades | "No es posible acceder a datos de otro usuario" |
 | **Usabilidad** | Facilidad de uso para el usuario final | "Un usuario nuevo completa la compra en menos de 3 minutos" |
@@ -91,7 +91,7 @@ Los tipos aplicados en este ejemplo incluyen funcional (el cupón se aplica), no
 
 - **Nivel ≠ Tipo**: el nivel define el alcance (qué componentes), el tipo define la propiedad evaluada (qué característica). Una prueba unitaria puede ser funcional o no funcional.
 - **Más pruebas ≠ mejor calidad**: cientos de pruebas unitarias que no cubren rutas críticas aportan poco valor. La calidad depende de qué se prueba y con qué criterio de aceptación.
-- **Pruebas de sistema sustituyen a pruebas unitarias**: falso. Las pruebas de sistema son lentas y frágiles; no detectan errores de lógica interna con la precisión de una prueba unitaria.
+- **Pruebas de sistema sustituyen a pruebas unitarias**: falso. Las pruebas de sistema verifican el comportamiento integrado, pero no aíslan unidades ni suelen localizar con la misma precisión los defectos internos de una función o componente.
 - **La pirámide es una regla rígida**: es una guía, no una ley. Algunos sistemas (APIs sin UI, sistemas embebidos) pueden invertir la forma de la pirámide.
 
 ## Visualización
