@@ -7,7 +7,7 @@ estado: draft
 autor: ISO/IEC
 titulo: "ISO/IEC 25010:2023 — Product quality model"
 url: https://www.iso.org/standard/78176.html
-fecha_publicacion: 2023-11-15
+fecha_publicacion: 2023-11
 fecha_consulta: 2026-12-11
 tipo_fuente: standard
 aliases:
