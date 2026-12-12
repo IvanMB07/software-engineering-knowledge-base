@@ -9,7 +9,6 @@ fuentes:
   - "[[ISO-IEC 27001]]"
   - "[[NIST SP 800-53]]"
   - "[[Saltzer and Schroeder 1975]]"
-aliases:
 ---
 
 
