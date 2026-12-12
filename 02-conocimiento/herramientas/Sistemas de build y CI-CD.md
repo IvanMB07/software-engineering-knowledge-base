@@ -88,6 +88,9 @@ jobs:
     needs: test
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      packages: write
     steps:
       - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - uses: docker/setup-buildx-action@<SHA_COMPLETO_VERIFICADO>
