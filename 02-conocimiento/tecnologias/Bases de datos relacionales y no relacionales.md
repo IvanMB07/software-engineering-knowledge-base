@@ -1,7 +1,8 @@
 ---
 tipo: technology
 ambitos: [datos, bases-de-datos, tecnologias]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Codd 1970 - A Relational Model of Data for Large Shared Data Banks]]"
