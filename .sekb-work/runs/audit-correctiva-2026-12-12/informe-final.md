@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** los bloques 5 y 6 (18 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 7-11 (40 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
+**Estado:** los bloques 5, 6 y 7 (26 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 8-11 (32 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5 y 6 están validados editorialmente (18/18); los bloques 7-11 (40 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5, 6 y 7 están validados editorialmente (26/26); los bloques 8-11 (32 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 154 |
-| Referencias bibliográficas wikilink validadas | 498 |
-| Archivos Markdown con frontmatter YAML comprobado | 288 |
-| Notas revisadas por la auditoría estructural básica | 303 |
+| Fichas de fuentes | 163 |
+| Referencias bibliográficas wikilink validadas | 507 |
+| Archivos Markdown con frontmatter YAML comprobado | 297 |
+| Notas revisadas por la auditoría estructural básica | 312 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #49005897075, sobre el commit `19891560e0c2f5b5e26750c332b1fd48e40a5778`, pasó las comprobaciones de YAML (288 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 498 wikilinks), consistencia del repositorio y auditoría estructural (303 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #49007704868, sobre el commit `50e56c069a4935a40872c181f2c01a545fdac713`, pasó las comprobaciones de YAML (297 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 507 wikilinks), consistencia del repositorio y auditoría estructural (312 notas; 37 diagramas Mermaid). Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -53,14 +53,17 @@ La ejecución CI #49005897075, sobre el commit `19891560e0c2f5b5e26750c332b1fd48
 - Las diez notas tienen `estado: validated` y `revisado: 2026-12-12`.
 - CI #49006534563 pasó sobre el commit `8cdc628260ddc4b5cf4f025b034ef80ce7d55cde`.
 
-### Bloque 7 — Seguridad, privacidad y confianza (8 notas)
+### Bloque 7 — Seguridad, privacidad y confianza (8 notas) — VALIDADO
 
-- Se corrigieron términos y clasificación de principios de seguridad.
-- Se precisó que la validación de entradas no sustituye codificación de salida, consultas parametrizadas, canonicalización ni límites de recursos.
-- Se matizó la relación entre escaneo de dependencias y ausencia de vulnerabilidades.
-- Se corrigieron las explicaciones de k-anonymity y privacidad diferencial.
-- Se alineó la respuesta a incidentes con NIST SP 800-61 Rev. 3, conservando el ciclo de cuatro fases de Rev. 2 como referencia histórica.
-- Se revisaron recomendaciones de logging, minimización de datos y retención.
+- Se contrastó STRIDE y PASTA con OWASP y la bibliografía original; se mejoraron mitigaciones para manipulación de pedidos y exposición de datos de pago.
+- Se revisaron principios de seguridad, fail-secure, mínimo privilegio, separación de funciones y defensa en profundidad.
+- Se actualizaron autenticación, autorización, OAuth 2.0 y OIDC; se incorporó OpenID Connect Core 1.0 y se ajustaron contraseñas y biometría a NIST SP 800-63B-4.
+- Se corrigió el ejemplo de HashiCorp Vault con GitHub OIDC: permisos mínimos, ruta KV v2 y exportación de secretos.
+- Se actualizó validación de entradas a Pydantic v2 y RFC 8259; se añadieron límites para JSON Schema format, SSRF, XXE y codificación contextual.
+- Se corrigió el workflow de dependencias con SHA completos, permisos mínimos, Dependency Review, npm ci y npm audit; se añadió SPDX/ISO 5962 y se distinguió SBOM de procedencia SLSA.
+- Se actualizaron referencias de privacidad a NIST Privacy Framework 1.1 e ISO/IEC 27701:2025; se corrigieron alcance CCPA/CPRA, denominación LGPD, seudonimización, retención y supresión.
+- Se actualizó respuesta a incidentes con NIST SP 800-61 Rev. 3 y se conservó Rev. 2 como modelo histórico; se corrigieron umbrales, contención, recuperación y herramientas SIEM/SOAR.
+- Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
 ### Bloque 8 — Entrega, operación y evolución (9 notas)
 
@@ -122,21 +125,21 @@ No se han cambiado retroactivamente fases incompletas a completadas.
 
 ## 5. Cambios fuera del alcance directo
 
-La comparación de árboles Git por SHA de blob con `main` identifica **68 archivos modificados, 9 añadidos y ninguno eliminado**: 58 notas de conocimiento de los bloques 5-11, 4 fichas de fuentes existentes, 2 README, 1 MOC, 1 plan de trabajo y 2 artefactos de auditoría. Los 9 archivos añadidos son nuevas fichas de fuentes. La rama de auditoría tiene un historial divergente por la integración previa mediante squash en `main`; para evitar arrastrar cientos de commits ya representados en el árbol principal, la integración final se preparará en una rama nueva basada en `main`, copiando únicamente estos 77 archivos con diferencias reales. Esta estrategia conserva los cambios de contenido sin duplicar el historial.
+La comparacióAntes de integrar, se compararán los árboles de `main` y de la rama de auditoría por SHA de blob. Como la rama tiene historial divergente por integraciones previas mediante squash, la integración se preparará en una rama nueva basada en `main` y se copiarán solo los archivos con diferencias reales. El número exacto de archivos modificados, añadidos o eliminados se recalculará en ese momento; no se utilizará el recuento histórico de esta auditoría.
 
 La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de fuentes, pruebas y evidencias de ejecución.
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 40 notas de los bloques 7-11. Los bloques 5 y 6 (18/18) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 32 notas de los bloques 8-11. Los bloques 5, 6 y 7 (26/26) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #49005897075:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 498 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #49007704868:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 507 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validar las 40 notas de los bloques 7-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
+**Pendiente:** validar las 32 notas de los bloques 8-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
-El bloque 5 está cerrado; las notas de los bloques 6-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
+Los bloques 5, 6 y 7 están cerrados; las notas de los bloques 8-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
