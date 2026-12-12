@@ -1,14 +1,12 @@
 ---
 tipo: tool
-ambitos:
-  - herramientas
-  - calidad
+ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-  - [[OWASP - Open Web Application Security Project]]
+  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+  - [[OWASP ZAP Documentation]]
   - [[OpenTelemetry Documentation]]
   - [[Prometheus Documentation]]
   - [[Grafana Documentation]]
@@ -16,7 +14,6 @@ fuentes:
   - [[Playwright Documentation]]
   - [[HashiCorp Vault Documentation]]
   - [[Snyk Documentation]]
-  - [[OWASP ZAP Documentation]]
 ---
 
 
