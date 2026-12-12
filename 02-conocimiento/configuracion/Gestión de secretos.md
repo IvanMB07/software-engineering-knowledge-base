@@ -6,6 +6,8 @@ fuentes:
   - "[[HashiCorp Vault Documentation]]"
   - "[[AWS Secrets Manager Documentation]]"
   - "[[OWASP Secrets Management Cheat Sheet]]"
+aliases:
+  - "GestiÃ³n de secretos"
 ---
 
 # Gestión de Secretos
