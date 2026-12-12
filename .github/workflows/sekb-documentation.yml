@@ -21,6 +21,9 @@ jobs:
       - name: Validate Markdown frontmatter YAML
         run: ruby ./07-auditoria/tests/validate-frontmatter.rb
 
+      - name: Validate knowledge source references
+        run: ruby ./07-auditoria/tests/validate-source-references.rb
+
       - name: Validate repository consistency
         shell: pwsh
         run: ./07-auditoria/tests/Validate-Repository.ps1
