@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [arquitectura, devops, operaciones]
+ambitos: [arquitectura, devops, devops]
 estado: draft
 autor: "Beyer, B., Jones, C., Petoff, J., Murphy, N."
 titulo: "Site Reliability Engineering: How Google Runs Production Systems — Chapter: Embracing Risk"
