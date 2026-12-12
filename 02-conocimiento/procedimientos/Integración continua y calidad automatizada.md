@@ -10,6 +10,8 @@ fuentes:
   - "[[IEEE 1012 - Verificación y validación de software]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[AWS Well-Architected - Reliability Pillar]]"
+aliases:
+  - "IntegraciÃ³n continua y calidad automatizada"
 ---
 
 # Integración continua y calidad automatizada
