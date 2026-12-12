@@ -95,7 +95,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 
 Equipo de 6 desarrolladores con GitHub Flow:
 
-1. `main` es la rama de producción, siempre desplegable
+1. `main` es la rama principal que el equipo procura mantener desplegable mediante CI, protección de rama y cambios pequeños.
 2. Cada funcionalidad va en rama `feature/descripcion-corta`
 3. PR requiere al menos 2 aprobaciones para cambios a `main`
 4. CI ejecuta: lint, tests unitarios, tests de integración, análisis de seguridad
