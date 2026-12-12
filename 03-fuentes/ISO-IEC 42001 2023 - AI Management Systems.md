@@ -4,8 +4,8 @@ ambitos: [ia, seguridad, gestion]
 estado: draft
 autor: "ISO/IEC"
 titulo: "ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system"
-url: https://www.iso.org/standard/42001
-fecha_publicacion: 2023-12-18
+url: https://www.iso.org/es/norma/42001
+anio_publicacion: 2023
 fecha_consulta: 2026-12-12
 tipo_fuente: standard
 aliases:
@@ -17,7 +17,7 @@ aliases:
 
 ## Referencia bibliográfica
 
-ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*. Primera edición, publicada el 18 de diciembre de 2023.
+ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*. Primera edición, publicada en diciembre de 2023.
 
 ## Resumen
 
