@@ -46,7 +46,7 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 ### Ejemplo Dockerfile
 
 ```dockerfile
-FROM node:20-alpine AS base
+FROM node:<supported-LTS-major>-alpine AS base
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --only=production
