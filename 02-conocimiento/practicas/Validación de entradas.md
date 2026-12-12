@@ -5,6 +5,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[OWASP Input Validation Cheat Sheet]]"
+  - "[[RFC 8259 - The JSON Data Interchange Format]]"
 ---
 
 # Validación de Entradas
@@ -58,6 +59,11 @@ La codificación y serialización de salida se aplican en el punto de generació
 - No intentar enumerar todas las cadenas maliciosas: las listas de bloqueo son incompletas y pueden rechazar entradas legítimas.
 - Usarla, si procede, como control complementario; no como defensa principal frente a inyección o XSS.
 
+
+### URLs utilizadas por el servidor (SSRF)
+
+Si la aplicación obtiene recursos desde una URL proporcionada por el usuario, validar solo la sintaxis no evita SSRF. Aplicar una allowlist de destinos cuando sea viable, restringir rangos de red internos y metadatos de nube, controlar redirecciones y DNS, y limitar el tráfico saliente del servicio.
+
 ### Validación positiva (Allowlist)
 - Definir qué valores, formatos, rangos, longitudes y estructuras acepta cada campo.
 - Rechazar valores que no cumplan las reglas definidas, preservando los caracteres legítimos que el dominio permita.
@@ -69,7 +75,7 @@ La codificación y serialización de salida se aplican en el punto de generació
 - **SQL Injection**: Datos maliciosos en consultas SQL
 - **Command Injection**: Ejecución de comandos del sistema operativo
 - **LDAP Injection**: Inyección en directorios LDAP
-- **XML Injection**: Manipulación de documentos XML
+- **XML Injection / XXE**: manipulación de documentos XML y, cuando el parser permite entidades externas inseguras, lectura de recursos locales o solicitudes a destinos internos.
 
 ### Cross-Site Scripting (XSS)
 
@@ -124,9 +130,9 @@ La validación de tamaño y formato reduce algunas entradas costosas, pero debe 
 - En autenticación y recuperación de cuentas, evitar mensajes que permitan enumerar usuarios cuando ese riesgo sea relevante.
 
 ### 6. Validar Datos Estructurados
-- Usar JSON Schema, Protocol Buffers schemas, IDL definitions
-- Validación automática de estructura y tipos
-- Documentación automática de contratos
+- Usar JSON Schema, Protocol Buffers schemas e IDL definitions.
+- Configurar el validador para comprobar las restricciones semánticas que la aplicación necesita; en JSON Schema Draft 7, la implementación de `format` puede ser anotativa o una aserción según el validador.
+- Validación automática de estructura y tipos y documentación de contratos.
 
 ### 7. Tamaño Límites
 - Longitud máxima de strings, tamaño de uploads
@@ -172,17 +178,20 @@ app.post('/api/users', [
 ### Middleware Genérico (Python)
 ```python
 # Python example with Pydantic
-from pydantic import BaseModel, EmailStr, validator
+from pydantic import BaseModel, ConfigDict, EmailStr, field_validator
 
+# EmailStr requiere el paquete email-validator.
 class UserCreate(BaseModel):
+    model_config = ConfigDict(extra='forbid')
     email: EmailStr
     age: int
-    
-    @validator('age')
-    def age_must_be_adult(cls, v):
-        if v < 18:
+
+    @field_validator('age')
+    @classmethod
+    def age_must_be_adult(cls, value: int) -> int:
+        if value < 18:
             raise ValueError('Must be at least 18 years old')
-        return v
+        return value
 ```
 
 ## Integración con DevOps
@@ -203,7 +212,7 @@ class UserCreate(BaseModel):
 - OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/XSS_Prevention_Cheat_Sheet.html
 - OWASP SQL Injection Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 - CWE-20: Improper Input Validation: https://cwe.mitre.org/data/definitions/20.html
-- RFC 7159 - The JSON Text: https://tools.ietf.org/html/rfc7159
+- RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format: https://www.rfc-editor.org/rfc/rfc8259
 - Saltzer and Schroeder - The Protection of Information in Computer Systems (1975)
 
 ## Ejemplo de Aplicación
@@ -236,4 +245,4 @@ const reservationSchema = {
 - `time: "25:99"` → Rechazado (patrón de hora inválido)
 - Datos válidos → Procesados normalmente
 
-**Output sanitization**: Las specialRequests se HTML-encode antes de almacenar o mostrar para prevenir XSS.
+**Output encoding**: codificar `specialRequests` según el contexto cuando se renderiza (por ejemplo, HTML text node). No codificar HTML antes de almacenar; si se admite HTML enriquecido, sanitizarlo con una biblioteca mantenida y una política allowlist.
