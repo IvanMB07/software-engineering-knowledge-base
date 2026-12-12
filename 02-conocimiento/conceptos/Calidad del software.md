@@ -4,8 +4,8 @@ ambitos: [calidad, fundamentos]
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[ISO-IEC 25019-2023 - Modelo de calidad en uso]]"
 aliases:
   - "Calidad del software y atributos de calidad"
   - "Métricas de calidad de código"
@@ -38,16 +38,16 @@ Según el modelo de calidad de ISO/IEC 25010 (SQuaRE), la calidad de un producto
 
 Cada característica se descompone en subcaracterísticas que pueden especificarse, medirse y evaluarse. El modelo sirve como referencia para requisitos, objetivos de diseño, objetivos de prueba y criterios de aceptación; no proporciona umbrales universales aplicables a todos los sistemas.
 
-### Calidad de producto vs calidad en uso
+### Calidad de producto y calidad en uso
 
-ISO/IEC 25010 distingue dos modelos:
+ISO/IEC 25010:2023 define el modelo de calidad del producto software mediante nueve características. La calidad en uso se trata en un modelo separado, ISO/IEC 25019:2023, que define tres características de calidad en uso: beneficialness, freedom from risk y acceptability, con subcaracterísticas propias para evaluar el producto o sistema en un contexto especificado.
 
-| Modelo | Qué evalúa | Enfoque |
-|--------|-----------|---------|
-| **Calidad de producto** | Propiedades inherentes del software | Funcionalidad, rendimiento, seguridad, mantenibilidad, etc. |
-| **Calidad en uso** | Experiencia del usuario en un contexto específico | Eficacia, productividad, satisfacción, libertad de riesgo, cobertura de contexto |
+| Modelo | Norma | Qué evalúa |
+|--------|-------|-----------|
+| **Calidad de producto** | ISO/IEC 25010:2023 | Propiedades del producto software, como adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety. |
+| **Calidad en uso** | ISO/IEC 25019:2023 | Tres características: beneficialness (usabilidad, accesibilidad e idoneidad), freedom from risk (riesgo económico, ambiental y social, de salud y de vida humana) y acceptability (experiencia, confianza y cumplimiento). |
 
-Un producto puede tener alta calidad de producto (bien construido, pocos defectos) pero baja calidad en uso (difícil de usar, no se adapta al flujo de trabajo real).
+Un producto puede presentar buenas propiedades internas y, aun así, ofrecer una experiencia deficiente o no adaptarse al contexto real. Ambos modelos son complementarios, pero no deben atribuirse a la misma edición de ISO/IEC 25010.
 
 ### Calidad como característica socio-técnica
 
@@ -75,17 +75,17 @@ Medir no es lo mismo que definir qué es aceptable. Umbrales sin contexto son me
 
 Una aplicación de banca móvil define sus prioridades de calidad de forma explícita:
 
-1. **Seguridad**: objetivo prioritario. Cifrado de extremo a extremo, autenticación multifactor, auditoría de accesos.
+1. **Seguridad**: objetivo prioritario. Cifrado en tránsito y en reposo, autenticación multifactor y auditoría de accesos.
 2. **Fiabilidad**: disponibilidad > 99.9%, recuperación ante fallos en menos de 5 minutos.
 3. **Capacidad de interacción**: interfaz accesible, tiempo de respuesta < 2 segundos en operaciones críticas.
-4. **Mantenibilidad**: cobertura de pruebas > 85%, complejidad ciclomática < 10 por método.
+4. **Mantenibilidad**: por ejemplo, una política interna podría fijar objetivos de cobertura de pruebas y complejidad por método; los valores concretos deben justificarse según criticidad, arquitectura y coste de mantenimiento, no son umbrales de ISO/IEC 25010.
 
 El mismo equipo, si desarrollara una aplicación de notas personales, probablemente priorizaría diferente: facilidad de uso y velocidad de desarrollo sobre disponibilidad extrema o cifrado avanzado. La calidad es contextual.
 
 ## Límites y confusiones frecuentes
 
 - **Calidad ≠ Ausencia de defectos**: un sistema sin defectos conocidos puede ser de baja calidad si no resuelve la necesidad del usuario.
-- **Calidad no se puede inspeccionar al final**: se construye a lo largo de todo el ciclo de vida mediante requisitos claros, buen diseño, pruebas y revisión continua.
+- **La calidad no se puede evaluar únicamente al final**: se desarrolla y evalúa a lo largo del ciclo de vida mediante requisitos claros, diseño, pruebas y revisión continua.
 - **Más calidad no es siempre mejor**: perseguir la máxima calidad en todos los atributos es inviable y costoso. Se prioriza según el contexto y los stakeholders.
 - **Calidad de producto ≠ Calidad en uso**: un producto técnicamente impecable puede ser inusable si no se adapta al contexto real.
 
@@ -105,12 +105,10 @@ flowchart TD
         F9[Safety]
     end
 
-    subgraph CalidadUso[Calidad en uso]
-        U1[Eficacia]
-        U2[Productividad]
-        U3[Satisfacción]
-        U4[Libertad de riesgo]
-        U5[Cobertura del contexto]
+    subgraph CalidadUso[Calidad en uso<br/>ISO/IEC 25019:2023]
+        U1[Beneficialness<br/>usabilidad, accesibilidad, adecuación]
+        U2[Freedom from risk<br/>económico, ambiental/social,<br/>salud y vida humana]
+        U3[Acceptability<br/>experiencia, confianza verificable y cumplimiento]
     end
 
     subgraph Contexto[Contexto de uso]
@@ -131,8 +129,8 @@ flowchart TD
 ## Enlaces
 
 - [[MOC - Calidad y Testing]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+- [[ISO-IEC 25019-2023 - Modelo de calidad en uso]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Atributos de calidad y trade-offs]]
 - [[Atributos de calidad y restricciones]]

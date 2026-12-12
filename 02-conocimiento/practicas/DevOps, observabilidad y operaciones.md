@@ -12,6 +12,7 @@ fuentes:
   - "[[NIST AI 600-1 - Generative AI Profile]]"
   - "[[OWASP GenAI LLM Top 10 2026]]"
   - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
+  - "[[DORA Four Key Metrics]]"
 aliases:
   - "Métricas DORA y SPACE"
   - "Métricas de calidad y DORA"
@@ -22,9 +23,9 @@ aliases:
 
 ## Objetivo
 
-Unir desarrollo y operaciones en una cultura y conjunto de prácticas que automatizan la entrega de software (CI/CD), gestionan infraestructura como código y operan sistemas en producción con fiabilidad y velocidad, aplicando IA (AIOps y LLMs) para automatizar el análisis de telemetría, la detección de anomalías, el diagnóstico de causa raíz y la ejecución de runbooks. La observabilidad permite inferir el estado interno de un sistema a partir de sus salidas externas (logs, métricas y trazas distribuidas).
+Unir desarrollo y operaciones mediante prácticas que automatizan la entrega de software (CI/CD), gestionan infraestructura como código y operan sistemas en producción con objetivos explícitos de fiabilidad. La IA (AIOps y LLMs) puede apoyar el análisis de telemetría, la detección de anomalías, la investigación de causas probables y la consulta de runbooks, pero sus resultados requieren evaluación según el riesgo. La observabilidad permite inferir el estado interno de un sistema a partir de sus salidas externas (logs, métricas y trazas distribuidas).
 
-Desplegar rápido, detectar fallos antes que los usuarios y recuperarse en minutos se correlaciona directamente con el desempeño organizacional (métricas DORA) y con la experiencia del usuario.
+Las métricas DORA describen dimensiones de rendimiento de la entrega de software. Deben analizarse junto con indicadores de fiabilidad y experiencia de usuario; una correlación observada no demuestra por sí sola causalidad ni establece que todos los sistemas deban recuperarse en minutos.
 
 ## Cuándo aplicarla
 
@@ -37,7 +38,7 @@ Aplicar esta práctica cuando:
 - Haya incidentes recurrentes con diagnóstico lento y alta fatiga de alertas.
 - Sea necesario establecer SLO/SLI y presupuestos de error para priorizar fiabilidad sobre nuevas funcionalidades.
 
-No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop*) para acciones de remediación, ni enviar telemetría con datos sensibles a modelos públicos sin anonimización y revisión legal.
+Para acciones de remediación de alto impacto, exigir aprobación humana y controles de autorización, trazabilidad y rollback. Las acciones de bajo riesgo pueden automatizarse dentro de límites explícitos y auditables. No enviar telemetría sensible a servicios externos sin evaluación de privacidad, seguridad, contrato y base jurídica; la seudonimización no equivale a anonimización.
 
 ## Cómo aplicarla
 
@@ -47,7 +48,7 @@ No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop
 2. **Entrega continua y pequeñas:** despliegues frecuentes de bajo tamaño reducen el radio de impacto y el riesgo de cada release.
 3. **Infraestructura como código (IaC):** define infraestructura, redes y recursos con versión, revisables y testeables.
 4. **Responsabilidad compartida:** el equipo que construye opera; los desarrolladores participan en guardia y post-mortems.
-5. **SLO/SLI y presupuestos de error:** define objetivos de nivel de servicio; si se agota el presupuesto de error, detén el despliegue de nuevas features para priorizar fiabilidad.
+5. **SLO/SLI y presupuestos de error:** definir objetivos de nivel de servicio y una política de error budget. Si se agota el presupuesto, la organización puede pausar cambios de mayor riesgo y priorizar fiabilidad; la respuesta concreta depende del servicio, sus compromisos y la política acordada.
 6. **Despliegues seguros:** feature flags, despliegues canary/blue-green, rollback rápido y health checks (liveness/readiness/startup).
 7. **Cultura blameless:** post-mortems sin culpas, enfocados en sistemas y procesos, no en personas.
 
@@ -63,8 +64,8 @@ No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop
 ### Mejores prácticas de operaciones
 
 - **Runbooks y playbooks documentados** para incidentes comunes (base de datos no responde, despliegue fallido, certificado expirado).
-- **Gestión de incidentes:** detección, triaje, contención, erradicación, recuperación y post-mortem (NIST SP 800-61).
-- **MTTD/MTTR:** mide tiempo medio de detección y resolución; mejora continuamente.
+- **Gestión de incidentes:** detección, triaje, contención, erradicación, recuperación y post-mortem (NIST SP 800-61 Rev. 3).
+- **MTTD y tiempo de recuperación:** medir desde eventos de inicio y fin definidos. Aclarar si MTTR significa reparación, respuesta, resolución o recuperación, ya que el acrónimo se usa con distintos significados.
 - **FinOps:** visibilidad y control de costes de cloud; alertas de anomalía de gasto.
 - **Seguridad operativa:** parcheo, gestión de secretos (no en código), control de acceso y auditoría.
 
@@ -106,7 +107,7 @@ No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop
 - Problemas detectados antes del usuario mediante métricas de servicio y alertas basadas en SLO/SLI.
 - Reducción del *toil* operativo: tareas repetitivas automatizadas con CI/CD, IaC y runbooks.
 - Post-mortems blameless con acciones concretas y runbooks actualizados.
-- Equipos con métricas DORA de élite: despliegues bajo demanda con tiempos de recuperación en minutos, no semanas.
+- Evolución de las cinco métricas DORA: change lead time, deployment frequency, failed deployment recovery time, change fail rate y deployment rework rate. Interpretarlas como throughput e inestabilidad, no como una clasificación universal de equipos.
 
 ## Enlaces
 

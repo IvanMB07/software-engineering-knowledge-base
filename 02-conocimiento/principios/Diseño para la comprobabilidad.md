@@ -23,8 +23,8 @@ Un diseño comprobable se caracteriza por bajo acoplamiento entre módulos, alta
 Un diseño poco comprobable obliga a pruebas lentas, frágiles y costosas de mantener. Eso desincentiva su ejecución frecuente, retrasa el feedback y deja defectos sin detectar hasta fases tardías o producción. Diseñar para la comprobabilidad:
 
 - Reduce el coste de verificación por cambio, permitiendo pruebas unitarias rápidas en lugar de pruebas de extremo a extremo pesadas.
-- Acelera el feedback (*shift-left*): los defectos se detectan al escribir el código, no en el pipeline ni en producción.
-- Permite refactorizar con confianza, porque una suite de pruebas rápida protege contra regresiones.
+- Puede adelantar el feedback (*shift-left*): facilita detectar ciertos defectos durante el desarrollo, aunque no sustituye las comprobaciones del pipeline ni las pruebas en entornos representativos.
+- Aporta evidencia para refactorizar con más confianza cuando la suite cubre comportamientos relevantes; no demuestra por sí sola la ausencia de regresiones.
 - Mejora la calidad interna del sistema como efecto secundario: bajo acoplamiento, alta cohesión y responsabilidades bien definidas son a la vez buenos principios de diseño y requisitos de comprobabilidad.
 
 ## Aplicabilidad y límites

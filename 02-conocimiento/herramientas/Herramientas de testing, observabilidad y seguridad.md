@@ -31,18 +31,20 @@ Son importantes porque:
 
 - Calidad predecible: las pruebas automatizadas detectan regresiones antes de que lleguen al usuario.
 - Operabilidad: sin observabilidad, un fallo en producción es una caja negra; con métricas, logs y trazas, el equipo puede diagnosticar y actuar rápidamente.
-- Seguridad proactiva: detectar vulnerabilidades temprano (en código, dependencias o configuración) cuesta órdenes de magnitud menos que corregirlas tras una brecha.
+- Seguridad proactiva: detectar vulnerabilidades durante el desarrollo suele facilitar una corrección más temprana; el coste real depende de la exposición, el impacto y el momento de detección.
 - Cumplimiento: muchas regulaciones exigen registros de auditoría, cifrado y controles de acceso verificables.
 
 ### Observabilidad vs monitorización
 
 | Aspecto | Monitorización | Observabilidad |
 |---------|---------------|----------------|
-| Enfoque | ¿El sistema está funcionando? | ¿Por qué está fallando? |
-| Datos | Métricas y alertas predefinidas | Logs, métricas y trazas explorables |
-| Pregunta | Señal de alarma | Investigación de causa raíz |
+| Enfoque | Detectar condiciones conocidas mediante señales y alertas definidas | Investigar el estado interno, incluidos comportamientos no anticipados |
+| Datos | Puede utilizar métricas, logs, trazas y eventos | Utiliza señales instrumentadas y contexto correlacionable; logs, métricas y trazas son pilares habituales |
+| Pregunta | ¿Se ha activado una condición de alerta? | ¿Qué explica el comportamiento observado? |
 
-La observabilidad requiere que el sistema sea **instrumentado** para emitir los tres pilares: **logs** (eventos discretos), **métricas** (valores numéricos agregados en el tiempo) y **trazas** (trayectoria de una solicitud a través de servicios).
+No son conceptos excluyentes: la monitorización puede formar parte de una estrategia de observabilidad.
+
+La observabilidad requiere instrumentación y contexto suficiente para investigar el comportamiento. Logs (eventos discretos), métricas (medidas numéricas agregadas) y trazas (recorrido de una operación) son pilares habituales; perfiles y eventos pueden aportar señales adicionales.
 
 ## Uso habitual
 
@@ -56,7 +58,7 @@ La observabilidad requiere que el sistema sea **instrumentado** para emitir los 
 ### Observabilidad
 
 - Emitir logs estructurados en JSON con campos como `timestamp`, `level`, `service`, `traceId`, `mensaje`.
-- Emitir métricas con dimensiones (entorno, región, versión, endpoint).
+- Emitir métricas con dimensiones de cardinalidad controlada (por ejemplo, entorno, región y versión). Evitar etiquetas de alta cardinalidad como identificadores de usuario, pedido o sesión y no incluir datos personales.
 - Emitir trazas distribuidas con propagación de contexto (trace ID, span ID) en arquitecturas de microservicios.
 - Visualizar métricas y logs en dashboards (Grafana, Kibana).
 - Definir alertas basadas en SLO, no solo en errores técnicos.
@@ -84,10 +86,10 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - uses: actions/setup-node@<SHA_COMPLETO_VERIFICADO>
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
       - run: npm ci
       - run: npm run lint
@@ -107,14 +109,14 @@ jobs:
   sast:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: github/codeql-action/init@v3
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - uses: github/codeql-action/init@<SHA_COMPLETO_VERIFICADO>
         with: { languages: javascript-typescript }
-      - uses: github/codeql-action/analyze@v3
+      - uses: github/codeql-action/analyze@<SHA_COMPLETO_VERIFICADO>
   sca:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       # Integrar la CLI o acción oficial de Snyk fijada a una versión verificada o SHA completo.
       # Inyectar SNYK_TOKEN desde el gestor de secretos del entorno.
 ```
@@ -162,7 +164,7 @@ Los dashboards en **Grafana** muestran:
 2. Gestión de secretos: nunca almacenar credenciales en el código.
 3. Validación de entradas: tratar toda entrada de usuario como no confiable.
 4. Principio de mínimo privilegio.
-5. Cifrado por defecto: datos en reposo y en tránsito (TLS).
+5. Cifrado adecuado al riesgo y a la clasificación: cifrado en reposo y TLS para datos en tránsito, con gestión y rotación de claves.
 6. Actualización continua: parchear vulnerabilidades conocidas.
 
 ## Limitaciones

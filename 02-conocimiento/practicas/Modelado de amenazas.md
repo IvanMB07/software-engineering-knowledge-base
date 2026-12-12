@@ -15,15 +15,15 @@ fuentes:
 
 ## Objetivo
 
-El modelado de amenazas es un proceso estructurado para identificar, comprender y abordar las amenazas de seguridad a un sistema de software. Es una técnica de evaluación proactiva que ayuda a los equipos a pensar como un atacante y identificar vectores de ataque potenciales antes de que se exploiten. El objetivo es proporcionar una comprensión sistemática de las amenazas y vulnerabilidades del sistema, sus posibles impactos y las mitigaciones recomendadas.
+El modelado de amenazas es un proceso estructurado para identificar y analizar amenazas, superficies de ataque, activos, posibles impactos y opciones de tratamiento de riesgo de un sistema. Ayuda al equipo a examinar cómo podría abusarse del diseño y a decidir mitigaciones, responsables y riesgo residual. Es una actividad iterativa que debe revisarse cuando cambian la arquitectura, los flujos de datos, las dependencias o el contexto de amenazas.
 
 ## Alcance y Conceptos Clave
 
 ### Metodologías Principales
 
 - **STRIDE**: Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege
-- **PASTA**: Process, Attack Surface, Security and Compliance, Threat Identification, Attack Modeling, Analysis
-- **Trike**: Enfoque basado en riesgos con tres capas: zonas de confianza, activos, y vulnerabilidades
+- **PASTA**: *Process for Attack Simulation and Threat Analysis*, enfoque de modelado orientado al riesgo que analiza objetivos de negocio, alcance técnico, descomposición de la aplicación, amenazas, vulnerabilidades, escenarios de ataque e impacto/riesgo.
+- **Trike**: marco de modelado de amenazas orientado al riesgo que relaciona requisitos de seguridad, actores, activos y amenazas; su aplicación concreta depende de la versión y del método utilizado.
 
 ### Principios Fundamentales
 
@@ -39,7 +39,7 @@ El modelado de amenazas es un proceso estructurado para identificar, comprender 
 2. **Early start**: Comenzar en fases de arquitectura/diseño
 3. **Usar plantillas**: Aplicar marcos establecidos (STRIDE, PASTA, Trike)
 4. **Enfocarse en activos críticos**: Priorizar protección de los más valiosos
-5. **Documentar hallazgos**: Registros claros de amenazas e identificadas mitigaciones
+5. **Documentar hallazgos**: registrar amenazas, escenarios, mitigaciones, responsables, riesgo residual y decisiones de aceptación
 6. **Revisar periódicamente**: Actualizar cuando hay cambios significativos
 
 ## Referencias

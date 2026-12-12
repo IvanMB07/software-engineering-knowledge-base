@@ -27,7 +27,7 @@ Estructura
 - Capa de caché: local en proceso (memoria), caché distribuido (Redis, Memcached), CDN, caché del navegador/HTTP (`Cache-Control`), caché de consulta de base de datos, ORM second-level cache.
 - Clave de caché: identificador usado para almacenar y recuperar la copia.
 - TTL/expiración: tiempo de vida de cada entrada (time-to-live).
-- Política de evicción cuando se llena: LRU, LFU, FIFO, TTL-based o política aleatoria.
+- Política de evicción cuando se llena: LRU, LFU, FIFO o aleatoria. La expiración por TTL es un mecanismo temporal complementario; no es, por sí sola, una política de selección de entradas para expulsar cuando se agota la capacidad.
 - Estrategia de lectura/escritura: cache-aside (lazy loading), read-through, write-through, write-behind (write-back), write-around.
 - Invalidación: explícita al escribir/actualizar, versión de clave, purga selectiva.
 - Métricas: hit ratio, miss ratio, latencia de hit/miss, uso de memoria, evictiones por segundo.
@@ -48,7 +48,7 @@ Ejemplo de implementación
 - Django: decorador `cache_page`, `cache.set`/`cache.get` y configuración de `CACHES` (LocMem, Redis, Memcached).
 - ASP.NET Core: `IMemoryCache.Set`/`Get` con `MemoryCacheEntryOptions` (`SlidingExpiration`, `AbsoluteExpiration`).
 - Hibernate: second-level cache sobre entidades (`@Cacheable`, ehcache/Infinispan).
-- Mitigación de cache stampede: `SET lock:NX` por clave al recalcular, expiración con jitter aleatorio y actualización en fondo.
+- Mitigación de cache stampede: adquirir un bloqueo por clave con token único y expiración (por ejemplo, `SET lock:product:42 <token> NX PX 10000` en Redis), liberar solo si el token coincide y combinar con jitter o actualización en segundo plano. El TTL limita bloqueos abandonados; el diseño debe considerar carreras y fallos.
 
 ## Enlaces
 

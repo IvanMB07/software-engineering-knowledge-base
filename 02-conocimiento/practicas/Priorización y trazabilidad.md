@@ -7,9 +7,9 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 830 - Especificación de requisitos de software]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
@@ -33,7 +33,7 @@ La idea central es que **no todos los requisitos son iguales**: priorizar sin tr
 | Contexto | Priorización | Trazabilidad |
 |----------|--------------|--------------|
 | **Proyecto nuevo** | Desde *Product Backlog* inicial (WSJF, MoSCoW, Kano) | Desde *SRS* / *User Story Map* (hacia adelante y atrás) |
-| **Sprint/Iteración** | *Sprint Planning* (capacidad + prioridad + dependencias) | *Definition of Ready* + *Definition of Done* + trazabilidad historia→test |
+| **Sprint/Iteración** | *Sprint Planning* (capacidad + prioridad + dependencias) | acuerdos de preparación del backlog (si el equipo los utiliza), *Definition of Done* y trazabilidad historia→prueba |
 | **Cambio de requisito** | Re-priorización *backlog* (WSJF actualizado) | Análisis de impacto via matriz trazabilidad |
 | **Release / PI** | *Release Planning* / *PI Planning* (features + *enablers*) | *Traceability Matrix* completa para *Quality Gate* |
 | **Auditoría / Certificación** | Evidencia de priorización por valor/riesgo | Matriz bidireccional requisito↔diseño↔código↔test |
@@ -44,11 +44,12 @@ La idea central es que **no todos los requisitos son iguales**: priorizar sin tr
 
 #### WSJF (Weighted Shortest Job First) — Recomendado SAFe / Lean
 ```
-WSJF = (Valor de negocio + Reducción de riesgo + Habilitación) / Tamaño (Story Points)
+WSJF = (Valor de usuario/negocio + Criticidad temporal + Reducción de riesgo / oportunidad habilitada) / Tamaño relativo
 ```
-- **Valor de negocio**: Ingresos, ahorro, satisfacción cliente, ventaja competitiva (1-10)
-- **Reducción de riesgo**: Incertidumbre técnica, arquitectura, cumplimiento (1-10)
-- **Habilitación**: Desbloquea otras historias, infraestructura, *architectural runway* (1-10)
+- **Valor de usuario/negocio**: ingresos, ahorro, satisfacción o valor estratégico.
+- **Criticidad temporal**: cuánto se deteriora el valor si se retrasa.
+- **Reducción de riesgo / oportunidad habilitada**: reduce incertidumbre o habilita trabajo futuro.
+- Las puntuaciones son relativas y deben utilizar una escala acordada por el equipo.
 - **Tamaño**: *Story Points* (Fibonacci: 1,2,3,5,8,13,21...)
 
 > **Regla**: Mayor WSJF = mayor prioridad. Recalcular cada *PI Planning* o *Release Planning*.
@@ -77,13 +78,13 @@ Prioridad = CoD / Duración estimada  (≈ WSJF)
 
 ### 2. Trazabilidad — Matriz y niveles
 
-#### Tipos de trazabilidad (IEEE 830 / CMMI / ISO 12207)
+#### Tipos de trazabilidad (ISO/IEC/IEEE 29148 / CMMI / ISO/IEC/IEEE 12207)
 
 | Dirección | Qué vincula | Propósito |
 |-----------|-------------|-----------|
 | **Hacia atrás (Backward)** | Requisito → Origen (*stakeholder*, problema, norma, *business case*) | Validar *por qué* existe; detectar *scope creep* |
 | **Hacia adelante (Forward)** | Requisito → Diseño → Código → Pruebas → Despliegue | Verificar cobertura; análisis de impacto |
-| **Bidireccional** | Ambos sentidos | **Requerido** para CMMI Nivel 3+, ISO 12207, regulación |
+| **Bidireccional** | Ambos sentidos | Frecuentemente exigida o útil en sistemas críticos y regulados; el alcance concreto depende del contrato, la norma aplicable y el plan de aseguramiento. |
 
 #### Niveles de granularidad de la matriz
 
@@ -142,7 +143,7 @@ flowchart TD
 |-------|-----------|
 | **Valor temprano** | *Lead time* decreciente; *Business value delivered* por sprint visible |
 | **Cambios controlados** | < 5% *scope creep* no planificado por sprint; análisis impacto < 30 min |
-| **Cobertura completa** | 100% requisito crítico ↔ test automatizado; 0 *orphan requirements* |
+| **Cobertura de requisitos críticos** | Objetivo de proyecto definido para el vínculo requisito ↔ prueba; documentar excepciones y requisitos no automatizables |
 | **Auditoría sin estrés** | Evidencia generada automáticamente en CI; *traceability report* en < 5 min |
 | **Equipo alineado** | *Three Amigos* (PO, Dev, QA) usan matriz trazabilidad en *refinement* |
 
@@ -156,9 +157,9 @@ flowchart TD
 - [[Deuda técnica]]
 - [[Complejidad y gestión de la complejidad]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[IEEE 830 - Especificación de requisitos de software]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[ISO-IEC-IEEE 29148-2018]]
+- [[ISO-IEC-IEEE 12207-2026]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Definition of Done y Quality Gates]]

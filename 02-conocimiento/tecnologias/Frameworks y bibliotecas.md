@@ -24,7 +24,7 @@ Una **biblioteca** (o librería) es un conjunto de código reutilizable —funci
 
 Un **framework** es una estructura de software semiterminada que define una arquitectura y un flujo de control. El desarrollador rellena los puntos de extensión (ganchos, anotaciones, clases base) y el framework invoca al código de la aplicación. Esto se conoce como **inversión de control (IoC)**: el framework llama al programador, no al revés.
 
-**Diferencia clave:** en una biblioteca tú mandas; en un framework el framework manda.
+**Diferencia clave (simplificada):** la aplicación invoca una biblioteca; un framework suele controlar parte del flujo e invocar puntos de extensión de la aplicación. Hay casos híbridos.
 
 **Por qué es importante:**
 
@@ -52,7 +52,7 @@ El SWEBOK Guide v4.0 incluye la construcción de software y el uso de componente
 
 1. **No abusar del framework:** usar solo lo necesario; no forzar todo el dominio dentro de sus abstracciones.
 2. **Mantener el dominio independiente:** aislar la lógica de negocio del framework mediante capas o adaptadores (evita vendor lock-in).
-3. **Pin de versiones:** fijar versiones exactas en el gestor de paquetes para builds reproducibles.
+3. **Versionado reproducible:** mantener lockfiles y rangos de dependencias coherentes con la política del proyecto; fijar versiones exactas cuando sea necesario para reproducibilidad o control de cambios.
 4. **Revisar dependencias transitivas:** auditar vulnerabilidades (npm audit, OWASP Dependency-Check, Snyk).
 5. **Leer la documentación oficial antes de copiar snippets:** los ejemplos de blogs pueden estar desactualizados o ser inseguros.
 6. **Evaluar el coste de salida:** cuán difícil sería reemplazar el framework si deja de mantenerse.
@@ -63,8 +63,8 @@ El SWEBOK Guide v4.0 incluye la construcción de software y el uso de componente
 
 - **React** (biblioteca de UI, Meta): componentes, JSX, estado y efectos. Ecosistema muy amplio.
 - **Angular** (framework, Google): TypeScript, inyección de dependencias, routing, CLI. Todo incluido.
-- **Vue.js** (framework/biblioteca progresiva): curvas de aprendizaje suaves, reactivity.
-- **Svelte** (compilador de UI): compila en tiempo de build, menos runtime en el navegador.
+- **Vue.js** (framework progresivo): componentes y reactividad con adopción gradual.
+- **Svelte** (framework de UI basado en compilación): transforma componentes durante el build y reduce parte del trabajo en runtime.
 
 #### Desarrollo backend
 
@@ -88,7 +88,7 @@ El SWEBOK Guide v4.0 incluye la construcción de software y el uso de componente
 
 ## Versiones relevantes
 
-Las versiones de frameworks cambian rápido. Se deben usar versiones representativas y verificar la versión actual en la documentación oficial antes de afirmar que una versión es "la actual". Para builds reproducibles, fijar versiones exactas (pin de versiones) en el gestor de paquetes.
+Las versiones de frameworks cambian rápido. Se deben usar versiones representativas y verificar la versión actual en la documentación oficial antes de afirmar que una versión es "la actual". Para builds reproducibles, versionar lockfiles y definir una política explícita de actualización y fijación de dependencias.
 
 ## Integración
 

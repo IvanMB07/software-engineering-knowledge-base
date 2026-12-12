@@ -7,8 +7,8 @@ fuentes:
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[IEEE 830 - Especificación de requisitos de software]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 29148-2018]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[ISO-IEC-IEEE 29119]]"
   - "[[ISTQB Foundation Level]]"
   - "[[GitHub CodeQL Advanced Security Documentation]]"
@@ -27,7 +27,7 @@ Aplicar IA (LLM y análisis de código basado en ML) a testing, verificación y 
 
 La verificación responde "¿construimos el producto bien?" (conformidad con especificación: revisiones, análisis estático, pruebas unitarias/integración) y la validación responde "¿construimos el producto correcto?" (adecuación a la necesidad: aceptación, UAT, pruebas operacionales), según IEEE 1012, que las ubica a lo largo del ciclo de vida con niveles de rigor según la consecuencia del fallo y exige trazabilidad requisitos ↔ diseño ↔ código ↔ pruebas.
 
-Testing y QA consumen gran parte del coste y tiempo de desarrollo. La IA reduce el esfuerzo de escribir y mantener pruebas, amplía cobertura, encuentra defectos antes (shift-left), genera oráculos donde no los hay y mantiene la trazabilidad. Riesgo clave: la IA puede alucinar casos o aserciones incorrectas y producir falsos positivos/negativos, por lo que requiere revisión humana (human-in-the-loop) y pruebas deterministas (versiones fijadas, semillas, ejecución aislada). La IA complementa, no reemplaza, el juicio de QA.
+Testing y QA requieren esfuerzo de diseño, ejecución y mantenimiento. La IA puede apoyar la generación y mantenimiento de pruebas, sugerir casos adicionales y ayudar a mantener trazabilidad; el valor real depende de la calidad de las entradas, los oráculos y la revisión. Riesgo clave: la IA puede alucinar casos o aserciones incorrectas y producir falsos positivos/negativos, por lo que requiere revisión humana (human-in-the-loop) y pruebas deterministas (versiones fijadas, semillas, ejecución aislada). La IA complementa, no reemplaza, el juicio de QA.
 
 ## Cuándo aplicarla
 
@@ -37,7 +37,7 @@ Aplicar esta práctica cuando:
 - Haya que ampliar la cobertura de pruebas rápidamente, especialmente en ramas y bordes no cubiertos.
 - Sea necesario detectar pruebas inestables (flaky tests) y priorizar pruebas por código cambiado y riesgo.
 - Se requiera generar oráculos (resultado esperado) donde no existan, usando pruebas basadas en propiedades.
-- Haya que mantener trazabilidad bidireccional entre requisitos críticos y casos de prueba (ISO/IEC 1012: traceability completeness = 100 % en requisitos críticos).
+- Haya que mantener trazabilidad bidireccional entre requisitos críticos y casos de prueba (IEEE 1012: el 100 % puede fijarse como criterio de aceptación del proyecto, pero no es un umbral universal del estándar).
 - Se quiera desplazar la calidad hacia la izquierda (shift-left), integrando análisis estático y pruebas temprano en el ciclo, antes del release.
 
 No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA para seguridad o calidad crítica (sistemas médicos, automotrices, nucleares) sin análisis formal y revisión experta según el nivel de integridad (IEEE 1012).
@@ -47,10 +47,10 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 ### Principios clave
 
 1. **Human-in-the-loop:** un humano revisa y aprueba todo caso, oráculo y sugerencia de corrección generado por IA antes de pasar a CI.
-2. **Shift-left:** generar pruebas desde requisitos/historias de usuario (IEEE 830, BDD/Gherkin) y contratos (OpenAPI) en las fases más tempranas.
+2. **Shift-left:** generar pruebas desde requisitos/historias de usuario (ISO/IEC/IEEE 29148, BDD/Gherkin) y contratos (OpenAPI) en las fases más tempranas.
 3. **Pirámide de pruebas:** muchas pruebas unitarias (rápidas, aisladas), suficientes de integración (contratos, bases de datos), una suite E2E más reducida y enfocada en flujos representativos o de alto riesgo; el tamaño depende de arquitectura, coste y riesgo.
 4. **Determinismo:** las pruebas generadas por IA deben ser ejecutables de forma determinista; fijar versiones, semillas y entornos, y versionarlas junto al código.
-5. **Trazabilidad bidireccional:** cada requisito crítico tiene ≥ 1 caso de prueba y cada prueba se traza a un requisito.
+5. **Trazabilidad:** los requisitos críticos tienen casos de prueba vinculados y cada prueba relevante indica qué requisito, riesgo o comportamiento cubre; el nivel de cobertura exigido se define para el proyecto.
 6. **Calidad como puerta en CI/CD:** análisis estático → pruebas unitarias → integración → validación en staging → canary en producción.
 7. **Mantenimiento continuo:** detectar pruebas inestables, priorizar pruebas por código cambiado y riesgo, y añadir prueba de regresión por cada defecto encontrado en producción.
 8. **No confiar ciegamente en la IA para seguridad/calidad crítica:** en sistemas de integridad alta, aplicar análisis formal y revisión experta según el nivel de integridad (IEEE 1012).
@@ -59,9 +59,9 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 
 | Enfoque | Qué hace | Ejemplos de herramientas / enfoque |
 |---------|----------|-----------------------------------|
-| Generación de pruebas de unidad | Escribe pruebas unitarias desde el código o la especificación | GitHub Copilot, Cursor, Amazon CodeWhisperer, Diffblue Cover (Java), Codium, JetBrains AI |
+| Generación de pruebas de unidad | Escribe pruebas unitarias desde el código o la especificación | GitHub Copilot, Cursor, Amazon Q Developer, Diffblue Cover (Java), Qodo, JetBrains AI |
 | Pruebas desde requisitos/BDD | Genera escenarios Gherkin (Given/When/Then) a partir de historias de usuario | LLM (Copilot Chat, Cursor) + Cucumber/Behave/SpecFlow |
-| Análisis estático asistido | Detecta defectos, code smells y vulnerabilidades; explica hallazgos y sugiere fixes | SonarQube/SonarCloud, GitHub CodeQL/Advanced Security, Semgrep, ESLint + reglas IA |
+| Análisis estático asistido | Detecta defectos, code smells y vulnerabilidades; explica hallazgos y sugiere fixes | SonarQube/SonarQube Cloud, GitHub CodeQL/Advanced Security, Semgrep, ESLint + reglas IA |
 | Generación de oráculos | Define el resultado esperado (propiedades, pruebas metabólicas, datos esperados) | LLM + pruebas basadas en propiedades (Hypothesis, fast-check) |
 | Pruebas E2E y visuales | Genera scripts E2E, localizadores y detecta regresiones visuales | Playwright (codegen), Cypress, Applitools (visual AI), Testim/Mabl |
 | Fuzzing dirigido por cobertura | Genera harnesses e inputs para encontrar fallos por ejecución | OSS-Fuzz, AFL++, LibFuzzer + LLM para generar harnesses |
@@ -82,14 +82,14 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 
 - Ejecutar pruebas generadas por IA en entornos aislados y deterministas (versiones fijadas, semillas).
 - Mantener trazabilidad entre cada requisito crítico y su(s) caso(s) de prueba.
-- Integrar análisis estático y pruebas en cada PR como puerta de calidad.
+- Integrar análisis estático y pruebas en cada PR cuando el flujo y la criticidad lo justifiquen; configurar como checks obligatorios los controles que la política del repositorio exija.
 - Detectar y corregir pruebas inestables de forma continua.
 - Añadir una prueba de regresión por cada defecto encontrado en producción.
 
 ## Señales de que funciona
 
 - Existe un suite de pruebas con alta cobertura de ramas, ejecutado de forma determinista en cada PR.
-- Cada requisito crítico tiene al menos un caso de prueba trazado y cada prueba se traza a un requisito.
+- Los requisitos críticos tienen cobertura de pruebas trazable según el criterio de aceptación definido para el proyecto.
 - Se detectan pruebas inestables y se priorizan por código cambiado y riesgo.
 - Las regresiones de defectos se capturan en el PR antes de llegar a producción.
 - La calidad actúa como puerta en CI/CD (análisis estático → unitarias → integración → staging → canary).
@@ -99,6 +99,6 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[IEEE 830 - Especificación de requisitos de software]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[ISO-IEC-IEEE 29148-2018]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]

@@ -5,14 +5,13 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[OWASP Input Validation Cheat Sheet]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
 ---
 
 # Validación de Entradas
 
 ## Qué es
 
-La validación de entradas comprueba que los datos recibidos por un sistema cumplen los formatos, rangos, tipos y restricciones esperados antes de que la aplicación los procese. Es una medida de robustez y seguridad que reduce la entrada de datos inesperados y complementa controles específicos frente a ataques. No sustituye autorización, codificación de salida, parametrización de consultas, límites de recursos ni controles de ejecución.
+La validación de entradas comprueba que los datos recibidos por un sistema cumplen los formatos, rangos, tipos y restricciones sintácticas y semánticas esperados antes de que la aplicación los procese. Es una medida de robustez y seguridad que reduce datos inesperados, pero no sustituye autorización, codificación contextual de salida, consultas parametrizadas, canonicalización, límites de recursos ni controles de ejecución.
 
 ## Objetivo
 
@@ -25,23 +24,24 @@ El objetivo principal es rechazar o gestionar datos malformados e inesperados en
 - **Limitaciones**: Puede ser eludida, no debe ser la única medida de seguridad
 - **Implementación**: JavaScript, validaciones HTML5, frameworks frontend
 
-### Validación del Lado del Servidor (Server-Side)
-- **Propósito**: Seguridad definitiva, protección de integridad del sistema
-- **Requisito**: Siempre implementar, independientemente de validaciones cliente
-- **Implementación**: Validación en cada entrada de API, entrada de forms, processed data
+### Validación del lado del servidor (Server-Side)
+- **Propósito**: aplicar las reglas de aceptación en el límite de confianza del servidor y proteger la integridad de la aplicación.
+- **Requisito**: implementar validación del servidor aunque exista validación en el cliente, porque esta última puede eludirse.
+- **Implementación**: validar entradas de API, formularios, mensajes, ficheros y datos recibidos de otros componentes cuando crucen un límite de confianza.
 
-### Validación en Capas
-1. **Entrada de red**: Formato, tipo, rango básico
-2. **Entrada de negocio**: Reglas de negocio específicas, lógica de validación
-3. **Entrada de persistencia**: Formato compatible con esquema de base de datos
-4. **Entrada de salida**: Datos antes de enviar al cliente/usuario
+### Capas de validación de entradas
+1. **Entrada de red**: límites de tamaño, formato, tipo y estructura del protocolo.
+2. **Entrada de negocio**: reglas semánticas del dominio, permisos y consistencia entre campos.
+3. **Entrada de persistencia**: restricciones compatibles con el esquema y las invariantes de almacenamiento.
+
+La codificación y serialización de salida se aplican en el punto de generación de la respuesta y son controles distintos de la validación de entradas.
 
 ## Técnicas de Validación
 
 ### Validación de Formato
 - **Estructuras esperadas**: Email, URL, UUID, fechas, números
 - **Expresiones regulares**: Patrones estandarizados para validación compleja
-- **Ejemplo**: `^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$` para email
+- Para direcciones de correo, utilizar una biblioteca mantenida y una política compatible con los formatos admitidos; la comprobación sintáctica no demuestra que el buzón exista ni que el usuario lo controle.
 
 ### Validación de Tipo
 - Asegurar que el dato sea del tipo esperado (string, number, boolean, array, object)
@@ -53,15 +53,15 @@ El objetivo principal es rechazar o gestionar datos malformados e inesperados en
 - **Cadenas**: Longitud mínima y máxima
 - **Fechas**: Rangos históricos, fechas futuras permitidas/denegadas
 
-### Validación de Negación (Negative Validation)
-- Especificar qué valores NO son aceptables
-- Lista negra de patrones peligrosos, caracteres, secuencias
-- **Ejemplo**: Bloquear scripts HTML, comandos shell, secuencias de inyección
+### Validación por lista de bloqueo (Denylist)
+- Identificar patrones concretos que deban rechazarse por una razón específica del campo o protocolo.
+- No intentar enumerar todas las cadenas maliciosas: las listas de bloqueo son incompletas y pueden rechazar entradas legítimas.
+- Usarla, si procede, como control complementario; no como defensa principal frente a inyección o XSS.
 
-### Validación de Afirmativa (Positive Validation)
-- Solo permitir valores explícitamente permitidos
-- Muy restrictivo, pero altamente seguro
-- Usar cuando el conjunto de valores válidos es pequeño y conocido
+### Validación positiva (Allowlist)
+- Definir qué valores, formatos, rangos, longitudes y estructuras acepta cada campo.
+- Rechazar valores que no cumplan las reglas definidas, preservando los caracteres legítimos que el dominio permita.
+- Para campos con un conjunto finito de opciones, comprobar pertenencia exacta a la lista permitida; para texto libre, combinar formato, longitud, normalización cuando proceda y límites de recursos.
 
 ## Relación entre Validación y Ataques Comunes
 
@@ -75,14 +75,14 @@ El objetivo principal es rechazar o gestionar datos malformados e inesperados en
 
 La validación puede rechazar formatos inesperados, pero la defensa principal al insertar datos en HTML, atributos, JavaScript o URL es la codificación de salida contextual. Una política CSP puede aportar defensa adicional.
 - Scripts maliciosos inyectados en salida al usuario
-- Validación de contenido HTML, atributos, URLs
-- **Encoding** apropiado en salida
+- Sanitización con una biblioteca mantenida cuando el producto admita HTML enriquecido.
+- Codificación contextual en el punto de salida; no insertar datos no confiables directamente en HTML, atributos, JavaScript o CSS.
 
 ### Path Traversal
 
 Además de validar entradas, resolver y canonicalizar la ruta y comprobar que el resultado permanece dentro del directorio permitido. Las listas de bloqueo basadas solo en cadenas son frágiles.
 - Acceso no autorizado a archivos fuera del directorio esperado
-- Validación de rutas, uso de paths absolutos, denegación de "../"
+- Resolver y canonicalizar la ruta, comprobar que permanece bajo el directorio autorizado y aplicar permisos mínimos; bloquear la cadena `../` por sí sola no es una defensa suficiente.
 
 ### Buffer Overflow
 
@@ -98,30 +98,30 @@ La validación de tamaño y formato reduce algunas entradas costosas, pero debe 
 
 ## Mejores Prácticas
 
-### 1. Validar Siempre en el Servidor
-- Nunca confiar en datos del cliente
-- Cada endpoint de API debe validar sus entradas
-- Middleware de validación centralizado para toda la aplicación
+### 1. Validar en el servidor
+- Validar los datos en cada límite de confianza, aunque el cliente también aplique comprobaciones para mejorar la experiencia.
+- Cada endpoint de API debe aplicar reglas sintácticas y semánticas adecuadas al contrato.
+- Centralizar reglas compartidas cuando ayude a evitar divergencias, sin ocultar validaciones específicas del dominio.
 
-### 2. Usar Validación Entrante y Saliente
-- Validar lo que entra al sistema
-- Validar lo que sale del sistema (para prevenir XSS en respuestas)
-- **Sanitizar vs. validar**: Preferir validar y rechazar en lugar de sanitizar
+### 2. Separar validación de entrada y codificación de salida
+- Validar los datos recibidos según las reglas del campo y del dominio.
+- Codificar la salida según el contexto de destino (HTML, atributo, JavaScript, CSS, URL) al renderizar o serializar; la validación de entrada no sustituye esta codificación.
+- Para contenido HTML enriquecido, utilizar una biblioteca de sanitización mantenida y configurada para el contexto, además de codificación de salida cuando corresponda.
 
-### 3. Aplicar Principio de Negación
-- Definir qué es válido explícitamente
-- Rechazar todo lo que no cumpla los criterios
-- Menos propenso a omitir casos borde
+### 3. Definir reglas positivas de aceptación
+- Especificar qué formatos, rangos, longitudes y estructuras son válidos.
+- Rechazar valores fuera de esas reglas y probar casos límite.
+- No confundir una lista de bloqueo con una defensa completa frente a entradas maliciosas.
 
 ### 4. Usar Bibliotecas Consolidadas
 - No implementar validación desde cero
 - Usar libraries bien establecidas para tu lenguaje
 - **Ejemplos**: Validator.js (JavaScript), jsonschema, Apache Commons Validator
 
-### 5. Error Messages Genéricos
-- Mensajes de error genéricos en caso de fallo
-- "Datos inválidos" en lugar de "El campo email es inválido"
-- Evita filtrar información sobre implementación interna
+### 5. Mensajes de error seguros y útiles
+- Informar al usuario del campo o regla que debe corregir cuando sea apropiado.
+- No revelar detalles internos, trazas, consultas, rutas del sistema ni secretos.
+- En autenticación y recuperación de cuentas, evitar mensajes que permitan enumerar usuarios cuando ese riesgo sea relevante.
 
 ### 6. Validar Datos Estructurados
 - Usar JSON Schema, Protocol Buffers schemas, IDL definitions
@@ -133,10 +133,10 @@ La validación de tamaño y formato reduce algunas entradas costosas, pero debe 
 - Número de elementos en arrays/objetos
 - Prevención de DoS por datos excesivos
 
-### 8. Encoding y Escape
-- **Encoding** HTML entities en salida
-- URL encoding para parámetros en queries
-- **Parameterized queries** para bases de datos (prevenir SQL injection)
+### 8. Codificación contextual y consultas seguras
+- Aplicar codificación específica del contexto al insertar datos no confiables en HTML, atributos, JavaScript, CSS o URL.
+- Codificar componentes de URL según el componente y el protocolo; la codificación URL no sustituye validación ni autorización.
+- Utilizar consultas parametrizadas para valores SQL y listas permitidas para elementos estructurales que no admitan parámetros.
 
 ## Patrones de Implementación
 

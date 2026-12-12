@@ -17,13 +17,13 @@ fuentes: []
 | **2** | Problemas, requisitos y producto | ✅ Completo | 9/9 | MOC y mapa de cobertura completados. |
 | **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 | Todas las notas están integradas; la auditoría estructural automatizada pasa en CI. La validación editorial del contenido sigue pendiente; las notas conservan estado `draft`. |
 | **4** | Arquitectura de software | 🔄 En progreso | 10/10 | Los diez subtemas tienen nota y enlace en el MOC y el mapa. Las notas nuevas permanecen en `draft` hasta completar revisión editorial independiente. |
-| **5** | Datos y persistencia | 🔄 En revisión | 8/8 | Notas presentes; referencias a fuentes validadas por CI; falta revisión semántica y editorial independiente. |
-| **6** | Verificación, pruebas y calidad | 🔄 En revisión | 10/10 | Notas presentes; referencias a fuentes validadas por CI; manifiesto histórico incompleto y revisión semántica/editorial pendiente. |
-| **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Notas y referencias estructurales validadas; revisión semántica/editorial pendiente y evidencias históricas no retenidas. |
-| **8** | Entrega, operación y evolución | 🔄 En revisión | 9/9 | Integración documentada; pendiente auditoría semántica y editorial global. |
-| **9** | Procesos, equipo y gestión | 🔄 En revisión | 8/8 | Integración documentada; pendiente auditoría semántica y editorial global. |
-| **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Integración documentada; pendiente auditoría semántica y editorial global. |
-| **11** | IA aplicada a la Ingeniería del Software (transversal) | 🔄 En revisión | 9/9 | Integración documentada; pendiente auditoría semántica y editorial global. |
+| **5** | Datos y persistencia | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; contraste afirmación-fuente y aprobación independiente pendientes. |
+| **6** | Verificación, pruebas y calidad | 🔄 En revisión | 10/10 | Primera lectura editorial 10/10; contrastar fuentes, ejemplos y diagramas; reconciliar manifiestos históricos. |
+| **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; contrastar afirmaciones de seguridad, privacidad y estándares con fuentes primarias. |
+| **8** | Entrega, operación y evolución | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente contraste de fuentes, ejemplos operativos y criterios de recuperación. |
+| **9** | Procesos, equipo y gestión | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; pendiente validar modelos, métricas y prácticas de gestión con sus fuentes. |
+| **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Primera lectura editorial 6/6; pendiente revisar versiones, compatibilidad y vigencia de herramientas. |
+| **11** | IA aplicada a la Ingeniería del Software (transversal) | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente validar afirmaciones sobre IA, privacidad, seguridad y herramientas. |
 
 **Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Esta cifra representa presencia documental, no aprobación editorial ni validación semántica. Las notas permanecen en `draft` mientras no exista evidencia de revisión suficiente.
 
@@ -31,11 +31,11 @@ fuentes: []
 
 ## Siguiente paso
 
-1. Completar la revisión semántica y técnica de las 58 notas de los bloques 5-11; la validación estructural y la resolución de referencias bibliográficas ya están automatizadas en CI.
-2. Completar la revisión técnica y editorial independiente de los bloques 5-11 y registrar evidencias por nota.
+1. Completar el contraste afirmación-fuente de las 58 notas, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
+2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces restantes; registrar evidencia y decisión editorial por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
-4. Mantener las notas nuevas en `draft` hasta que exista una revisión editorial independiente y evidencia conservada.
-5. Completar la revisión editorial pendiente de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
+4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
+5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
 
 ## Criterios de actualización
 
@@ -52,9 +52,8 @@ fuentes: []
 | 2026-12-09 | Se integraron seis notas del Bloque 3 y una nota del Bloque 4; el mapa de cobertura refleja esos avances. |
 | 2026-12-11 | Se completó la integración de los diez subtemas del Bloque 3. La cobertura 10/10 indica presencia e integración, no validación editorial: las notas siguen en `draft`. |
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
-| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11. Se incorporó una prueba de referencias bibliográficas para las 95 notas de conocimiento; la CI valida 479 referencias, consistencia y estructura. La revisión semántica y editorial continúa pendiente. |
-| 2026-12-12 | Se corrigieron afirmaciones técnicas demasiado absolutas en datos, pruebas, seguridad, operaciones, procesos y uso de IA; se ampliaron las fichas de fuentes y se reconciliaron los informes históricos cuya evidencia de ejecución no está retenida. |
-| 2026-12-12 | Se integró el PR #15 en `main` mediante squash (`5e251bf`). Se eliminaron tres archivos Markdown vacíos duplicados de la raíz y la CI #695 pasó sobre el estado final de `main`. La revisión editorial independiente sigue pendiente. |
+| 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11 y se automatizó la validación de referencias. CI #881 validó 95 notas de conocimiento y 494 wikilinks, además de YAML, consistencia y auditoría estructural. |
+| 2026-12-12 | Se completó una primera lectura editorial de las 58 notas y se corrigieron afirmaciones, ejemplos, referencias y metadatos en los siete bloques. La revisión afirmación-fuente y la aprobación editorial independiente siguen pendientes; las notas permanecen en `draft`. |
 
 ---
 
