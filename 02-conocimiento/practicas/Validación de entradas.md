@@ -12,7 +12,7 @@ fuentes:
 
 ## Qué es
 
-La validación de entradas es el proceso de asegurar que los datos entrantes a un sistema de software cumplan con los formatos, rangos, tipos y restricciones esperados antes de ser procesados por la lógica del aplicación. Es una medida de seguridad fundamental que sirve como primera línea de defensa contra una amplia variedad de ataques y fallos del sistema.
+La validación de entradas es el proceso de asegurar que los datos entrantes a un sistema de software cumplan con los formatos, rangos, tipos y restricciones esperados antes de ser procesados por la lógica del aplicación. Es una medida de robustez y seguridad que reduce la entrada de datos inesperados y complementa controles específicos frente a ataques. No sustituye autorización, codificación de salida, parametrización de consultas, límites de recursos ni controles de ejecución.
 
 ## Objetivo
 
@@ -63,7 +63,7 @@ El objetivo principal es rechazar datos malformados, maliciosos o inesperados en
 - Muy restrictivo, pero altamente seguro
 - Usar cuando el conjunto de valores válidos es pequeño y conocido
 
-## Ataques Comunes que la Validación Previene
+## Relación entre Validación y Ataques Comunes
 
 ### Inyección de Comandos
 - **SQL Injection**: Datos maliciosos en consultas SQL
@@ -72,19 +72,27 @@ El objetivo principal es rechazar datos malformados, maliciosos o inesperados en
 - **XML Injection**: Manipulación de documentos XML
 
 ### Cross-Site Scripting (XSS)
+
+La validación puede rechazar formatos inesperados, pero la defensa principal al insertar datos en HTML, atributos, JavaScript o URL es la codificación de salida contextual. Una política CSP puede aportar defensa adicional.
 - Scripts maliciosos inyectados en salida al usuario
 - Validación de contenido HTML, atributos, URLs
 - **Encoding** apropiado en salida
 
 ### Path Traversal
+
+Además de validar entradas, resolver y canonicalizar la ruta y comprobar que el resultado permanece dentro del directorio permitido. Las listas de bloqueo basadas solo en cadenas son frágiles.
 - Acceso no autorizado a archivos fuera del directorio esperado
 - Validación de rutas, uso de paths absolutos, denegación de "../"
 
 ### Buffer Overflow
+
+La validación de rangos ayuda a limitar entradas, pero no reemplaza el uso de APIs con comprobación de límites, lenguajes memory-safe y controles de seguridad del compilador y del entorno.
 - Datos excesivos que sobrescriben memoria
 - Validación de tamaño máximo, límites de buffer
 
 ### Denial of Service (DoS)
+
+La validación de tamaño y formato reduce algunas entradas costosas, pero debe combinarse con límites de tasa, cuotas, timeouts, límites de concurrencia y presupuestos de recursos.
 - Datos masivos que colapsan el sistema
 - Límites de tamaño, rate limiting, throttling
 
