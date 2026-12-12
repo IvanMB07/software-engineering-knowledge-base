@@ -64,19 +64,19 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 - GDPR reconoce esto como medida de seguridad técnica
 
 ### Encriptación
-- **En tránsito**: TLS 1.2+ para todos los datos en movimiento
-- **En reposo**: AES-256 o algoritmo equivalente para datos almacenados
-- **Gestión de claves**: Separación de claves de datos, rotación periódica
+- **En tránsito**: utilizar versiones y configuraciones TLS mantenidas por el proveedor y la política criptográfica; TLS 1.2 o superior suele ser el mínimo operativo, con preferencia por TLS 1.3 cuando sea compatible.
+- **En reposo**: seleccionar algoritmos y tamaños de clave aprobados para el contexto, y proteger también copias de seguridad y exportaciones.
+- **Gestión de claves**: separar claves de los datos, limitar su acceso, registrar su uso y establecer procedimientos de rotación y recuperación.
 - **Algoritmos post-cuánticos**: Preparación para cripto del futuro
 
 ### Differential Privacy
-- Añadir ruido estadístico a conjuntos de datos agregados
-- Permitir análisis sin exponer datos individuales
+- Añadir ruido calibrado a resultados estadísticos para limitar la influencia de registros individuales.
+- Definir y controlar el presupuesto de privacidad (por ejemplo, epsilon y delta); la privacidad diferencial depende de la composición de consultas y del mecanismo.
 - Usado en telemetría, analytics, y reportes agregados
 
 ### K-Anonymity y L-Diversity
-- Garantizar que al menos k registros tengan valores idénticos
-- Prevenir re-identification en datasets agregados
+- En k-anonymity, cada clase de equivalencia de cuasi-identificadores contiene al menos k registros.
+- K-anonymity reduce determinados riesgos de vinculación, pero no elimina por sí sola la reidentificación ni la divulgación de atributos sensibles; deben evaluarse ataques y contexto.
 - Útil para datasets de investigación y estadística
 
 ## Arquitectura Privada
