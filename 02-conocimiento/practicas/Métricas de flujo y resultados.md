@@ -4,7 +4,7 @@ ambitos: ["gestion"]
 estado: draft
 fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
-  - "[[DORA Four Key Metrics]]"
+  - "[[DORA Software Delivery Performance Metrics]]"
   - "[[SPACE Framework - Google]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
