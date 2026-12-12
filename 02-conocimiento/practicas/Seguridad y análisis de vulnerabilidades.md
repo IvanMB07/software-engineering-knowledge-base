@@ -11,6 +11,9 @@ fuentes:
   - "[[OWASP Input Validation Cheat Sheet]]"
   - "[[OWASP Dependency-Check]]"
   - "[[SLSA Framework]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[NIST AI 600-1 - Generative AI Profile]]"
+  - "[[OWASP GenAI LLM Top 10 2026]]"
 ---
 
 # Seguridad y análisis de vulnerabilidades con IA
