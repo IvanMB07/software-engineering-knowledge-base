@@ -5,7 +5,7 @@ estado: draft
 autor: Atlassian
 titulo: "Comparing Workflows"
 url: https://www.atlassian.com/git/tutorials/comparing-workflows
-fecha_publicacion: 2024-01
+anio_publicacion: 2024
 fecha_consulta: 2026-12-12
 tipo_fuente: guide
 ---
