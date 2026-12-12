@@ -10,6 +10,27 @@ EXCLUDED = %r{(?:^|/)(?:\.git|\.sekb-work|node_modules)(?:/|$)|^04-plantillas/}
 errors = []
 checked = 0
 
+def collect_duplicate_mapping_keys(node, relative, errors)
+  case node
+  when Psych::Nodes::Mapping
+    seen = {}
+    node.children.each_slice(2) do |key_node, value_node|
+      key = key_node.respond_to?(:value) ? key_node.value : nil
+      if key && seen.key?(key)
+        errors << "#{relative}: duplicate YAML key '#{key}'"
+      elsif key
+        seen[key] = true
+      end
+      collect_duplicate_mapping_keys(value_node, relative, errors)
+    end
+  when Psych::Nodes::Sequence
+    node.children.each { |child| collect_duplicate_mapping_keys(child, relative, errors) }
+  when Psych::Nodes::Document, Psych::Nodes::Stream
+    node.children.each { |child| collect_duplicate_mapping_keys(child, relative, errors) }
+  end
+end
+
+
 Dir.glob(File.join(ROOT, "**", "*.md")).sort.each do |path|
   relative = path.delete_prefix("#{ROOT}/").tr("\\", "/")
   next if relative.match?(EXCLUDED)
@@ -25,6 +46,7 @@ Dir.glob(File.join(ROOT, "**", "*.md")).sort.each do |path|
 
   begin
     YAML.safe_load(match[1], permitted_classes: [Date, Time], aliases: true)
+    collect_duplicate_mapping_keys(Psych.parse(match[1]), relative, errors)
     checked += 1
   rescue Psych::Exception => e
     errors << "#{relative}: #{e.message.lines.first.strip}"
