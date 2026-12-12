@@ -5,7 +5,6 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
 ---
 
 # Verificación y validación
@@ -102,7 +101,6 @@ flowchart LR
 
 - [[01-mapas/MOC - Calidad y Testing]]
 - [[IEEE 1012 - Verificación y validación de software]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Calidad del software]]
