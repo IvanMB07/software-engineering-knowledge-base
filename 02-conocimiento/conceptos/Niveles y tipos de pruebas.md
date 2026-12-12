@@ -11,7 +11,7 @@ fuentes:
 
 # Niveles y tipos de pruebas
 
-> Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (componente, integración de componentes, sistema, integración de sistemas y aceptación), mientras que los **tipos de pruebas** definen qué propiedad o dimensión se evalúa (funcional, no funcional, estructural o relacionada con cambios). Enfoques como smoke y exploratorio describen cómo se seleccionan o diseñan las pruebas. Combinar niveles, tipos y enfoques permite cubrir el sistema desde una unidad hasta los flujos entre sistemas.
+> Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (componente, integración de componentes, sistema, integración de sistemas y aceptación), mientras que los **tipos de pruebas** definen qué propiedad o dimensión se evalúa (funcional, no funcional, de caja negra, de caja blanca/estructural o relacionada con cambios). Enfoques como smoke y exploratorio describen cómo se seleccionan o diseñan las pruebas. Combinar niveles, tipos y enfoques permite cubrir el sistema desde una unidad hasta los flujos entre sistemas.
 
 ## Contexto
 
@@ -41,12 +41,13 @@ Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independi
 |------|-----------|---------|
 | **Funcional** | Si el comportamiento cumple los requisitos funcionales | "El usuario puede añadir un producto al carrito" |
 | **No funcional** | Atributos como rendimiento, seguridad, usabilidad, fiabilidad o compatibilidad | "La API mantiene la latencia objetivo bajo la carga acordada" |
-| **Estructural** | Estructura interna, flujo de control, ramas o cobertura de código | Pruebas basadas en ramas y condiciones |
+| **Caja negra** | Comportamiento observable frente a entradas, salidas y requisitos, sin depender de la estructura interna | Particiones de equivalencia y valores límite |
+| **Caja blanca / estructural** | Estructura interna, flujo de control, ramas o cobertura de código | Pruebas basadas en ramas y condiciones |
 | **Relacionado con cambios** | Si una corrección funciona y si el cambio afecta comportamiento existente | Pruebas de confirmación y regresión |
 
 ### Enfoques de prueba
 
-Algunas etiquetas habituales describen el enfoque o la selección de pruebas, no una categoría equivalente a funcional/no funcional:
+Las categorías funcional/no funcional, caja negra/caja blanca y relacionadas con cambios describen dimensiones distintas y pueden solaparse. Algunas etiquetas habituales describen el enfoque o la selección de pruebas, no una categoría equivalente:
 
 - **Smoke testing:** conjunto reducido de comprobaciones para determinar si una build o despliegue permite continuar con pruebas más profundas.
 - **Exploratory testing:** diseño, ejecución y aprendizaje ocurren de forma simultánea; el tester adapta la exploración a la evidencia obtenida.
@@ -78,7 +79,8 @@ Un mismo tipo de prueba puede aplicarse en varios niveles. Por ejemplo:
 |------|------------|--------------------------|---------|-------------------------|------------|
 | Funcional | Regla local | Contratos internos | Función completa | Contratos entre sistemas | Criterios de negocio |
 | No funcional | Propiedades locales medibles | Rendimiento/seguridad de interfaz | Carga, seguridad y usabilidad | Latencia y resiliencia entre sistemas | Adecuación al contexto |
-| Estructural | Ramas y condiciones | Cobertura de interacción | Estructura de componentes | Según arquitectura y técnica | Según técnica aplicable |
+| Caja negra | Entradas/salidas | Contratos internos | Requisitos del sistema | Contratos entre sistemas | Criterios de aceptación |
+| Caja blanca / estructural | Ramas y condiciones | Cobertura de interacción | Estructura de componentes | Según arquitectura y técnica | Según técnica aplicable |
 | Relacionado con cambios | Confirmación y regresión | Regresión de interfaces | Regresión del sistema | Regresión de contratos | Regresión de flujos críticos |
 
 ## Ejemplo
@@ -114,7 +116,8 @@ flowchart TD
     subgraph Tipos[Tipos de pruebas]
         F[Funcional]
         NF[No funcional]
-        E[Estructural]
+        BB[Caja negra]
+        WB[Caja blanca / estructural]
         CH[Relacionado con cambios]
     end
 
