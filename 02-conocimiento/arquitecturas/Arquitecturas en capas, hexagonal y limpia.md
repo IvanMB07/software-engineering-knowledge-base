@@ -14,6 +14,8 @@ estilo:
   - capas
   - ports-and-adapters
   - clean-architecture
+aliases:
+  - "Cockburn, A. - Hexagonal Architecture"
 ---
 
 
