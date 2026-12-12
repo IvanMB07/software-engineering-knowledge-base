@@ -86,8 +86,8 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 
 ### Herramientas
 
-- **Comprensión y refactorización con IA:** GitHub Copilot, Cursor, GitLab Duo, Amazon Q Developer, Tabnine, Sourcegraph Cody, Replit Agent, SWE-bench agentes.
-- **Análisis estático y deuda técnica:** SonarQube, SonarQube Cloud, CodeClimate, ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
+- **Comprensión y refactorización con IA:** GitHub Copilot, Cursor, GitLab Duo, Amazon Q Developer, Tabnine, Sourcegraph Cody, Replit Agent, SWE-agent (agente de ingeniería de software; evaluar sus resultados con benchmarks como SWE-bench).
+- **Análisis estático y deuda técnica:** SonarQube, SonarQube Cloud, Qlty (antes Code Climate Quality), ESLint, PMD, Checkstyle, SpotBugs, Dependabot, Renovate, Snyk, CodeQL, Semgrep.
 - **Testing generado por IA:** Diffblue Cover, Qodo, GitHub Copilot for tests, Pythagora, Keploy (captura de tráfico para tests de caracterización).
 - **Modernización y migración:** AWS Application Migration Service (MGN), Azure Migrate, Google Cloud Migration Center, Micro Focus (COBOL/Java), Lattix, Structure101, vFunction, CAST Highlight.
 - **Documentación y diagramas:** DocuWriter.ai, Graphviz, Mermaid, PlantUML, Archimate, IA para generación de diagramas.
