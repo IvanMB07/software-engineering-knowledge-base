@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: ["gestion"]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
   - "[[DORA Software Delivery Performance Metrics]]"
