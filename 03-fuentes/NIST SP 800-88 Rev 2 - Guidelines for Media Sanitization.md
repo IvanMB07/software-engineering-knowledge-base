@@ -5,7 +5,7 @@ estado: draft
 autor: "Ramaswamy Chandramouli y Eric Hibbard"
 titulo: "NIST SP 800-88 Rev. 2 — Guidelines for Media Sanitization"
 url: https://csrc.nist.gov/pubs/sp/800/88/r2/final
-fecha_publicacion: 2025-09-26
+anio_publicacion: 2025
 fecha_consulta: 2026-12-12
 tipo_fuente: standard
 aliases:
