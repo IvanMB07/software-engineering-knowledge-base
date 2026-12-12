@@ -17,7 +17,7 @@ fuentes: []
 | **2** | Problemas, requisitos y producto | ✅ Completo | 9/9 | MOC y mapa de cobertura completados. |
 | **3** | Diseño y construcción de software | 🔄 En progreso | 10/10 | Todas las notas están integradas; la auditoría estructural automatizada pasa en CI. La validación editorial del contenido sigue pendiente; las notas conservan estado `draft`. |
 | **4** | Arquitectura de software | 🔄 En progreso | 10/10 | Los diez subtemas tienen nota y enlace en el MOC y el mapa. Las notas nuevas permanecen en `draft` hasta completar revisión editorial independiente. |
-| **5** | Datos y persistencia | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; contraste afirmación-fuente y aprobación independiente pendientes. |
+| **5** | Datos y persistencia | ✅ Validado | 8/8 | Revisión editorial y técnica cerrada el 2026-12-12; 8 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **6** | Verificación, pruebas y calidad | 🔄 En revisión | 10/10 | Primera lectura editorial 10/10; contrastar fuentes, ejemplos y diagramas; reconciliar manifiestos históricos. |
 | **7** | Seguridad, privacidad y confianza | 🔄 En revisión | 8/8 | Primera lectura editorial 8/8; contrastar afirmaciones de seguridad, privacidad y estándares con fuentes primarias. |
 | **8** | Entrega, operación y evolución | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente contraste de fuentes, ejemplos operativos y criterios de recuperación. |
@@ -25,14 +25,14 @@ fuentes: []
 | **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Primera lectura editorial 6/6; pendiente revisar versiones, compatibilidad y vigencia de herramientas. |
 | **11** | IA aplicada a la Ingeniería del Software (transversal) | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente validar afirmaciones sobre IA, privacidad, seguridad y herramientas. |
 
-**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Esta cifra representa presencia documental, no aprobación editorial ni validación semántica. Las notas permanecen en `draft` mientras no exista evidencia de revisión suficiente.
+**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). El bloque 5 está validado editorialmente (8/8); los bloques 6-11 (50 notas) siguen en revisión y permanecen en `draft`.
 
 **Fuente de verdad del progreso:** el [Mapa de cobertura de Ingeniería del Software](../01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) y los MOCs asociados. Este plan resume su estado; no debe mantener cifras independientes.
 
 ## Siguiente paso
 
-1. Completar el contraste afirmación-fuente de las 58 notas, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
-2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces restantes; registrar evidencia y decisión editorial por nota.
+1. Completar el contraste afirmación-fuente de las 50 notas pendientes de los bloques 6-11, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
+2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces de esas 50 notas; registrar evidencia y decisión editorial por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
 4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
 5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
@@ -53,7 +53,7 @@ fuentes: []
 | 2026-12-11 | Se completó la integración de los diez subtemas del Bloque 3. La cobertura 10/10 indica presencia e integración, no validación editorial: las notas siguen en `draft`. |
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
 | 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11 y se automatizó la validación de referencias. CI #881 validó 95 notas de conocimiento y 494 wikilinks, además de YAML, consistencia y auditoría estructural. |
-| 2026-12-12 | Se completó una primera lectura editorial de las 58 notas y se corrigieron afirmaciones, ejemplos, referencias y metadatos en los siete bloques. La revisión afirmación-fuente y la aprobación editorial independiente siguen pendientes; las notas permanecen en `draft`. |
+| 2026-12-12 | Se completó la primera lectura editorial de las 58 notas. Se cerró la revisión técnica y editorial del bloque 5 (8/8 notas validadas); los bloques 6-11 (50 notas) siguen pendientes de contraste y aprobación. |
 
 ---
 
