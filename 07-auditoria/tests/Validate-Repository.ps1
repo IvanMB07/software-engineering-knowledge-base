@@ -270,16 +270,16 @@ $sourcePaths = @(
 )
 $linkCheckPaths += $sourcePaths
 # Verify backlinks from adjacent blocks without auditing unrelated legacy links.
-Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/API y contratos.md' '[[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]'
-Assert-Contains '02-conocimiento/conceptos/Estado y concurrencia.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/Manejo de errores.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/Refactorización.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/API y contratos.md' '[[Comunicación síncrona y asíncrona]]'
+Assert-Contains '02-conocimiento/conceptos/Estado y concurrencia.md' '[[Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Manejo de errores.md' '[[Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Refactorización.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[Límites, módulos y dependencias]]'
 $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
