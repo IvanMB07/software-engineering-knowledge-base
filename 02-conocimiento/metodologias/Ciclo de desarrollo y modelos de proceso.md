@@ -6,9 +6,9 @@ ambitos:
 estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
-  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
 ---
 
@@ -27,25 +27,25 @@ Es importante porque:
 - Define **quién hace qué, cuándo y con qué criterios de entrada/salida**, reduciendo improvisación y trabajo duplicado.
 - Puede definir **puntos de control (gates)** donde se revisan calidad, alcance y riesgos antes de avanzar; no todos los enfoques ágiles requieren gates formales.
 - Permite **adaptar el rigor al contexto**: un sistema médico crítico no se construye igual que un MVP de consumidor.
-- Proporciona un **lenguaje común** entre equipo, stakeholders, auditores y proveedores, clave para trazabilidad y cumplimiento (ISO/IEC 12207, IEEE 1074, CMMI).
+- Proporciona un **lenguaje común** entre equipo, stakeholders, auditores y proveedores, clave para trazabilidad y cumplimiento (ISO/IEC/IEEE 12207:2026, IEEE 1074, CMMI v3.0).
 
-Sin un modelo de proceso suficientemente explícito, el equipo puede perder visibilidad sobre responsabilidades, criterios y dependencias; el grado de formalización debe adaptarse al contexto ([[SWEBOK Guide v4.0 - IEEE Computer Society]], [[ISO-IEC 12207 - Ciclo de vida del software]]).
+Sin un modelo de proceso suficientemente explícito, el equipo puede perder visibilidad sobre responsabilidades, criterios y dependencias; el grado de formalización debe adaptarse al contexto ([[SWEBOK Guide v4.0 - IEEE Computer Society]], [[ISO-IEC-IEEE 12207-2026]]).
 
 El alcance abarca la elección del modelo de ciclo de vida, su documentación en el *Software Development Plan (SDP)* o *Team Working Agreement*, la definición de criterios de entrada y salida por fase, y la mejora continua del proceso.
 
 ## Principios
 
 1. **Acordar cómo se trabajará**: seleccionar y documentar el modelo de ciclo de vida y los acuerdos de equipo necesarios antes de iniciar las actividades; el artefacto y su profundidad dependen del proyecto ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
-2. **Adaptar al riesgo y contexto** (*tailoring*): la profundidad de cada proceso es proporcional al riesgo del proyecto ([[ISO-IEC 12207 - Ciclo de vida del software]]).
+2. **Adaptar al riesgo y contexto** (*tailoring*): la profundidad de cada proceso es proporcional al riesgo del proyecto ([[ISO-IEC-IEEE 12207-2026]]).
 3. **Criterios de entrada y salida explícitos**: cada fase tiene *entry criteria* y *exit criteria* (Definition of Ready / Definition of Done) que ayudan a evaluar si existen condiciones suficientes para avanzar ([[IEEE 1074 - Procesos de ciclo de vida del software]]).
 4. **Retroalimentación y mejora continua**: inspeccionar el proceso y adaptarlo (retrospectivas, gate reviews, *process improvement* en CMMI).
-5. **Trazabilidad bidireccional**: requisitos ↔ diseño ↔ código ↔ pruebas ↔ operación ([[ISO-IEC 12207 - Ciclo de vida del software]]).
+5. **Trazabilidad bidireccional**: requisitos ↔ diseño ↔ código ↔ pruebas ↔ operación ([[ISO-IEC-IEEE 12207-2026]]).
 
 ## Fases o etapas
 
 | Modelo | Tipo | Secuencia | Cuándo aplicar | Referencia |
 |--------|------|-----------|----------------|------------|
-| **Cascada (Waterfall)** | Predictivo | Fases principalmente secuenciales, con revisiones y posibles retornos | Requisitos relativamente estables y cambios controlados | [[IEEE 1074 - Procesos de ciclo de vida del software]], [[ISO-IEC 12207 - Ciclo de vida del software]] |
+| **Cascada (Waterfall)** | Predictivo | Fases principalmente secuenciales, con revisiones y posibles retornos | Requisitos relativamente estables y cambios controlados | [[IEEE 1074 - Procesos de ciclo de vida del software]], [[ISO-IEC-IEEE 12207-2026]] |
 | **V-Modelo** | Predictivo | Línea en V: verificación y validación paralelas a desarrollo | Sistemas críticos, seguridad, alta calidad requerida | [[IEEE 1074 - Procesos de ciclo de vida del software]] |
 | **Espiral** | Iterativo + riesgo | Ciclos repetidos con análisis de riesgo en cada uno | Proyectos grandes, alto riesgo, prototipado | [[SWEBOK Guide v4.0 - IEEE Computer Society]] |
 | **Iterativo/Incremental** | Iterativo | Ciclos que entregan funcionalidad parcial creciente | Requisitos parcialmente conocidos | [[SWEBOK Guide v4.0 - IEEE Computer Society]] |
@@ -68,7 +68,7 @@ Por fase o modelo:
 
 ## Limitaciones
 
-- **El proceso no sustituye al juicio**: un modelo rígido mal aplicado genera burocracia y lento tiempo de mercado; el *tailoring* permite adaptar el proceso al riesgo y al contexto ([[ISO-IEC 12207 - Ciclo de vida del software]]).
+- **El proceso no sustituye al juicio**: un modelo rígido mal aplicado genera burocracia y lento tiempo de mercado; el *tailoring* permite adaptar el proceso al riesgo y al contexto ([[ISO-IEC-IEEE 12207-2026]]).
 - **No elimina el riesgo**: los gates y criterios de entrada/salida reducen el riesgo, pero no lo anulan (requisitos erróneos validados temprano siguen siendo errores).
 - **Overhead en proyectos pequeños**: ceremonias y documentación pueden no amortizarse en iniciativas de 1-2 semanas; usar el modelo más ligero que aporte valor.
 - **Requiere disciplina y herramientas**: sin un SDP vivo, métricas y trazabilidad bidireccional, el modelo queda en letra muerta.
@@ -103,8 +103,8 @@ Una startup de tecnología financiera necesita lanzar una app de pagos móvil en
 ## Enlaces
 
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
-- [[CMMI v2.0 - Marco de madurez]]
+- [[CMMI v3.0 - Marco de madurez]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Ágil, Scrum, Kanban y cuándo aplican]]
