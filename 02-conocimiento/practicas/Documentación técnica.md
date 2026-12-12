@@ -74,7 +74,7 @@ Un equipo desarrolla una plataforma de reservas de citas médicas.
 
 ## Enlaces
 
-- [[MOC - Procesos, equipo y gestión]]
+- [[MOC - Gestión y Procesos]]
 - [[Gestión de riesgos]]
 - [[Nygard - Documenting Architecture Decisions]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
