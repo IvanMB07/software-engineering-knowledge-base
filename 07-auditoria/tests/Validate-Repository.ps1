@@ -282,8 +282,20 @@ Assert-Contains '02-conocimiento/practicas/Refactorización.md' '[[Decisiones ar
 Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[Decisiones arquitectónicas y ADR]]'
 Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[Decisiones arquitectónicas y ADR]]'
 Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[Límites, módulos y dependencias]]'
-$allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
-    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
+$markdownCandidates = @(Get-ChildItem $root -Recurse -Filter '*.md' -File |
+    Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' })
+$allMarkdown = @($markdownCandidates | Where-Object { $_.Length -gt 0 })
+$emptyMarkdownFiles = @($markdownCandidates | Where-Object { $_.Length -eq 0 })
+foreach ($emptyMarkdownFile in $emptyMarkdownFiles) {
+    $canonicalMatches = @($allMarkdown | Where-Object { $_.Name -ieq $emptyMarkdownFile.Name })
+    if ($canonicalMatches.Count -ne 1) {
+        $relative = $emptyMarkdownFile.FullName.Substring($root.Length + 1)
+        throw "Empty Markdown file has no unique non-empty canonical note: $relative"
+    }
+    $emptyRelative = $emptyMarkdownFile.FullName.Substring($root.Length + 1)
+    $canonicalRelative = $canonicalMatches[0].FullName.Substring($root.Length + 1)
+    Write-Host "SKIP: empty duplicate Markdown file '$emptyRelative'; canonical note is '$canonicalRelative'."
+}
 # Validate the complete vault graph, not only the notes changed in this audit.
 $linkCheckPaths += $allMarkdown | ForEach-Object { $_.FullName.Substring($root.Length + 1) }
 
