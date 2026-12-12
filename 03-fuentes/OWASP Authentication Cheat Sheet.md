@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, seguridad, autenticacion]
+ambitos: [tecnologias, seguridad, seguridad]
 estado: draft
 autor: OWASP
 titulo: "OWASP Authentication Cheat Sheet"
