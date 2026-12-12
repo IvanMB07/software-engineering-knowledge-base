@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: [calidad, seguridad, rendimiento]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[IEEE 1012 - Verificación y validación de software]]"
