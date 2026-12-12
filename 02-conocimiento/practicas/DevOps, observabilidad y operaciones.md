@@ -54,7 +54,7 @@ No aplicar esta práctica sin validación humana en el bucle (*human-in-the-loop
 ### Mejores prácticas de observabilidad
 
 - **Instrumenta con OpenTelemetry:** captura logs, métricas y trazas con un estándar vendor-neutral, con propagación de contexto (traceId/spanId) entre servicios.
-- **Logs estructurados en JSON:** nunca loguees contraseñas, tokens, PII ni tarjetas; incluye `correlationId`, `userId`, `service`, `level`, `message`.
+- **Logs estructurados en JSON:** excluir contraseñas, tokens, secretos y datos de pago; minimizar los datos personales y seudonimizar identificadores cuando exista una necesidad operativa justificada. Incluir campos como `correlationId`, `userId` seudónimo, `service`, `level` y `message`.
 - **Cuatro señales de oro (SRE):** latencia, tráfico, errores y saturación.
 - **SLA/SLO/SLI:** SLI = indicador (ej. tasa de requests exitosos), SLO = objetivo (ej. 99.9% mensual), SLA = acuerdo contractual con consecuencias.
 - **Alertas con umbrales significativos:** alerta sobre síntomas que afectan al usuario, no sobre métricas de infraestructura sin contexto; evita la fatiga de alertas.
