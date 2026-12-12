@@ -26,7 +26,7 @@ Define un modelo de calidad de producto aplicable a productos software y product
 
 ## Afirmaciones respaldadas
 
-La edición 2023 reemplaza a ISO/IEC 25010:2011 y revisa el modelo de calidad del producto. Entre los cambios principales se encuentran la incorporación de *safety* como característica y la evolución de las denominaciones y subcaracterísticas relacionadas con interacción y flexibilidad.
+La edición 2023 reemplaza a ISO/IEC 25010:2011 y revisa el modelo de calidad del producto. Define nueve características: adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety. Entre los cambios principales se encuentran la incorporación de *safety* como característica y la evolución de las denominaciones y subcaracterísticas relacionadas con interacción y flexibilidad.
 
 El modelo sirve como referencia para requisitos, objetivos de diseño, objetivos de prueba y criterios de aceptación; no proporciona umbrales universales aplicables a todos los sistemas.
 
