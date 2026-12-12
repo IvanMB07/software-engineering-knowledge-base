@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [herramientas, tecnologias]
+ambitos: [herramientas, devops, infraestructura]
 estado: draft
 autor: "GitLab"
 titulo: "GitLab CI/CD Documentation"
@@ -11,4 +11,4 @@ tipo_fuente: documentacion
 
 # GitLab CI/CD Documentation
 
-Documentación oficial de GitLab. Fuente de referencia para el uso, configuración y operación de la herramienta.
+Documentación oficial de GitLab CI/CD. Esta ficha identifica la documentación primaria del producto; las afirmaciones técnicas derivadas deben enlazar a páginas concretas y verificarse contra la versión consultada.
