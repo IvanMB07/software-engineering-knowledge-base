@@ -12,6 +12,8 @@ estado: draft
 estilo:
   - monolito
   - sistemas-distribuidos
+aliases:
+  - "Patrones de arquitectura modular"
 ---
 
 
