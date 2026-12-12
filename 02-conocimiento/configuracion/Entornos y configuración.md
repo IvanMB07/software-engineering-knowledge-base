@@ -3,7 +3,7 @@ tipo: configuration
 ambitos: ["herramientas", "calidad"]
 estado: draft
 fuentes:
-  - "[[12-Factor App - Config]]"
+  - "[[12-Factor App]]"
   - "[[HashiCorp Vault Documentation]]"
   - "[[AWS Secrets Manager Documentation]]"
 ---
