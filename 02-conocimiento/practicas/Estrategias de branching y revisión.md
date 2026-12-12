@@ -13,7 +13,7 @@ fuentes:
 
 ## Objetivo
 
-Definir cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código, garantizando que solo cambios revisados y probados lleguen a producción.
+Definir cómo se organizan las ramas en un repositorio de control de versiones y cómo se revisan los cambios antes de integrarlos a la rama principal. Estas estrategias equilibran la velocidad de desarrollo con la estabilidad del código y ayudan a que los cambios se revisen y prueben antes de su despliegue.
 
 ## Estrategias de Branching
 
@@ -21,7 +21,7 @@ Definir cómo se organizan las ramas en un repositorio de control de versiones y
 - **Estructura**: Rama `main` como única rama de producción
 - **Flujo**: Crea rama desde main → implementa → abre PR → revisa → mergea a main → despliega
 - **Cuándo usar**: Equipos que despliegan frecuentemente, aplicaciones web, SaaS
-- **Ventajas**: Simple, rápido, main siempre desplegable
+- **Ventajas**: Simple y rápido; favorece mantener main en estado desplegable mediante cambios pequeños, CI y rollback.
 
 ### GitFlow
 - **Estructura**: `main` (producción), `develop` (integración), `feature/*`, `release/*`, `hotfix/*`
