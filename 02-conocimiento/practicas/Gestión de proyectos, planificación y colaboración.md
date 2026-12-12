@@ -8,6 +8,8 @@ fuentes:
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
+  - "[[NIST AI RMF 1.0]]"
+  - "[[ISO-IEC 42001 2023 - AI Management Systems]]"
 ---
 
 # Gestión de proyectos, planificación y colaboración
