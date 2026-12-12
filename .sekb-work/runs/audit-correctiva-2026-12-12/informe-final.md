@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #881 (commit `17f0cae`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
+**Estado:** el bloque 5 (8 notas) ha completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 6-11 (50 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados** en la biblioteca. La presencia de las notas no equivale a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. El bloque 5 está validado editorialmente (8/8); los bloques 6-11 (50 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -25,16 +25,18 @@ La ejecución CI #881, sobre el commit `17f0cae`, pasó las comprobaciones de YA
 
 ## 2. Alcance y trabajo realizado
 
-### Bloque 5 — Datos y persistencia (8 notas)
+### Bloque 5 — Datos y persistencia (8 notas) — VALIDADO
 
-- Se revisaron las distinciones entre modelado conceptual, lógico y físico.
-- Se corrigieron generalizaciones sobre ACID, consistencia, CAP y BASE.
-- Se precisó que la consistencia ACID no equivale por sí sola a consistencia fuerte distribuida.
-- Se matizaron las decisiones de índices según motor, distribución, selectividad y carga.
-- Se aclararon idempotencia, rollback y bloqueos en migraciones.
-- Se delimitó el patrón cache-aside y el papel del origen autoritativo.
-- Se revisaron las afirmaciones sobre replicación, particionamiento y convergencia.
-- Se matizaron las excepciones del derecho de supresión del RGPD y se añadió la referencia a NIST SP 800-88 Rev. 2.
+- Se revisaron las distinciones entre modelado conceptual, lógico y físico y se identificó el DDL como dialecto PostgreSQL.
+- Se corrigieron generalizaciones sobre ACID, consistencia, CAP, BASE y garantías NoSQL.
+- Se distinguió serializabilidad de serializabilidad estricta y se añadieron los comportamientos específicos de PostgreSQL para los niveles de aislamiento.
+- Se revisaron índices compuestos, índices de cobertura, index-only scans, consultas SARGable, keyset pagination y búsqueda full-text.
+- Se aclararon idempotencia, recuperación, backup y disponibilidad de Flyway Undo (Teams, no Community).
+- Se delimitó cache-aside, TTL frente a evicción y el uso de bloqueos Redis.
+- Se precisaron las confirmaciones requeridas en replicación síncrona y el retardo de la asíncrona.
+- Se revisaron retención, RLS, supresión RGPD, copias de seguridad y sanitización conforme a NIST SP 800-88 Rev. 2.
+- Se añadieron fichas de documentación primaria para PostgreSQL (aislamiento, particiones y tipos de datos) y Redgate Flyway.
+- Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
 ### Bloque 6 — Verificación, pruebas y calidad (10 notas)
 
@@ -120,7 +122,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 58 notas. La primera pasada de lectura de contenido cubre 58/58 notas de los bloques 5-11 y ha generado correcciones concretas en los siete bloques. Las 58 siguen pendientes de contraste afirmación-fuente exhaustivo, revisión final de ejemplos/diagramas y decisión editorial independiente. El seguimiento nota a nota está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 50 notas de los bloques 6-11. El bloque 5 (8/8) ya está validado; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
@@ -129,6 +131,6 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 **Controles automatizados superados en CI #881:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 494 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validación semántica y editorial independiente nota a nota, conservación de evidencia reproducible para las ejecuciones históricas e integración final con `main`.
+**Pendiente:** validar las 50 notas de los bloques 6-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
-Las notas nuevas mantienen el estado `draft`. No se declara completo ningún bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
+El bloque 5 está cerrado; las notas de los bloques 6-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
