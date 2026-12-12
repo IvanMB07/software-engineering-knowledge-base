@@ -45,7 +45,7 @@ ISO/IEC 25010:2023 define el modelo de calidad del producto software mediante nu
 | Modelo | Norma | Qué evalúa |
 |--------|-------|-----------|
 | **Calidad de producto** | ISO/IEC 25010:2023 | Propiedades del producto software, como adecuación funcional, eficiencia de desempeño, compatibilidad, capacidad de interacción, fiabilidad, seguridad, mantenibilidad, flexibilidad y safety. |
-| **Calidad en uso** | ISO/IEC 25019:2023 | Tres características: beneficialness (usabilidad, accesibilidad e idoneidad), freedom from risk (riesgo económico, ambiental y social, de salud y de vida humana) y acceptability (experiencia, confianza verificable y cumplimiento). |
+| **Calidad en uso** | ISO/IEC 25019:2023 | Tres características: beneficialness (usabilidad, accesibilidad e idoneidad), freedom from risk (riesgo económico, ambiental y social, de salud y de vida humana) y acceptability (experience, trustworthiness y compliance; experiencia, confianza justificable y cumplimiento). |
 
 Un producto puede presentar buenas propiedades internas y, aun así, ofrecer una experiencia deficiente o no adaptarse al contexto real. Ambos modelos son complementarios, pero no deben atribuirse a la misma edición de ISO/IEC 25010.
 
@@ -108,7 +108,7 @@ flowchart TD
     subgraph CalidadUso[Calidad en uso<br/>ISO/IEC 25019:2023]
         U1[Beneficialness<br/>usabilidad, accesibilidad, adecuación]
         U2[Freedom from risk<br/>económico, ambiental/social,<br/>salud y vida humana]
-        U3[Acceptability<br/>experiencia, confianza verificable y cumplimiento]
+        U3[Acceptability<br/>experiencia, confianza justificable y cumplimiento]
     end
 
     subgraph Contexto[Contexto de uso]
