@@ -10,6 +10,10 @@ fuentes:
   - "[[IEEE 830 - EspecificaciÃ³n de requisitos de software]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
+aliases:
+  - "User Story Mapping"
+  - "Behavior Driven Development (BDD)"
+  - "Consumer-Driven Contracts"
 ---
 
 
