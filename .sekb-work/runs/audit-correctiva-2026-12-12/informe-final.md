@@ -3,7 +3,7 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #791 (commit `d80c75a`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
+**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #869 (commit `d4def4c`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
 
 ## 1. Resumen ejecutivo
 
@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 147 |
-| Referencias bibliográficas wikilink validadas | 496 |
+| Fichas de fuentes | 148 |
+| Referencias bibliográficas wikilink validadas | 492 |
 | Archivos Markdown con frontmatter YAML comprobado | 273 |
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #791, sobre el commit `d80c75a`, pasó las comprobaciones de YAML (281 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 496 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #869, sobre el commit `d4def4c`, pasó las comprobaciones de YAML (282 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 492 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -114,7 +114,7 @@ No se han cambiado retroactivamente fases incompletas a completadas.
 
 ## 5. Cambios fuera del alcance directo
 
-La comparación con `main` muestra cambios en las 95 notas de conocimiento: las 58 notas de los bloques 5-11 y otras 37 notas de bloques anteriores. Estas últimas forman parte de la normalización de metadatos y enlaces internos acumulada en la rama; deben conservarse dentro del alcance de revisión de la integración, no atribuirse al desarrollo de los bloques 5-11.
+La comparación de árboles Git con `main` (no de historiales de commits) identifica un conjunto acotado de archivos con diferencias reales de contenido. La rama de auditoría tiene un historial divergente por la integración previa mediante squash en `main`; para evitar arrastrar cientos de commits ya representados en el árbol principal, la integración final se preparará en una rama nueva basada en `main`, copiando únicamente los archivos cuyo contenido difiere y los nuevos registros de fuentes. Esta estrategia conserva los cambios reales sin duplicar el historial.
 
 La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de fuentes, pruebas y evidencias de ejecución.
 
@@ -128,7 +128,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #791:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 496 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #869:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 492 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
 **Pendiente:** validación semántica y editorial independiente nota a nota, conservación de evidencia reproducible para las ejecuciones históricas e integración final con `main`.
 
