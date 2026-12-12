@@ -38,12 +38,24 @@ Cumplimiento legal: aplicar el RGPD y la normativa sectorial pertinente. El dere
 
 Ejemplos prácticos
 
-- SQL integridad: `CREATE TABLE orders (... FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE CASCADE, email VARCHAR NOT NULL UNIQUE, total DECIMAL CHECK (total >= 0))`.
-- Retención por tiempo: tabla particionada por mes y `DELETE FROM events WHERE created_at < now() - interval '90 days'` como job programado, o `DROP PARTITION` para particiones antiguas.
-- GDPR derecho al olvido: script que anonimiza o borra datos de un `user_id` al recibir solicitud de supresión, salvo obligación legal de retención (facturas, contratos).
+- **Ejemplo PostgreSQL de integridad referencial y de dominio:**
+  ```sql
+  CREATE TABLE customers (
+      id BIGINT PRIMARY KEY
+  );
+
+  CREATE TABLE orders (
+      id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+      customer_id BIGINT NOT NULL REFERENCES customers(id) ON DELETE RESTRICT,
+      total NUMERIC(12,2) NOT NULL CHECK (total >= 0)
+  );
+  ```
+  `ON DELETE RESTRICT` evita que eliminar un cliente suprima en cascada pedidos que pueden estar sujetos a conservación legal o contable.
+- Retención por tiempo (ejemplo PostgreSQL): ejecutar periódicamente `DELETE FROM events WHERE created_at < now() - interval '90 days'` si el volumen lo permite. Para tablas particionadas, planificar la retirada de particiones con el mecanismo del motor (por ejemplo, `ALTER TABLE events DETACH PARTITION events_2025_01` y después eliminar la tabla separada); validar primero dependencias, bloqueos y requisitos de retención.
+- Solicitud de supresión RGPD: workflow que verifica identidad, alcance, base jurídica y posibles excepciones antes de decidir qué datos deben suprimirse. La ejecución debe localizar datos en sistemas principales, réplicas y servicios asociados; las copias de seguridad pueden seguir un ciclo de expiración documentado y deben contemplar la reaplicación de la supresión si se restaura una copia.
 - Sanitización de soportes: seleccionar y validar el método según el tipo de medio, la sensibilidad de los datos y la política aplicable, tomando como referencia NIST SP 800-88 Rev. 2 y los estándares que esta recomienda.
 - Clasificación y acceso: Row Level Security en PostgreSQL; cifrado de datos sensibles.
-- Backup (valores ilustrativos): `pg_dump` diario, copia completa semanal, retención de 30 días y prueba de restauración trimestral. La frecuencia y retención reales deben derivarse del RPO/RTO, las obligaciones aplicables y el coste.
+- Backup (valores ilustrativos para PostgreSQL): `pg_dump` diario, copias físicas o snapshots gestionados según la arquitectura, retención de 30 días y prueba de restauración trimestral. La frecuencia y retención reales deben derivarse del RPO/RTO, las obligaciones aplicables, la capacidad de recuperación y el coste; `pg_dump` es una copia lógica y no sustituye todos los escenarios de recuperación física.
 - Archiving: mover filas antiguas a tabla de historial o almacenamiento frío (S3 Glacier) antes de eliminar de la tabla operativa.
 
 Señales de que funciona
