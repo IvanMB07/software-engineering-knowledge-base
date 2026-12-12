@@ -11,6 +11,7 @@ fuentes:
   - "[[OWASP Input Validation Cheat Sheet]]"
   - "[[OWASP Dependency-Check]]"
   - "[[SLSA Framework]]"
+  - "[[NIST SP 800-218 - Secure Software Development Framework]]"
   - "[[NIST AI RMF 1.0]]"
   - "[[NIST AI 600-1 - Generative AI Profile]]"
   - "[[OWASP GenAI LLM Top 10 2026]]"
