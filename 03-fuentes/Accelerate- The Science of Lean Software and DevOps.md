@@ -5,7 +5,7 @@ estado: draft
 autor: "Nicole Forsgren, Jez Humble y Gene Kim"
 titulo: "Accelerate: The Science of Lean Software and DevOps"
 editorial: "IT Revolution"
-fecha_publicacion: 2018
+fecha_publicacion: 2018-03-27
 isbn: "9781942788331"
 url: https://itrevolution.com/product/accelerate/
 tipo_fuente: libro
