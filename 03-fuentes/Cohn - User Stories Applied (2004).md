@@ -3,7 +3,7 @@ tipo: source
 ambitos:
   - requisitos
   - metodologias
-  - ágil
+  - metodologias
 estado: draft
 ---
 
