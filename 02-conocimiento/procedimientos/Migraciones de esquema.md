@@ -1,7 +1,8 @@
 ---
 tipo: procedure
 ambitos: [datos, bases-de-datos, devops]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC-IEEE 14764-2022]]"
