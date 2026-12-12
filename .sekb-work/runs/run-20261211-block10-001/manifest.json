@@ -49,7 +49,10 @@
       "id": "tech-001",
       "title": "Lenguajes y paradigmas",
       "type": "technology",
-      "ambitos": ["tecnologias", "lenguajes"],
+      "ambitos": [
+        "tecnologias",
+        "lenguajes"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -66,10 +69,15 @@
       "id": "tech-002",
       "title": "Frameworks y bibliotecas",
       "type": "technology",
-      "ambitos": ["tecnologias", "frameworks"],
+      "ambitos": [
+        "tecnologias",
+        "frameworks"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["tech-001"],
+      "dependencies": [
+        "tech-001"
+      ],
       "research_path": ".sekb-work/runs/run-20261211-block10-001/tasks/tech-002/research.md",
       "draft_path": "02-conocimiento/tecnologias/Frameworks y bibliotecas.md",
       "final_path": "02-conocimiento/tecnologias/Frameworks y bibliotecas.md",
@@ -83,7 +91,10 @@
       "id": "tech-003",
       "title": "Herramientas de desarrollo",
       "type": "tool",
-      "ambitos": ["herramientas", "devops"],
+      "ambitos": [
+        "herramientas",
+        "devops"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -100,7 +111,10 @@
       "id": "tech-004",
       "title": "Plataformas cloud",
       "type": "technology",
-      "ambitos": ["tecnologias", "cloud"],
+      "ambitos": [
+        "tecnologias",
+        "cloud"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -117,10 +131,15 @@
       "id": "tech-005",
       "title": "Sistemas de build y CI/CD",
       "type": "tool",
-      "ambitos": ["herramientas", "devops"],
+      "ambitos": [
+        "herramientas",
+        "devops"
+      ],
       "estado": "draft",
       "status": "integrated",
-      "dependencies": ["tech-003"],
+      "dependencies": [
+        "tech-003"
+      ],
       "research_path": ".sekb-work/runs/run-20261211-block10-001/tasks/tech-005/research.md",
       "draft_path": "02-conocimiento/herramientas/Sistemas de build y CI-CD.md",
       "final_path": "02-conocimiento/herramientas/Sistemas de build y CI-CD.md",
@@ -134,7 +153,10 @@
       "id": "tech-006",
       "title": "Herramientas de testing, observabilidad y seguridad",
       "type": "tool",
-      "ambitos": ["herramientas", "calidad"],
+      "ambitos": [
+        "herramientas",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "integrated",
       "dependencies": [],
@@ -147,5 +169,19 @@
       "correction_cycles": 1,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json",
+      "report.md"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses and any review scores are preserved as recorded, but the referenced execution artifacts are not present in the repository tree. The historical research, audit and review results therefore cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }
