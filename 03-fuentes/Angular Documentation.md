@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [tecnologias, frameworks, programacion]
+ambitos: [tecnologias, herramientas, programacion]
 estado: draft
 autor: "Google / Angular Team"
 titulo: "Angular Documentation"
