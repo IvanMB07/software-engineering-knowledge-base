@@ -3,9 +3,9 @@ tipo: practice
 ambitos: [calidad, diseno]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[Google Engineering Practices - Code Review]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[Google Engineering Practices - Code Review]]"
 ---
 
 
