@@ -3,7 +3,7 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #869 (commit `d4def4c`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
+**Estado:** la validación automatizada de estructura, YAML, referencias y consistencia pasó en CI #881 (commit `17f0cae`). Se ha realizado una primera lectura editorial de las 58 notas; la comprobación exhaustiva afirmación-fuente y la decisión editorial independiente siguen pendientes. No integrar todavía.
 
 ## 1. Resumen ejecutivo
 
@@ -15,13 +15,13 @@ El repositorio contiene actualmente:
 |---|---:|
 | Notas de conocimiento | 95 |
 | Notas de los bloques 5-11 | 58 |
-| Fichas de fuentes | 148 |
-| Referencias bibliográficas wikilink validadas | 492 |
-| Archivos Markdown con frontmatter YAML comprobado | 282 |
+| Fichas de fuentes | 150 |
+| Referencias bibliográficas wikilink validadas | 494 |
+| Archivos Markdown con frontmatter YAML comprobado | 284 |
 | Notas revisadas por la auditoría estructural básica | 288 |
 | Diagramas Mermaid revisados | 37 |
 
-La ejecución CI #869, sobre el commit `d4def4c`, pasó las comprobaciones de YAML (282 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 492 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
+La ejecución CI #881, sobre el commit `17f0cae`, pasó las comprobaciones de YAML (284 archivos Markdown), referencias bibliográficas (95 notas de conocimiento y 494 wikilinks), consistencia del repositorio y auditoría estructural. Esta evidencia valida los controles automatizados, no la corrección semántica de cada afirmación ni el respaldo de cada fuente.
 
 ## 2. Alcance y trabajo realizado
 
@@ -127,7 +127,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 7. Veredicto
 
-**Controles automatizados superados en CI #869:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 492 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
+**Controles automatizados superados en CI #881:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 494 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
 **Pendiente:** validación semántica y editorial independiente nota a nota, conservación de evidencia reproducible para las ejecuciones históricas e integración final con `main`.
 
