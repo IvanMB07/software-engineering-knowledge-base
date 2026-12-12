@@ -39,17 +39,17 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 1. **Constitúa un equipo autoorganizado y multifuncional.** El equipo decide cómo organizar su trabajo y cuenta con todas las habilidades necesarias para entregar el incremento sin depender de fuera.
 2. **Fomenta la seguridad psicológica.** Los miembros pueden expresar dudas, errores y desacuerdos sin miedo a represalias (Proyecto Aristóteles de Google; Edmondson).
 3. **Define un team charter / working agreements.** Reglas explícitas de trabajo: horas core, canales de comunicación, definición de *done*, resolución de conflictos y cómo se toman las decisiones.
-4. **Aplica las etapas de equipo de Tuckman (forming, storming, norming, performing, adjourning).** Adapta el liderazgo a cada etapa.
+4. **Utiliza el modelo de Tuckman como heurística de observación** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
 5. **Usa pair / mob programming.** Dos o más personas trabajan juntas en el mismo código para difundir conocimiento y mejorar la calidad.
 6. **Realiza code review colectivo.** Revisión de cambios por pares antes de fusionar; conocimiento compartido y detección temprana de defectos.
 7. **Mantén comunicación con propósito.** Reuniones breves y con objetivo (daily, refinamiento, revisión, retrospectiva); documentación de decisiones para evitar repetir debates.
 8. **Desarrolla habilidades en T.** Profundidad en una especialidad más amplitud para colaborar en otras áreas.
-9. **Aplica RACI.** Define qué roles son Responsable, Responsable de aprobar, Consultado e Informado por cada decisión clave.
+9. **Aplica RACI cuando aporte claridad.** Define quién es Responsible (ejecuta), Accountable (responde por el resultado y toma la decisión final), Consulted (aporta criterio) e Informed (recibe información) para cada actividad o decisión relevante.
 10. **Haz retrospectivas.** El equipo inspecciona su forma de trabajar y acuerda mejoras concretas cada iteración.
 
 ### Frameworks y metodologías relevantes
 
-- **Scrum (PMBOK 7ª, dominio Equipo):** equipo de desarrollo autoorganizado; Scrum Master como *servant leader*; roles Product Owner, Developers, Scrum Master.
+- **Scrum:** equipo multifuncional con las accountabilities Product Owner, Scrum Master y Developers; el marco define responsabilidades y eventos, no obliga a una única estructura organizativa externa.
 - **Kanban:** tablero visual con límites de WIP; colaboración explícita sobre el flujo de trabajo.
 - **Extreme Programming:** pair programming, programación en mob, propiedad colectiva del código, integración continua.
 - **SAFe / LeSS:** escalado ágil con trenes de equipos y sincronización entre equipos (PI Planning, Scrum of Scrums).
@@ -61,16 +61,16 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 
 Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints de 2 semanas.
 
-- **Working agreement:** daily a las 9:30 (15 min); todo código se fusiona tras aprobación de al menos 2 personas en el pull request; pairing semanal en áreas críticas; retrospectiva cada viernes con 1-2 mejoras acordadas.
+- **Working agreement (política ilustrativa del equipo):** daily a las 9:30 (15 min); los cambios críticos requieren dos aprobaciones y el resto sigue la política de revisión del repositorio; pairing semanal en áreas críticas; retrospectiva cada viernes con 1-2 mejoras acordadas.
 - **Riesgo detectado:** un solo desarrollador sabe cómo funciona el módulo de pagos (bus factor 1).
 - **Acción:** dos sesiones de pairing + documentación del módulo; después, tres personas pueden mantenerlo.
-- **Resultado:** bus factor pasa de 1 a 3; defectos que escapan a producción disminuyen; tiempo de incorporación de un nuevo miembro baja de 4 semanas a 2.
+- **Resultado hipotético del ejemplo:** más personas pueden mantener el módulo y se espera reducir el riesgo de dependencia de una sola persona; cualquier mejora en defectos o tiempo de incorporación debe medirse antes y después.
 
 ## Señales de que funciona
 
 - Los miembros expresan dudas, errores y desacuerdos sin miedo a represalias (seguridad psicológica).
-- Más de una persona puede mantener cada módulo crítico (bus factor ≥ 3).
-- El código se fusiona tras aprobación de al menos dos personas en el pull request.
+- Más de una persona puede mantener cada módulo crítico; el umbral objetivo de bus factor se define según criticidad y tamaño del equipo.
+- La política de revisión se aplica de forma consistente y exige revisores adicionales cuando la criticidad o el riesgo lo justifican.
 - Las decisiones quedan documentadas y no se repiten debates previos.
 - La incorporación de un nuevo miembro se acelera (p. ej. de 4 semanas a 2).
 - Los defectos detectados en code review se reducen antes de llegar a producción.
