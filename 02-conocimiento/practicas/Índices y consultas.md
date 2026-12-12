@@ -26,9 +26,9 @@ Cómo aplicarla
 
 1. **Crear índices a partir de consultas reales** en WHERE, JOIN y ORDER BY. B-tree es una opción versátil para igualdad y rangos en muchos SGBD. Los índices hash solo deben considerarse cuando el motor los soporte y las mediciones justifiquen su uso; los índices invertidos/full-text y geoespaciales responden a otros operadores y motores.
 2. **Usar índices compuestos con el orden correcto de columnas.** El orden debe responder a los predicados y ordenaciones habituales: las columnas usadas con igualdad suelen preceder a las de rango u ordenación cuando ese patrón de consulta lo justifica. La selectividad influye en el coste estimado, pero no existe una regla universal de colocar siempre primero la columna más selectiva. Ejemplo: `CREATE INDEX idx_pedidos_cliente_fecha ON pedidos (cliente_id, fecha);` sirve para filtrar por `cliente_id` y por `cliente_id` + `fecha`, pero no suele usarse para consultas que solo filtran por `fecha`.
-3. **Usar columnas incluidas / covering index** para consultas que solo leen columnas indexadas (index-only scan), sin tocar la tabla. Ejemplo: `CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);`.
+3. **Valorar índices de cobertura** para consultas que recuperan columnas incluidas en el índice. En PostgreSQL, `INCLUDE` permite almacenar columnas de carga útil sin convertirlas en claves de búsqueda; un index-only scan sigue dependiendo de las condiciones de visibilidad y del planificador. Ejemplo: `CREATE INDEX idx_pedidos_estado ON pedidos (estado) INCLUDE (total);`.
 4. **Verificar con el plan de ejecución** (`EXPLAIN` / `EXPLAIN ANALYZE`) para distinguir escaneo secuencial de escaneo por índice. `EXPLAIN ANALYZE` ejecuta la consulta: evaluar su coste y efectos antes de utilizarlo en operaciones costosas o con efectos secundarios.
-5. **Escribir consultas SARGable:** evitar funciones sobre columnas indexadas en cláusulas WHERE (`WHERE YEAR(fecha) = 2026` impide usar el índice sobre `fecha`; usar `WHERE fecha >= '2026-01-01' AND fecha < '2027-01-01'`).
+5. **Escribir consultas SARGable:** evitar aplicar funciones a columnas indexadas en predicados cuando se pretende utilizar un índice convencional. Por ejemplo, `WHERE EXTRACT(YEAR FROM fecha) = 2026` puede dificultar el uso de un índice B-tree sobre `fecha`; una alternativa es filtrar por rango (`fecha >= DATE '2026-01-01' AND fecha < DATE '2027-01-01'`). También pueden existir índices sobre expresiones, según el motor.
 6. **Evitar el problema N+1:** no ejecutar una consulta por cada fila de un resultado anterior; resolver con JOIN o carga anticipada (eager loading / batch).
 7. **Valorar paginación por cursor/keyset frente a OFFSET profundo:** `WHERE id > :ultimo_id_visto ORDER BY id LIMIT N` puede evitar el coste de descartar muchas filas. El cursor debe reflejar un orden estable y único (por ejemplo, fecha más ID); no ofrece navegación arbitraria por número de página y debe considerar inserciones concurrentes.
 8. **No indexar cuando no compense:** tablas muy pequeñas o cargas dominadas por escrituras donde el coste de mantenimiento supera el beneficio. La cardinalidad por sí sola no determina si un índice compensa: evaluar distribución, selectividad, consultas y capacidades del motor. Los índices bitmap son específicos de determinados motores y cargas analíticas; no deben tratarse como una alternativa portable o habitual en todos los SGBD.
@@ -48,8 +48,8 @@ SELECT * FROM pedidos WHERE cliente_id = 'x' AND fecha >= '2026-01-01';
 **Covering index (consulta resuelta solo con el índice):**
 ```sql
 CREATE INDEX idx_pedidos_estado_total ON pedidos (estado, total);
--- SELECT estado, SUM(total) FROM pedidos WHERE estado = 'pagado'
--- puede leerse enteramente del índice sin tocar la tabla (index-only scan)
+-- SELECT estado, SUM(total) FROM pedidos WHERE estado = 'pagado' GROUP BY estado;
+-- puede permitir un index-only scan si el planificador y el visibility map lo permiten; no está garantizado.
 ```
 
 **Plan de ejecución para detectar escaneo secuencial:**
@@ -74,14 +74,14 @@ SELECT id, titulo FROM articulos
 WHERE id > :ultimo_id_visto
 ORDER BY id
 LIMIT 20;
--- Scales mejor que OFFSET 10000 LIMIT 20 en tablas grandes
+-- Con un índice compatible y un cursor estable, suele escalar mejor que OFFSET profundo.
 ```
 
 **Índice de texto completo (PostgreSQL GIN):**
 ```sql
-CREATE INDEX idx_productos_busqueda ON productos USING GIN (to_tsvector('spanish', nombre || ' ' || descripcion));
+CREATE INDEX idx_productos_busqueda ON productos USING GIN (to_tsvector('spanish', concat_ws(' ', nombre, descripcion)));
 SELECT * FROM productos
-WHERE to_tsvector('spanish', nombre || ' ' || descripcion)
+WHERE to_tsvector('spanish', concat_ws(' ', nombre, descripcion))
       @@ plainto_tsquery('spanish', 'auriculares');
 ```
 
