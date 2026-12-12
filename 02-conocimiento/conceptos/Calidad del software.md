@@ -8,6 +8,9 @@ fuentes:
   - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
   - [[ISO-IEC 25010 - Calidad de sistemas y software]]
   - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+aliases:
+  - "Calidad del software y atributos de calidad"
+  - "Métricas de calidad de código"
 ---
 
 
