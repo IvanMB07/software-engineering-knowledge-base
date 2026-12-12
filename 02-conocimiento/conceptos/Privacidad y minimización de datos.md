@@ -32,7 +32,7 @@ Según el Reglamento General de Protección de Datos (GDPR) de la UE:
 2. **Limitación del Propósito**: Usar datos solo para los fines declarados
    - Documentar el propósito de cada dato collectado
    - Implementar controles para prevenir uso secundario no autorizado
-   - Auditorías periódicas para asegurar cumplimiento del propósito
+   - Revisiones periódicas para evaluar y documentar el cumplimiento del propósito
 
 3. **Limitación del Tiempo**: Retener datos solo el tiempo necesario
    - Políticas de retención definidas y documentadas
