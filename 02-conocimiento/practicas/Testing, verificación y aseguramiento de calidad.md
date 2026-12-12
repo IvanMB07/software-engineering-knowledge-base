@@ -3,17 +3,17 @@ tipo: practice
 ambitos: [ia, calidad]
 estado: draft
 fuentes:
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[IEEE 830 - Especificación de requisitos de software]]
-  - [[CMMI v2.0 - Marco de madurez]]
-  - [[ISO-IEC-IEEE 29119]]
-  - [[ISTQB Foundation Level]]
-  - [[GitHub CodeQL Advanced Security Documentation]]
-  - [[SonarQube SonarCloud Documentation]]
-  - [[Playwright Documentation]]
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[IEEE 830 - Especificación de requisitos de software]]"
+  - "[[CMMI v2.0 - Marco de madurez]]"
+  - "[[ISO-IEC-IEEE 29119]]"
+  - "[[ISTQB Foundation Level]]"
+  - "[[GitHub CodeQL Advanced Security Documentation]]"
+  - "[[SonarQube SonarCloud Documentation]]"
+  - "[[Playwright Documentation]]"
 ---
 
 # Testing, verificación y aseguramiento de calidad con IA
