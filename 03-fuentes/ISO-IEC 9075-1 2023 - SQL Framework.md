@@ -1,6 +1,6 @@
 ---
 tipo: source
-ambitos: [datos, bases-de-datos, estandares]
+ambitos: [datos, bases-de-datos, calidad]
 estado: draft
 autor: "ISO/IEC"
 titulo: "ISO/IEC 9075-1:2023 — Information technology — Database languages SQL — Part 1: Framework"
