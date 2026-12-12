@@ -70,7 +70,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 
 - [x] **Modelado de datos** — 02-conocimiento/conceptos/Modelado de datos.md (contraste de Codd 1970, SWEBOK 4.0a, DDIA y SQL/Foundation; DDL identificada como específica de PostgreSQL).
 - [x] **Bases de datos relacionales y no relacionales** — 02-conocimiento/tecnologias/Bases de datos relacionales y no relacionales.md (contraste de Codd, SQL/Foundation, DDIA, Dynamo y Spanner; matizados límites de RDBMS, documento, wide-column y NewSQL).
-- [ ] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md
+- [x] **Transacciones y consistencia** — 02-conocimiento/conceptos/Transacciones y consistencia.md (contraste de Gray/Reuter, Brewer, Pritchett, SQL/Foundation y DDIA; ajustadas garantías de durabilidad, 2PC y sintaxis del ejemplo).
 - [ ] **Índices y consultas** — 02-conocimiento/practicas/Índices y consultas.md
 - [ ] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md
 - [ ] **Caché** — 02-conocimiento/patrones/Caché.md
