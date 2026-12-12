@@ -88,24 +88,32 @@ jobs:
   build:
     needs: test
     runs-on: ubuntu-24.04
+    # Publicar solo desde eventos de confianza; no exponer credenciales a PRs de forks.
+    if: github.event_name == 'push'
+    permissions:
+      contents: read
+      id-token: write
     steps:
-      # Publicar solo desde eventos de confianza; no exponer credenciales a PRs de forks.
-      if: github.event_name == 'push'
-      steps:
-        # Ejemplo esquemático: fijar cada acción a un SHA completo verificado.
-        - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
-        - run: docker build -t mi-registro/app:${{ github.sha }} .
-        # Autenticar aquí con OIDC/workload identity y el mecanismo específico del registro.
-        # El push no funcionará hasta configurar esa autenticación. mi-registro es placeholder.
-        - run: docker push mi-registro/app:${{ github.sha }}
+      # Ejemplo esquemático: fijar cada acción a un SHA completo verificado.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
+      - run: docker build -t mi-registro/app:${{ github.sha }} .
+      # Autenticar aquí con OIDC/workload identity y el mecanismo específico del registro.
+      # El push no funcionará hasta configurar esa autenticación. mi-registro es placeholder.
+      - run: docker push mi-registro/app:${{ github.sha }}
 
   deploy:
     needs: build
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      id-token: write
     steps:
-      # Ejemplo imperativo. En GitOps, actualizar el manifiesto versionado y dejar
-      # que Argo CD/Flux sincronice el estado deseado en lugar de mutar el clúster aquí.
+      # Configurar kubectl y el contexto del clúster mediante autenticación OIDC
+      # y la acción específica del proveedor antes de ejecutar el despliegue.
+      # En GitOps, actualizar el manifiesto versionado y dejar que Argo CD/Flux
+      # sincronice el estado deseado en lugar de mutar el clúster aquí.
+      - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - run: kubectl set image deployment/app app=mi-registro/app:${{ github.sha }}
 ```
 
