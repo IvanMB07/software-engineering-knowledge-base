@@ -3,11 +3,11 @@ tipo: procedure
 ambitos: [calidad, devops, infraestructura]
 estado: draft
 fuentes:
-  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-  - [[IEEE 1012 - Verificación y validación de software]]
-  - [[ISO-IEC 12207 - Ciclo de vida del software]]
-  - [[Continuous Integration - Martin Fowler]]
-  - [[GitHub Actions Documentation]]
+  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
+  - "[[IEEE 1012 - Verificación y validación de software]]"
+  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[Continuous Integration - Martin Fowler]]"
+  - "[[GitHub Actions Documentation]]"
 ---
 
 # Integración continua y calidad automatizada
