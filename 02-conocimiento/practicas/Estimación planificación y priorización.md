@@ -5,6 +5,8 @@ ambitos:
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
+  - "[[PMBOK Guide Eighth Edition - PMI]]"
+  - "[[SAFe - Weighted Shortest Job First]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
@@ -40,15 +42,15 @@ Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de comp
 
 ### Mejores prácticas de estimación
 
-- **Planning Poker**: estimación grupal con cartas Fibonacci; se discuten desviaciones grandes (más de 1 salto en la secuencia).
+- **Planning Poker**: estimación grupal con cartas relativas; discutir diferencias relevantes es una heurística de facilitación, no un umbral universal.
 - **Historia de referencia**: definir una historia base (ej. 3 SP) y comparar el resto contra ella.
 - **Spike**: si hay incertidumbre técnica alta, hacer un *time-box* de investigación antes de estimar.
-- **Velocidad real**: usar la velocidad histórica del equipo (SP completados por sprint) para proyectar, no la capacidad teórica.
+- **Velocidad histórica**: utilizar los puntos completados por el mismo equipo como una señal de previsión, ajustada por capacidad y disponibilidad; no comparar velocidades entre equipos ni tratarlas como medida de productividad.
 - **No convertir SP a horas directamente**: SP mide esfuerzo relativo + complejidad + riesgo, no tiempo de calendario.
 
 ### Mejores prácticas de planificación
 
-- **Sprint Planning**: seleccionar ítems del *Product Backlog* según capacidad (velocidad × días disponibles) y prioridad.
+- **Sprint Planning**: seleccionar trabajo según el Sprint Goal, la capacidad real, la disponibilidad y el historial de entrega del equipo. La velocidad se expresa por sprint y no debe multiplicarse linealmente por días disponibles sin un modelo validado.
 - **Release Planning**: definir alcance y fecha de release con margen; comunicar alcance variable, fecha fija o viceversa.
 - **PI Planning (SAFe)**: alinear múltiples equipos en un *Program Increment* de 8-12 semanas.
 - **Rolling wave**: planificar con detalle el corto plazo y a alto nivel el largo plazo ([[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
@@ -56,9 +58,9 @@ Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de comp
 
 ### Mejores prácticas de priorización
 
-- **WSJF**: `(Valor de negocio + Reducción de riesgo + Habilitación) / Tamaño`. Mayor WSJF = mayor prioridad ([[SAFe]] vía [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
-- **MoSCoW**: Must / Should / Could / Won't have. Útil para alcance contractual y releases ([[Cohn - User Stories Applied (2004)]]).
-- **Kano**: clasificar en básico, lineal y emocionante para decidir qué diferencia el producto.
+- **WSJF**: `Cost of Delay relativo / tamaño o duración relativa del trabajo`. En SAFe, el Cost of Delay considera valor de usuario/negocio, criticidad temporal y reducción de riesgo u oportunidad habilitada. Mayor puntuación relativa implica mayor prioridad dentro del backlog evaluado ([[SAFe - Weighted Shortest Job First]]).
+- **MoSCoW**: Must / Should / Could / Won't have. Técnica de priorización para acordar alcance y releases; documentar quién decide y qué significa cada categoría..
+- **Kano**: clasificar atributos según su relación con la satisfacción del cliente (básicos, de desempeño y atractivos); requiere investigación con usuarios y no sustituye la priorización económica.
 - **Cost of Delay**: `CoD = coste de no tener la feature por unidad de tiempo × tiempo de retraso`; prioridad = CoD / duración.
 - **Matriz Valor vs Esfuerzo**: quick wins (alto valor, bajo esfuerzo) primero; evitar bajo valor, alto esfuerzo.
 
@@ -68,11 +70,11 @@ Cuando estas prácticas faltan o se aplican sin datos, aumenta el riesgo de comp
 |---------|------|-------------------|-------------|------------|
 | Planning Poker | Estimación grupal | Cartas Fibonacci, consenso | Estimación de historias en equipo | [[Cohn - User Stories Applied (2004)]] |
 | Story Points | Unidad relativa | Fibonacci (1,2,3,5,8,13,21…) | Comparar complejidad entre historias | [[Cohn - User Stories Applied (2004)]] |
-| WSJF | Priorización | (BV + RR + H) / Tamaño | Backlog ágil, SAFe, release planning | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
-| MoSCoW | Priorización | Must/Should/Could/Won't | Alcance contractual, releases | [[Cohn - User Stories Applied (2004)]] |
+| WSJF | Priorización | Cost of Delay relativo / tamaño relativo | Backlog en contextos que utilicen SAFe | [[SAFe - Weighted Shortest Job First]] |
+| MoSCoW | Priorización | Must/Should/Could/Won't | Acordar alcance y releases | Técnica de priorización; adaptar categorías al contexto |
 | Cost of Delay | Priorización cuantitativo | CoD / Duración | Decisiones de portafolio | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
-| Kano | Priorización por valor percibido | Básico / Lineal / Emocionante | Diseño de producto, diferenciación | [[Cohn - User Stories Applied (2004)]] |
-| Velocity | Métrica de planificación | SP completados / sprint | Proyección de sprints futuros | [[Cohn - User Stories Applied (2004)]] |
+| Kano | Priorización por valor percibido | Básico / Desempeño / Atractivo | Investigación de necesidades y satisfacción | Requiere investigación con usuarios |
+| Velocity | Señal de previsión del equipo | Puntos completados por sprint | Previsión del mismo equipo; no comparar equipos ni personas | [[Cohn - User Stories Applied (2004)]] |
 | Rolling wave | Planificación | Detalle corto plazo, alto nivel largo | Proyectos largos con incertidumbre | [[PMBOK - Guía de los fundamentos para la dirección de proyectos]] |
 
 ### Ejemplo de aplicación
