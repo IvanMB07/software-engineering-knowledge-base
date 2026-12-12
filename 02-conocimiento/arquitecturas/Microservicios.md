@@ -5,9 +5,9 @@ ambitos:
   - distribuidos
   - cloud
 fuentes:
-  - [[Microsoft Learn - Microservices architecture]]
-  - [[Microsoft Learn - Architecture styles]]
-  - [[AWS Well-Architected - Reliability Pillar]]
+  - "[[Microsoft Learn - Microservices architecture]]"
+  - "[[Microsoft Learn - Architecture styles]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
 estado: draft
 estilo: microservicios
 ---
