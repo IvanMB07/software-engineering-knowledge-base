@@ -49,7 +49,10 @@
       "id": "datos-001",
       "title": "Modelado de datos",
       "type": "concept",
-      "ambitos": ["datos", "fundamentos"],
+      "ambitos": [
+        "datos",
+        "fundamentos"
+      ],
       "estado": "draft",
       "status": "research_completed",
       "dependencies": [],
@@ -68,7 +71,11 @@
       "id": "datos-002",
       "title": "Bases de datos relacionales y no relacionales",
       "type": "technology",
-      "ambitos": ["datos", "persistencia", "tecnologia"],
+      "ambitos": [
+        "datos",
+        "persistencia",
+        "tecnologia"
+      ],
       "estado": "draft",
       "status": "research_completed",
       "dependencies": [],
@@ -87,7 +94,10 @@
       "id": "datos-003",
       "title": "Transacciones y consistencia",
       "type": "concept",
-      "ambitos": ["datos", "calidad"],
+      "ambitos": [
+        "datos",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "research_completed",
       "dependencies": [],
@@ -106,7 +116,10 @@
       "id": "datos-004",
       "title": "Índices y consultas",
       "type": "practice",
-      "ambitos": ["datos", "persistencia"],
+      "ambitos": [
+        "datos",
+        "persistencia"
+      ],
       "estado": "draft",
       "status": "research_completed",
       "dependencies": [],
@@ -125,7 +138,11 @@
       "id": "datos-005",
       "title": "Migraciones de esquema",
       "type": "procedure",
-      "ambitos": ["datos", "persistencia", "operaciones"],
+      "ambitos": [
+        "datos",
+        "persistencia",
+        "operaciones"
+      ],
       "estado": "draft",
       "status": "write_completed",
       "dependencies": [],
@@ -144,7 +161,11 @@
       "id": "datos-006",
       "title": "Caché",
       "type": "pattern",
-      "ambitos": ["datos", "rendimiento", "arquitectura"],
+      "ambitos": [
+        "datos",
+        "rendimiento",
+        "arquitectura"
+      ],
       "estado": "draft",
       "status": "write_completed",
       "dependencies": [],
@@ -163,7 +184,11 @@
       "id": "datos-007",
       "title": "Replicación y particionamiento",
       "type": "architecture",
-      "ambitos": ["datos", "arquitectura", "distribuidos"],
+      "ambitos": [
+        "datos",
+        "arquitectura",
+        "distribuidos"
+      ],
       "estado": "draft",
       "status": "write_completed",
       "dependencies": [],
@@ -182,7 +207,11 @@
       "id": "datos-008",
       "title": "Integridad, retención y ciclo de vida de datos",
       "type": "practice",
-      "ambitos": ["datos", "seguridad", "calidad"],
+      "ambitos": [
+        "datos",
+        "seguridad",
+        "calidad"
+      ],
       "estado": "draft",
       "status": "write_completed",
       "dependencies": [],
@@ -197,5 +226,18 @@
       "correction_cycles": 0,
       "max_corrections": 3
     }
-  ]
+  ],
+  "evidence_reconciliation": {
+    "checked_at": "2026-12-12",
+    "retained_execution_artifacts": [
+      "manifest.json"
+    ],
+    "referenced_artifacts_not_retained": [
+      "tasks/*/research.md",
+      "staging/*.md",
+      "audit.md",
+      "review.md"
+    ],
+    "interpretation": "Historical phase and review statuses are preserved as recorded. The referenced execution artifacts are not present in the repository tree, so the historical research, audit and review results cannot be independently reproduced from Git. Current repository checks are reported separately."
+  }
 }
