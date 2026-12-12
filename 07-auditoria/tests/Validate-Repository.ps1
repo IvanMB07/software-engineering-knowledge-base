@@ -213,16 +213,16 @@ $coveragePath = '01-mapas/Mapa de cobertura de Ingeniería del Software.md'
 $mocContent = Get-Content -LiteralPath (Join-Path $root $mocPath) -Raw
 $coverageContent = Get-Content -LiteralPath (Join-Path $root $coveragePath) -Raw
 $block3Paths = @(
-    '02-conocimiento/conceptos/modelado-y-diseno-de-software.md',
-    '02-conocimiento/conceptos/diseno-orientado-a-objetos-y-otros-paradigmas.md',
-    '02-conocimiento/conceptos/api-y-contratos.md',
-    '02-conocimiento/practicas/manejo-de-errores.md',
-    '02-conocimiento/conceptos/estado-y-concurrencia.md',
+    '02-conocimiento/conceptos/Modelado y diseño de software.md',
+    '02-conocimiento/conceptos/Diseño orientado a objetos y otros paradigmas.md',
+    '02-conocimiento/conceptos/API y contratos.md',
+    '02-conocimiento/practicas/Manejo de errores.md',
+    '02-conocimiento/conceptos/Estado y concurrencia.md',
     '02-conocimiento/conceptos/inmutabilidad.md',
-    '02-conocimiento/patrones/patrones-de-diseno.md',
-    '02-conocimiento/conceptos/principios-de-diseno.md',
-    '02-conocimiento/practicas/legibilidad-y-mantenibilidad-del-codigo.md',
-    '02-conocimiento/practicas/refactorizacion.md'
+    '02-conocimiento/patrones/Patrones de diseño.md',
+    '02-conocimiento/conceptos/Principios de diseño.md',
+    '02-conocimiento/practicas/Legibilidad y mantenibilidad del código.md',
+    '02-conocimiento/practicas/Refactorización.md'
 )
 $linkCheckPaths = @($mocPath, $coveragePath, '01-mapas/MOC - Diseño y Construcción.md') + $block3Paths
 $linkCheckPaths += '02-conocimiento/practicas/Métricas de flujo y resultados.md'
@@ -273,13 +273,13 @@ $linkCheckPaths += $sourcePaths
 Assert-Contains '02-conocimiento/conceptos/Sistemas, componentes e interfaces.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
 Assert-Contains '02-conocimiento/conceptos/Abstracción, modularidad y separación de responsabilidades.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
 Assert-Contains '02-conocimiento/conceptos/Cohesión y acoplamiento.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
-Assert-Contains '02-conocimiento/conceptos/api-y-contratos.md' '[[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]'
-Assert-Contains '02-conocimiento/conceptos/estado-y-concurrencia.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/manejo-de-errores.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
-Assert-Contains '02-conocimiento/practicas/refactorizacion.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
+Assert-Contains '02-conocimiento/conceptos/API y contratos.md' '[[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]'
+Assert-Contains '02-conocimiento/conceptos/Estado y concurrencia.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Manejo de errores.md' '[[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]'
+Assert-Contains '02-conocimiento/practicas/Refactorización.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
 Assert-Contains '02-conocimiento/conceptos/Deuda técnica.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
 Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del software.md' '[[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]'
-Assert-Contains '02-conocimiento/conceptos/principios-de-diseno.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
+Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[limites-modulos-dependencias|Límites, módulos y dependencias]]'
 $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
