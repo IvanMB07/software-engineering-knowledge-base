@@ -10,14 +10,14 @@ fuentes:
   - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
   - "[[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
   - "[[Team Topologies - Skelton and Pais]]"
+  - "[[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]]"
+  - "[[Lencioni 2002 - The Five Dysfunctions of a Team]]"
+  - "[[LeSS Framework]]"
+  - "[[SAFe Framework - Agile Release Trains and PI Planning]]"
+  - "[[Scrum Guide 2020]]"
+  - "[[Kanban Guide May 2025]]"
 aliases:
-  - "SAFe"
-  - "SAFe - Scaled Agile Framework"
-  - "Google - Proyecto Aristóteles / seguridad psicológica"
-  - "Edmondson - Teaming (1999/2012)"
-  - "Tuckman - etapas de desarrollo de equipos (1965)"
-  - "Tuckman - etapas de desarrollo de equipos"
-  - "Lencioni - Las cinco disfunciones de un equipo"
+  - "Trabajo en equipo"
 ---
 
 
@@ -38,7 +38,7 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 ## Cómo aplicarla
 
 1. **Constituye un equipo con autonomía y capacidades adecuadas.** El equipo decide cómo organizar su trabajo, reúne las habilidades necesarias en la medida viable y gestiona explícitamente las dependencias externas.
-2. **Fomenta la seguridad psicológica.** Los miembros pueden expresar dudas, errores y desacuerdos sin miedo a represalias (Proyecto Aristóteles de Google; Edmondson).
+2. **Fomenta la seguridad psicológica.** Los miembros pueden expresar dudas, errores y desacuerdos sin miedo a represalias; este concepto se ha estudiado en equipos de trabajo y se relaciona con conductas de aprendizaje ([[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]]).
 3. **Define un team charter / working agreements.** Reglas explícitas de trabajo: horas core, canales de comunicación, definición de *done*, resolución de conflictos y cómo se toman las decisiones.
 4. **Utiliza el modelo de Tuckman como heurística de observación ([[Tuckman 1965 - Developmental Sequence in Small Groups]]; [[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]])** (forming, storming, norming, performing, adjourning). Las etapas no son una secuencia universal ni necesariamente lineal; un equipo puede volver a fases anteriores cuando cambian sus miembros o el contexto.
 5. **Usa pair / mob programming.** Dos o más personas trabajan juntas en el mismo código para difundir conocimiento y pueden mejorar la calidad mediante revisión continua.
@@ -53,10 +53,10 @@ Permitir que un grupo de personas con roles y habilidades complementarias se coo
 - **Scrum:** equipo multifuncional con las accountabilities Product Owner, Scrum Master y Developers; el marco define responsabilidades y eventos, no obliga a una única estructura organizativa externa.
 - **Kanban:** tablero visual con límites de WIP; colaboración explícita sobre el flujo de trabajo.
 - **Extreme Programming:** pair programming, programación en mob, propiedad colectiva del código, integración continua.
-- **SAFe / LeSS:** escalado ágil con trenes de equipos y sincronización entre equipos (PI Planning, Scrum of Scrums).
-- **Team Topologies (Skelton & Pais, 2019; segunda edición 2025):** tipos de equipo (stream-aligned, enabling, complicated-subsystem y platform) y patrones de interacción; utilizar el modelo considerando flujo de valor y carga cognitiva.
-- **Lencioni, *Las cinco disfunciones de un equipo* (2002):** ausencia de confianza, miedo al conflicto, falta de compromiso, evitación de rendición de cuentas, desatención a los resultados.
-- **Modelo GRPI (Rubin):** Goals, Roles, Processes, Interpersonal relationships como diagnóstico de equipo.
+- **SAFe:** utiliza Agile Release Trains y PI Planning para coordinar varios equipos alrededor de un flujo de valor ([[SAFe Framework - Agile Release Trains and PI Planning]]).
+- **LeSS:** adapta Scrum a varios equipos que trabajan sobre un producto y un Product Backlog común; sus mecanismos de coordinación no son PI Planning ni Agile Release Trains ([[LeSS Framework]]).
+- **Team Topologies (Skelton y Pais, 2019; segunda edición 2025):** cuatro tipos de equipo (stream-aligned, enabling, complicated-subsystem y platform) y patrones de interacción; utilizar el modelo considerando flujo de valor y carga cognitiva ([[Team Topologies - Skelton and Pais]]).
+- **Lencioni, *The Five Dysfunctions of a Team* (2002):** ausencia de confianza, miedo al conflicto, falta de compromiso, evitación de la rendición de cuentas y desatención a los resultados. Es un modelo práctico de divulgación, no una taxonomía científica universal ([[Lencioni 2002 - The Five Dysfunctions of a Team]]).
 
 ### Ejemplo de aplicación
 
@@ -82,6 +82,9 @@ Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints
 - [[MOC - Gestión y Procesos]]
 - [[Revisiones y retrospectivas]]
 - [[Ágil, Scrum, Kanban y cuándo aplican]]
-- [[Tuckman - etapas de desarrollo de equipos]]
-- [[Lencioni - Las cinco disfunciones de un equipo]]
+- [[Tuckman 1965 - Developmental Sequence in Small Groups]]
+- [[Lencioni 2002 - The Five Dysfunctions of a Team]]
+- [[Edmondson 1999 - Psychological Safety and Learning Behavior in Work Teams]]
 - [[Team Topologies - Skelton and Pais]]
+- [[LeSS Framework]]
+- [[SAFe Framework - Agile Release Trains and PI Planning]]
