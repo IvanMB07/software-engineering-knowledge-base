@@ -78,7 +78,7 @@ En consecuencia:
 
 - La integración de las notas sí puede comprobarse por la presencia de los archivos, sus enlaces en los MOC y el mapa de cobertura.
 - Las afirmaciones históricas de PASS de la auditoría de staging y las puntuaciones de revisión que aparecen arriba no pueden reproducirse de forma independiente con los artefactos conservados. Se mantienen como datos históricos declarados, no como resultados verificados en esta revisión.
-- La ejecución CI #523 comprobó el estado actual de las 58 notas de los bloques 5-11: sintaxis YAML, referencias a fichas de fuente existentes, consistencia del repositorio y auditoría estructural. Estas comprobaciones no evalúan la exactitud semántica ni sustituyen la revisión editorial nota a nota.
+- La ejecución CI #613 valida el estado actual del repositorio: sintaxis YAML en 273 archivos Markdown, referencias a fuentes existentes en 95 notas de conocimiento (479 wikilinks), consistencia del repositorio y auditoría estructural de 288 notas y 37 diagramas Mermaid. Estas comprobaciones no evalúan la exactitud semántica ni sustituyen la revisión editorial nota a nota.
 - El estado editorial de las notas sigue siendo `draft` hasta que exista una revisión independiente con evidencia conservada.
 
 La propiedad `evidence_reconciliation` del manifiesto registra esta limitación. No se han cambiado retroactivamente los resultados de las fases históricas.
