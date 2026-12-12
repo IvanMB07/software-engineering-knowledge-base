@@ -20,14 +20,14 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 ### Conceptos Fundamentales
 
 #### Imagen de Contenedor
-- Paquete inmutable que incluye código, runtime, librerías, variables de entorno y archivos de configuración
+- Artefacto versionable que contiene un sistema de archivos en capas, código, runtime, bibliotecas y metadatos de ejecución. Puede incorporar valores ENV por defecto, pero la configuración específica del entorno se proporciona normalmente al ejecutar el contenedor; no se deben incluir secretos en la imagen.
 - Construida en capas (layered filesystem) para reutilización y cacheo
-- Identificada por nombre y etiqueta (ej. `mi-app:1.2.3`)
+- Referenciada por nombre y etiqueta (ej. `mi-app:1.2.3`); las etiquetas pueden moverse, por lo que un digest es preferible cuando se necesita identificar exactamente el contenido.
 
 #### Contenedor
 - Instancia ejecutable de una imagen
-- Aislado del host y otros contenedores (namespaces, cgroups)
-- Efímero: los datos se pierden al detenerse a menos que se usen volúmenes
+- Aislamiento mediante mecanismos del kernel como namespaces y cgroups; el contenedor comparte el kernel del host y no equivale a una máquina virtual.
+- La capa de escritura del contenedor no debe tratarse como almacenamiento persistente; los datos que deban sobrevivir a la eliminación del contenedor se guardan en volúmenes o servicios de datos externos.
 
 #### Registro de Contenedores
 - Almacenamiento de imágenes (Docker Hub, Amazon ECR, Azure ACR, Google GCR, Harbor)
@@ -46,17 +46,22 @@ Empaquetar aplicaciones con todas sus dependencias en unidades portables y aisla
 ### Ejemplo Dockerfile
 
 ```dockerfile
-FROM node:24-alpine AS base
+FROM node:24-alpine AS deps
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci --only=production
+RUN npm ci
 
-FROM base AS builder
+FROM deps AS builder
 COPY . .
 RUN npm run build
 
-FROM base AS final
+FROM node:24-alpine AS runtime
+WORKDIR /app
+ENV NODE_ENV=production
+COPY package*.json ./
+RUN npm ci --omit=dev && npm cache clean --force
 COPY --from=builder /app/dist ./dist
+USER node
 EXPOSE 3000
 CMD ["node", "dist/index.js"]
 ```
@@ -69,15 +74,15 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 
 ### Beneficios
 
-- **Consistencia**: Misma infraestructura en desarrollo, staging, producción
+- **Consistencia**: patrones y módulos reutilizables entre entornos, manteniendo explícitas las diferencias justificadas de escala, red, datos y permisos.
 - **Versionado**: Historial de cambios de infraestructura en Git
 - **Revisión**: PR para cambios de infraestructura, como con código de aplicación
-- **Reproducibilidad**: Recrear entornos completos en minutos
+- **Reproducibilidad**: aprovisionar entornos de forma repetible; el tiempo de creación depende del tamaño, los proveedores y las dependencias externas.
 - **Documentación**: El código es la documentación de la infraestructura
 
 ### Herramientas IaC
 
-- **Terraform**: Proveedor-agnóstico (AWS, Azure, GCP, on-premise), lenguaje HCL
+- **Terraform**: herramienta multi-proveedor (AWS, Azure, GCP y otros) con configuración HCL; los recursos y módulos concretos siguen siendo específicos de cada proveedor.
 - **AWS CloudFormation**: Nativo de AWS, JSON/YAML templates
 - **Azure ARM**: Nativo de Azure, JSON templates
 - **Ansible**: Configuración y gestión, agentless (SSH), YAML playbooks
@@ -87,7 +92,7 @@ IaC permite definir infraestructura mediante código declarativo o imperativo, v
 
 ```hcl
 resource "aws_instance" "web" {
-  ami           = "ami-0c55b159cbfafe1f0"
+  ami           = var.ami_id
   instance_type = "t3.micro"
 
   tags = {
@@ -109,7 +114,7 @@ Operaciones basadas en Git: el estado deseado del sistema se declara en reposito
 2. CI valida los manifiestos
 3. Operador (Argo CD, Flux) detecta cambios en Git
 4. Operador aplica cambios al clúster
-5. Si hay desviación, el operador la corrige automáticamente
+5. Si se detecta desviación, el controlador puede reconciliarla automáticamente cuando la sincronización y la autoreparación (*self-heal*) estén configuradas; en otros modos solo informa o requiere intervención.
 
 ### Herramientas GitOps
 
