@@ -47,7 +47,7 @@ No refactorizar sin una red de seguridad de tests que verifique el comportamient
 
 1. **Preservar el comportamiento externo en refactorización:** la refactorización reorganiza el código sin cambiar lo que hace; no es optimización de rendimiento ni añadir funcionalidad.
 2. **Refactoriza continuamente, en pasos pequeños:** higiene diaria, no "big bang" al final; cada cambio pequeño debe contar con tests que lo respalden.
-3. **No toques código sin red de seguridad:** antes de refactorizar, asegura que existen tests (unitarios, de integración, caracterización) que verifiquen el comportamiento actual.
+3. **Reduce el riesgo antes de cambiar código:** comprueba qué pruebas existen y, si la cobertura es insuficiente, añade pruebas de caracterización u otra estrategia de validación adecuada al riesgo antes de refactorizar.
 4. **Registra y prioriza la deuda técnica:** déjala explícita en el backlog con coste de cambio e interés estimado; decide cuándo pagarla.
 5. **Mantén la documentación actualizada:** README, diagramas de arquitectura, ADR, runbooks y comentarios que expliquen el "por qué", no el "qué".
 6. **Mide la mantenibilidad:** complejidad ciclomática, duplicación, acoplamiento, cohesión, cobertura de tests, índice de defectos, tiempo de ciclo de cambio.
