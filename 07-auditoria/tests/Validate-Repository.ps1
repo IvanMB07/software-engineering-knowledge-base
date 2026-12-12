@@ -331,6 +331,7 @@ foreach ($markdownFile in $allMarkdown) {
             $metadataErrors.Add("Unknown ambito '$scope': $relative")
         }
     }
+}
 $linkErrors = [System.Collections.Generic.List[string]]::new()
 
 function Get-NormalizedNoteKey {
