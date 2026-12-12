@@ -331,7 +331,7 @@ El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**.
 ## Enlaces
 - [[Resiliencia y tolerancia a fallos]]
 - [[Comunicación síncrona y asíncrona]]
-- [[eventos-y-mensajeria|Eventos y mensajería]]
+- [[Eventos y mensajería]]
 
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Calidad y Testing]]
