@@ -7,7 +7,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[CMMI v2.0 - Marco de madurez]]"
-  - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]; [[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
+  - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
   - "[[Tuckman and Jensen 1977 - Stages of Small-Group Development Revisited]]"
 aliases:
   - "SAFe"
