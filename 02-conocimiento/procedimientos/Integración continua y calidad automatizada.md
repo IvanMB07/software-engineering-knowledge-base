@@ -39,7 +39,7 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 ### Fase 2: Ejecución de pruebas automatizadas
 
 5. **Ejecutar pruebas unitarias:** suite rápida de pruebas aisladas en cada build; fallar el build si alguna prueba falla.
-6. **Ejecutar pruebas de integración:** pruebas que verifican la interacción entre componentes, bases de datos de prueba y servicios mock; ejecutar en pre-merge si el tiempo lo permite.
+6. **Ejecutar pruebas de integración:** comprobar contratos e interacciones entre componentes reales dentro del límite de integración (por ejemplo, aplicación y base de datos de prueba). Utilizar dobles solo para dependencias externas fuera del alcance y complementar con pruebas de contrato cuando corresponda. Ejecutarlas antes del merge según el riesgo y la política del repositorio; optimizar su duración en lugar de omitirlas rutinariamente.
 7. **Medir cobertura de pruebas:** generar informe de cobertura y publicarlo como artefacto del build.
 
 ### Fase 3: Análisis estático y calidad de código
@@ -68,7 +68,7 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 | **Estado de la rama principal** | Dashboard de CI e historial de builds | La rama debe mantenerse en estado integrable; investigar y resolver con prioridad los fallos, incluidos los causados por infraestructura |
 | **Política de integración** | Reglas de protección y checks asociados a PR | Los checks obligatorios deben pasar antes de integrar; las excepciones operativas deben quedar autorizadas y registradas |
 | **Tiempo de retroalimentación** | Medir desde push hasta resultado del pipeline | Objetivo acordado por el equipo (por ejemplo, < 10 minutos para el 90 % de los builds rápidos); no es un umbral universal |
-| **Cobertura de pruebas** | Informe de cobertura publicado en CI | Cumple umbral definido por el equipo |
+| **Cobertura de pruebas** | Informe de cobertura publicado en CI | Cumple el umbral contextual definido por el equipo; revisar también la relevancia de las aserciones y los riesgos no cubiertos |
 | **Vulnerabilidades críticas** | Informe de análisis de seguridad y excepciones | Umbral y política de excepción definidos por riesgo; un objetivo puede ser 0 críticas sin mitigación en la rama principal |
 
 ## Recuperación ante errores
@@ -77,9 +77,9 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 |--------------------|-------------------|------------|
 | **Build roto en rama principal** | 1. Revertir el commit o aplicar *hotfix* inmediato<br>2. Investigar causa raíz (*5 Whys*)<br>3. Añadir prueba que evite la regresión | Pipeline obligatorio en PR; prohibir *push* directo a `main` |
 | **Pruebas flaky** | 1. Aislar la prueba<br>2. Reparar o poner en cuarentena temporalmente con responsable, ticket y fecha de caducidad<br>3. Volver a habilitar tras corregirla | Evitar dependencias de tiempo, orden o estado compartido; no mantener exclusiones indefinidas |
-| **Cobertura por debajo del umbral** | 1. Bloquear el *merge*<br>2. Añadir pruebas para las zonas no cubiertas antes de integrar | Umbral mínimo definido y aplicado en calidad gate |
+| **Cobertura por debajo del umbral** | 1. Revisar si la caída refleja riesgo no cubierto o código no relevante para ese objetivo<br>2. Añadir pruebas significativas o ajustar justificadamente el umbral antes de integrar | Umbral contextual documentado y aplicado en el quality gate |
 | **Vulnerabilidad en dependencia** | 1. Actualizar la dependencia a versión parcheada<br>2. Si no hay parche, aplicar mitigación o aislar el componente<br>3. Registrar en el backlog de seguridad | Análisis de dependencias (*SCA*) en cada build; alertas automáticas |
-| **Pipeline lento** | 1. Identificar etapas costosas<br>2. Paralelizar jobs, cachear dependencias, reducir alcance de pruebas en PRs pequeños | Monitoreo continuo de tiempos de build; optimización periódica |
+| **Pipeline lento** | 1. Identificar etapas costosas<br>2. Paralelizar jobs, cachear dependencias y seleccionar pruebas afectadas sin omitir controles críticos para el riesgo del cambio | Monitorización continua de tiempos de build; optimización periódica |
 
 ## Enlaces
 
