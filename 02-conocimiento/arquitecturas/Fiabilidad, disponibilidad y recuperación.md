@@ -4,7 +4,7 @@ ambitos: [arquitectura, distribuidos]
 estado: draft
 fuentes:
   - "[[Google SRE Book - Reliability]]"
-  - "[[AWS Well-Architected Framework - Reliability]]"
+  - "[[AWS Well-Architected - Reliability Pillar]]"
   - "[[Chaos Engineering - Principles]]"
 ---
 
