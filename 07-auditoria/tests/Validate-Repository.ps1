@@ -114,16 +114,16 @@ $block4Staging = Join-Path $block4Run 'staging'
 New-Item -ItemType Directory -Path $block4Staging -Force | Out-Null
 try {
     $block4StagingPaths = @(
-        '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md'
-        '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md'
-        '02-conocimiento/conceptos/limites-modulos-dependencias.md'
-        '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md'
-        '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md'
-        '02-conocimiento/arquitecturas/microservicios.md'
-        '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md'
-        '02-conocimiento/patrones/eventos-y-mensajeria.md'
-        '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md'
-        '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md'
+        '02-conocimiento/conceptos/Qué es arquitectura y qué decisiones incluye.md'
+        '02-conocimiento/conceptos/Atributos de calidad y trade-offs.md'
+        '02-conocimiento/conceptos/Límites, módulos y dependencias.md'
+        '02-conocimiento/arquitecturas/Arquitecturas en capas, hexagonal y limpia.md'
+        '02-conocimiento/arquitecturas/Monolitos y sistemas distribuidos.md'
+        '02-conocimiento/arquitecturas/Microservicios.md'
+        '02-conocimiento/patrones/Comunicación síncrona y asíncrona.md'
+        '02-conocimiento/patrones/Eventos y mensajería.md'
+        '02-conocimiento/arquitecturas/Resiliencia y tolerancia a fallos.md'
+        '02-conocimiento/conceptos/Decisiones arquitectónicas y ADR.md'
     )
     foreach ($relativeNote in $block4StagingPaths) {
         $sourceNote = Join-Path $root $relativeNote
@@ -197,16 +197,16 @@ finally {
 
 # Block 4 completeness, classification and navigation.
 $block4Notes = [ordered]@{
-    '02-conocimiento/conceptos/que-es-arquitectura-y-que-decisiones-incluye.md' = 'concept'
-    '02-conocimiento/conceptos/atributos-de-calidad-y-trade-offs.md' = 'concept'
-    '02-conocimiento/conceptos/limites-modulos-dependencias.md' = 'concept'
-    '02-conocimiento/arquitecturas/arquitecturas-en-capas-hexagonal-y-limpia.md' = 'architecture'
-    '02-conocimiento/arquitecturas/monolitos-y-sistemas-distribuidos.md' = 'architecture'
-    '02-conocimiento/arquitecturas/microservicios.md' = 'architecture'
-    '02-conocimiento/patrones/comunicacion-sincrona-y-asincrona.md' = 'pattern'
-    '02-conocimiento/patrones/eventos-y-mensajeria.md' = 'pattern'
-    '02-conocimiento/arquitecturas/resiliencia-y-tolerancia-a-fallos.md' = 'architecture'
-    '02-conocimiento/conceptos/decisiones-arquitectonicas-y-adr.md' = 'concept'
+    '02-conocimiento/conceptos/Qué es arquitectura y qué decisiones incluye.md' = 'concept'
+    '02-conocimiento/conceptos/Atributos de calidad y trade-offs.md' = 'concept'
+    '02-conocimiento/conceptos/Límites, módulos y dependencias.md' = 'concept'
+    '02-conocimiento/arquitecturas/Arquitecturas en capas, hexagonal y limpia.md' = 'architecture'
+    '02-conocimiento/arquitecturas/Monolitos y sistemas distribuidos.md' = 'architecture'
+    '02-conocimiento/arquitecturas/Microservicios.md' = 'architecture'
+    '02-conocimiento/patrones/Comunicación síncrona y asíncrona.md' = 'pattern'
+    '02-conocimiento/patrones/Eventos y mensajería.md' = 'pattern'
+    '02-conocimiento/arquitecturas/Resiliencia y tolerancia a fallos.md' = 'architecture'
+    '02-conocimiento/conceptos/Decisiones arquitectónicas y ADR.md' = 'concept'
 }
 $mocPath = '01-mapas/MOC - Arquitectura.md'
 $coveragePath = '01-mapas/Mapa de cobertura de Ingeniería del Software.md'
