@@ -33,9 +33,8 @@ fuentes: []
 
 1. Completar el contraste afirmación-fuente de las 58 notas, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
 2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces restantes; registrar evidencia y decisión editorial por nota.
-3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
-4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
-5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
+3. Si aparecen correcciones adicionales, aplicarlas en una rama de seguimiento basada en `main`, repetir CI y actualizar el informe de auditoría.
+4. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
 
 ## Criterios de actualización
 
@@ -54,6 +53,7 @@ fuentes: []
 | 2026-12-11 | Se documentaron los diez subtemas del Bloque 4, se actualizaron sus fuentes y relaciones entre bloques. La cobertura 10/10 indica presencia e integración; la revisión editorial independiente sigue pendiente y las notas nuevas permanecen en `draft`. |
 | 2026-12-12 | Se registró la presencia de los 58 subtemas de los bloques 5-11 y se automatizó la validación de referencias. CI #881 validó 95 notas de conocimiento y 494 wikilinks, además de YAML, consistencia y auditoría estructural. |
 | 2026-12-12 | Se completó una primera lectura editorial de las 58 notas y se corrigieron afirmaciones, ejemplos, referencias y metadatos en los siete bloques. La revisión afirmación-fuente y la aprobación editorial independiente siguen pendientes; las notas permanecen en `draft`. |
+| 2026-12-12 | Se integró la primera pasada mediante PR #16 en `main` (squash `737c684`). CI #888 pasó antes de la fusión y CI #890 pasó sobre `main` después de la integración. La revisión afirmación-fuente continúa abierta. |
 
 ---
 
