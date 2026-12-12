@@ -1,7 +1,8 @@
 ---
 tipo: concept
 ambitos: [calidad, fundamentos]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
