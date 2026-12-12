@@ -5,7 +5,7 @@ estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
+  - "[[ISO-IEC-IEEE 12207-2026]]"
   - "[[CMMI v3.0 - Marco de madurez]]"
   - "[[Cohn - User Stories Applied (2004)]]"
   - "[[Tuckman 1965 - Developmental Sequence in Small Groups]]"
@@ -122,6 +122,6 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[ISO-IEC 12207 - Ciclo de vida del software]]
+- [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
