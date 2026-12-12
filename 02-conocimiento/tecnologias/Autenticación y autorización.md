@@ -26,12 +26,12 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 ### Mecanismos Principales
 
 #### Autenticación basada en conocimiento
-- **Contraseñas/PINs**: El método más común, vulnerable a phishing, reuse y fuerza bruta
+- **Contraseñas y secretos memorizados**: factor de conocimiento vulnerable a phishing, reutilización y fuerza bruta. Un PIN local puede actuar como secreto de activación de un autenticador, no necesariamente como credencial remota.
 - **Preguntas y respuestas de seguridad (KBA):** no utilizarlas como factor de autenticación; las respuestas suelen ser adivinables o investigables. La recuperación de cuenta requiere un proceso independiente y robusto.
 
 #### Autenticación basada en posesión
 - **Autenticadores físicos**: tarjetas inteligentes y llaves de seguridad, por ejemplo FIDO2.
-- **Dispositivos o aplicaciones autenticadoras**: dispositivos registrados que generan o aprueban desafíos criptográficos.
+- **Dispositivos o aplicaciones autenticadoras**: dispositivos registrados que generan códigos OTP o aprueban desafíos criptográficos, según el protocolo.
 - **SMS/PSTN**: canal restringido y menos resistente a phishing y ataques de redirección; no debe tratarse como equivalente a una llave de seguridad o a un autenticador criptográfico resistente al phishing.
 
 #### Autenticación basada en inherencia
@@ -55,7 +55,7 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 
 - Almacenar contraseñas en texto plano o con hashing débil
 - No aplicar controles de velocidad, detección de automatización ni alertas ante intentos anómalos.
-- Session fixation vulnerabilities
+- Vulnerabilidades de fijación de sesión (*session fixation*)
 - Revelar mensajes de error que indiquen si el usuario existe
 - Elegir almacenamiento de tokens según la arquitectura y el modelo de amenazas; evitar exponer tokens de larga duración al JavaScript del navegador y valorar cookies HttpOnly, Secure y SameSite junto con mitigaciones CSRF o un patrón BFF.
 
@@ -108,8 +108,8 @@ La autorización es el proceso de decidir si un sujeto puede realizar una acció
 
 ### Flujo de Autenticación + Autorización
 
-1. Usuario presenta credenciales
-2. Sistema verifica autenticidad (authentication)
+1. El sujeto presenta un autenticador o una identidad de servicio
+2. El sistema verifica la identidad (authentication)
 3. Sistema determina qué puede hacer el usuario (authorization)
 4. Sistema otorga o niega acceso al recurso solicitado
 5. Se registra la acción para auditoría
