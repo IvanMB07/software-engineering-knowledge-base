@@ -12,7 +12,7 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 |---|---:|---|---|
 | 5 — Datos y persistencia | 8/8 | Revisión técnica y editorial cerrada; ejemplos, fuentes y enlaces contrastados | **Validado (8/8)** |
 | 6 — Verificación, pruebas y calidad | 10/10 | Revisión técnica y editorial cerrada; normas, ejemplos, métricas, diagramas y enlaces contrastados | **Validado (10/10)** |
-| 7 — Seguridad, privacidad y confianza | 8/8 | PASTA, principios de seguridad, factores de autenticación, secretos, validación de entradas, cadena de suministro, privacidad e incidentes | Pendiente |
+| 7 — Seguridad, privacidad y confianza | 8/8 | Revisión técnica y editorial cerrada; estándares, ejemplos, referencias legales y controles de seguridad contrastados | **Validado (8/8)** |
 | 8 — Entrega, operación y evolución | 9/9 | Branching, CI/CD, entornos, contenedores/IaC, DORA, fiabilidad, releases e incidentes | Pendiente |
 | 9 — Procesos, equipos y gestión | 8/8 | Scrum/Kanban, estimación/WSJF, RACI/Tuckman, riesgos, documentación, retrospectivas y métricas de flujo | Pendiente |
 | 10 — Tecnologías y herramientas | 6/6 | Lenguajes, observabilidad, herramientas de testing, CI/CD y cloud | Pendiente |
@@ -66,13 +66,13 @@ Se ha realizado una segunda pasada dirigida a ejemplos y afirmaciones de mayor r
 
 **Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 5. No declara validados los bloques 6-11 ni sustituye la revisión global del repositorio.
 
-### Pendiente para las 40 notas restantes (bloques 7-11)
+### Pendiente para las 32 notas restantes (bloques 8-11)
 
 - Contrastar cada afirmación técnica relevante con las fuentes primarias enlazadas; la resolución automática de wikilinks no prueba el respaldo semántico.
 - Verificar todos los ejemplos de código, diagramas y tablas; comprobar que no haya contradicciones entre explicación, límites y enlaces.
 - Registrar hallazgos residuales y una decisión editorial por nota.
 
-Las notas de los bloques 5 y 6 (18 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 40 notas de los bloques 7-11 siguen en `draft` hasta completar esos mismos criterios.
+Las notas de los bloques 5, 6 y 7 (26 en total) han completado el contraste de fuentes, la revisión técnica de ejemplos y la revisión editorial; se han marcado `validated` con `revisado: 2026-12-12`. Las 32 notas de los bloques 8-11 siguen en `draft` hasta completar esos mismos criterios.
 
 ## Criterios por nota
 
@@ -130,16 +130,35 @@ Las notas de los bloques 5 y 6 (18 en total) han completado el contraste de fuen
 
 **Alcance de la aprobación:** cubre las diez notas de conocimiento del bloque 6. No declara validados los bloques 7-11 ni sustituye la revisión global del repositorio.
 
-## Bloque 7 — Seguridad, privacidad y confianza
+## Bloque 7 — Seguridad, privacidad y confianza (cerrado el 2026-12-12)
 
-- [ ] **Modelado de amenazas** — 02-conocimiento/practicas/Modelado de amenazas.md
-- [ ] **Principios de seguridad** — 02-conocimiento/principios/Principios de seguridad.md
-- [ ] **Autenticación y autorización** — 02-conocimiento/tecnologias/Autenticación y autorización.md
-- [ ] **Gestión de secretos** — 02-conocimiento/configuracion/Gestión de secretos.md
-- [ ] **Validación de entradas** — 02-conocimiento/practicas/Validación de entradas.md
-- [ ] **Seguridad de dependencias y cadena de suministro** — 02-conocimiento/practicas/Seguridad de dependencias y cadena de suministro.md
-- [ ] **Privacidad y minimización de datos** — 02-conocimiento/conceptos/Privacidad y minimización de datos.md
-- [ ] **Registro seguro y respuesta a incidentes** — 02-conocimiento/procedimientos/Registro seguro y respuesta a incidentes.md
+- [x] **Modelado de amenazas** — 02-conocimiento/practicas/Modelado de amenazas.md
+- [x] **Principios de seguridad** — 02-conocimiento/principios/Principios de seguridad.md
+- [x] **Autenticación y autorización** — 02-conocimiento/tecnologias/Autenticación y autorización.md
+- [x] **Gestión de secretos** — 02-conocimiento/configuracion/Gestión de secretos.md
+- [x] **Validación de entradas** — 02-conocimiento/practicas/Validación de entradas.md
+- [x] **Seguridad de dependencias y cadena de suministro** — 02-conocimiento/practicas/Seguridad de dependencias y cadena de suministro.md
+- [x] **Privacidad y minimización de datos** — 02-conocimiento/conceptos/Privacidad y minimización de datos.md
+- [x] **Registro seguro y respuesta a incidentes** — 02-conocimiento/procedimientos/Registro seguro y respuesta a incidentes.md
+
+### Cierre editorial — Bloque 7
+
+**Resultado:** validado; 8/8 notas revisadas y actualizadas a `estado: validated`, con `revisado: 2026-12-12`.
+
+**Revisión realizada:**
+- Se contrastó el modelado de amenazas con OWASP Threat Modeling y la metodología PASTA; se retiró una metodología sin referencia primaria suficiente y se mejoraron mitigaciones para manipulación de pedidos y exposición de datos de pago.
+- Se revisaron principios de seguridad, fail-secure, mínimo privilegio, separación de funciones, economía de mecanismo y defensa en profundidad.
+- Se actualizaron autenticación, autorización, OAuth 2.0 y OIDC; se incorporó OpenID Connect Core 1.0, se aclaró el papel de la biometría como activación local de un autenticador y se ajustaron los requisitos de contraseña a NIST SP 800-63B-4.
+- Se revisó la integración de HashiCorp Vault con GitHub OIDC; se corrigieron permisos mínimos, ruta KV v2 y exportación de secretos al entorno.
+- Se actualizó la validación de entradas a Pydantic v2 y RFC 8259; se añadieron límites para JSON Schema format, SSRF, XXE y codificación contextual de salida.
+- Se corrigió el workflow de auditoría de dependencias: SHA completos, permisos mínimos, dependency review, npm ci y npm audit; se añadieron SPDX/ISO 5962 y se distinguió SBOM de procedencia SLSA.
+- Se actualizaron referencias de privacidad: NIST Privacy Framework 1.1 (publicado en diciembre de 2026) e ISO/IEC 27701:2025; se corrigieron alcance CCPA/CPRA, denominación LGPD, seudonimización, retención y supresión.
+- Se actualizó la respuesta a incidentes con NIST SP 800-61 Rev. 3, conservando el ciclo de cuatro fases de Rev. 2 como referencia histórica; se corrigieron umbrales, contención, recuperación, herramientas SIEM/SOAR y rotación de credenciales.
+- Se añadieron fichas de fuentes para OIDC, almacenamiento de contraseñas, RFC 8259, modelado de amenazas, PASTA, SPDX, ISO/IEC 5962:2026, GitHub Actions y HashiCorp Vault Action.
+
+**Verificación automatizada:** workflow `Documentation and audit` #49007704868, resultado `success` sobre el commit `50e56c069a4935a40872c181f2c01a545fdac713`. Pasaron YAML, referencias de fuentes, consistencia del repositorio y auditoría estructural. Se repetirá CI sobre el commit final actualizado antes de continuar con el siguiente bloque.
+
+**Alcance de la aprobación:** cubre las ocho notas de conocimiento del bloque 7. No declara validados los bloques 8-11 ni sustituye la revisión global del repositorio.
 
 ## Bloque 8 — Entrega, operación y evolución
 
