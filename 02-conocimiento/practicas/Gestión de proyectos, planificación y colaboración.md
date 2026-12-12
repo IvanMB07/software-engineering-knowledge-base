@@ -62,7 +62,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 
 - **WSJF:** `Cost of Delay relativo / tamaño o duración relativa del trabajo`. En SAFe, el Cost of Delay considera valor de usuario/negocio, criticidad temporal y reducción de riesgo u oportunidad habilitada. Mayor puntuación relativa implica mayor prioridad dentro del backlog evaluado ([[SAFe - Weighted Shortest Job First]]).
 - **MoSCoW:** Must / Should / Could / Won't have. Técnica de priorización para acordar alcance y releases; documentar quién decide y qué significa cada categoría..
-- **Cost of Delay:** `CoD = coste de no tener la feature por unidad de tiempo × tiempo de retraso`; prioridad = CoD / duración ([[PMBOK - Guía de los fundamentos para la dirección de proyectos]]).
+- **Cost of Delay:** estimación del coste de retrasar una entrega durante un periodo definido. La fórmula simplificada `coste por unidad de tiempo × retraso` es una aproximación; WSJF utiliza un Cost of Delay relativo dividido por tamaño o duración relativa ([[SAFe - Weighted Shortest Job First]]).
 - **Kano:** clasifica en básico, lineal y emocionante para decidir qué diferencia el producto.
 - **Matriz Valor vs Esfuerzo:** quick wins (alto valor, bajo esfuerzo) primero; evita bajo valor, alto esfuerzo.
 
