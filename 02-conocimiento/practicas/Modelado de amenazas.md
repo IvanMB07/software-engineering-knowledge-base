@@ -8,6 +8,8 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 27001]]"
   - "[[NIST SP 800-30]]"
+  - "[[OWASP Threat Modeling Cheat Sheet]]"
+  - "[[Microsoft Threat Modeling Tool Documentation]]"
 ---
 
 
@@ -44,11 +46,11 @@ El modelado de amenazas es un proceso estructurado para identificar y analizar a
 
 ## Referencias
 
-- OWASP Threat Modeling: https://owasp.org/www-community/Threat_Modeling
-- Microsoft Threat Modeling Tool: https://learn.microsoft.com/en-us/azure/security/fundamentals/threat-modeling
-- NIST SP 800-30: Guide for Risk Assessments
-- ISO/IEC 27001
-- SWEBOK Section 13: Software Security
+- [[OWASP Threat Modeling Cheat Sheet]]
+- [[Microsoft Threat Modeling Tool Documentation]]
+- [[NIST SP 800-30]] — evaluación de riesgos
+- [[ISO-IEC 27001]]
+- [[SWEBOK Guide v4.0 - IEEE Computer Society]] — seguridad del software
 
 ## Ejemplo de Aplicación
 
