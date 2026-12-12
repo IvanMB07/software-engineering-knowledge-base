@@ -75,7 +75,7 @@ Las 58 notas han pasado por una primera lectura de contenido; ninguna debe marca
 - [x] **Migraciones de esquema** — 02-conocimiento/procedimientos/Migraciones de esquema.md (contraste de Ambler/Sadalage, Continuous Delivery, ISO 14764 y documentación oficial de Flyway; corregidos backup, undo, validate y repair).
 - [x] **Caché** — 02-conocimiento/patrones/Caché.md (contraste de DDIA, Microsoft Cache-Aside y AWS Reliability; añadidos riesgos de write-behind, privacidad HTTP y expiración de locks).
 - [x] **Replicación y particionamiento** — 02-conocimiento/arquitecturas/Replicación y particionamiento.md (contraste de Brewer, Dynamo, Spanner, DDIA y AWS Reliability; precisados PACELC, quorum y condiciones de failover).
-- [ ] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md
+- [x] **Integridad, retención y ciclo de vida de datos** — 02-conocimiento/practicas/Integridad, retención y ciclo de vida de datos.md (contraste de GDPR, NIST 800-88 Rev. 2, NIST Privacy Framework, ISO 27001, DAMA y Kimball; corregidos plazos, ON DELETE y ejemplos PostgreSQL).
 
 ## Bloque 6 — Verificación, pruebas y calidad
 
