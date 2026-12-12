@@ -7,7 +7,7 @@ fuentes:
   - "[[IEEE 1471 - Arquitectura de sistemas]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripción de arquitectura]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
   - "[[Martin - The Clean Architecture]]"
   - "[[Cockburn - Hexagonal Architecture]]"
@@ -50,14 +50,14 @@ No aplicar esta práctica para dejar que la IA imponga la arquitectura final, ni
 2. **La IA genera candidatos, no decide la arquitectura final:** la selección del estilo (capas, hexagonal, microservicios, eventos, etc.) depende de restricciones de negocio, equipo, dominio y operatividad que la IA no conoce completamente. Usar la IA para explorar opciones, no para imponer una.
 3. **Trazabilidad entre requisitos, diseño y código:** cada componente, interfaz o decisión arquitectónica generada con IA debe enlazarse a los requisitos que la motivan y al código que la implementa.
 4. **Validar contra el código real:** los diagramas y modelos generados por IA pueden no coincidir con la implementación. Comparar periódicamente el modelo con el código (estructura de paquetes, dependencias, interfaces públicas) y corregir desviaciones.
-5. **No confiar ciegamente en la corrección técnica de la IA:** la IA puede proponer patrones inapropiados, tecnologías obsoletas o soluciones que violan restricciones del dominio. Todo diseño generado por IA debe pasar revisión técnica y, cuando sea posible, prototipado (spike) antes de adoptarse.
+5. **No confiar ciegamente en la corrección técnica de la IA:** puede proponer patrones inapropiados, tecnologías obsoletas o soluciones que violan restricciones del dominio. Todo diseño generado requiere revisión técnica y, cuando el riesgo lo justifique, prototipado (*spike*) antes de adoptarse.
 
 ### Pasos de aplicación (ejemplo: sistema de facturación para PYMEs)
 
 1. **Entrada al modelo:** proporcionar requisitos (RF/RNF), stack tecnológico conocido, tamaño del equipo, restricciones de despliegue y presupuesto.
 2. **Generación de alternativas:** pedir a la IA 3 opciones de arquitectura (por ejemplo, monolito modular, hexagonal con API REST, microservicios básicos) con pros, contras y adecuación al equipo.
 3. **Selección y ADR:** el arquitecto elige la opción más adecuada y documenta la decisión como ADR, con el razonamiento y los trade-offs aceptados.
-4. **Generación de diagramas:** pedir a la IA un diagrama C4 (contexto, contenedores, componentes) en Mermaid basado en la arquitectura elegida.
+4. **Generación de diagramas:** pedir a la IA un borrador C4 (contexto, contenedores y componentes) en Mermaid basado en la arquitectura elegida; validar sintaxis, límites, relaciones y correspondencia con el sistema real.
 5. **Modelado de dominio:** extraer entidades (Factura, Cliente, Impuesto, Pago), agregados y reglas de negocio desde los requisitos.
 6. **Revisión técnica:** el equipo contrasta el diseño con los requisitos y restricciones identificados, revisa los supuestos y registra las brechas o decisiones pendientes.
 7. **Sincronización con código:** al implementar, comparar la estructura de paquetes y módulos contra el diagrama generado y corregir desviaciones.
@@ -98,7 +98,7 @@ Preguntas abiertas: ...
 - [[IEEE 1471 - Arquitectura de sistemas]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripción de arquitectura]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[ISO-IEC 25010 - Calidad de sistemas y software]]
+- [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[Martin - The Clean Architecture]]
 - [[Cockburn - Hexagonal Architecture]]
