@@ -34,24 +34,24 @@ La autenticación es el proceso de verificar la identidad de un usuario, proceso
 
 #### Autenticación Basada en Característica
 - **Biometría comportamental**: Patrón de escritura, dinámica de mouse
-- **Geolocalización**: Ubicación del dispositivo como factor
+- **Señales contextuales**: ubicación aproximada, dispositivo y patrones de uso como señales de riesgo; no sustituyen un factor de autenticación independiente.
 
 ### Mejores Prácticas
 
 1. **Password Hashing**: Usar bcrypt, scrypt o Argon2; nunca almacenar en texto plano
 2. **Multi-Factor Authentication (MFA)**: Combinar al menos dos factores de categorías diferentes
-3. **Lockout Policies**: Bloqueo temporal después de intentos fallidos múltiples
+3. **Protección contra intentos automatizados**: rate limiting, demoras progresivas, detección de patrones y recuperación segura; evitar bloqueos permanentes que faciliten denegación de servicio.
 4. **Session Management**: IDs de sesión seguros, rotación, invalidación al logout
-5. **Password Policies**: Longitud mínima, complejidad, búsqueda contra brechas conocidas
-6. **Anti-automation**: CAPTCHAS, rate limiting en endpoints de login
+5. **Política de contraseñas**: longitud adecuada, comparación con listas de contraseñas comprometidas y ausencia de reglas de composición arbitrarias; aplicar cambios forzados cuando exista evidencia de compromiso o lo exija la política.
+6. **Mitigación de automatización**: rate limiting, monitorización y controles adaptativos; CAPTCHA puede añadirse como señal o barrera complementaria.
 
 ### Errores Comunes
 
 - Almacenar contraseñas en texto plano o con hashing débil
-- No implementar bloqueo después de intentos fallidos
+- No aplicar controles de velocidad, detección de automatización ni alertas ante intentos anómalos.
 - Session fixation vulnerabilities
 - Revelar mensajes de error que indiquen si el usuario existe
-- Almacenar tokens en localStorage en lugar de httpOnly cookies
+- Elegir almacenamiento de tokens según la arquitectura y el modelo de amenazas; evitar exponer tokens de larga duración al JavaScript del navegador y valorar cookies HttpOnly, Secure y SameSite junto con mitigaciones CSRF o un patrón BFF.
 
 ## Autorización
 
@@ -112,7 +112,7 @@ La autorización es el proceso de determinar si un usuario autenticado está per
 
 - **OAuth 2.0**: Framework para autorización delegada
 - **OpenID Connect**: Capa de autenticación sobre OAuth 2.0
-- **Flujos comunes**: Authorization Code Flow, Client Credentials Flow, Resource Owner Password Credentials
+- **Flujos comunes**: Authorization Code con PKCE para clientes interactivos; Client Credentials para comunicación servicio a servicio; Device Authorization cuando el dispositivo no puede realizar un login web convencional. El grant Resource Owner Password Credentials no debe utilizarse en diseños nuevos según la guía de seguridad vigente.
 
 ## Referencias
 
