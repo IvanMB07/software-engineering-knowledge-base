@@ -5,6 +5,7 @@ estado: draft
 fuentes:
   - "[[Gray y Reuter - Transaction Processing Concepts and Techniques]]"
   - "[[ISO-IEC 9075-2 2023 - SQL Foundation]]"
+  - "[[PostgreSQL Documentation - Transaction Isolation]]"
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Brewer 2000 - Towards Robust Distributed Systems]]"
   - "[[Kleppmann - Designing Data-Intensive Applications]]"
