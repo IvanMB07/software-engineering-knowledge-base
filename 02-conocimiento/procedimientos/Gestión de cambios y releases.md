@@ -1,7 +1,8 @@
 ---
 tipo: procedure
 ambitos: ["devops", "gestion"]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Semantic Versioning]]"
   - "[[Keep a Changelog]]"
