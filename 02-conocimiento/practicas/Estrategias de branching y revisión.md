@@ -1,7 +1,8 @@
 ---
 tipo: practice
 ambitos: [herramientas, gestion]
-estado: draft
+estado: validated
+revisado: 2026-12-12
 fuentes:
   - "[[Atlassian Comparing Workflows]]"
   - "[[Google Engineering Practices - Code Review]]"
