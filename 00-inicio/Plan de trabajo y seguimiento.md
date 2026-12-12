@@ -22,17 +22,17 @@ fuentes: []
 | **7** | Seguridad, privacidad y confianza | ✅ Validado | 8/8 | Revisión técnica y editorial cerrada el 2026-12-12; 8 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **8** | Entrega, operación y evolución | ✅ Validado | 9/9 | Revisión técnica y editorial cerrada el 2026-12-12; 9 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **9** | Procesos, equipo y gestión | ✅ Validado | 8/8 | Revisión técnica y editorial cerrada el 2026-12-12; 8 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
-| **10** | Tecnologías y herramientas | 🔄 En revisión | 6/6 | Primera lectura editorial 6/6; pendiente revisar versiones, compatibilidad y vigencia de herramientas. |
+| **10** | Tecnologías y herramientas | ✅ Validado | 6/6 | Revisión técnica y editorial cerrada el 2026-12-12; 6 notas con `estado: validated` y fecha `revisado`. CI estructural y referencias superadas. |
 | **11** | IA aplicada a la Ingeniería del Software (transversal) | 🔄 En revisión | 9/9 | Primera lectura editorial 9/9; pendiente validar afirmaciones sobre IA, privacidad, seguridad y herramientas. |
 
-**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Los bloques 5-9 están validados editorialmente (43/43); los bloques 10-11 (15 notas) siguen en revisión y permanecen en `draft`.
+**Estado de cobertura:** los bloques 5-11 tienen sus notas registradas (58/58 subtemas). Los bloques 5-10 están validados editorialmente (49/49); el bloque 11 (9 notas) sigue en revisión y permanece en `draft`.
 
 **Fuente de verdad del progreso:** el [Mapa de cobertura de Ingeniería del Software](../01-mapas/Mapa%20de%20cobertura%20de%20Ingenier%C3%ADa%20del%20Software.md) y los MOCs asociados. Este plan resume su estado; no debe mantener cifras independientes.
 
 ## Siguiente paso
 
-1. Completar el contraste afirmación-fuente de las 15 notas pendientes de los bloques 10-11, priorizando normas, requisitos legales, cifras, métricas y afirmaciones de seguridad.
-2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces de esas 15 notas; registrar evidencia y decisión editorial por nota.
+1. Completar el contraste afirmación-fuente de las 9 notas pendientes del bloque 11, priorizando afirmaciones sobre IA, versiones de modelos, seguridad, privacidad y límites de herramientas.
+2. Verificar los ejemplos de código, configuraciones, diagramas y enlaces de esas 9 notas; registrar evidencia y decisión editorial por nota.
 3. Ejecutar la auditoría final y repetir las comprobaciones automatizadas sobre el commit definitivo.
 4. Reconciliar la rama de auditoría con `main` y preparar un PR cuando no queden incidencias bloqueantes.
 5. Mantener pendientes las revisiones editoriales de los bloques 3 y 4; no cambiar estados `draft` sin evidencia.
@@ -59,6 +59,7 @@ fuentes: []
 | 2026-12-12 | Se cerró la revisión editorial del bloque 7 (8/8 notas validadas). Los bloques 5-7 suman 26 notas validadas; quedan 32 notas en revisión (bloques 8-11). |
 | 2026-12-12 | Se cerró la revisión editorial del bloque 8 (9/9 notas validadas). Los bloques 5-8 suman 35 notas validadas; quedan 23 notas en revisión (bloques 9-11). |
 | 2026-12-12 | Se cerró la revisión editorial del bloque 9 (8/8 notas validadas). Los bloques 5-9 suman 43 notas validadas; quedan 15 notas en revisión (bloques 10-11). |
+| 2026-12-12 | Se cerró la revisión editorial del bloque 10 (6/6 notas validadas). Los bloques 5-10 suman 49 notas validadas; quedan 9 notas en revisión (bloque 11). |
 | 2026-12-12 | CI #49009559194 pasó sobre el commit `37263970ee26b718e35d98005a4bb4284aef6af0`: 302 frontmatter YAML, 95 notas de conocimiento, 517 referencias de fuentes, consistencia del repositorio y auditoría estructural (317 notas y 37 diagramas Mermaid). |
 | 2026-12-12 | CI #49009879776 pasó sobre el commit `13568346c1f052d8eb08caa2c741f867492e460b`: 302 frontmatter YAML, 95 notas de conocimiento, 517 referencias de fuentes, consistencia del repositorio y auditoría estructural (317 notas y 37 diagramas Mermaid). |
 | 2026-12-12 | CI #49008561352 pasó sobre el commit `733968f19b7524931ce5cafdc299399b3f62d3e8`: 298 frontmatter YAML, 95 notas de conocimiento, 508 referencias de fuentes, consistencia del repositorio y auditoría estructural (313 notas y 37 diagramas Mermaid). |
