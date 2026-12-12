@@ -282,6 +282,8 @@ Assert-Contains '02-conocimiento/conceptos/Evolución y mantenimiento del softwa
 Assert-Contains '02-conocimiento/conceptos/Principios de diseño.md' '[[Límites, módulos y dependencias]]'
 $allMarkdown = Get-ChildItem $root -Recurse -Filter '*.md' -File |
     Where-Object { $_.FullName -notmatch '[\\/](?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)' }
+# Validate the complete vault graph, not only the notes changed in this audit.
+$linkCheckPaths += $allMarkdown | ForEach-Object { $_.FullName.Substring($root.Length + 1) }
 foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
     $sourcePath = Join-Path $root $relativePath
     if (-not (Test-Path -LiteralPath $sourcePath)) {
@@ -300,10 +302,12 @@ foreach ($relativePath in ($linkCheckPaths | Select-Object -Unique)) {
         $text = $block3Text + "`n" + $block4Text
     }
     foreach ($match in [regex]::Matches($text, '\[\[([^\]]+)\]\]')) {
-        $target = ($match.Groups[1].Value -split '\|')[0].Trim()
-        $target = ($target -split '#')[0].Trim()
+        $linkTarget = ($match.Groups[1].Value -split '\|')[0].Trim()
+        # A link beginning with # is a valid heading reference in the current note.
+        if ($linkTarget.StartsWith('#')) { continue }
+        $target = ($linkTarget -split '#')[0].Trim()
         if ([string]::IsNullOrWhiteSpace($target) -or $target -eq '...') {
-            throw "Empty or placeholder wikilink found in $relativePath : [[$target]]"
+            throw "Empty or placeholder wikilink found in $relativePath : [[$linkTarget]]"
         }
         $candidate = $target -replace '/', [System.IO.Path]::DirectorySeparatorChar
         if ($candidate -notmatch '(?i)\.md$') { $candidate += '.md' }
