@@ -11,6 +11,8 @@ fuentes:
   - [[DocumentaciÃ³n oficial: React, Angular, Spring Boot, Django, Express, FastAPI]]
   - [[OWASP Dependency-Check / npm audit]]
   - [[Cockburn, A. - Hexagonal Architecture]]
+aliases:
+  - "DocumentaciÃ³n oficial: React, Angular, Spring Boot, Django, Express, FastAPI"
 ---
 
 
