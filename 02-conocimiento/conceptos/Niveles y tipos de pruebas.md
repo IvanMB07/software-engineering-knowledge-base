@@ -11,7 +11,7 @@ fuentes:
 
 # Niveles y tipos de pruebas
 
-> Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (unidad, integración, sistema, aceptación), mientras que los **tipos de pruebas** definen qué propiedad o característica se evalúa (funcional, no funcional, regresión, rendimiento, seguridad). Combinar niveles y tipos permite cubrir el sistema desde la unidad más pequeña hasta el flujo completo de usuario.
+> Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (unidad, integración, sistema, aceptación), mientras que los **tipos de pruebas** clasifican el objetivo o la dimensión que se evalúa (funcional, no funcional, regresión, rendimiento, seguridad, entre otros). Combinar niveles y tipos permite cubrir el sistema desde la unidad más pequeña hasta el flujo completo de usuario.
 
 ## Contexto
 
@@ -34,7 +34,7 @@ Los niveles no son excluyentes: un mismo sistema puede requerir pruebas en todos
 
 ### Tipos de pruebas
 
-Los tipos de pruebas clasifican qué propiedad del sistema se evalúa, independientemente del nivel:
+Los tipos de pruebas clasifican el objetivo o la dimensión que se evalúa, independientemente del nivel:
 
 | Tipo | Qué evalúa | Ejemplo |
 |------|-----------|---------|
