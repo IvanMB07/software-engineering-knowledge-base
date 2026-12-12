@@ -2,14 +2,13 @@
 tipo: source
 ambitos: [devops, gestion, calidad]
 estado: draft
-autor: "Forsgren, N., Humble, J., Kim, G., et al."
-titulo: "The State of DevOps Report (DORA)"
-url: https://dora.dev/
-fecha_publicacion: 2024-01
+autor: "DORA / Google Cloud"
+titulo: "DORA Research — State of DevOps Reports"
+url: https://dora.dev/research/
 fecha_consulta: 2026-12-12
-tipo_fuente: research
+tipo_fuente: investigacion
 ---
 
-# The State of DevOps Report (DORA)
+# DORA Research — State of DevOps Reports
 
-Investigación anual sobre capacidades de entrega de software y desempeño organizacional. Define las 4 métricas clave: frecuencia de despliegue, lead time for changes, change failure rate, y time to restore service.
+Portal de investigación de DORA sobre capacidades técnicas, prácticas organizativas y resultados asociados a la entrega y operación de software. Cada informe corresponde a una edición y muestra, población y metodología concretas; las afirmaciones cuantitativas deben citar el informe, año, muestra y métrica correspondientes. No deben atribuirse resultados de una edición a otra.
