@@ -24,7 +24,7 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 
 ### Commit
 - Unidad atómica de cambio con mensaje descriptivo
-- Identificado por hash criptográfico (SHA-1/SHA-256)
+- Identificado por un hash de objeto; SHA-1 es el formato histórico habitual y Git admite repositorios con formato SHA-256, cuya interoperabilidad con repositorios SHA-1 y soporte de hosting deben comprobarse.
 - Incluye metadatos: autor, fecha, mensaje, referencias a commits padres
 
 ### Rama (Branch)
@@ -54,8 +54,8 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 - Tests automatizados ejecutados en CI antes de aprobar
 
 ### Historial Limpio
-- Rebase interactivo para limpiar commits intermedios antes de merge
-- Squash de commits de "work in progress" en commits finales
+- Rebase interactivo para ordenar commits propios antes de integrar; no reescribir ramas compartidas sin coordinación.
+- Squash de commits de "work in progress" cuando la política del repositorio lo requiera.
 - Evitar commits de "fix fix fix" en el historial principal
 
 ## Flujos de Trabajo Comunes
@@ -64,7 +64,7 @@ Registrar cambios en archivos a lo largo del tiempo, permitiendo recuperar versi
 - `main`: Rama principal que el equipo procura mantener en estado desplegable mediante CI y políticas de integración.
 - Ramas de feature cortas directamente desde main
 - PR con revisión y CI antes de merge
-- Despliegue continuo después de merge
+- Desplegar después del merge según la política del equipo: Continuous Delivery puede requerir aprobación para producción; Continuous Deployment automatiza también ese paso.
 
 ### GitFlow
 - `main`: Código de producción estable
