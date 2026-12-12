@@ -7,7 +7,7 @@ ambitos:
 estado: draft
 fuentes:
   - [[NIST SP 800-61 Rev. 3]]
-  - [[ISO/IEC 27035 - Information security incident management]]
+  - [[ISO-IEC 27035]]
   - [[CIS Critical Security Controls - Control 17: Incident Response]]
 ---
 
