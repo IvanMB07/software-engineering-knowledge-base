@@ -3,9 +3,9 @@ tipo: practice
 ambitos: [calidad, diseno]
 estado: draft
 fuentes:
-  - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
-  - "[[IEEE 1012 - Verificación y validación de software]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+  - [[IEEE 1012 - Verificación y validación de software]]
+  - [[Google Engineering Practices - Code Review]]
 ---
 
 
@@ -35,7 +35,7 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 
 ## Señales de que funciona
 
-- Los defectos se detectan en la revisión, no en producción ni en el pipeline de CI.
+- La revisión contribuye a detectar defectos antes de la integración y complementa las pruebas automatizadas y el análisis estático; no sustituye a estos controles ni elimina la posibilidad de defectos posteriores.
 - El conocimiento del código se distribuye entre varios miembros del equipo (no hay "solo una persona entiende ese módulo").
 - El estilo y los estándares de diseño son consistentes en todo el código base.
 - Los cambios pequeños se revisan y aprueban rápidamente; los cambios grandes se dividen en PRs más pequeños.
