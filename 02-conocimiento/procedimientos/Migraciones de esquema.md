@@ -32,7 +32,7 @@ Pasos
 4. Si la migración afecta a datos existentes, planear el backfill, la conversión de tipos y el manejo de valores nulos, sin perder datos en entornos productivos.
 5. Someter la migración a revisión por pares antes de mezclarla en la rama principal.
 6. Probar la migración en el entorno aislado (staging) midiendo tiempo de ejecución e impacto; verificar que el esquema destino coincide con el estado esperado.
-7. Realizar una copia de seguridad de la base de datos destino inmediatamente antes de aplicar la migración en producción.
+7. Antes de aplicar el cambio en producción, confirmar que existe un punto de recuperación utilizable (backup verificado, recuperación a un punto en el tiempo u otra estrategia probada) y que su antigüedad satisface el RPO. No asumir que iniciar una copia completa justo antes es viable para cualquier volumen o motor.
 8. Aplicar las migraciones en la secuencia estricta registrada en la tabla de historial de esquemas (`schema_version`, `flyway_schema_history`, `django_migrations`, `__EFMigrationsHistory`, etc.) para evitar repeticiones u omisiones en cada entorno.
 9. Usar transacciones para agrupar los cambios cuando el motor y las operaciones DDL lo permitan. Aplicar el mecanismo de exclusión o bloqueo de migraciones que ofrezca la herramienta o plataforma; su implementación y alcance dependen del motor.
 10. Monitorizar durante y después de la aplicación (errores, latencia, bloqueos) y comunicar la migración aplicada a operaciones.
@@ -49,7 +49,7 @@ Recuperación ante errores
 
 - Si una migración falla a mitad, revisar la tabla de historial y los logs para identificar qué versión falló.
 - Ejecutar el paso `down`/`rollback` si está definido y es seguro; de lo contrario, restaurar desde la copia de seguridad previa.
-- En Flyway Community (sin `undo` soportado), planear una migración `down` manual o restaurar desde respaldo en lugar de confiar en una reversión automática.
+- La disponibilidad de migraciones `undo` depende de la edición y versión de la herramienta; comprobar la documentación y licencia vigentes. Si no existe reversión automatizada, preparar una migración correctiva hacia delante o un procedimiento de restauración probado.
 - Usar `flyway repair`/`validate` (o el equivalente de la herramienta) para detectar migraciones no aplicadas o checksums alterados antes de volver a ejecutar.
 - No modificar una migración que ya se haya aplicado en algún entorno compartido; crear una nueva migración que corrija el estado y mantenga el historial reproducible.
 
