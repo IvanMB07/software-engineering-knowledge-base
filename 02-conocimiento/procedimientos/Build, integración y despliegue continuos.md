@@ -18,7 +18,7 @@ aliases:
 
 ## Objetivo
 
-Fusionar cambios de código frecuentemente en una rama compartida, verificando cada integración mediante builds automáticos y pruebas, y llevar automáticamente los cambios aprobados a entornos de staging y producción.
+Integrar cambios de código con frecuencia en una rama compartida y verificar cada integración mediante builds y pruebas automatizadas. La entrega continua deja cada cambio aprobado listo para producción; el despliegue continuo automatiza también su paso a producción. El despliegue a staging y las aprobaciones dependen del flujo adoptado.
 
 ## Integración Continua (CI)
 
@@ -41,15 +41,15 @@ Fusionar cambios de código frecuentemente en una rama compartida, verificando c
 
 ### Niveles de CD
 
-1. **Continuous Delivery**: Los cambios están listos para desplegarse, pero requieren aprobación manual para producción
-2. **Continuous Deployment**: Cada cambio aprobado se despliega automáticamente a producción sin intervención humana
+1. **Continuous Delivery**: los cambios quedan listos para desplegarse en producción; la promoción se mantiene bajo control del equipo y puede requerir una aprobación o acción explícita.
+2. **Continuous Deployment**: cada cambio que supera los controles acordados se despliega automáticamente a producción sin una aprobación manual por release.
 
 ### Estrategias de Despliegue
 
 #### Blue-Green Deployment
-- Dos entornos idénticos (blue y green)
+- Dos entornos equivalentes (blue y green), con configuración, capacidad y dependencias suficientemente compatibles para el cambio.
 - Desplegar nueva versión en green, probar, luego cambiar tráfico
-- Rollback instantáneo cambiando tráfico de vuelta a blue
+- Reversión del tráfico hacia blue cuando el estado y la compatibilidad de datos lo permitan; las migraciones irreversibles pueden impedir un rollback inmediato.
 
 #### Canary Deployment
 - Desplegar nueva versión a un pequeño porcentaje de usuarios
@@ -105,14 +105,16 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main'
+    environment: staging
     permissions:
       contents: read
       id-token: write
     steps:
       # Configurar kubectl y el contexto del clúster mediante autenticación OIDC
       # y la acción específica del proveedor antes de ejecutar el despliegue.
-      # En GitOps, actualizar el manifiesto versionado y dejar que Argo CD/Flux
-      # sincronice el estado deseado en lugar de mutar el clúster aquí.
+      # Este ejemplo usa kubectl set image para actualizar staging.
+      # En un flujo GitOps, sustituir el comando por un commit que actualice
+      # el manifiesto versionado y dejar que Argo CD/Flux reconcilie el clúster.
       - uses: actions/checkout@<SHA_COMPLETO_VERIFICADO>
       - run: kubectl set image deployment/app app=mi-registro/app:${{ github.sha }}
 ```
@@ -147,7 +149,7 @@ Equipo de desarrollo de microservicios:
 3. Si todo pasa, revisor aprueba PR y hace merge a `main`
 4. Pipeline de `main` construye imagen Docker, la push al registro
 5. Despliega automáticamente a staging, ejecuta tests de integración
-6. Si staging pasa, despliega a producción con estrategia canary (10% tráfico)
+6. Si staging pasa, promueve a producción mediante un job separado y un entorno protegido; aplicar una estrategia canary (por ejemplo, 10 % del tráfico) cuando la plataforma y el servicio lo permitan. El YAML esquemático anterior solo muestra el despliegue a staging.
 7. Monitorea las métricas y los indicadores de salud durante una ventana definida por el riesgo; amplía el despliegue por etapas si los criterios de éxito se cumplen y conserva una ruta de rollback.
 
 ## Enlaces
