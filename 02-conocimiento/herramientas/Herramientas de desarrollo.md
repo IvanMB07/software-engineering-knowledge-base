@@ -13,6 +13,8 @@ fuentes:
   - [[12-Factor App]]
 aliases:
   - "Documentación oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
+aliases:
+  - "DocumentaciÃ³n oficial: Git, Docker, GitHub Actions, ESLint, Jest, SonarQube"
 ---
 
 
