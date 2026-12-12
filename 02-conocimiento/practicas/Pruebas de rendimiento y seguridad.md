@@ -8,6 +8,7 @@ fuentes:
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[NIST SP 800-53]]"
   - "[[OWASP ZAP Documentation]]"
+  - "[[NIST SP 800-115]]"
 ---
 
 
@@ -15,7 +16,7 @@ fuentes:
 
 ## Objetivo
 
-Validar que el software cumple con los requisitos no funcionales de rendimiento (tiempo de respuesta, capacidad de carga, consumo de recursos, escalabilidad) y seguridad (autenticación, autorización, validación de entradas, protección de datos, resistencia a ataques) antes de llegar a producción. Estas pruebas se ejecutan de forma continua en entornos controlados para detectar regresiones y vulnerabilidades de forma temprana (*shift-left* en rendimiento y seguridad).
+Validar que el software cumple con los requisitos no funcionales de rendimiento (tiempo de respuesta, capacidad de carga, consumo de recursos, escalabilidad) y seguridad (autenticación, autorización, validación de entradas, protección de datos, resistencia a ataques) antes de llegar a producción. Estas pruebas se integran de forma continua cuando el coste y el entorno lo permiten: comprobaciones ligeras en CI y evaluaciones completas en entornos representativos con una cadencia proporcional al riesgo (*shift-left* en rendimiento y seguridad).
 
 ## Cuándo aplicarla
 
@@ -33,7 +34,7 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 3. **Preparar entorno representativo:** hardware, red y configuración similares a producción; datos realistas y volumen proporcional.
 4. **Ejecutar y medir:** usar herramientas como JMeter, Gatling, k6, Locust o Artillery; recopilar tiempos de respuesta, percentiles (p95, p99), tasas de error y uso de recursos.
 5. **Analizar cuellos de botella:** identificar consultas lentas, bloqueos de base de datos, fugas de memoria, serialización excesiva o llamadas en cadena a servicios externos.
-6. **Establecer umbrales de no-regresión:** fallar el build si el tiempo de respuesta medio o el percentil p99 supera el umbral definido.
+6. **Establecer umbrales de no-regresión:** fallar el build si percentiles acordados (por ejemplo, p95/p99), tasa de error o consumo superan umbrales definidos frente a una línea base estable; controlar ruido y variabilidad del entorno.
 
 **Pruebas de seguridad:**
 
@@ -42,11 +43,11 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 3. **Pruebas dinámicas (*DAST*):** lanzar ataques controlados contra la aplicación en ejecución (inyección, autenticación rota, configuración insegura de cabeceras HTTP).
 4. **Pruebas de autenticación y autorización:** verificar que los controles de acceso se aplican en todos los endpoints, que las sesiones se invalidan correctamente y que no hay escalada de privilegios.
 5. **Validación de entradas y salida:** comprobar saneamiento de datos de usuario, codificación de salida y protección contra ataques de inyección.
-6. **Revisar configuración y secretos:** asegurar que no hay credenciales en el código, que se usan variables de entorno o gestores de secretos, y que las cabeceras de seguridad están configuradas.
+6. **Revisar configuración y secretos:** asegurar que no hay credenciales en el código, que se usan gestores de secretos o identidad de workload cuando proceda, que los secretos no se exponen en logs y que las cabeceras de seguridad están configuradas.
 
 ## Señales de que funciona
 
-- Las pruebas de rendimiento se ejecutan en cada pull request o release y fallan cuando hay regresiones significativas.
+- Las comprobaciones ligeras de rendimiento se ejecutan en rutas críticas de CI o release; las pruebas de carga completas se ejecutan con una cadencia y un entorno acordes al riesgo.
 - Los tiempos de respuesta y el consumo de recursos se mantienen dentro de los SLA definidos bajo carga esperada.
 - Los avisos de dependencias se detectan, evalúan y priorizan antes de la release según exposición y criticidad; las excepciones y mitigaciones quedan documentadas.
 - Los controles de detección no identifican secretos conocidos en el repositorio ni en los artefactos; se mantienen mecanismos de respuesta ante posibles exposiciones.
