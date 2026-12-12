@@ -5,10 +5,10 @@ ambitos:
   - gestion
 estado: draft
 fuentes:
-  - [[NIST SP 800-61 Rev. 3]]
-  - [[ISO/IEC 27035 - Information security incident management]]
-  - [[Google SRE Book - Postmortem Culture]]
-  - [[GDPR - Reglamento General de Protección de Datos]]
+  - "[[NIST SP 800-61 Rev. 3]]"
+  - "[[ISO/IEC 27035 - Information security incident management]]"
+  - "[[Google SRE Book - Postmortem Culture]]"
+  - "[[GDPR - Reglamento General de Protección de Datos]]"
 ---
 
 
