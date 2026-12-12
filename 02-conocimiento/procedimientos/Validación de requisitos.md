@@ -128,4 +128,4 @@ La idea central es que **validar temprano y continuamente** (shift-left validati
 - [[Definition of Done y Quality Gates]]
 - [[Definition of Ready]]
 - [[BDD y Specification by Example]]
-- [[Gestión de riesgos en proyectos de software]]
+- [[Gestión de riesgos]]
