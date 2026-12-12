@@ -216,7 +216,7 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[Cohesión y acoplamiento]]
 - [[Inmutabilidad]]
 - [[Sistemas, componentes e interfaces]]
-- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
+- [[Qué es arquitectura y qué decisiones incluye]]
 - [[Complejidad y gestión de la complejidad]]
 - *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
 - *Principios de diseño* (pendiente en MOC Diseño y Construcción)
