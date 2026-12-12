@@ -5,7 +5,7 @@ estado: draft
 fuentes:
   - "[[Pro Git Book]]"
   - "[[GitHub Flow Guide]]"
-  - "[[GitFlow - A successful Git branching model]]"
+  - "[[GitFlow]]"
 ---
 
 
