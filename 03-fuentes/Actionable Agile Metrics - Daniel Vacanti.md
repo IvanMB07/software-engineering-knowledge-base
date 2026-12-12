@@ -5,7 +5,7 @@ estado: draft
 autor: "Vacanti, D."
 titulo: "Actionable Agile Metrics for Predictability: An Introduction"
 url: https://actionableagile.com/
-fecha_publicacion: 2015-06
+anio_publicacion: 2015
 fecha_consulta: 2026-12-12
 tipo_fuente: book
 ---
