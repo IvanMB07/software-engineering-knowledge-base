@@ -3,11 +3,11 @@
 **Fecha:** 2026-12-12  
 **Repositorio:** `IvanMB07/software-engineering-knowledge-base`  
 **Rama:** `audit/bloques-05-11-integridad`  
-**Estado:** el bloque 5 (8 notas) ha completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 6-11 (50 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
+**Estado:** los bloques 5 y 6 (18 notas) han completado la revisión técnica y editorial y sus notas están en `validated`. Los bloques 7-11 (40 notas) siguen pendientes de revisión completa. La rama no está lista para integrar.
 
 ## 1. Resumen ejecutivo
 
-Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. El bloque 5 está validado editorialmente (8/8); los bloques 6-11 (50 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
+Los bloques 5-11 tienen sus **58 subtemas documentados e integrados**. Los bloques 5 y 6 están validados editorialmente (18/18); los bloques 7-11 (40 notas) siguen en revisión. La presencia documental no equivale por sí sola a aprobación editorial.
 
 El repositorio contiene actualmente:
 
@@ -38,14 +38,20 @@ La ejecución CI #49005897075, sobre el commit `19891560e0c2f5b5e26750c332b1fd48
 - Se añadieron fichas de documentación primaria para PostgreSQL (aislamiento, particiones y tipos de datos) y Redgate Flyway.
 - Las ocho notas tienen `estado: validated` y `revisado: 2026-12-12`.
 
-### Bloque 6 — Verificación, pruebas y calidad (10 notas)
+### Bloque 6 — Verificación, pruebas y calidad (10 notas) — VALIDADO
 
-- Se corrigió la presentación de verificación y validación como fases necesariamente secuenciales.
-- Se matizaron las definiciones de pruebas unitarias, integración y extremo a extremo.
-- Se añadieron referencias específicas para dobles de prueba.
-- Se reforzaron los límites de cobertura y métricas.
-- Se corrigió el uso de 400 líneas como umbral universal de revisión de código: se trata de una heurística.
-- Se sustituyeron afirmaciones de garantía por objetivos operativos y controles configurables en CI.
+- Se contrastó IEEE 1012-2024: cuatro niveles de integridad, asignados según criticidad y riesgo, con rigor de V&V proporcional.
+- Se contrastaron ISO/IEC 25010:2023 (nueve características de producto) e ISO/IEC 25019:2023 (beneficialness, freedom from risk y acceptability), incluidas sus subcaracterísticas.
+- Se corrigió la presentación de V&V como actividades que pueden solaparse, no como fases obligatoriamente secuenciales.
+- Se separaron niveles, tipos y enfoques de prueba; la prueba exploratoria quedó clasificada como enfoque.
+- Se revisaron ejemplos de Jest, integración con base de datos de prueba y Playwright; se corrigieron precisión numérica, fixtures y aserciones deterministas.
+- Se revisaron dobles de prueba, contratos, testability y límites del mocking.
+- Se matizó la interpretación de cobertura, densidad de defectos, KLOC y MTTR; las métricas no se tratan como objetivos de rendimiento individual.
+- Se añadieron límites para pruebas de estrés en producción y se aclaró que variables de entorno no sustituyen un gestor de secretos.
+- Se corrigieron las pautas de integración continua para comprobar componentes reales dentro del límite de integración y evitar omitir controles críticos por reducir tiempos.
+- Se corrigió la referencia de Curtis et al.: el artículo sobre complejidad psicológica de mantenimiento es de 1979, no de 1988.
+- Las diez notas tienen `estado: validated` y `revisado: 2026-12-12`.
+- CI #49006534563 pasó sobre el commit `8cdc628260ddc4b5cf4f025b034ef80ce7d55cde`.
 
 ### Bloque 7 — Seguridad, privacidad y confianza (8 notas)
 
@@ -122,7 +128,7 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 ## 6. Pendiente antes de integrar
 
-- Completar la revisión semántica y editorial independiente de las 50 notas de los bloques 6-11. El bloque 5 (8/8) ya está validado; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
+- Completar la revisión semántica y editorial independiente de las 40 notas de los bloques 7-11. Los bloques 5 y 6 (18/18) ya están validados; los otros bloques han pasado una primera lectura, pero requieren contraste afirmación-fuente, revisión final de ejemplos/diagramas y decisión editorial individual. El seguimiento está en [revision-editorial-pendiente.md](revision-editorial-pendiente.md).
 - Tratar `../audit-2026-12-12/issues-inventory.json` como inventario histórico de la auditoría inicial, no como backlog vigente: contiene diagnósticos ya corregidos y al menos un falso positivo de vocabulario (Caché, cuyo valor actual y correctivo coincidían). El checklist editorial y las comprobaciones actuales son las referencias activas.
 - Crear la rama de integración desde el `main` actualizado, copiar solo los 68 archivos modificados y los 9 nuevos, y verificar que el diff resultante coincide exactamente con esos cambios.
 - Repetir CI sobre el commit reconciliado y revisar el diff completo antes de fusionar.
@@ -131,6 +137,6 @@ La rama también incorpora cambios en mapas, README, plan de trabajo, fichas de 
 
 **Controles automatizados superados en CI #49005897075:** estructura, frontmatter YAML, detección de claves duplicadas, resolución de 498 referencias bibliográficas, consistencia automatizada del repositorio y auditoría estructural básica. Esto no equivale a aprobación editorial.
 
-**Pendiente:** validar las 50 notas de los bloques 6-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
+**Pendiente:** validar las 40 notas de los bloques 7-11, reconciliar la evidencia histórica de las ejecuciones del orquestador e integrar finalmente con `main` después de repetir CI sobre el commit reconciliado.
 
 El bloque 5 está cerrado; las notas de los bloques 6-11 mantienen `draft`. No se declara completo ningún otro bloque por el mero hecho de que todos sus archivos existan o de que la CI estructural pase.
