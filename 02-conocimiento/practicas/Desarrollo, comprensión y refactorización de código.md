@@ -6,7 +6,7 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC 14764 - Ingenieria de software - Mantenimiento de software]]"
-  - "[[ISO-IEC 25010 - Calidad de sistemas y software]]"
+  - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[Cunningham - The WyCash Portfolio Management System (1992)]]"
   - "[[Avgeriou et al. - Managing Technical Debt (2016)]]"
   - "[[McCabe 1976 - A Complexity Measure]]"
@@ -23,7 +23,7 @@ fuentes:
 
 Escribir, explicar, documentar, probar y reestructurar código fuente aplicando IA (modelos de lenguaje grande, agentes y generación asistida): generación de código a partir de requisitos o pruebas, explicación de código existente, generación de documentación y pruebas, y refactorización asistida (extraer método, renombrar, sustituir condicionales, eliminar duplicación, etc.).
 
-El desarrollo, comprensión y refactorización de código asistidos por IA son importantes porque el código es el artefacto central del software y la mayor parte del coste de vida de un sistema está en su mantenimiento y evolución. La IA acelera la escritura de código rutinario, la comprensión de bases de código heredadas y la aplicación segura de refactorizaciones, pero no elimina la necesidad de revisión humana, pruebas y control de calidad.
+El desarrollo, comprensión y refactorización de código asistidos por IA pueden apoyar tareas rutinarias y la comprensión de bases heredadas. El mantenimiento y la evolución pueden representar una parte importante del coste del ciclo de vida, aunque su proporción varía según el sistema. La IA no elimina la necesidad de revisión, pruebas y control de calidad.
 
 ## Cuándo aplicarla
 
@@ -36,25 +36,25 @@ Aplicar esta práctica cuando:
 - Haya que detectar code smells y complejidad excesiva (funciones largas, duplicación, alta complejidad ciclomática).
 - Sea necesario migrar código entre lenguajes o versiones.
 
-No aplicar esta práctica sin revisión humana, sin pruebas que respalden los cambios, ni para enviar código propietario, secretos, credenciales o datos sensibles a modelos públicos sin anonimización y revisión legal.
+No integrar código generado sin revisión y validación proporcionales al riesgo. Antes de enviar código propietario, secretos o datos sensibles a un proveedor externo, evaluar contrato, finalidad, base jurídica, retención, región y controles; minimizar o anonimizar datos cuando sea viable. La seudonimización no equivale a anonimización.
 
 ## Cómo aplicarla
 
 ### Principios clave
 
 1. **El desarrollador mantiene la autoridad (human-in-the-loop):** la IA genera código; el desarrollador lo revisa, lo entiende, lo prueba y lo aprueba. El código generado por IA requiere revisión humana, comprensión suficiente y validación mediante pruebas y análisis adecuados al riesgo. El desarrollador sigue siendo responsable del comportamiento y la calidad del código.
-2. **El código generado por IA debe tener pruebas:** cualquier código producido o modificado por IA debe ir acompañado de pruebas que verifiquen su comportamiento. Antes de una refactorización asistida por IA, conviene disponer de pruebas de caracterización o una estrategia alternativa de validación que permita detectar cambios de comportamiento.
+2. **Validar los cambios con evidencia adecuada:** los cambios que alteren comportamiento deben contar con pruebas relevantes; para refactorizaciones, utilizar pruebas de caracterización u otra estrategia que ayude a detectar cambios no deseados. La suite no demuestra por sí sola equivalencia completa.
 3. **Comprender antes de modificar:** no se debe ejecutar ni comprometer código generado por IA que el desarrollador no entienda. Si la IA explica un fragmento de forma incorrecta o incompleta, se debe investigar hasta comprenderlo antes de usarlo.
 4. **Refactorizar en pequeños pasos con protección:** la refactorización asistida por IA debe hacerse en cambios pequeños y aislados, cada uno con tests que pasen antes y después. Evitar "big bangs" de refactorización generados por IA que toquen muchas zonas a la vez.
-5. **Privacidad y propiedad intelectual:** no enviar código propietario, secretos, credenciales o datos sensibles a modelos públicos sin anonimización y revisión legal. Preferir despliegues privados o modelos con garantías de no-retención cuando el código es sensible o está bajo restricciones de licencia.
+5. **Privacidad y propiedad intelectual:** minimizar el contexto enviado a herramientas externas y aplicar controles contractuales, de acceso, retención y región. Preferir entornos aprobados para código sensible; una política de no-retención no sustituye la evaluación legal y de seguridad.
 
 ### Pasos de aplicación (ejemplo: módulo de facturación heredado)
 
 1. **Comprensión del código:** pedir a la IA que explique una función (por ejemplo, `calcularTotalConDescuento`), sus entradas, salidas y reglas de negocio implícitas.
 2. **Detección de problemas:** pedir a la IA que señale funciones largas, duplicación, nombres confusos y alta complejidad ciclomática.
-3. **Extracción de pruebas:** antes de tocar nada, pedir a la IA que genere pruebas unitarias que cubran el comportamiento actual (casos normales, casos límite, errores).
+3. **Extracción de pruebas:** antes de modificar, pedir a la IA propuestas de pruebas para casos normales, límites y errores; revisar las expectativas con requisitos, comportamiento observado y fuentes independientes.
 4. **Refactorización asistida:** pedir a la IA que extraiga métodos, renombre variables y sustituya condicionales por polimorfismo (si aplica), un cambio a la vez.
-5. **Verificación:** ejecutar las pruebas generadas antes y después de cada cambio para confirmar que el comportamiento se preserva.
+5. **Verificación:** ejecutar pruebas relevantes antes y después de cada cambio. Sus resultados aportan evidencia sobre el comportamiento, pero no prueban por sí solos que todos los efectos externos se preserven.
 6. **Agregar nueva funcionalidad:** una vez el código es comprensible y tiene pruebas, agregar la nueva funcionalidad con su prueba correspondiente (por ejemplo, un nuevo tipo de impuesto).
 7. **Revisión humana:** el desarrollador revisa el código refactorizado, confirma que lo entiende y aprueba el cambio.
 
@@ -64,7 +64,7 @@ No aplicar esta práctica sin revisión humana, sin pruebas que respalden los ca
 - Generar pruebas antes del código (TDD asistido): usar la IA para escribir pruebas a partir de criterios de aceptación, luego generar código que las pase.
 - Revisar seguridad: el código de IA puede introducir vulnerabilidades (inyección, credenciales hardcodeadas, validaciones faltantes); revisar con criterios de seguridad y controles proporcionales al impacto del cambio.
 - Evitar dependencias innecesarias: la IA puede sugerir librerías para problemas sencillos; evaluar si realmente se necesitan.
-- Versionar cambios de IA: conservar el prompt y la salida para auditoría y reproducibilidad.
+- Trazabilidad: registrar cambios, revisiones y versiones de herramientas cuando sea útil; no conservar indiscriminadamente prompts o salidas que puedan contener secretos, datos personales o código confidencial.
 
 ### Formato de salida recomendado de la IA (refactorización)
 
@@ -73,9 +73,9 @@ Refactorización sugerida: Extraer método
 Código original: calcularTotalConDescuento() (ver líneas 93-103)
 Cambio propuesto: extraer calcularSubtotalConDescuento(cantidad, precio, clienteTipo)
 Motivo: reducir complejidad, eliminar duplicación, mejorar nombre e intención
-Comportamiento externo: se preserva (mismo resultado para mismos inputs)
+Comportamiento externo: hipótesis de preservación pendiente de comprobar
 Pruebas necesarias: test_calcularSubtotalConDescuento, test_calcularTotalConDescuento
-Riesgo: bajo (cambio localizado, sin efectos secundarios)
+Riesgo: estimación inicial del modelo, no validada; el equipo debe evaluar alcance, dependencias y efectos secundarios.
 Validación: ejecutar suite de pruebas antes y después
 ```
 
