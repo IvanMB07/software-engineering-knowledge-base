@@ -30,6 +30,11 @@ Se ha realizado una primera lectura de contenido de las 58 notas de los bloques 
 - **Pruebas E2E:** se corrigió el ejemplo Playwright para utilizar `expect(locator)` y la API de locators.
 - **Dobles de prueba:** se corrigieron el mock de Jest y el ejemplo de adaptador de pagos, evitando presentar una llamada antigua de Stripe como patrón actual.
 - **Revisión de código e integración continua:** se retiró el umbral universal de 400 líneas y se ajustaron los criterios de CI a la estrategia de ramas y a políticas de checks explícitas.
+- **Seguridad y privacidad:** se corrigió la expansión de PASTA, se separaron los factores de autenticación, se matizó el uso de SMS/PSTN, se precisó la gestión de secretos y Kubernetes Secrets, y se distinguieron allowlists, denylists y codificación de salida. Se corrigieron obligaciones RGPD, pseudonimización y referencias SLSA/SSDF.
+- **Entrega y operación:** se actualizaron las cinco métricas DORA, se matizaron RTO/RPO, disponibilidad, failover y reintentos, se corrigieron ejemplos de CI/CD y Docker y se aclaró el modelo de responsabilidad compartida cloud.
+- **Procesos y equipos:** se corrigieron las accountabilities de Scrum, el alcance del Sprint Backlog, el uso de velocity, la fórmula WSJF, RACI, el modelo de Tuckman y las referencias PMBOK/ISO.
+- **Tecnologías y herramientas:** se retiró HTML de la lista de lenguajes de programación, se precisaron los límites de observabilidad y cardinalidad, y se actualizaron nombres de herramientas y ejemplos de pipeline.
+- **IA aplicada:** se actualizaron estándares de requisitos y calidad, se añadieron controles de privacidad y procedencia, se aclaró que la confianza declarada por un modelo no está calibrada y se reforzó la revisión de pruebas, código, documentación y decisiones asistidas por IA.
 
 ### Pendiente para las 58 notas leídas
 
