@@ -10,17 +10,17 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 
 ## Índice de bloques
 
-1. [[#1. Fundamentos de Ingeniería del Software]] — Fundamentos de Ingeniería del Software
-2. [[#2. Problemas, requisitos y producto]] — Problemas, requisitos y producto
-3. [[#3. Diseño y construcción de software]] — Diseño y construcción de software
-4. [[#4. Arquitectura de software]] — Arquitectura de software
-5. [[#5. Datos y persistencia]] — Datos y persistencia
-6. [[#6. Verificación, pruebas y calidad]] — Verificación, pruebas y calidad
-7. [[#7. Seguridad, privacidad y confianza]] — Seguridad, privacidad y confianza
-8. [[#8. Entrega, operación y evolución]] — Entrega, operación y evolución
-9. [[#9. Procesos, equipo y gestión]] — Procesos, equipo y gestión
-10. [[#10. Tecnologías y herramientas]] — Tecnologías y herramientas
-11. [[#11. IA aplicada a la Ingeniería del Software]] — IA aplicada a la Ingeniería del Software (área transversal)
+1. [[#1. Fundamentos de Ingeniería del Software]] 
+2. [[#2. Problemas, requisitos y producto]] 
+3. [[#3. Diseño y construcción de software]] 
+4. [[#4. Arquitectura de software]] 
+5. [[#5. Datos y persistencia]]
+6. [[#6. Verificación, pruebas y calidad]] 
+7. [[#7. Seguridad, privacidad y confianza]] 
+8. [[#8. Entrega, operación y evolución]]
+9. [[#9. Procesos, equipo y gestión]]
+10. [[#10. Tecnologías y herramientas]]
+11. [[#11. IA aplicada a la Ingeniería del Software]] 
 
 ---
 
