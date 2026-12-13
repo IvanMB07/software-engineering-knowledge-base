@@ -367,7 +367,6 @@ El diseño orientado a objetos **no es "usar clases"**, sino una **disciplina de
 - [[Cohesión y acoplamiento]]
 - [[Patrones de diseño]]
 - [[Principios de diseño]]
-- *Domain-Driven Design (DDD)* (pendiente en MOC Diseño y Construcción)
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Sistemas, componentes e interfaces]]
 - [[Complejidad y gestión de la complejidad]]

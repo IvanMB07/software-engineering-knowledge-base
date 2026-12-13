@@ -163,7 +163,6 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 - [[Decisiones arquitectónicas y ADR]]
 - [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
-
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
 - [[Ciclo de vida y proceso de desarrollo]]

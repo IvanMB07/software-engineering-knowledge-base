@@ -98,10 +98,10 @@ Opcional: añadir un diagrama del flujo commit/rollback, una tabla de fenómenos
 
 ## Enlaces
 
-- [[Estado y concurrencia]] — concurrencia, sincronización, bloqueos y race conditions; la base sobre la que se implementa el aislamiento.
-- [[Bases de datos relacionales y no relacionales]] — algunas bases NoSQL implementan transacciones ACID con alcances y límites propios; no debe asumirse que ACID sea exclusivo de los motores relacionales ni que todos los productos NoSQL ofrezcan las mismas garantías.
-- [[Índices y consultas]] (datos-004) — nota futura; las transacciones afectan a lecturas y planes de ejecución (aislamiento de lecturas).
-- [[Replicación y particionamiento]] (datos-007) — nota futura; consistencia entre réplicas (síncrona vs asíncrona).
-- [[Manejo de errores]] — transacciones fallidas, rollback, reintentos y compensaciones como manejo de errores de persistencia.
-- [[Atributos de calidad y trade-offs]] — consistencia, disponibilidad y rendimiento como atributos en tensión.
-- [[01-mapas/MOC - Datos y Persistencia]] — mapa padre del bloque.
+- [[Estado y concurrencia]] 
+- [[Bases de datos relacionales y no relacionales]] 
+- [[Índices y consultas]] 
+- [[Replicación y particionamiento]] 
+- [[Manejo de errores]] 
+- [[Atributos de calidad y trade-offs]] 
+- [[01-mapas/MOC - Datos y Persistencia]] 
