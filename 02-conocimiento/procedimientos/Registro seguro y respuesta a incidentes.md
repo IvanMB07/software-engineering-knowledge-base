@@ -365,3 +365,4 @@ Para una plataforma SaaS empresarial:
 - [[MOC - Seguridad]]
 - [[MOC - Operaciones y DevOps]]
 - [[GDPR - Reglamento General de Protección de Datos]]
+- [[CIS Critical Security Controls]]
