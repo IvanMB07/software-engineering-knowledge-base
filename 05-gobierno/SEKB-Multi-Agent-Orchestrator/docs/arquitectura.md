@@ -3,7 +3,7 @@ tipo: architecture
 ambitos: [arquitectura, ia, gestion]
 estado: draft
 fuentes:
-  - "[[OpenCode Documentation]]"
+  - "[OpenCode Documentation](https://opencode.ai/docs/)"
 ---
 
 # Arquitectura del SEKB Multi-Agent Orchestrator
