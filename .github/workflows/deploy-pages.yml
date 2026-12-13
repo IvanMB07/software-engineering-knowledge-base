@@ -1,17 +1,14 @@
 name: Deploy SEKB to GitHub Pages
 
 on:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
     paths:
-      - '00-inicio/**'
-      - '01-mapas/**'
-      - '02-conocimiento/**'
-      - '03-fuentes/**'
-      - '05-gobierno/**'
-      - '06-ia/**'
-      - '07-auditoria/**'
+      - '**/*.md'
       - 'frontend/**'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
@@ -60,6 +57,7 @@ jobs:
           path: docs
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
