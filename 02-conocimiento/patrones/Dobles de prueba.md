@@ -216,3 +216,4 @@ class PagoServiceFake implements IPagoService {
 - [[Verificación y validación]]
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Manejo de errores]]
+- [[Herramientas de testing, observabilidad y seguridad]] — frameworks de mocks y stubs que los implementan.

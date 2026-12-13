@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion"]
+ambitos: [gestion]
 estado: draft
 fuentes:
   - "[[Actionable Agile Metrics - Daniel Vacanti]]"
@@ -90,3 +90,5 @@ Contexto: equipo de producto con tablero Kanban (Backlog → Análisis → Desar
 - [[Revisiones y retrospectivas]]
 - [[Observabilidad logs, métricas y trazas]]
 - [[Cobertura y límites de las métricas]]
+- [[Ágil Scrum Kanban y cuándo aplican]] — marcos que usan métricas de flujo para gestionar el trabajo.
+- [[DORA Four Key Metrics]] — fuente de referencia para métricas de resultado en entrega de software.

@@ -1,6 +1,6 @@
 ---
 tipo: configuration
-ambitos: ["herramientas", "calidad"]
+ambitos: [herramientas, calidad]
 estado: draft
 fuentes:
   - "[[12-Factor App]]"
@@ -156,3 +156,5 @@ FEATURE_NEW_CHECKOUT=false
 - [[MOC - Operaciones y DevOps]]
 - [[Gestión de secretos]]
 - [[Contenedores e infraestructura como código]]
+- [[Build, integración y despliegue continuos]] — el pipeline promueve el mismo artefacto entre entornos variando solo la configuración.
+- [[Gestión de cambios y releases]] — los cambios de configuración deben seguir el mismo control de cambios que el código.

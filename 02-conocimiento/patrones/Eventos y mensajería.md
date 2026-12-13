@@ -105,3 +105,5 @@ El evento debe incluir un identificador estable, fecha, versión de esquema y da
 - [[API y contratos]]
 - [[Manejo de errores]]
 - [[Estado y concurrencia]]
+- [[Transacciones y consistencia]] — mantener coherentes la base de datos y los eventos requiere patrones específicos.
+- [[Observabilidad logs, métricas y trazas]] — el seguimiento de mensajes y colas depende de la telemetría.

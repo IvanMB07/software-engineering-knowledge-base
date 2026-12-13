@@ -56,7 +56,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 - **Spike:** *time-box* de investigación ante incertidumbre técnica alta antes de estimar.
 - **Planificación de sprint:** selecciona trabajo según el Sprint Goal, la capacidad real, la disponibilidad y el historial de entrega del equipo. La velocidad se expresa por sprint y no debe multiplicarse linealmente por días disponibles sin un modelo validado.
 - **Planificación de releases:** define alcance y fecha con margen; comunica alcance variable, fecha fija o viceversa.
-- **PI Planning (SAFe):** alinea múltiples equipos en un *Program Increment* de 8-12 semanas ([[SAFe - Scaled Agile Framework]]).
+- **PI Planning (SAFe):** alinea múltiples equipos en un *Program Increment* de 8-12 semanas (SAFe, *Scaled Agile Framework*).
 
 ### Mejores prácticas de priorización
 
@@ -69,7 +69,7 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 ### Mejores prácticas de colaboración
 
 1. **Equipo multifuncional y con autonomía suficiente:** reúne las habilidades necesarias para entregar valor y gestiona explícitamente las dependencias externas que no pueda absorber.
-2. **Seguridad psicológica:** los miembros expresan dudas, errores y desacuerdos sin miedo ([[Google - Proyecto Aristóteles / seguridad psicológica]], [[Edmondson - Teaming (1999/2012)]]).
+2. **Seguridad psicológica:** los miembros expresan dudas, errores y desacuerdos sin miedo (Google, *Proyecto Aristóteles*; Edmondson, *Teaming*).
 3. **Team charter / acuerdos de trabajo:** reglas explícitas (horas core, canales, definición de *done*, resolución de conflictos, toma de decisiones).
 4. **Etapas de equipo (Tuckman):** forming, storming, norming, performing y adjourning; utilizar el modelo como heurística, no como secuencia universal o lineal ([[Tuckman 1965 - Developmental Sequence in Small Groups]])..
 5. **Pair / mob programming:** dos o más personas en el mismo código para difundir conocimiento y mejorar calidad.
@@ -125,3 +125,5 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 - [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
+- [[Estimación planificación y priorización]] — versión de la estimación y priorización sin apoyo de IA.
+- [[Ágil Scrum Kanban y cuándo aplican]] — marcos ágiles que organizan la planificación y la colaboración.

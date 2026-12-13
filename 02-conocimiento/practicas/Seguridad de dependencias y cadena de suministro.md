@@ -228,3 +228,5 @@ jobs:
 - [[MOC - Seguridad]]
 - [[MOC - Operaciones y DevOps]]
 - [[Integración continua y calidad automatizada]]
+- [[Sistemas de build y CI-CD]] — el pipeline ejecuta los análisis de dependencias.
+- [[Herramientas de testing, observabilidad y seguridad]] — herramientas SCA que detectan vulnerabilidades en dependencias.

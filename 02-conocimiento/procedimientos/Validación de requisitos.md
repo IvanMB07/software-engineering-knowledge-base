@@ -138,3 +138,5 @@ La idea central es que **validar temprano y continuamente** (shift-left validati
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[Gestión de riesgos]]
+- [[Verificación y validación]] — concepto general del que la validación de requisitos es una aplicación temprana.
+- [[Requisitos funcionales y no funcionales]] — son los elementos que se validan.

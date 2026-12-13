@@ -143,3 +143,8 @@ Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders di
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[Ciclo de desarrollo y modelos de proceso]]
+- [[Métricas de flujo y resultados]] — medir el flujo es la base de la previsibilidad en Kanban.
+- [[Revisiones y retrospectivas]] — inspección y adaptación comunes a Scrum y Kanban.
+- [[Trabajo en equipo y colaboración]] — los marcos ágiles dependen de equipos con responsabilidades compartidas.
+- [[Estimación planificación y priorización]] — planificación y priorización del backlog en la práctica.
+- [[Historias de usuario y casos de uso]] — formato habitual de trabajo en el backlog ágil.

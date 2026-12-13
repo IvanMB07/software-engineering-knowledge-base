@@ -184,3 +184,4 @@ path "secrets/payment-gateway/*" {
 - [[Entornos y configuración]]
 - [[MOC - Seguridad]]
 - [[MOC - Operaciones y DevOps]]
+- [[Registro seguro y respuesta a incidentes]] — los secretos no deben aparecer en registros.

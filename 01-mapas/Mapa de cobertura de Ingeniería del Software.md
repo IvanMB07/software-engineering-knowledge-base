@@ -173,8 +173,8 @@ Referencia cruzada de áreas, subtemas y tipos de nota esperados. Basado en SWEB
 | Subtema | Tipo sugerido | Estado | Nota |
 |---------|---------------|--------|------|
 | Ciclo de desarrollo y modelos de proceso | methodology | ✅ | [[Ciclo de desarrollo y modelos de proceso]] |
-| Ágil, Scrum, Kanban y cuándo aplican | methodology | ✅ | [[Ágil, Scrum, Kanban y cuándo aplican]] |
-| Estimación, planificación y priorización | practice | ✅ | [[Estimación, planificación y priorización]] |
+| Ágil, Scrum, Kanban y cuándo aplican | methodology | ✅ | [[Ágil Scrum Kanban y cuándo aplican|Ágil, Scrum, Kanban y cuándo aplican]] |
+| Estimación, planificación y priorización | practice | ✅ | [[Estimación planificación y priorización|Estimación, planificación y priorización]] |
 | Trabajo en equipo y colaboración | practice | ✅ | [[Trabajo en equipo y colaboración]] |
 | Gestión de riesgos | practice | ✅ | [[Gestión de riesgos]] |
 | Documentación técnica | practice | ✅ | [[Documentación técnica]] |

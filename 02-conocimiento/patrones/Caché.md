@@ -60,3 +60,6 @@ Ejemplo de implementación
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[Transacciones y consistencia]] — invalidación y frescura: la caché introduce riesgo de inconsistencia.
+- [[Atributos de calidad y trade-offs]] — rendimiento frente a frescura y coste de operación.
+- [[Replicación y particionamiento]] — la caché es otra forma de copiar datos cerca de quien los consume.

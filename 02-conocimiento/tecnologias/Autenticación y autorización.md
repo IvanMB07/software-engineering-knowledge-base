@@ -6,7 +6,7 @@ fuentes:
   - "[[RFC 6749 - The OAuth 2.0 Framework]]"
   - "[[RFC 9700 - Best Current Practice for OAuth 2.0 Security]]"
   - "[[OWASP Authentication Cheat Sheet]]"
-  - "[[NIST SP 800-63B - Digital Identity Guidelines]]"
+  - "[[NIST SP 800-63B]]"
 ---
 
 # Autenticación y Autorización
@@ -157,3 +157,6 @@ Sistema de gestión de proyectos empresarial:
 - [[MOC - Seguridad]]
 - [[MOC - Herramientas y Tecnologías]]
 - [[NIST SP 800-63B]]
+- [[Seguridad y análisis de vulnerabilidades]] — el análisis de vulnerabilidades detecta fallos de autenticación y autorización.
+- [[Pruebas de rendimiento y seguridad]] — las pruebas de acceso verifican que los controles funcionan.
+- [[Microservicios]] — la identidad en sistemas distribuidos y servicios múltiples requiere un diseño específico.

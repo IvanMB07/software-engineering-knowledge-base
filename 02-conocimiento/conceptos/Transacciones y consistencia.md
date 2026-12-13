@@ -13,7 +13,7 @@ fuentes:
 
 # Transacciones y consistencia
 
-> Una transacción es una unidad de trabajo que agrupa operaciones de lectura y escritura sobre datos y garantiza que el sistema pase de un estado consistente a otro consistente, incluso si fallan operaciones intermedias. La consistencia es la propiedad de que los datos observables cumplen siempre las reglas de integridad definidas; en sistemas distribuidos aparece con modelos de consistencia (fuerte, secuencial, eventual) y el teorema CAP de Brewer.
+Una transacción es una unidad de trabajo que agrupa operaciones de lectura y escritura sobre datos y garantiza que el sistema pase de un estado consistente a otro consistente, incluso si fallan operaciones intermedias. La consistencia es la propiedad de que los datos observables cumplen siempre las reglas de integridad definidas; en sistemas distribuidos aparece con modelos de consistencia (fuerte, secuencial, eventual) y el teorema CAP de Brewer.
 
 ## Contexto
 
@@ -105,3 +105,5 @@ Opcional: añadir un diagrama del flujo commit/rollback, una tabla de fenómenos
 - [[Manejo de errores]] 
 - [[Atributos de calidad y trade-offs]] 
 - [[01-mapas/MOC - Datos y Persistencia]] 
+- [[Eventos y mensajería]] — los sistemas basados en eventos sustituyen transacciones globales por consistencia eventual.
+- [[Migraciones de esquema]] — los cambios de esquema deben poder ejecutarse de forma controlada y reversible.

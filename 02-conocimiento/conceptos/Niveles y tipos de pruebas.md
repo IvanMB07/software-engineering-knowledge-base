@@ -11,7 +11,7 @@ fuentes:
 
 # Niveles y tipos de pruebas
 
-> Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (unidad, integración, sistema, aceptación), mientras que los **tipos de pruebas** definen qué propiedad o característica se evalúa (funcional, no funcional, regresión, rendimiento, seguridad). Combinar niveles y tipos permite cubrir el sistema desde la unidad más pequeña hasta el flujo completo de usuario.
+Los **niveles de pruebas** definen el alcance y la granularidad de lo que se prueba (unidad, integración, sistema, aceptación), mientras que los **tipos de pruebas** definen qué propiedad o característica se evalúa (funcional, no funcional, regresión, rendimiento, seguridad). Combinar niveles y tipos permite cubrir el sistema desde la unidad más pequeña hasta el flujo completo de usuario.
 
 ## Contexto
 
@@ -145,3 +145,4 @@ flowchart TD
 - [[Cobertura y límites de las métricas]]
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Herramientas de testing, observabilidad y seguridad]] — catálogo de herramientas que ejecutan estos niveles y tipos.

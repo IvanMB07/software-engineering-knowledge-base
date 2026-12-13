@@ -6,7 +6,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[NIST SP 800-61 Rev. 3]]"
-  - "[[ISO/IEC 27035 - Information security incident management]]"
+  - "[[ISO-IEC 27035]]"
   - "[[Google SRE Book - Postmortem Culture]]"
   - "[[GDPR - Reglamento General de Protección de Datos]]"
 ---
@@ -201,3 +201,6 @@ Plataforma SaaS con incidente de salida:
 - [[MOC - Operaciones y DevOps]]
 - [[Fiabilidad, disponibilidad y recuperación]]
 - [[Gestión de cambios y releases]]
+- [[Registro seguro y respuesta a incidentes]] — procedimiento operativo de respuesta a incidentes.
+- [[Revisiones y retrospectivas]] — las revisiones posteriores a incidentes son una forma de aprendizaje.
+- [[Observabilidad logs, métricas y trazas]] — la telemetría es la fuente de evidencia para analizar un incidente.

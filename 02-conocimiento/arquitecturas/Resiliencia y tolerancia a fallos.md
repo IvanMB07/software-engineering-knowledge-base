@@ -110,3 +110,7 @@ La resiliencia no se demuestra únicamente con un diagrama o con la existencia d
 - [[Manejo de errores]]
 - [[Estado y concurrencia]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+- [[Registro seguro y respuesta a incidentes]] — detectar, responder y registrar fallos forma parte de la resiliencia operativa.
+- [[Observabilidad logs, métricas y trazas]] — permite saber que un mecanismo de resiliencia se ha activado y con qué efecto.
+- [[Pruebas de rendimiento y seguridad]] — las pruebas de carga y de fallo validan los requisitos de resiliencia.
+- [[Caché]] — es uno de los mecanismos para mantener servicio cuando el origen se degrada.

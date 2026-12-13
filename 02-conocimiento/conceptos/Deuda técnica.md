@@ -237,3 +237,6 @@ flowchart TD
 - [[Atributos de calidad y restricciones]]
 - [[Priorización y trazabilidad]]
 - [[Gestión de riesgos]]
+- [[Revisión de código]] — es el punto donde la deuda puede detectarse al introducirse.
+- [[Mantenimiento, modernización y evolución del software]] — la deuda acumulada se paga con prácticas de modernización.
+- [[Cobertura y límites de las métricas]] — las métricas ayudan a localizar deuda, pero no sustituyen el juicio técnico.

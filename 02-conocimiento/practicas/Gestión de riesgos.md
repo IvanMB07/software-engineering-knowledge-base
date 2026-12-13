@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion"]
+ambitos: [gestion]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
@@ -79,3 +79,5 @@ El registro se revisa en cada planificación de sprint. Tras el *spike* de cumpl
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Modelado de amenazas]] — los riesgos de seguridad se analizan con modelado de amenazas.
+- [[Ciclo de desarrollo y modelos de proceso]] — el riesgo condiciona la elección del modelo de proceso.

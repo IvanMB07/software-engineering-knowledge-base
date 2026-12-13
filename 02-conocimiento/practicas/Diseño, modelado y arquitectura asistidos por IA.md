@@ -5,7 +5,7 @@ estado: draft
 fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
-  - "[[ISO-IEC-IEEE 42010-2022 - Descripción de arquitectura]]"
+  - "[[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]"
   - "[[ISO-IEC 12207 - Ciclo de vida del software]]"
   - "[[ISO-IEC 25010-2023 - Modelo de calidad del producto]]"
   - "[[IEEE 1074 - Procesos de ciclo de vida del software]]"
@@ -106,3 +106,6 @@ Preguntas abiertas: ...
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Lehman 1985 - Laws of Software Evolution]]
 - [[Brooks 1986 - No Silver Bullet]]
+- [[Modelado y diseño de software]] — fundamentos del modelado que esta práctica asiste.
+- [[Decisiones arquitectónicas y ADR]] — las decisiones se registran como ADR.
+- [[Patrones de diseño]] — los patrones son una de las salidas de diseño que la IA propone.

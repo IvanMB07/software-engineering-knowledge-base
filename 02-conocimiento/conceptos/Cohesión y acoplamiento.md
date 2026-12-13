@@ -227,3 +227,5 @@ flowchart LR
 - [[Refactorización]]
 - [[Principios de diseño]]
 - [[Inmutabilidad]]
+- [[Diseño para la comprobabilidad]] — bajo acoplamiento facilita las pruebas aisladas.
+- [[Revisión de código]] — la revisión es un buen momento para detectar acoplamiento indebido.

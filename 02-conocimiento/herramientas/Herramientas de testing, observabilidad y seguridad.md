@@ -192,3 +192,7 @@ Los dashboards en **Grafana** muestran:
 - [[Sistemas de build y CI-CD]]
 - [[Herramientas de desarrollo]]
 - [[Observabilidad logs, métricas y trazas]]
+- [[Niveles y tipos de pruebas]] — las herramientas cubren niveles y tipos de prueba concretos.
+- [[Pruebas unitarias, integración y extremo a extremo]] — práctica que utiliza estas herramientas.
+- [[Seguridad y análisis de vulnerabilidades]] — las herramientas SAST, DAST y SCA sostienen ese análisis.
+- [[Seguridad de dependencias y cadena de suministro]] — las herramientas de análisis de dependencias, como SCA, forman parte de esa práctica.

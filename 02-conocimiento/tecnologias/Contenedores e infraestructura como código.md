@@ -162,3 +162,6 @@ Arquitectura de microservicios con contenedores e IaC:
 - [[Entornos y configuración]]
 - [[Build, integración y despliegue continuos]]
 - [[Observabilidad logs, métricas y trazas]]
+- [[Seguridad de dependencias y cadena de suministro]] — las imágenes base y sus paquetes son parte de la cadena de suministro.
+- [[Sistemas de build y CI-CD]] — las imágenes se construyen habitualmente en CI.
+- [[Fiabilidad, disponibilidad y recuperación]] — la orquestación y el reinicio automático sostienen la disponibilidad.

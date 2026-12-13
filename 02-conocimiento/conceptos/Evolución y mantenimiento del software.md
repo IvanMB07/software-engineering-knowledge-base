@@ -175,3 +175,6 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 - [[Validación de requisitos]]
 - [[Producto, alcance y valor]]
 - [[Priorización y trazabilidad]]
+- [[Migraciones de esquema]] — la evolución de los datos es una de las partes más arriesgadas del mantenimiento.
+- [[Gestión de cambios y releases]] — procedimiento para introducir cambios de forma controlada.
+- [[Mantenimiento, modernización y evolución del software]] — práctica operativa del mantenimiento y la modernización.

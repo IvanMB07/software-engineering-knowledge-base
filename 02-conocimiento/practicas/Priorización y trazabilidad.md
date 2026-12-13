@@ -163,3 +163,4 @@ flowchart TD
 - [[Cohn - User Stories Applied (2004)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Gestión de riesgos]]
+- [[Estimación planificación y priorización]] — la priorización se combina con la estimación para planificar.

@@ -63,3 +63,6 @@ Ambas se aplican especialmente en sistemas que manejan datos sensibles, tienen r
 - [[Integración continua y calidad automatizada]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[AWS Well-Architected - Reliability Pillar]]
+- [[Atributos de calidad y trade-offs]] — los requisitos de rendimiento y seguridad son atributos de calidad.
+- [[Caché]] — la caché es un mecanismo de rendimiento que estas pruebas deben medir.
+- [[Seguridad y análisis de vulnerabilidades]] — el análisis estático y de dependencias complementa estas pruebas dinámicas.

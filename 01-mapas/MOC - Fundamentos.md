@@ -22,6 +22,13 @@ Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
 - [[Límites, módulos y dependencias]] → desarrollo en [[MOC - Arquitectura]]
 - [[Modelado y diseño de software]] ✅
 
+## Relaciones con otros bloques
+
+- **Requisitos**: [[Problema, necesidad y oportunidad]], [[Stakeholders y usuarios]]. El punto de partida de cualquier producto.
+- **Arquitectura**: [[Qué es arquitectura y qué decisiones incluye]], [[Cohesión y acoplamiento]]. Los fundamentos sostienen las decisiones arquitectónicas.
+- **Gestión y procesos**: [[Ciclo de vida y proceso de desarrollo]], [[Deuda técnica]]. El ciclo de vida se organiza en modelos de proceso.
+- **Calidad**: [[Calidad del software]], [[Verificación y validación]]. Conceptos base de la evaluación.
+
 ## Véase también
 
 - [[Mapa de cobertura de Ingeniería del Software#1-fundamentos-de-ingeniería-del-software]]

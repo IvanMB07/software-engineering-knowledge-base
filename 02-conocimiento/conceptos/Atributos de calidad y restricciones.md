@@ -132,3 +132,4 @@ La arquitectura debe traducir esas necesidades en escenarios medibles: qué ocur
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
+- [[Pruebas de rendimiento y seguridad]] — procedimiento de verificación de requisitos no funcionales.

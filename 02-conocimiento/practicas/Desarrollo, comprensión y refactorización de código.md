@@ -101,3 +101,4 @@ Validación: ejecutar suite de pruebas antes y después
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 - [[Refactorización]]
 - [[Legibilidad y mantenibilidad del código]]
+- [[Revisión de código]] — la revisión valida el código producido o reestructurado.

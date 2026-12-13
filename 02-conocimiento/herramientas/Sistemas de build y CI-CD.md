@@ -174,3 +174,6 @@ Flujo típico:
 - [[Contenedores e infraestructura como código]]
 - [[Herramientas de desarrollo]]
 - [[Herramientas de testing, observabilidad y seguridad]]
+- [[Integración continua y calidad automatizada]] — procedimiento que el sistema de CI ejecuta.
+- [[Seguridad de dependencias y cadena de suministro]] — el pipeline es el lugar natural para analizar dependencias.
+- [[Estrategias de branching y revisión]] — los disparadores del CI dependen de la estrategia de ramas.

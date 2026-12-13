@@ -36,6 +36,6 @@ La guía describe recomendaciones de diseño y operación; no demuestra que micr
 ## Enlaces
 
 - [[Microservicios]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
-- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
-- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[Monolitos y sistemas distribuidos|Monolitos y sistemas distribuidos]]
+- [[Comunicación síncrona y asíncrona|Comunicación síncrona y asíncrona]]
+- [[Resiliencia y tolerancia a fallos|Resiliencia y tolerancia a fallos]]

@@ -104,3 +104,6 @@ La alternativa principal es no usar framework y desarrollar con bibliotecas simp
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Cohesión y acoplamiento]]
 - [[MOC - Herramientas y Tecnologías]]
+- [[Seguridad de dependencias y cadena de suministro]] — las dependencias de terceros introducen riesgo de vulnerabilidades.
+- [[Deuda técnica]] — las dependencias desactualizadas generan deuda técnica.
+- [[Evolución y mantenimiento del software]] — actualizar dependencias es una tarea recurrente de mantenimiento.

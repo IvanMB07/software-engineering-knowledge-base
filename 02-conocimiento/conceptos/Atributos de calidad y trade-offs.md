@@ -96,3 +96,5 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 - [[Resiliencia y tolerancia a fallos]]
 - [[Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+- [[Caché]] — ejemplo típico de compromiso entre rendimiento y frescura de los datos.
+- [[Pruebas de rendimiento y seguridad]] — verifican en la práctica los atributos de rendimiento y seguridad.

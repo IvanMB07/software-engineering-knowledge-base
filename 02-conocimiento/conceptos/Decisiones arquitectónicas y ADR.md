@@ -116,3 +116,5 @@ La norma [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]] trata requisi
 - [[Microservicios]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
 - [[Nygard - Documenting Architecture Decisions]]
+- [[Documentación técnica]] — el ADR es un artefacto de documentación con reglas de mantenimiento.
+- [[Diseño, modelado y arquitectura asistidos por IA]] — apoyo de IA para redactar y contrastar alternativas de decisión.

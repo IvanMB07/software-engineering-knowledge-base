@@ -105,3 +105,7 @@ Un monolito modular puede ser un punto de partida válido. La evolución hacia s
 - [[API y contratos]]
 - [[Cohesión y acoplamiento]]
 - [[Estado y concurrencia]]
+- [[Build, integración y despliegue continuos]] — cada servicio necesita un pipeline de entrega propio e independiente.
+- [[Contenedores e infraestructura como código]] — los contenedores son el vehículo habitual para desplegar servicios de forma independiente.
+- [[Autenticación y autorización]] — la comunicación entre servicios exige identidad y control de acceso propios.
+- [[Entornos y configuración]] — cada servicio gestiona su configuración por entorno sin recompilarse.

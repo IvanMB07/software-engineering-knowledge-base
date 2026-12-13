@@ -10,7 +10,7 @@ fuentes:
   - "[[NIST SP 800-61 Rev. 2]]"
   - "[[ISO-IEC 27035]]"
   - "[[GDPR - Reglamento General de Protección de Datos]]"
-  - "[[CIS Critical Security Controls - Control 17: Incident Response]]"
+  - "[[CIS Critical Security Controls]]"
 ---
 
 
@@ -366,3 +366,5 @@ Para una plataforma SaaS empresarial:
 - [[MOC - Operaciones y DevOps]]
 - [[GDPR - Reglamento General de Protección de Datos]]
 - [[CIS Critical Security Controls]]
+- [[Revisiones y retrospectivas]] — la revisión posterior a un incidente es parte de la respuesta.
+- [[Gestión de riesgos]] — un incidente es un riesgo materializado y se gestiona como tal.

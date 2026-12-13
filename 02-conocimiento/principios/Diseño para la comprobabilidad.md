@@ -47,3 +47,4 @@ Un diseño poco comprobable obliga a pruebas lentas, frágiles y costosas de man
 - [[Integración continua y calidad automatizada]]
 - [[MOC - Calidad y Testing]]
 - [[MOC - Diseño y Construcción]]
+- [[Arquitecturas en capas, hexagonal y limpia]] — la arquitectura decide dónde se sitúan las fronteras que permiten probar aisladamente.

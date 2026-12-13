@@ -120,3 +120,6 @@ La decisión debe apoyarse en escenarios de calidad, coste de cambio y complejid
 - [[Patrones de diseño]]
 - [[Manejo de errores]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
+- [[Dobles de prueba]] — en la arquitectura hexagonal los puertos permiten sustituir adaptadores reales por dobles en las pruebas.
+- [[Diseño para la comprobabilidad]] — separar capas y puertos es una forma concreta de hacer el sistema comprobable.
+- [[Pruebas unitarias, integración y extremo a extremo]] — el dominio se prueba sin infraestructura y las pruebas de integración se reservan a los adaptadores.

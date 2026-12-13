@@ -160,7 +160,7 @@ En lugar de que `PedidoService` sepa de todos los detalles del sistema, el patr�
 ## Mermaid
 
 ```mermaid
-graph TD
+flowchart TD
     subgraph SOLID[Principios SOLID]
         SRP[Single Responsibility Principle]
         OCP[Open/Closed Principle]
@@ -212,3 +212,5 @@ Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son
 - [[API y contratos]]
 - [[MOC - Diseño y Construcción]]
 - [[Manejo de errores]]
+- [[Diseño para la comprobabilidad]] — principio de diseño aplicado a la testabilidad.
+- [[Principios de seguridad]] — principios de diseño seguro complementarios a los de estructura.
