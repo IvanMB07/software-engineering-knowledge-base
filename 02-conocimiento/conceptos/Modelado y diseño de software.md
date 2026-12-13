@@ -218,10 +218,10 @@ El modelado y diseño no son ceremonias documentales: son **herramientas de pens
 - [[Sistemas, componentes e interfaces]]
 - [[Qué es arquitectura y qué decisiones incluye]]
 - [[Complejidad y gestión de la complejidad]]
-- *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
-- *Principios de diseño* (pendiente en MOC Diseño y Construcción)
+- [[Patrones de diseño]]
+- [[Principios de diseño]]
 - *Domain-Driven Design (DDD)* (pendiente en MOC Diseño y Construcción)
-- *Arquitecturas en capas, hexagonal y limpia* (pendiente en MOC Arquitectura)
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]

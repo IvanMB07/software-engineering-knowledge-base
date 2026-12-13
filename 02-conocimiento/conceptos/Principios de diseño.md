@@ -207,11 +207,10 @@ Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son
 
 ## Enlaces
 - [[Límites, módulos y dependencias]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Patrones de diseño]]
-- [[api-y-contratos|API y contratos]]
+- [[API y contratos]]
 - [[MOC - Diseño y Construcción]]
 - [[Manejo de errores]]

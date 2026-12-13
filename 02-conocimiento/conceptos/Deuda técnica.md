@@ -227,7 +227,7 @@ flowchart TD
 
 ## Enlaces
 - [[Decisiones arquitectónicas y ADR]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[Monolitos y sistemas distribuidos]]
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]

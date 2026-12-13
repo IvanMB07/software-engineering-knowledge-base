@@ -691,8 +691,7 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 ## Enlaces
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Comunicación síncrona y asíncrona]]
-- [[microservicios|Microservicios]]
-
+- [[Microservicios]]
 - [[Sistemas, componentes e interfaces]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
@@ -702,8 +701,7 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 - [[MOC - Seguridad]]
 - [[Patrones de diseño]]
 - [[Principios de diseño]]
-- *Decisiones arquitectónicas y ADR* (pendiente en MOC Arquitectura)
-- *Microservicios* (pendiente en MOC Arquitectura)
+- [[Decisiones arquitectónicas y ADR]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]

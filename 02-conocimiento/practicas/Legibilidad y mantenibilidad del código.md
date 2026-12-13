@@ -192,12 +192,12 @@ for (let index = 0; index < customerTransactions.length; index++) {
 
 ## Enlaces
 
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
+- [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Complejidad y gestión de la complejidad]]
-- [[manejo-de-errores|Manejo de errores]]
-- [[principios-de-diseno|Principios de diseño]]
+- [[Manejo de errores]]
+- [[Principios de diseño]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]

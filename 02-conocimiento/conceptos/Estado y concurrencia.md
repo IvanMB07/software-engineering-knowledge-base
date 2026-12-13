@@ -301,17 +301,17 @@ from(orderIds).pipe(
 
 ## Enlaces
 
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
+- [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Complejidad y gestión de la complejidad]]
 - [[Cohesión y acoplamiento]]
 - [[Patrones de diseño]]
 - [[Manejo de errores]]
-- [[principios-de-diseno|Principios de diseño]]
+- [[Principios de diseño]]
 - [[Atributos de calidad y restricciones]]
-- *Resiliencia y tolerancia a fallos* (pendiente en MOC Arquitectura)
-- *Comunicación síncrona y asíncrona* (pendiente en MOC Arquitectura)
-- *Eventos y mensajería* (pendiente en MOC Arquitectura)
+- [[Resiliencia y tolerancia a fallos]]
+- [[Comunicación síncrona y asíncrona]]
+- [[Eventos y mensajería]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Arquitectura]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
@@ -319,8 +319,3 @@ from(orderIds).pipe(
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Brooks 1986 - No Silver Bullet]]
-
-## Enlaces
-
-- [[Comunicación síncrona y asíncrona]]
-- [[Resiliencia y tolerancia a fallos]]

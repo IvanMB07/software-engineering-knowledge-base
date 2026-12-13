@@ -161,7 +161,7 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 
 ## Enlaces
 - [[Decisiones arquitectónicas y ADR]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
 
 - [[MOC - Fundamentos]]

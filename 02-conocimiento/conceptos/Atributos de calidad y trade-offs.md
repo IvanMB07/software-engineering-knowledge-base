@@ -70,12 +70,12 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 
 ## Cómo usar los atributos al diseñar
 
-1. Identifica stakeholders y sus concerns mediante [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]].
+1. Identifica stakeholders y sus concerns mediante [[Qué es arquitectura y qué decisiones incluye]].
 2. Recupera requisitos y restricciones desde [[Requisitos funcionales y no funcionales]] y [[Atributos de calidad y restricciones]].
 3. Prioriza escenarios por impacto, probabilidad y coste de incumplimiento.
 4. Compara alternativas y explicita sus consecuencias.
 5. Define medidas y mecanismos de verificación con las prácticas de calidad pertinentes.
-6. Registra decisiones significativas en [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]].
+6. Registra decisiones significativas en [[Decisiones arquitectónicas y ADR]].
 7. Revisa resultados con métricas y feedback real; los supuestos iniciales pueden cambiar.
 
 ## Límites y confusiones frecuentes
@@ -89,10 +89,10 @@ La arquitectura puede separar el camino de lectura del de confirmación, pero la
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
+- [[Qué es arquitectura y qué decisiones incluye]]
 - [[Atributos de calidad y restricciones]]
 - [[Requisitos funcionales y no funcionales]]
 - [[Límites, módulos y dependencias]]
-- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
-- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
+- [[Resiliencia y tolerancia a fallos]]
+- [[Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
