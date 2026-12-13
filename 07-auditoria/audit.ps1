@@ -9,7 +9,7 @@ $vaultFullPath = [System.IO.Path]::GetFullPath($VaultPath)
 $files = Get-ChildItem $vaultFullPath -Recurse -Filter *.md -File -Force |
     Where-Object {
         $relativePath = [System.IO.Path]::GetRelativePath($vaultFullPath, $_.FullName)
-        $isExcludedPath = $relativePath -match '(?i)(^|[\\/])(?:\.git|\.sekb-work|\.obsidian|\.github|node_modules)(?:[\\/]|$)'
+        $isExcludedPath = $relativePath -match '(?i)(^|[\\/])(?:\.git|\.sekb-work|\.obsidian|\.github|node_modules|frontend)(?:[\\/]|$)'
         $isVaultRootFile = $_.DirectoryName -eq $vaultFullPath
         $hasTypeMetadata = $false
         if ($isVaultRootFile) {
