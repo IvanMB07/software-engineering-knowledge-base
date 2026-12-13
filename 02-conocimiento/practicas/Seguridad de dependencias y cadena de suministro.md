@@ -216,3 +216,17 @@ jobs:
 - Uso amplio en la comunidad
 - Políticas de seguridad definidas
 - Respuesta a CVE y vulnerabilidades
+
+## Enlaces
+
+- [[Modelado de amenazas]]
+- [[Principios de seguridad]]
+- [[Validación de entradas]]
+- [[Gestión de secretos]]
+- [[Autenticación y autorización]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[MOC - Seguridad]]
+- [[MOC - Operaciones y DevOps]]
+- [[Integración continua y calidad automatizada]]
+- [[Sistemas de build y CI-CD]]
+- [[Herramientas de testing, observabilidad y seguridad]]

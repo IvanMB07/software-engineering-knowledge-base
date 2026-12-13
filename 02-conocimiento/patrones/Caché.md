@@ -60,3 +60,6 @@ Ejemplo de implementación
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Operaciones y DevOps]]
+- [[Transacciones y consistencia]]
+- [[Atributos de calidad y trade-offs]]
+- [[Replicación y particionamiento]]

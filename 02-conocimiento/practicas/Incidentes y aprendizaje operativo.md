@@ -6,7 +6,7 @@ ambitos:
 estado: draft
 fuentes:
   - "[[NIST SP 800-61 Rev. 3]]"
-  - "[[ISO/IEC 27035 - Information security incident management]]"
+  - "[[ISO-IEC 27035]]"
   - "[[Google SRE Book - Postmortem Culture]]"
   - "[[GDPR - Reglamento General de Protección de Datos]]"
 ---
@@ -199,6 +199,8 @@ Plataforma SaaS con incidente de salida:
 ## Enlaces
 
 - [[MOC - Operaciones y DevOps]]
-- [[Observabilidad: logs, métricas y trazas]]
 - [[Fiabilidad, disponibilidad y recuperación]]
 - [[Gestión de cambios y releases]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[Revisiones y retrospectivas]]
+- [[Observabilidad logs, métricas y trazas]]

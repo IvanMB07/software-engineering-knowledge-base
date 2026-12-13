@@ -23,6 +23,13 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 - [[Validación de requisitos]] ✅
 - [[Producto, alcance y valor]] ✅
 
+## Relaciones con otros bloques
+
+- **Gestión y procesos**: [[Estimación planificación y priorización]]. Planificar el alcance que los requisitos definen.
+- **Diseño y construcción**: [[Modelado y diseño de software]]. Los requisitos alimentan el diseño.
+- **Calidad**: [[Pruebas de rendimiento y seguridad]]. Verificación de requisitos no funcionales.
+- **Procedimientos**: [[Validación de requisitos]]. Comprobación de que lo especificado es lo necesario.
+
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#2. Problemas, requisitos y producto]]

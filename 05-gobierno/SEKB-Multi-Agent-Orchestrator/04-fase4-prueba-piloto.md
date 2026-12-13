@@ -229,7 +229,7 @@ while ($true) {
 - [x] Acoplamiento/cohesión definidos
 - [x] Principios: SRP, CCP, CRP
 - [x] Ejemplo: módulo pagos vs notificaciones
-- [x] Enlaces: [[Cohesión y acoplamiento]], [[patrones-de-diseno|Patrones de diseño]]
+- [x] Enlaces: [[Cohesión y acoplamiento]], [[Patrones de diseño|Patrones de diseño]]
 
 ## Integración SEKB
 - [x] 3 notas en `02-conocimiento/conceptos/`

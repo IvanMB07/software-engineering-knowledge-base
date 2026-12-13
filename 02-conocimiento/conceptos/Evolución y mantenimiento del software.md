@@ -161,9 +161,8 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 
 ## Enlaces
 - [[Decisiones arquitectónicas y ADR]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
-
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
 - [[Ciclo de vida y proceso de desarrollo]]
@@ -172,11 +171,10 @@ Manny Lehman observó empíricamente sistemas de tipo **E** (embebidos en organi
 - [[Complejidad y gestión de la complejidad]]
 - [[Deuda técnica]]
 - [[Refactorización]]
-- [[Arquitectura evolutiva y fitness functions]]
-- [[Estrategias de migración: Strangler Fig, Expand-Contract]]
-- [[Gestión de dependencias y obsolescencia]]
-- [[Métricas DORA y SPACE]]
-- [[Observabilidad: logs, métricas y trazas]]
+- [[Observabilidad logs, métricas y trazas]]
 - [[Validación de requisitos]]
 - [[Producto, alcance y valor]]
 - [[Priorización y trazabilidad]]
+- [[Migraciones de esquema]]
+- [[Gestión de cambios y releases]]
+- [[Mantenimiento, modernización y evolución del software]]

@@ -29,6 +29,12 @@ Mapa temático para notas enlazadas de Diseño y Construcción de Software.
 - [[Eventos y mensajería]]
 - [[Resiliencia y tolerancia a fallos]]
 
+## Relaciones con otros bloques
+
+- **Calidad y testing**: [[Diseño para la comprobabilidad]], [[Pruebas unitarias, integración y extremo a extremo]]. Diseñar para probar y probar lo construido.
+- **Gestión y procesos**: [[Refactorización]], [[Revisión de código]]. Mejora continua y control de la construcción.
+- **IA aplicada**: [[Desarrollo, comprensión y refactorización de código]]. Versión de la construcción con apoyo de IA.
+
 ## Véase también
 
 - [[Mapa de cobertura de Ingeniería del Software#3-diseño-y-construcción-de-software]]

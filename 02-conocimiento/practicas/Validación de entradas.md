@@ -237,3 +237,14 @@ const reservationSchema = {
 - Datos válidos → Procesados normalmente
 
 **Output sanitization**: Las specialRequests se HTML-encode antes de almacenar o mostrar para prevenir XSS.
+
+## Enlaces
+
+- [[Autenticación y autorización]]
+- [[Principios de seguridad]]
+- [[Modelado de amenazas]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[Manejo de errores]]
+- [[API y contratos]]
+- [[MOC - Seguridad]]
+- [[MOC - Calidad y Testing]]

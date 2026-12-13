@@ -21,6 +21,13 @@ Incluye bases de datos relacionales y no relacionales, transacciones, índices, 
 - [[Replicación y particionamiento]] ✅
 - [[Integridad, retención y ciclo de vida de datos]] ✅
 
+## Relaciones con otros bloques
+
+- **Arquitectura**: [[Replicación y particionamiento]], [[Monolitos y sistemas distribuidos]]. La distribución de datos condiciona la arquitectura.
+- **Operaciones**: [[Migraciones de esquema]]. La evolución del esquema se despliega junto con el software.
+- **Seguridad**: [[Privacidad y minimización de datos]], [[Integridad, retención y ciclo de vida de datos]]. Retención y borrado de datos personales.
+- **Rendimiento**: [[Caché]], [[Índices y consultas]]. Dos formas de mejorar el acceso a datos, con costes distintos.
+
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#5. Datos y persistencia]]

@@ -192,3 +192,7 @@ Los dashboards en **Grafana** muestran:
 - [[Sistemas de build y CI-CD]]
 - [[Herramientas de desarrollo]]
 - [[Observabilidad logs, métricas y trazas]]
+- [[Niveles y tipos de pruebas]]
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Seguridad y análisis de vulnerabilidades]]
+- [[Seguridad de dependencias y cadena de suministro]]

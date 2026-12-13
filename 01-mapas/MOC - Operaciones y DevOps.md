@@ -22,6 +22,13 @@ Incluye control de versiones, branching, integración y despliegue continuos, co
 - [[Gestión de cambios y releases]] ✅
 - [[Incidentes y aprendizaje operativo]] ✅
 
+## Relaciones con otros bloques
+
+- **Seguridad**: [[Gestión de secretos]], [[Registro seguro y respuesta a incidentes]]. Credenciales y respuesta operativa ante incidentes.
+- **Arquitectura**: [[Fiabilidad, disponibilidad y recuperación]], [[Resiliencia y tolerancia a fallos]]. Diseñar para operar.
+- **Calidad**: [[Integración continua y calidad automatizada]]. Automatización de comprobaciones en la entrega.
+- **Datos**: [[Migraciones de esquema]]. Cambios de base de datos en los despliegues.
+
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#8. Entrega, operación y evolución]]

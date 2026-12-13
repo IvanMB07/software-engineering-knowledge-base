@@ -10,7 +10,7 @@ fuentes:
   - "[[NIST SP 800-61 Rev. 2]]"
   - "[[ISO-IEC 27035]]"
   - "[[GDPR - Reglamento General de Protección de Datos]]"
-  - "[[CIS Critical Security Controls - Control 17: Incident Response]]"
+  - "[[CIS Critical Security Controls]]"
 ---
 
 
@@ -352,3 +352,19 @@ Para una plataforma SaaS empresarial:
 - [ ] Evidencia preservada durante todo el proceso
 - [ ] Post-mortem con acciones concretas
 - [ ] Actualización continua basada en lecciones aprendidas
+
+## Enlaces
+
+- [[Modelado de amenazas]]
+- [[Principios de seguridad]]
+- [[Gestión de secretos]]
+- [[Autenticación y autorización]]
+- [[Privacidad y minimización de datos]]
+- [[Observabilidad logs, métricas y trazas]]
+- [[Incidentes y aprendizaje operativo]]
+- [[MOC - Seguridad]]
+- [[MOC - Operaciones y DevOps]]
+- [[GDPR - Reglamento General de Protección de Datos]]
+- [[CIS Critical Security Controls]]
+- [[Revisiones y retrospectivas]]
+- [[Gestión de riesgos]]

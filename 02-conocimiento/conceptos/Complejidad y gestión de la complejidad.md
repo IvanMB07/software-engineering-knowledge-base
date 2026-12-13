@@ -248,6 +248,5 @@ flowchart LR
 - [[Refactorización]]
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Decisiones arquitectónicas y ADR]]
-- [[Métricas de calidad y DORA]]
 - [[Atributos de calidad y restricciones]]
 - [[Priorización y trazabilidad]]

@@ -157,3 +157,7 @@ Equipo de desarrollo de microservicios:
 - [[Control de versiones y colaboración]]
 - [[Estrategias de branching y revisión]]
 - [[Contenedores e infraestructura como código]]
+- [[Entornos y configuración]]
+- [[Sistemas de build y CI-CD]]
+- [[Gestión de secretos]]
+- [[Seguridad de dependencias y cadena de suministro]]

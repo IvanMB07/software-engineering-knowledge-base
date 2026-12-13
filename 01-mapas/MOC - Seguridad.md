@@ -21,6 +21,13 @@ Incluye modelado de amenazas, principios de seguridad, autenticación y autoriza
 - [[Privacidad y minimización de datos]] ✅
 - [[Registro seguro y respuesta a incidentes]] ✅
 
+## Relaciones con otros bloques
+
+- **Datos**: [[Privacidad y minimización de datos]], [[Integridad, retención y ciclo de vida de datos]]. Protección de la información.
+- **Operaciones**: [[Registro seguro y respuesta a incidentes]], [[Incidentes y aprendizaje operativo]]. Respuesta y aprendizaje.
+- **Tecnologías**: [[Autenticación y autorización]], [[Seguridad de dependencias y cadena de suministro]]. Controles concretos.
+- **Calidad**: [[Seguridad y análisis de vulnerabilidades]], [[Pruebas de rendimiento y seguridad]]. Verificación de la seguridad.
+
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#7. Seguridad, privacidad y confianza]]

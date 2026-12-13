@@ -21,6 +21,13 @@ Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
 - [[Revisión de código]] ✅
 - [[Integración continua y calidad automatizada]] ✅
 
+## Relaciones con otros bloques
+
+- **Diseño y construcción**: [[Diseño para la comprobabilidad]], [[Dobles de prueba]]. La comprobabilidad se diseña antes de probar.
+- **Arquitectura**: [[Atributos de calidad y trade-offs]]. Los atributos de calidad se verifican con pruebas no funcionales.
+- **Seguridad**: [[Seguridad y análisis de vulnerabilidades]], [[Pruebas de rendimiento y seguridad]]. El análisis de seguridad forma parte del aseguramiento de calidad.
+- **Operaciones**: [[Integración continua y calidad automatizada]]. La calidad se automatiza dentro del flujo de entrega.
+
 ## Véase también
 
 - [[Manejo de errores]] (relacionado desde Diseño y Construcción).

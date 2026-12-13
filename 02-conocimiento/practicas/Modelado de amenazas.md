@@ -55,3 +55,14 @@ El modelado de amenazas es un proceso estructurado para identificar y analizar a
 Para una aplicación web de comercio electrónico:
 - Amenazas identificadas: spoofing en autenticación, tampering en datos de pedidos, information disclosure en detalles de tarjetas
 - Mitigaciones: MFA, integridad/autenticidad de mensajes donde corresponda, cifrado en tránsito, límites de tasa y mínimo privilegio
+
+## Enlaces
+
+- [[Principios de seguridad]]
+- [[Autenticación y autorización]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[Validación de entradas]]
+- [[Gestión de secretos]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[MOC - Seguridad]]
+- [[Seguridad y análisis de vulnerabilidades]]

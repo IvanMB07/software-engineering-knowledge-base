@@ -102,3 +102,7 @@ No aplicar esta práctica sin revisión humana, ni confiar ciegamente en la IA p
 - [[ISO-IEC-IEEE 29148-2018]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Niveles y tipos de pruebas]]
+- [[Verificación y validación]]
+- [[Herramientas de testing, observabilidad y seguridad]]

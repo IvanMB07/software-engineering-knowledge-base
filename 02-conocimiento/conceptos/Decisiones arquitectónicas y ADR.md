@@ -108,11 +108,13 @@ La norma [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]] trata requisi
 ## Enlaces
 
 - [[MOC - Arquitectura]]
-- [[que-es-arquitectura-y-que-decisiones-incluye|Qué es arquitectura y qué decisiones incluye]]
-- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]]
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-- [[monolitos-y-sistemas-distribuidos|Monolitos y sistemas distribuidos]]
+- [[Qué es arquitectura y qué decisiones incluye]]
+- [[Atributos de calidad y trade-offs]]
+- [[Límites, módulos y dependencias]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
+- [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
 - [[ISO-IEC-IEEE 42010-2022 - Descripcion de arquitectura]]
 - [[Nygard - Documenting Architecture Decisions]]
+- [[Documentación técnica]]
+- [[Diseño, modelado y arquitectura asistidos por IA]]

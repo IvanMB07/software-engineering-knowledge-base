@@ -61,3 +61,6 @@ Recuperación ante errores
 - [[Modelado de datos]]
 - [[MOC - Datos y Persistencia]]
 - [[MOC - Operaciones y DevOps]]
+- [[Gestión de cambios y releases]]
+- [[Evolución y mantenimiento del software]]
+- [[Build, integración y despliegue continuos]]

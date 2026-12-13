@@ -6,7 +6,7 @@ fuentes:
   - "[[RFC 6749 - The OAuth 2.0 Framework]]"
   - "[[RFC 9700 - Best Current Practice for OAuth 2.0 Security]]"
   - "[[OWASP Authentication Cheat Sheet]]"
-  - "[[NIST SP 800-63B - Digital Identity Guidelines]]"
+  - "[[NIST SP 800-63B]]"
 ---
 
 # Autenticación y Autorización
@@ -145,3 +145,18 @@ Sistema de gestión de proyectos empresarial:
 **Control de acceso a recurso específico**:
 - Proyecto ID 42: Solo miembros del equipo y gerente pueden editar
 - Cualquier usuario autenticado puede ver resumen del proyecto
+
+## Enlaces
+
+- [[Principios de seguridad]]
+- [[Gestión de secretos]]
+- [[Modelado de amenazas]]
+- [[Validación de entradas]]
+- [[Privacidad y minimización de datos]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[MOC - Seguridad]]
+- [[MOC - Herramientas y Tecnologías]]
+- [[NIST SP 800-63B]]
+- [[Seguridad y análisis de vulnerabilidades]]
+- [[Pruebas de rendimiento y seguridad]]
+- [[Microservicios]]

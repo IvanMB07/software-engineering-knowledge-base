@@ -81,7 +81,4 @@ Un equipo de 6 desarrolladores + Product Owner + Scrum Master trabaja en sprints
 
 - [[MOC - Gestión y Procesos]]
 - [[Revisiones y retrospectivas]]
-- [[Ágil, Scrum, Kanban y cuándo aplican]]
-- [[Tuckman - etapas de desarrollo de equipos]]
-- [[Lencioni - Las cinco disfunciones de un equipo]]
 - [[Team Topologies - Skelton and Pais]]

@@ -237,3 +237,17 @@ Para una aplicación de redes sociales:
 - Política de privacidad clara en el onboarding
 - Configuración de privacidad accesible y comprensible
 - Actualizaciones notificadas cuando cambien prácticas de datos
+
+## Enlaces
+
+- [[Principios de seguridad]]
+- [[Autenticación y autorización]]
+- [[Gestión de secretos]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[Validación de entradas]]
+- [[Modelado de amenazas]]
+- [[Modelado de datos]]
+- [[MOC - Seguridad]]
+- [[MOC - Datos y Persistencia]]
+- [[MOC - Fundamentos]]
+- [[Integridad, retención y ciclo de vida de datos]]

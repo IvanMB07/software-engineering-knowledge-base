@@ -69,7 +69,7 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 
 - **Inventario y evaluación del legacy:** catálogo de sistemas, tecnologías, dependencias, críticos para el negocio, deuda técnica, vulnerabilidades y coste de mantenimiento.
 - **Estrategia de modernización por valor:** prioriza sistemas por riesgo de negocio, coste de mantenimiento y dificultad de cambio, no por antigüedad.
-- **Evolución incremental (*Strangler Fig*):** ir reemplazando funcionalidad del sistema monolítico poco a poco por nuevos servicios, manteniendo ambos en coexistencia mediante enrutamiento/facade ([[Martin Fowler - Strangler Fig Pattern]]).
+- **Evolución incremental (*Strangler Fig*):** ir reemplazando funcionalidad del sistema monolítico poco a poco por nuevos servicios, manteniendo ambos en coexistencia mediante enrutamiento/facade (Fowler, *Strangler Fig Application*).
 - **Pruebas de regresión antes y después:** aporta evidencia para detectar regresiones y comprobar que el comportamiento de negocio esperado se mantiene durante la migración.
 - **Despliegue paralelo y *canary* / *blue-green*:** valida el nuevo sistema con tráfico real reducido antes del corte total.
 - **Datos y migración:** plan de migración de datos, validación de integridad, retroceso (*rollback*) definido.
@@ -122,10 +122,13 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 - [[Qlty Software Documentation]]
 - [[SWE-agent - mini-SWE-agent]]
 - [[ISO-IEC-IEEE 14764-2022]]
-
 - [[ISO-IEC-IEEE 14764-2022]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
 - [[Lehman 1985 - Laws of Software Evolution]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
+- [[Evolución y mantenimiento del software]]
+- [[Migraciones de esquema]]
+- [[Gestión de cambios y releases]]
+- [[Deuda técnica]]

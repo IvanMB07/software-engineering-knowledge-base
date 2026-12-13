@@ -147,3 +147,4 @@ Cuando una unidad depende de servicios externos (base de datos, API de pago, cor
 - [[Integración continua y calidad automatizada]]
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Herramientas de testing, observabilidad y seguridad]]

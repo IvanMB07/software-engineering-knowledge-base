@@ -219,7 +219,7 @@ El ciclo de vida no es una gabardina que hay que ponerse tal cual; es un **esque
 
 - [[MOC - Fundamentos]]
 - [[Software e Ingeniería del Software]]
-- [[Metodologías ágiles vs predictivas]]
+- [[Ágil Scrum Kanban y cuándo aplican]]
 - [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Decisiones arquitectónicas y ADR]]
 - [[Verificación y validación]]
@@ -227,3 +227,5 @@ El ciclo de vida no es una gabardina que hay que ponerse tal cual; es un **esque
 - [[Problema, necesidad y oportunidad]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
 - [[Validación de requisitos]]
+- [[Ciclo de desarrollo y modelos de proceso]]
+- [[Gestión de cambios y releases]]

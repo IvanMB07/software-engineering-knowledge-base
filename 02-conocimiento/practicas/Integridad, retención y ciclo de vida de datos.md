@@ -56,3 +56,5 @@ Datos sin huérfanos ni inconsistencias referenciales; restricciones activas y v
 - [[Bases de datos relacionales y no relacionales]]
 - [[01-mapas/MOC - Seguridad]]
 - [[01-mapas/MOC - Datos y Persistencia]]
+- [[Migraciones de esquema]]
+- [[Privacidad y minimización de datos]]

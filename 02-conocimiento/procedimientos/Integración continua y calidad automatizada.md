@@ -94,3 +94,6 @@ Automatizar comprobaciones de calidad en los cambios de código para detectar de
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[AWS Well-Architected - Reliability Pillar]]
+- [[Sistemas de build y CI-CD]]
+- [[Herramientas de testing, observabilidad y seguridad]]
+- [[Estrategias de branching y revisión]]

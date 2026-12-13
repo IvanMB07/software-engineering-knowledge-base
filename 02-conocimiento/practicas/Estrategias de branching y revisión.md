@@ -108,3 +108,4 @@ Equipo de 6 desarrolladores con GitHub Flow:
 - [[Control de versiones y colaboración]]
 - [[Build, integración y despliegue continuos]]
 - [[Revisión de código]]
+- [[Sistemas de build y CI-CD]]

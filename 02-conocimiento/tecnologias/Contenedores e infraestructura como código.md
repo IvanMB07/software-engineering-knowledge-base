@@ -162,3 +162,6 @@ Arquitectura de microservicios con contenedores e IaC:
 - [[Entornos y configuración]]
 - [[Build, integración y despliegue continuos]]
 - [[Observabilidad logs, métricas y trazas]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[Sistemas de build y CI-CD]]
+- [[Fiabilidad, disponibilidad y recuperación]]

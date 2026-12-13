@@ -32,5 +32,5 @@ RFC 9110 sirve como referencia para APIs HTTP y comunicación request/response. 
 
 ## Enlaces
 
-- [[comunicacion-sincrona-y-asincrona|Comunicación síncrona y asíncrona]]
-- [[api-y-contratos|API y contratos]]
+- [[Comunicación síncrona y asíncrona|Comunicación síncrona y asíncrona]]
+- [[API y contratos|API y contratos]]

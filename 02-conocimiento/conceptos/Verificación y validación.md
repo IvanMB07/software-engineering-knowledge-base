@@ -9,7 +9,7 @@ fuentes:
 
 # Verificación y validación
 
-> La **verificación** responde "¿estamos construyendo el producto bien?" (conformidad con la especificación) y la **validación** responde "¿estamos construyendo el producto correcto?" (adecuación a las necesidades reales de los usuarios). Ambas son actividades complementarias a lo largo de todo el ciclo de vida del software.
+La **verificación** responde "¿estamos construyendo el producto bien?" (conformidad con la especificación) y la **validación** responde "¿estamos construyendo el producto correcto?" (adecuación a las necesidades reales de los usuarios). Ambas son actividades complementarias a lo largo de todo el ciclo de vida del software.
 
 ## Contexto
 
@@ -107,3 +107,6 @@ flowchart LR
 - [[Niveles y tipos de pruebas]]
 - [[Pruebas unitarias, integración y extremo a extremo]]
 - [[Integración continua y calidad automatizada]]
+- [[Validación de requisitos]]
+- [[Revisión de código]]
+- [[Testing, verificación y aseguramiento de calidad]]

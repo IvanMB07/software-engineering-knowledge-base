@@ -143,3 +143,8 @@ Lección: Scrum conviene cuando hay un objetivo por iteración y stakeholders di
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[Ciclo de desarrollo y modelos de proceso]]
+- [[Métricas de flujo y resultados]]
+- [[Revisiones y retrospectivas]]
+- [[Trabajo en equipo y colaboración]]
+- [[Estimación planificación y priorización]]
+- [[Historias de usuario y casos de uso]]

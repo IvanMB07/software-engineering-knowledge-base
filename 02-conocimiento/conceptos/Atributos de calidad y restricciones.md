@@ -100,7 +100,7 @@ Las decisiones pueden favorecer un atributo y afectar a otro:
 - Añadir abstracciones puede facilitar sustitución y pruebas, pero también aumentar complejidad.
 - Mantener una única unidad desplegable puede simplificar operación, aunque limita el escalado independiente.
 
-Estos conflictos no son inevitables ni tienen una solución universal. Deben evaluarse mediante escenarios, alternativas y consecuencias explícitas en [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]].
+Estos conflictos no son inevitables ni tienen una solución universal. Deben evaluarse mediante escenarios, alternativas y consecuencias explícitas en [[Atributos de calidad y trade-offs]].
 
 ## Ejemplo: plataforma de pagos
 
@@ -126,9 +126,10 @@ La arquitectura debe traducir esas necesidades en escenarios medibles: qué ocur
 - [[Stakeholders y usuarios]]
 - [[Cohesión y acoplamiento]]
 - [[Deuda técnica]]
-- [[atributos-de-calidad-y-trade-offs|Atributos de calidad y trade-offs]]
+- [[Atributos de calidad y trade-offs]]
 - [[Qué es arquitectura y qué decisiones incluye]]
-- [[decisiones-arquitectonicas-y-adr|Decisiones arquitectónicas y ADR]]
+- [[Decisiones arquitectónicas y ADR]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[IEEE 610.12-1990 - Glosario de terminología de Ingeniería del Software]]
+- [[Pruebas de rendimiento y seguridad]]

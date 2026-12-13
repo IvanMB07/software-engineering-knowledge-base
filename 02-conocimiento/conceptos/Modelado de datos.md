@@ -11,7 +11,7 @@ fuentes:
 
 # Modelado de datos
 
-> Actividad de análisis y diseño que define qué datos necesita un sistema, cómo se estructuran, cómo se relacionan y qué reglas les gobiernan, independiente de la tecnología de almacenamiento. Constituye el puente entre los requisitos funcionales y la capa de persistencia.
+Actividad de análisis y diseño que define qué datos necesita un sistema, cómo se estructuran, cómo se relacionan y qué reglas les gobiernan, independiente de la tecnología de almacenamiento. Constituye el puente entre los requisitos funcionales y la capa de persistencia.
 
 ## Contexto
 
@@ -101,3 +101,6 @@ No es diseño de consultas ni elección de SGBD. Modelar para una sola consulta 
 - [[Transacciones y consistencia]]
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#5. Datos y persistencia]]
+- [[Migraciones de esquema]]
+- [[Índices y consultas]]
+- [[Integridad, retención y ciclo de vida de datos]]

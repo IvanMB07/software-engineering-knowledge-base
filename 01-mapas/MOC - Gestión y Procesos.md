@@ -13,13 +13,20 @@ Incluye modelos de ciclo de vida, enfoques ágiles, estimación, priorización, 
 ## Subtemas
 
 - [[Ciclo de desarrollo y modelos de proceso]] ✅
-- [[Ágil, Scrum, Kanban y cuándo aplican]] ✅
-- [[Estimación, planificación y priorización]] ✅
+- [[Ágil Scrum Kanban y cuándo aplican|Ágil, Scrum, Kanban y cuándo aplican]] ✅
+- [[Estimación planificación y priorización|Estimación, planificación y priorización]] ✅
 - [[Trabajo en equipo y colaboración]] ✅
 - [[Gestión de riesgos]] ✅
 - [[Documentación técnica]] ✅
 - [[Revisiones y retrospectivas]] ✅
 - [[Métricas de flujo y resultados]] ✅
+
+## Relaciones con otros bloques
+
+- **Requisitos**: [[Priorización y trazabilidad]], [[Validación de requisitos]]. La planificación y el control parten del producto.
+- **Operaciones**: [[Gestión de cambios y releases]], [[Build, integración y despliegue continuos]]. La entrega se gobierna desde el proceso.
+- **Evolución**: [[Deuda técnica]], [[Mantenimiento, modernización y evolución del software]]. Gestión del mantenimiento a largo plazo.
+- **Calidad**: [[Revisiones y retrospectivas]]. Inspección del proceso y de sus resultados.
 
 ## Véase también
 

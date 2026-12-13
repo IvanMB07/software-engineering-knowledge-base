@@ -162,5 +162,5 @@ flowchart TD
 - [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-- [[Definition of Done y Quality Gates]]
-- [[Gestión de riesgos en proyectos de software]]
+- [[Gestión de riesgos]]
+- [[Estimación planificación y priorización]]

@@ -1,0 +1,25 @@
+{
+  "_comment": "Decide qué notas aparecen en el grafo. Los ids son el nombre del archivo en minúsculas y con guiones (slug). Las rutas son relativas a la raíz de la bóveda. Tras editar, ejecuta: npm run generate-graph",
+  "exclude": [
+    "inicio",
+    "moc-ingenieria-del-software",
+    "como-usar-esta-biblioteca",
+    "plan-de-trabajo-y-seguimiento"
+  ],
+  "excludePaths": [
+    "04-plantillas/",
+    "README.md",
+    "README.es.md"
+  ],
+  "hub": [
+    "mapa-de-cobertura-de-ingenieria-del-software"
+  ],
+  "sourcePaths": [
+    "03-fuentes/"
+  ],
+  "metaPaths": [
+    "05-gobierno/",
+    "06-ia/",
+    "07-auditoria/"
+  ]
+}

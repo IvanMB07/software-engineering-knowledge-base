@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion"]
+ambitos: [gestion]
 estado: draft
 fuentes:
   - "[[PMBOK - Guía de los fundamentos para la dirección de proyectos]]"
@@ -75,8 +75,9 @@ El registro se revisa en cada planificación de sprint. Tras el *spike* de cumpl
 ## Enlaces
 
 - [[MOC - Gestión y Procesos]]
-- [[Estimación, planificación y priorización]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Modelado de amenazas]]
+- [[Ciclo de desarrollo y modelos de proceso]]

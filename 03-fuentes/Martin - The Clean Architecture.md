@@ -36,6 +36,6 @@ Es una propuesta arquitectónica, no una norma ni una receta que deba aplicarse 
 
 ## Enlaces
 
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-- [[limites-modulos-dependencias|Límites, módulos y dependencias]]
+- [[Arquitecturas en capas, hexagonal y limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[Límites, módulos y dependencias|Límites, módulos y dependencias]]
 - [[Abstracción, modularidad y separación de responsabilidades]]

@@ -38,6 +38,6 @@ Es una guía de AWS y sus recomendaciones pueden incluir servicios o prácticas 
 
 ## Enlaces
 
-- [[resiliencia-y-tolerancia-a-fallos|Resiliencia y tolerancia a fallos]]
+- [[Resiliencia y tolerancia a fallos|Resiliencia y tolerancia a fallos]]
 - [[Microservicios]]
-- [[eventos-y-mensajeria|Eventos y mensajería]]
+- [[Eventos y mensajería|Eventos y mensajería]]

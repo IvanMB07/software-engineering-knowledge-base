@@ -5,3 +5,22 @@
 Thumbs.db
 *.tmp
 *.bak
+
+# Node / build
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store

@@ -102,3 +102,4 @@ No integrar correcciones sugeridas por IA sin revisión y pruebas proporcionales
 - [[Pruebas de rendimiento y seguridad]]
 - [[Gestión de secretos]]
 - [[Autenticación y autorización]]
+- [[Herramientas de testing, observabilidad y seguridad]]

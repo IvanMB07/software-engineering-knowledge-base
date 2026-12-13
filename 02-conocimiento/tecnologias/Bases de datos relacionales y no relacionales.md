@@ -61,3 +61,5 @@ No es una decisión entre una sola familia: RDBMS, NoSQL (documento, clave-valor
 - [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
 - [[MOC - Datos y Persistencia]]
+- [[Migraciones de esquema]]
+- [[Integridad, retención y ciclo de vida de datos]]

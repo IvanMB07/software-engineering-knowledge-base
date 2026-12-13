@@ -20,6 +20,15 @@ Este bloque reúne las aplicaciones de la inteligencia artificial en las distint
 - [[Gestión de proyectos, planificación y colaboración]] ✅
 - [[Mantenimiento, modernización y evolución del software]] ✅
 
+## Relaciones con otros bloques
+
+- [[Descubrimiento y análisis de requisitos]] y [[Descubrimiento, análisis y especificación de requisitos]]: el mismo proceso con y sin apoyo de IA.
+- [[Diseño, modelado y arquitectura asistidos por IA]] y [[Modelado y diseño de software]]: diseño asistido frente a fundamentos del modelado.
+- [[Testing, verificación y aseguramiento de calidad]] y [[Pruebas unitarias, integración y extremo a extremo]]: aseguramiento de calidad con y sin IA.
+- [[Seguridad y análisis de vulnerabilidades]] y [[Pruebas de rendimiento y seguridad]]: análisis de seguridad asistido frente a su verificación tradicional.
+- [[Datos, documentación y gestión del conocimiento técnico]] y [[Documentación técnica]]: documentación asistida frente a la práctica general.
+- [[Desarrollo, comprensión y refactorización de código]] y [[Refactorización]]: refactorización asistida frente a la práctica general.
+
 ## Véase también
 
 - [[01-mapas/MOC - Requisitos]]

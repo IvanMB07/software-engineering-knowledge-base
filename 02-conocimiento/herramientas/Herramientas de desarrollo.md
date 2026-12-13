@@ -136,3 +136,7 @@ Las herramientas deben configurarse como código, versionadas en control de vers
 - [[Gestión de secretos]]
 - [[MOC - Operaciones y DevOps]]
 - [[MOC - Herramientas y Tecnologías]]
+- [[Control de versiones y colaboración]]
+- [[Estrategias de branching y revisión]]
+- [[Revisión de código]]
+- [[Frameworks y bibliotecas]]

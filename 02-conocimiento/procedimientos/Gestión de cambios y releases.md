@@ -1,6 +1,6 @@
 ---
 tipo: procedure
-ambitos: ["devops", "gestion"]
+ambitos: [devops, gestion]
 estado: draft
 fuentes:
   - "[[Semantic Versioning]]"
@@ -148,3 +148,7 @@ Equipo de desarrollo de plataforma SaaS:
 - [[Build, integración y despliegue continuos]]
 - [[Control de versiones y colaboración]]
 - [[Incidentes y aprendizaje operativo]]
+- [[Ciclo de desarrollo y modelos de proceso]]
+- [[Entornos y configuración]]
+- [[Migraciones de esquema]]
+- [[Revisiones y retrospectivas]]

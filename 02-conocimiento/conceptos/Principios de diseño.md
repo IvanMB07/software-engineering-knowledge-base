@@ -11,8 +11,6 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
-aliases:
-  - "Principios SOLID"
 ---
 
 
@@ -162,7 +160,7 @@ En lugar de que `PedidoService` sepa de todos los detalles del sistema, el patr�
 ## Mermaid
 
 ```mermaid
-graph TD
+flowchart TD
     subgraph SOLID[Principios SOLID]
         SRP[Single Responsibility Principle]
         OCP[Open/Closed Principle]
@@ -207,11 +205,12 @@ Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son
 
 ## Enlaces
 - [[Límites, módulos y dependencias]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
-
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Patrones de diseño]]
-- [[api-y-contratos|API y contratos]]
+- [[API y contratos]]
 - [[MOC - Diseño y Construcción]]
 - [[Manejo de errores]]
+- [[Diseño para la comprobabilidad]]
+- [[Principios de seguridad]]

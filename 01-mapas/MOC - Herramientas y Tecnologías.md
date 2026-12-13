@@ -19,6 +19,13 @@ Incluye lenguajes, paradigmas, frameworks, bibliotecas, herramientas de desarrol
 - [[Sistemas de build y CI-CD]] ✅
 - [[Herramientas de testing, observabilidad y seguridad]] ✅
 
+## Relaciones con otros bloques
+
+- **Operaciones**: [[Sistemas de build y CI-CD]], [[Entornos y configuración]]. Herramientas y configuración de la entrega.
+- **Calidad**: [[Herramientas de testing, observabilidad y seguridad]]. Herramientas que sostienen la verificación.
+- **Datos**: [[Bases de datos relacionales y no relacionales]]. Tecnologías de persistencia.
+- **Seguridad**: [[Autenticación y autorización]], [[Seguridad de dependencias y cadena de suministro]]. Controles de acceso y de la cadena de suministro.
+
 ## Véase también
 
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#10. Tecnologías y herramientas]]

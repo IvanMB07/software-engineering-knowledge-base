@@ -86,3 +86,6 @@ El cloud se integra con el resto del stack de ingeniería de software mediante:
 - [[Contenedores e infraestructura como código]]
 - [[Build, integración y despliegue continuos]]
 - [[Observabilidad logs, métricas y trazas]]
+- [[Fiabilidad, disponibilidad y recuperación]]
+- [[Gestión de secretos]]
+- [[Monolitos y sistemas distribuidos]]

@@ -174,3 +174,6 @@ Flujo típico:
 - [[Contenedores e infraestructura como código]]
 - [[Herramientas de desarrollo]]
 - [[Herramientas de testing, observabilidad y seguridad]]
+- [[Integración continua y calidad automatizada]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[Estrategias de branching y revisión]]

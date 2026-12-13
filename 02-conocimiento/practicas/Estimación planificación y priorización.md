@@ -138,4 +138,6 @@ Resultado: el scope más valioso (pagos + email + PDF) se entrega en los primero
 - [[CMMI v2.0 - Marco de madurez]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Ciclo de desarrollo y modelos de proceso]]
-- [[Ágil, Scrum, Kanban y cuándo aplican]]
+- [[Ágil Scrum Kanban y cuándo aplican]]
+- [[Gestión de proyectos, planificación y colaboración]]
+- [[Priorización y trazabilidad]]

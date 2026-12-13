@@ -70,3 +70,6 @@ Los paradigmas se solapan y los lenguajes pueden ser multiparadigma: la decisió
 - [[Diseño orientado a objetos y otros paradigmas]]
 - [[Estado y concurrencia]]
 - [[Cohesión y acoplamiento]]
+- [[Inmutabilidad]]
+- [[Legibilidad y mantenibilidad del código]]
+- [[Herramientas de desarrollo]]

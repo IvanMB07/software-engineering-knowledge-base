@@ -186,10 +186,9 @@ public class DescuentoAplicador {
 
 ## Enlaces
 - [[Límites, módulos y dependencias]]
-- [[arquitecturas-en-capas-hexagonal-y-limpia|Arquitecturas en capas, hexagonal y limpia]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Decisiones arquitectónicas y ADR]]
-
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
+- [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Complejidad y gestión de la complejidad]]
@@ -199,4 +198,5 @@ public class DescuentoAplicador {
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Diseño para la comprobabilidad]]

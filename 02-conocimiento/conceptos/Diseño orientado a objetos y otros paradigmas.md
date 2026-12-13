@@ -365,15 +365,12 @@ El diseño orientado a objetos **no es "usar clases"**, sino una **disciplina de
 - [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
-- *Patrones de diseño* (pendiente en MOC Diseño y Construcción)
-- *Principios de diseño* (pendiente en MOC Diseño y Construcción)
-- *Domain-Driven Design (DDD)* (pendiente en MOC Diseño y Construcción)
-- *Arquitecturas en capas, hexagonal y limpia* (pendiente en MOC Arquitectura)
-- [[MOC - Diseño y Construcción]]
-- [[MOC - Fundamentos]]
+- [[Patrones de diseño]]
+- [[Principios de diseño]]
+- [[Arquitecturas en capas, hexagonal y limpia]]
 - [[Sistemas, componentes e interfaces]]
 - [[Complejidad y gestión de la complejidad]]
-- *Refactorización* (pendiente en MOC Diseño y Construcción)
+- [[Refactorización]]
 - [[Deuda técnica]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Yourdon y Constantine - Structured Design (1979)]]

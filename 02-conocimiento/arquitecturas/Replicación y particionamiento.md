@@ -50,3 +50,5 @@ Cuándo evitarla o reconsiderarla: conjuntos de datos pequeños que caben razona
 - [[Integridad, retención y ciclo de vida de datos]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Datos y Persistencia]]
+- [[Caché]]
+- [[Estado y concurrencia]]

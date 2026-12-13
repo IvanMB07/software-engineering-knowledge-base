@@ -1,6 +1,6 @@
 ---
 tipo: practice
-ambitos: ["gestion"]
+ambitos: [gestion]
 estado: draft
 fuentes:
   - "[[Nygard - Documenting Architecture Decisions]]"
@@ -83,3 +83,5 @@ Un equipo desarrolla una plataforma de reservas de citas médicas.
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
+- [[Datos, documentación y gestión del conocimiento técnico]]
+- [[Decisiones arquitectónicas y ADR]]

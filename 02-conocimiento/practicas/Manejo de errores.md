@@ -332,7 +332,6 @@ El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**.
 - [[Resiliencia y tolerancia a fallos]]
 - [[Comunicación síncrona y asíncrona]]
 - [[Eventos y mensajería]]
-
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Calidad y Testing]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
@@ -343,3 +342,4 @@ El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**.
 - [[Cohesión y acoplamiento]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Deuda técnica]]
+- [[Observabilidad logs, métricas y trazas]]

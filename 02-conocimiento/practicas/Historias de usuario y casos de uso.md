@@ -216,6 +216,3 @@ flowchart TD
 - [[Cohn - User Stories Applied (2004)]]
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[ISO-IEC-IEEE 12207-2026]]
-- [[Definition of Done y Quality Gates]]
-- acuerdo de preparación del backlog (si el equipo lo utiliza)
-- [[BDD y Specification by Example]]

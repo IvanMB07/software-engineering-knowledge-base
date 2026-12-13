@@ -98,7 +98,7 @@ El equilibrio está en **invertir en legibilidad desde el inicio**: el desarroll
 El siguiente diagrama Mermaid ilustra la relación entre legibilidad, mantenibilidad y otros atributos de calidad del código:
 
 ```mermaid
-graph TD
+flowchart TD
     subgraph Calidad del Código
         CL[Legibilidad] -->|mejora| MT[Mantenibilidad]
         MT -->|reduces| TD[Deuda Técnica]
@@ -192,13 +192,16 @@ for (let index = 0; index < customerTransactions.length; index++) {
 
 ## Enlaces
 
-- [[modelado-y-diseno-de-software|Modelado y diseño de software]]
+- [[Modelado y diseño de software]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Cohesión y acoplamiento]]
 - [[Complejidad y gestión de la complejidad]]
-- [[manejo-de-errores|Manejo de errores]]
-- [[principios-de-diseno|Principios de diseño]]
+- [[Manejo de errores]]
+- [[Principios de diseño]]
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
+- [[Refactorización]]
+- [[Revisión de código]]
+- [[Desarrollo, comprensión y refactorización de código]]

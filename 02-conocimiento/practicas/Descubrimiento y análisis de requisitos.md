@@ -99,3 +99,6 @@ Preguntas abiertas: ...
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
+- [[Historias de usuario y casos de uso]]
+- [[Validación de requisitos]]
+- [[Priorización y trazabilidad]]
