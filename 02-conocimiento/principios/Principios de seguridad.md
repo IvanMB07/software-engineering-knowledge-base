@@ -110,3 +110,16 @@ Sistema de banca en línea:
 - **Fail-secure**: si el servicio de autorización no puede validar una sesión, la operación protegida se deniega; el comportamiento de recuperación se define según el riesgo y la disponibilidad requerida
 - **Defense in Depth**: Firewall de red + WAF + validación entrada + cifrado de datos
 - **Secure by Default**: Nueva cuenta tiene configuración privada por defecto, no pública
+
+## Enlaces
+
+- [[Autenticación y autorización]]
+- [[Modelado de amenazas]]
+- [[Gestión de secretos]]
+- [[Validación de entradas]]
+- [[Seguridad de dependencias y cadena de suministro]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[Privacidad y minimización de datos]]
+- [[MOC - Seguridad]]
+- [[MOC - Arquitectura]]
+- [[MOC - Calidad y Testing]]

@@ -352,3 +352,16 @@ Para una plataforma SaaS empresarial:
 - [ ] Evidencia preservada durante todo el proceso
 - [ ] Post-mortem con acciones concretas
 - [ ] Actualización continua basada en lecciones aprendidas
+
+## Enlaces
+
+- [[Modelado de amenazas]]
+- [[Principios de seguridad]]
+- [[Gestión de secretos]]
+- [[Autenticación y autorización]]
+- [[Privacidad y minimización de datos]]
+- [[Observabilidad logs, métricas y trazas]]
+- [[Incidentes y aprendizaje operativo]]
+- [[MOC - Seguridad]]
+- [[MOC - Operaciones y DevOps]]
+- [[GDPR - Reglamento General de Protección de Datos]]

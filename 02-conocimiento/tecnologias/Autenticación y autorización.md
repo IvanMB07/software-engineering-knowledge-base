@@ -145,3 +145,14 @@ Sistema de gestión de proyectos empresarial:
 **Control de acceso a recurso específico**:
 - Proyecto ID 42: Solo miembros del equipo y gerente pueden editar
 - Cualquier usuario autenticado puede ver resumen del proyecto
+
+## Enlaces
+
+- [[Principios de seguridad]]
+- [[Gestión de secretos]]
+- [[Modelado de amenazas]]
+- [[Validación de entradas]]
+- [[Privacidad y minimización de datos]]
+- [[Registro seguro y respuesta a incidentes]]
+- [[MOC - Seguridad]]
+- [[MOC - Tecnologías]]
