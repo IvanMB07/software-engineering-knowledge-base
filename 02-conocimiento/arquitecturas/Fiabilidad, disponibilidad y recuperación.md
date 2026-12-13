@@ -159,6 +159,6 @@ Estos valores son objetivos de diseño del ejemplo, no garantías. Deben comprob
 - [[MOC - Operaciones y DevOps]]
 - [[Contenedores e infraestructura como código]]
 - [[Incidentes y aprendizaje operativo]]
-- [[Observabilidad logs, métricas y trazas]] — sin telemetría no se detecta la degradación ni se mide la disponibilidad real.
-- [[Gestión de cambios y releases]] — muchos incidentes de disponibilidad proceden de despliegues; el control de cambios y el rollback reducen ese riesgo.
-- [[Transacciones y consistencia]] — la recuperación tras un fallo debe preservar la consistencia de los datos.
+- [[Observabilidad logs, métricas y trazas]]
+- [[Gestión de cambios y releases]]
+- [[Transacciones y consistencia]]

@@ -105,5 +105,5 @@ Opcional: añadir un diagrama del flujo commit/rollback, una tabla de fenómenos
 - [[Manejo de errores]] 
 - [[Atributos de calidad y trade-offs]] 
 - [[01-mapas/MOC - Datos y Persistencia]] 
-- [[Eventos y mensajería]] — los sistemas basados en eventos sustituyen transacciones globales por consistencia eventual.
-- [[Migraciones de esquema]] — los cambios de esquema deben poder ejecutarse de forma controlada y reversible.
+- [[Eventos y mensajería]]
+- [[Migraciones de esquema]]

@@ -138,6 +138,6 @@ flowchart TD
 - [[Deuda técnica]]
 - [[Software e Ingeniería del Software]]
 - [[Ciclo de vida y proceso de desarrollo]]
-- [[Cobertura y límites de las métricas]] — límites de las métricas usadas para evaluar la calidad.
-- [[Revisión de código]] — práctica de aseguramiento de calidad anterior a la integración.
-- [[Testing, verificación y aseguramiento de calidad]] — versión apoyada por IA de las actividades de aseguramiento de calidad.
+- [[Cobertura y límites de las métricas]]
+- [[Revisión de código]]
+- [[Testing, verificación y aseguramiento de calidad]]

@@ -56,5 +56,5 @@ Datos sin huérfanos ni inconsistencias referenciales; restricciones activas y v
 - [[Bases de datos relacionales y no relacionales]]
 - [[01-mapas/MOC - Seguridad]]
 - [[01-mapas/MOC - Datos y Persistencia]]
-- [[Migraciones de esquema]] — los cambios de esquema afectan a la integridad de los datos existentes.
-- [[Privacidad y minimización de datos]] — la retención mínima es una aplicación de la minimización.
+- [[Migraciones de esquema]]
+- [[Privacidad y minimización de datos]]

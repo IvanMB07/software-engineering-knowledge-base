@@ -125,5 +125,5 @@ No aplicar la estimación asistida por IA como sustituto del equipo que ejecuta,
 - [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[Cohn - User Stories Applied (2004)]]
-- [[Estimación planificación y priorización]] — versión de la estimación y priorización sin apoyo de IA.
-- [[Ágil Scrum Kanban y cuándo aplican]] — marcos ágiles que organizan la planificación y la colaboración.
+- [[Estimación planificación y priorización]]
+- [[Ágil Scrum Kanban y cuándo aplican]]

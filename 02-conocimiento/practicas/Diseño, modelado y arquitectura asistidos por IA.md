@@ -106,6 +106,6 @@ Preguntas abiertas: ...
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Lehman 1985 - Laws of Software Evolution]]
 - [[Brooks 1986 - No Silver Bullet]]
-- [[Modelado y diseño de software]] — fundamentos del modelado que esta práctica asiste.
-- [[Decisiones arquitectónicas y ADR]] — las decisiones se registran como ADR.
-- [[Patrones de diseño]] — los patrones son una de las salidas de diseño que la IA propone.
+- [[Modelado y diseño de software]]
+- [[Decisiones arquitectónicas y ADR]]
+- [[Patrones de diseño]]

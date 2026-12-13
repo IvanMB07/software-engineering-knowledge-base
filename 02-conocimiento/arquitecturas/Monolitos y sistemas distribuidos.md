@@ -104,5 +104,5 @@ No basta con que el proyecto crezca, tenga muchas clases o utilice contenedores.
 - [[Estado y concurrencia]]
 - [[Deuda técnica]]
 - [[Evolución y mantenimiento del software]]
-- [[Pruebas unitarias, integración y extremo a extremo]] — la estrategia de pruebas cambia al pasar de un proceso a varios nodos.
-- [[Observabilidad logs, métricas y trazas]] — una petición que atraviesa varios componentes necesita trazas correlacionadas.
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Observabilidad logs, métricas y trazas]]

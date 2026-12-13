@@ -148,7 +148,7 @@ Equipo de desarrollo de plataforma SaaS:
 - [[Build, integración y despliegue continuos]]
 - [[Control de versiones y colaboración]]
 - [[Incidentes y aprendizaje operativo]]
-- [[Ciclo de desarrollo y modelos de proceso]] — el control de cambios se sitúa dentro del modelo de proceso adoptado.
-- [[Entornos y configuración]] — los cambios de configuración también pasan por el control de cambios.
-- [[Migraciones de esquema]] — los cambios de base de datos forman parte del release.
-- [[Revisiones y retrospectivas]] — la revisión posterior a cada release cierra el ciclo de aprendizaje.
+- [[Ciclo de desarrollo y modelos de proceso]]
+- [[Entornos y configuración]]
+- [[Migraciones de esquema]]
+- [[Revisiones y retrospectivas]]

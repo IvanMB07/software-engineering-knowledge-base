@@ -109,5 +109,5 @@ Señales de que funciona
 - [[Caché]] 
 - [[Atributos de calidad y trade-offs]] 
 - [[01-mapas/MOC - Datos y Persistencia]] 
-- [[Modelado de datos]] — el modelo condiciona los índices y las consultas necesarias.
-- [[Migraciones de esquema]] — crear o cambiar índices se gestiona como migración.
+- [[Modelado de datos]]
+- [[Migraciones de esquema]]

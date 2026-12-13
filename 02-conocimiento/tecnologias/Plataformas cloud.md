@@ -86,6 +86,6 @@ El cloud se integra con el resto del stack de ingeniería de software mediante:
 - [[Contenedores e infraestructura como código]]
 - [[Build, integración y despliegue continuos]]
 - [[Observabilidad logs, métricas y trazas]]
-- [[Fiabilidad, disponibilidad y recuperación]] — las plataformas ofrecen zonas y réplicas que sostienen la disponibilidad.
-- [[Gestión de secretos]] — los gestores de secretos nativos de cada nube son una opción habitual.
-- [[Monolitos y sistemas distribuidos]] — la nube facilita el modelo de despliegue distribuido.
+- [[Fiabilidad, disponibilidad y recuperación]]
+- [[Gestión de secretos]]
+- [[Monolitos y sistemas distribuidos]]

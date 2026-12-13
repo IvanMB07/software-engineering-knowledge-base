@@ -198,5 +198,5 @@ public class DescuentoAplicador {
 - [[MOC - Diseño y Construcción]]
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-- [[Pruebas unitarias, integración y extremo a extremo]] — las pruebas son la red de seguridad que permite refactorizar sin cambiar el comportamiento.
-- [[Diseño para la comprobabilidad]] — un diseño comprobable facilita refactorizar con seguridad.
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Diseño para la comprobabilidad]]

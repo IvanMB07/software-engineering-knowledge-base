@@ -107,6 +107,6 @@ flowchart LR
 - [[Niveles y tipos de pruebas]]
 - [[Pruebas unitarias, integración y extremo a extremo]]
 - [[Integración continua y calidad automatizada]]
-- [[Validación de requisitos]] — validar frente a necesidades reales empieza en la especificación de requisitos.
-- [[Revisión de código]] — verificación estática complementaria a la prueba dinámica.
-- [[Testing, verificación y aseguramiento de calidad]] — versión de estas actividades apoyada por IA.
+- [[Validación de requisitos]]
+- [[Revisión de código]]
+- [[Testing, verificación y aseguramiento de calidad]]

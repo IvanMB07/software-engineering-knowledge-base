@@ -279,4 +279,4 @@ Como principio SEKB: **"Hazlo inmutable a menos que la razón de rendimiento te 
 - [[Estado y concurrencia]]
 - [[Manejo de errores]]
 - [[MOC - Diseño y Construcción]]
-- [[Diseño para la comprobabilidad]] — los valores inmutables son más fáciles de razonar y probar.
+- [[Diseño para la comprobabilidad]]

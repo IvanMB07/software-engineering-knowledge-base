@@ -128,7 +128,7 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 - [[Avgeriou et al. - Managing Technical Debt (2016)]]
 - [[Lehman 1985 - Laws of Software Evolution]]
 - [[ISO-IEC 25010-2023 - Modelo de calidad del producto]]
-- [[Evolución y mantenimiento del software]] — concepto general de la evolución del software.
-- [[Migraciones de esquema]] — la modernización de datos se ejecuta como migraciones controladas.
-- [[Gestión de cambios y releases]] — los cambios de mantenimiento se gobiernan con este procedimiento.
-- [[Deuda técnica]] — la modernización paga la deuda acumulada.
+- [[Evolución y mantenimiento del software]]
+- [[Migraciones de esquema]]
+- [[Gestión de cambios y releases]]
+- [[Deuda técnica]]

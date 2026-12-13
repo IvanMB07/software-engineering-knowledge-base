@@ -107,7 +107,7 @@ Una startup de tecnología financiera necesita lanzar una app de pagos móvil en
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-- [[Ciclo de vida y proceso de desarrollo]] — concepto base que esta metodología organiza en procesos.
-- [[Ágil Scrum Kanban y cuándo aplican]] — alternativa iterativa frente a los modelos secuenciales.
-- [[Gestión de riesgos]] — la elección del modelo depende del riesgo y la incertidumbre del proyecto.
-- [[Validación de requisitos]] — puntos de control de requisitos dentro del proceso.
+- [[Ciclo de vida y proceso de desarrollo]]
+- [[Ágil Scrum Kanban y cuándo aplican]]
+- [[Gestión de riesgos]]
+- [[Validación de requisitos]]

@@ -202,6 +202,6 @@ for (let index = 0; index < customerTransactions.length; index++) {
 - [[MOC - Fundamentos]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
-- [[Refactorización]] — la refactorización es el medio habitual para mejorar la legibilidad.
-- [[Revisión de código]] — la revisión evalúa la legibilidad antes de integrar.
-- [[Desarrollo, comprensión y refactorización de código]] — versión de esta práctica con apoyo de IA.
+- [[Refactorización]]
+- [[Revisión de código]]
+- [[Desarrollo, comprensión y refactorización de código]]

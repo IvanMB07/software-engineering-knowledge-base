@@ -65,4 +65,4 @@ Para una aplicación web de comercio electrónico:
 - [[Gestión de secretos]]
 - [[Registro seguro y respuesta a incidentes]]
 - [[MOC - Seguridad]]
-- [[Seguridad y análisis de vulnerabilidades]] — el análisis de vulnerabilidades materializa las amenazas identificadas.
+- [[Seguridad y análisis de vulnerabilidades]]

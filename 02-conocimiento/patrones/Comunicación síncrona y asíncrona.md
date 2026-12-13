@@ -119,6 +119,6 @@ Si generar un informe tarda pocos milisegundos y el usuario necesita descargarlo
 - [[Microservicios]]
 - [[Resiliencia y tolerancia a fallos]]
 - [[RFC 9110 - HTTP Semantics]]
-- [[Observabilidad logs, métricas y trazas]] — seguir un flujo asíncrono exige correlación de mensajes y trazas.
-- [[Transacciones y consistencia]] — la comunicación asíncrona introduce consistencia eventual.
-- [[Atributos de calidad y trade-offs]] — latencia, acoplamiento y disponibilidad se equilibran al elegir el estilo.
+- [[Observabilidad logs, métricas y trazas]]
+- [[Transacciones y consistencia]]
+- [[Atributos de calidad y trade-offs]]

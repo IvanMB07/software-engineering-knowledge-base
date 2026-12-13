@@ -99,5 +99,5 @@ No aplicar esta práctica sin revisión humana de la documentación generada por
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
-- [[Documentación técnica]] — versión general de la práctica de documentación sin apoyo de IA.
-- [[Decisiones arquitectónicas y ADR]] — los ADR son parte del conocimiento técnico que esta práctica gestiona.
+- [[Documentación técnica]]
+- [[Decisiones arquitectónicas y ADR]]

@@ -99,6 +99,6 @@ Preguntas abiertas: ...
 - [[Cockburn - Writing Effective Use Cases (2000)]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[Descubrimiento, análisis y especificación de requisitos]]
-- [[Historias de usuario y casos de uso]] — técnicas de especificación que el análisis produce.
-- [[Validación de requisitos]] — la validación cierra el ciclo de descubrimiento.
-- [[Priorización y trazabilidad]] — ordenar y trazar lo descubierto.
+- [[Historias de usuario y casos de uso]]
+- [[Validación de requisitos]]
+- [[Priorización y trazabilidad]]

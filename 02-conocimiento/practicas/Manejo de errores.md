@@ -342,4 +342,4 @@ El manejo de errores no es "atrapar excepciones": es **diseñar para el fallo**.
 - [[Cohesión y acoplamiento]]
 - [[Abstracción, modularidad y separación de responsabilidades]]
 - [[Deuda técnica]]
-- [[Observabilidad logs, métricas y trazas]] — los errores se registran y se analizan a través de la telemetría.
+- [[Observabilidad logs, métricas y trazas]]

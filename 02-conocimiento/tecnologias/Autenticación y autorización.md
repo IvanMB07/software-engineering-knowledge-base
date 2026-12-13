@@ -157,6 +157,6 @@ Sistema de gestión de proyectos empresarial:
 - [[MOC - Seguridad]]
 - [[MOC - Herramientas y Tecnologías]]
 - [[NIST SP 800-63B]]
-- [[Seguridad y análisis de vulnerabilidades]] — el análisis de vulnerabilidades detecta fallos de autenticación y autorización.
-- [[Pruebas de rendimiento y seguridad]] — las pruebas de acceso verifican que los controles funcionan.
-- [[Microservicios]] — la identidad en sistemas distribuidos y servicios múltiples requiere un diseño específico.
+- [[Seguridad y análisis de vulnerabilidades]]
+- [[Pruebas de rendimiento y seguridad]]
+- [[Microservicios]]

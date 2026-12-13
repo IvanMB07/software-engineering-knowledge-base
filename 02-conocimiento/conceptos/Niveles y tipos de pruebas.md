@@ -145,4 +145,4 @@ flowchart TD
 - [[Cobertura y límites de las métricas]]
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[Herramientas de testing, observabilidad y seguridad]] — catálogo de herramientas que ejecutan estos niveles y tipos.
+- [[Herramientas de testing, observabilidad y seguridad]]

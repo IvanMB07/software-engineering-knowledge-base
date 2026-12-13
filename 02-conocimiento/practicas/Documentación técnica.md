@@ -83,5 +83,5 @@ Un equipo desarrolla una plataforma de reservas de citas médicas.
 - [[IEEE 830 - Especificación de requisitos de software]]
 - [[CMMI v3.0 - Marco de madurez]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[Datos, documentación y gestión del conocimiento técnico]] — versión de esta práctica con apoyo de IA.
-- [[Decisiones arquitectónicas y ADR]] — los ADR son un tipo de documentación técnica con reglas propias.
+- [[Datos, documentación y gestión del conocimiento técnico]]
+- [[Decisiones arquitectónicas y ADR]]

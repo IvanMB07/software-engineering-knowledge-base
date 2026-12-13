@@ -328,4 +328,4 @@ Usar Event Sourcing + CQRS para módulo de conciliación.
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
-- [[Descubrimiento y análisis de requisitos]] — versión de la misma actividad apoyada por IA.
+- [[Descubrimiento y análisis de requisitos]]

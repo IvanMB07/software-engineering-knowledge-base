@@ -106,6 +106,6 @@ Contexto: equipo de desarrollo de una plataforma de reservas con sprints de dos 
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[ISO-IEC-IEEE 12207-2026]]
 - [[CMMI v2.0 - Marco de madurez]]
-- [[Trabajo en equipo y colaboración]] — dinámica de equipo que sostiene las retrospectivas.
-- [[Ágil Scrum Kanban y cuándo aplican]] — ceremonias de inspección y adaptación de los marcos ágiles.
-- [[Deuda técnica]] — las retrospectivas son un buen lugar para hacer visible la deuda acumulada.
+- [[Trabajo en equipo y colaboración]]
+- [[Ágil Scrum Kanban y cuándo aplican]]
+- [[Deuda técnica]]

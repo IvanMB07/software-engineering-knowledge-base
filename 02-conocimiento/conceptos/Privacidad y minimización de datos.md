@@ -250,4 +250,4 @@ Para una aplicación de redes sociales:
 - [[MOC - Seguridad]]
 - [[MOC - Datos y Persistencia]]
 - [[MOC - Fundamentos]]
-- [[Integridad, retención y ciclo de vida de datos]] — la minimización se aplica en la práctica con retención y borrado definidos.
+- [[Integridad, retención y ciclo de vida de datos]]

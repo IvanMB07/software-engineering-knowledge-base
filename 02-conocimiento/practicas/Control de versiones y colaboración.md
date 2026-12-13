@@ -104,4 +104,4 @@ Equipo de desarrollo de una aplicación SaaS:
 - [[Estrategias de branching y revisión]]
 - [[Build, integración y despliegue continuos]]
 - [[Gestión de cambios y releases]]
-- [[Herramientas de desarrollo]] — herramientas de control de versiones y de colaboración sobre el repositorio.
+- [[Herramientas de desarrollo]]

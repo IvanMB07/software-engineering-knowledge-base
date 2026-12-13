@@ -414,4 +414,4 @@ Los patrones de diseño son **vocabulario de diseño**, no recetas. Su valor est
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
 - [[IEEE 1471 - Arquitectura de sistemas]]
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]
-- [[Diseño para la comprobabilidad]] — patrones como la inyección de dependencias favorecen la testabilidad.
+- [[Diseño para la comprobabilidad]]

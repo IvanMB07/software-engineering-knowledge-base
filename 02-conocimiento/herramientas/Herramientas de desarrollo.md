@@ -136,7 +136,7 @@ Las herramientas deben configurarse como código, versionadas en control de vers
 - [[Gestión de secretos]]
 - [[MOC - Operaciones y DevOps]]
 - [[MOC - Herramientas y Tecnologías]]
-- [[Control de versiones y colaboración]] — práctica que estas herramientas soportan.
-- [[Estrategias de branching y revisión]] — las herramientas implementan el flujo de ramas y de revisión.
-- [[Revisión de código]] — la revisión suele realizarse en herramientas de este tipo.
-- [[Frameworks y bibliotecas]] — los frameworks son las dependencias que estas herramientas gestionan.
+- [[Control de versiones y colaboración]]
+- [[Estrategias de branching y revisión]]
+- [[Revisión de código]]
+- [[Frameworks y bibliotecas]]

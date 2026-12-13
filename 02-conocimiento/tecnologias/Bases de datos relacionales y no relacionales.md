@@ -61,5 +61,5 @@ No es una decisión entre una sola familia: RDBMS, NoSQL (documento, clave-valor
 - [[Monolitos y sistemas distribuidos]]
 - [[Microservicios]]
 - [[MOC - Datos y Persistencia]]
-- [[Migraciones de esquema]] — la evolución del esquema depende del tipo de base de datos.
-- [[Integridad, retención y ciclo de vida de datos]] — la retención y el borrado se implementan sobre el almacenamiento elegido.
+- [[Migraciones de esquema]]
+- [[Integridad, retención y ciclo de vida de datos]]

@@ -157,7 +157,7 @@ Equipo de desarrollo de microservicios:
 - [[Control de versiones y colaboración]]
 - [[Estrategias de branching y revisión]]
 - [[Contenedores e infraestructura como código]]
-- [[Entornos y configuración]] — el pipeline promueve artefactos entre entornos con configuración por entorno.
-- [[Sistemas de build y CI-CD]] — herramientas que ejecutan este procedimiento.
-- [[Gestión de secretos]] — los pipelines necesitan credenciales gestionadas de forma segura.
-- [[Seguridad de dependencias y cadena de suministro]] — el pipeline es el lugar para escanear dependencias antes de desplegar.
+- [[Entornos y configuración]]
+- [[Sistemas de build y CI-CD]]
+- [[Gestión de secretos]]
+- [[Seguridad de dependencias y cadena de suministro]]

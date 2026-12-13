@@ -70,6 +70,6 @@ Los paradigmas se solapan y los lenguajes pueden ser multiparadigma: la decisió
 - [[Diseño orientado a objetos y otros paradigmas]]
 - [[Estado y concurrencia]]
 - [[Cohesión y acoplamiento]]
-- [[Inmutabilidad]] — el paradigma funcional se apoya en datos inmutables.
-- [[Legibilidad y mantenibilidad del código]] — la elección del lenguaje y del paradigma condiciona la mantenibilidad.
-- [[Herramientas de desarrollo]] — compiladores, analizadores y entornos de cada lenguaje son herramientas de desarrollo.
+- [[Inmutabilidad]]
+- [[Legibilidad y mantenibilidad del código]]
+- [[Herramientas de desarrollo]]

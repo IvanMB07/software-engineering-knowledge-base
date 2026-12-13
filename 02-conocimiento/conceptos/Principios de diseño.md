@@ -212,5 +212,5 @@ Los principios de diseño no son reglas absolutas ni dogmas inquebrantables; son
 - [[API y contratos]]
 - [[MOC - Diseño y Construcción]]
 - [[Manejo de errores]]
-- [[Diseño para la comprobabilidad]] — principio de diseño aplicado a la testabilidad.
-- [[Principios de seguridad]] — principios de diseño seguro complementarios a los de estructura.
+- [[Diseño para la comprobabilidad]]
+- [[Principios de seguridad]]

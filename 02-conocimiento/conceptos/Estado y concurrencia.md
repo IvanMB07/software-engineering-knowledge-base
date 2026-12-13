@@ -319,4 +319,4 @@ from(orderIds).pipe(
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Brooks 1986 - No Silver Bullet]]
-- [[Caché]] — la invalidación de caché es un problema clásico de estado compartido.
+- [[Caché]]

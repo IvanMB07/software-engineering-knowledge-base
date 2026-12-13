@@ -50,5 +50,5 @@ Cuándo evitarla o reconsiderarla: conjuntos de datos pequeños que caben razona
 - [[Integridad, retención y ciclo de vida de datos]]
 - [[01-mapas/MOC - Arquitectura]]
 - [[01-mapas/MOC - Datos y Persistencia]]
-- [[Caché]] — una caché es una copia de datos y plantea el mismo dilema entre frescura y disponibilidad.
-- [[Estado y concurrencia]] — las escrituras concurrentes sobre réplicas o particiones son origen de conflictos.
+- [[Caché]]
+- [[Estado y concurrencia]]

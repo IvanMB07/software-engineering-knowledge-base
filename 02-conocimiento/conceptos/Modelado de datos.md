@@ -101,6 +101,6 @@ No es diseño de consultas ni elección de SGBD. Modelar para una sola consulta 
 - [[Transacciones y consistencia]]
 - [[01-mapas/MOC - Datos y Persistencia]]
 - [[01-mapas/Mapa de cobertura de Ingeniería del Software#5. Datos y persistencia]]
-- [[Migraciones de esquema]] — la evolución del modelo se ejecuta como migraciones versionadas.
-- [[Índices y consultas]] — el modelo condiciona qué índices y consultas resultan eficientes.
-- [[Integridad, retención y ciclo de vida de datos]] — las reglas de integridad y retención se derivan del modelo.
+- [[Migraciones de esquema]]
+- [[Índices y consultas]]
+- [[Integridad, retención y ciclo de vida de datos]]

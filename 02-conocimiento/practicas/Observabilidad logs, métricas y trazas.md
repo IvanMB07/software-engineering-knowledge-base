@@ -162,4 +162,4 @@ Microservicio de pagos con observabilidad completa:
 - [[Contenedores e infraestructura como código]]
 - [[Fiabilidad, disponibilidad y recuperación]]
 - [[Incidentes y aprendizaje operativo]]
-- [[Herramientas de testing, observabilidad y seguridad]] — stacks concretos que recogen logs, métricas y trazas.
+- [[Herramientas de testing, observabilidad y seguridad]]

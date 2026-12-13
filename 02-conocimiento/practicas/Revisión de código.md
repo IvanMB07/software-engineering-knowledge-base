@@ -55,5 +55,5 @@ Es especialmente crítica cuando el cambio toca módulos de negocio complejos, c
 - [[Integración continua y calidad automatizada]]
 - [[IEEE 1012 - Verificación y validación de software]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
-- [[Herramientas de desarrollo]] — las herramientas de control de versiones permiten revisar cambios.
-- [[Estrategias de branching y revisión]] — define cómo y cuándo se revisa un cambio.
+- [[Herramientas de desarrollo]]
+- [[Estrategias de branching y revisión]]

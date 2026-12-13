@@ -707,5 +707,5 @@ Una **API es la interfaz; el contrato es el artefacto gobernado que la materiali
 - [[ISO-IEC 25010 - Calidad de sistemas y software]]
 - [[Yourdon y Constantine - Structured Design (1979)]]
 - [[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]
-- [[Validación de entradas]] — el contrato define qué entradas son válidas en la frontera del sistema.
-- [[Autenticación y autorización]] — la API expone una superficie de acceso que requiere identidad y permisos.
+- [[Validación de entradas]]
+- [[Autenticación y autorización]]

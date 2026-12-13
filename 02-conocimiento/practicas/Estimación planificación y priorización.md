@@ -138,6 +138,6 @@ Resultado: el scope más valioso (pagos + email + PDF) se entrega en los primero
 - [[CMMI v2.0 - Marco de madurez]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[Ciclo de desarrollo y modelos de proceso]]
-- [[Ágil Scrum Kanban y cuándo aplican]] — marcos ágiles donde se aplican estimación y priorización.
-- [[Gestión de proyectos, planificación y colaboración]] — versión de la gestión de proyectos con apoyo de IA.
-- [[Priorización y trazabilidad]] — la priorización de requisitos y backlog es parte de esta práctica.
+- [[Ágil Scrum Kanban y cuándo aplican]]
+- [[Gestión de proyectos, planificación y colaboración]]
+- [[Priorización y trazabilidad]]

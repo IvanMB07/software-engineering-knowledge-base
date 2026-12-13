@@ -61,6 +61,6 @@ Recuperación ante errores
 - [[Modelado de datos]]
 - [[MOC - Datos y Persistencia]]
 - [[MOC - Operaciones y DevOps]]
-- [[Gestión de cambios y releases]] — las migraciones se controlan como cambios de release.
-- [[Evolución y mantenimiento del software]] — el esquema evoluciona con el producto a lo largo de su vida.
-- [[Build, integración y despliegue continuos]] — las migraciones suelen ejecutarse dentro del pipeline de despliegue.
+- [[Gestión de cambios y releases]]
+- [[Evolución y mantenimiento del software]]
+- [[Build, integración y despliegue continuos]]
