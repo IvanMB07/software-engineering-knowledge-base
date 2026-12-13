@@ -122,7 +122,6 @@ No refactorizar sin pruebas de caracterización u otra estrategia de validación
 - [[Qlty Software Documentation]]
 - [[SWE-agent - mini-SWE-agent]]
 - [[ISO-IEC-IEEE 14764-2022]]
-
 - [[ISO-IEC-IEEE 14764-2022]]
 - [[SWEBOK Guide v4.0 - IEEE Computer Society]]
 - [[Cunningham - The WyCash Portfolio Management System (1992)]]

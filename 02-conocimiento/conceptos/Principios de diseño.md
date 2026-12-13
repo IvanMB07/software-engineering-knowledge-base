@@ -11,8 +11,6 @@ fuentes:
   - "[[SWEBOK Guide v4.0 - IEEE Computer Society]]"
   - "[[Yourdon y Constantine - Structured Design (1979)]]"
   - "[[Parnas 1972 - On the Criteria To Be Used in Decomposing Systems into Modules]]"
-aliases:
-  - "Principios SOLID"
 ---
 
 

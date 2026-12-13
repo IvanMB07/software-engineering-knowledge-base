@@ -199,6 +199,5 @@ Plataforma SaaS con incidente de salida:
 ## Enlaces
 
 - [[MOC - Operaciones y DevOps]]
-- [[Observabilidad: logs, métricas y trazas]]
 - [[Fiabilidad, disponibilidad y recuperación]]
 - [[Gestión de cambios y releases]]

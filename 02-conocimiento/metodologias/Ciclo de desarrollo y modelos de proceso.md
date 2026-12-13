@@ -107,4 +107,4 @@ Una startup de tecnología financiera necesita lanzar una app de pagos móvil en
 - [[IEEE 1074 - Procesos de ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
-- [[Ágil, Scrum, Kanban y cuándo aplican]]
+

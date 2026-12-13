@@ -158,5 +158,4 @@ Estos valores son objetivos de diseño del ejemplo, no garantías. Deben comprob
 
 - [[MOC - Operaciones y DevOps]]
 - [[Contenedores e infraestructura como código]]
-- [[Observabilidad: logs, métricas y trazas]]
 - [[Incidentes y aprendizaje operativo]]

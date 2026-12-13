@@ -75,7 +75,6 @@ El registro se revisa en cada planificación de sprint. Tras el *spike* de cumpl
 ## Enlaces
 
 - [[MOC - Gestión y Procesos]]
-- [[Estimación, planificación y priorización]]
 - [[PMBOK - Guía de los fundamentos para la dirección de proyectos]]
 - [[ISO-IEC 12207 - Ciclo de vida del software]]
 - [[CMMI v2.0 - Marco de madurez]]

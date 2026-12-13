@@ -103,9 +103,9 @@ Señales de que funciona
 
 ## Enlaces
 
-- [[Bases de datos relacionales y no relacionales]] (datos-002) — nota de esta misma ejecución; cada familia de almacén tiene sus propios índices y lenguaje de consulta.
-- [[Transacciones y consistencia]] (datos-003) — nota de esta misma ejecución; bloqueos y aislamiento afectan lecturas indexadas y planes de ejecución.
-- [[Replicación y particionamiento]] (datos-007) — nota futura; índices particionados y consultas sobre shards.
-- [[Caché]] (datos-006) — nota futura; consultas frecuentes como candidatas a caché.
-- [[Atributos de calidad y trade-offs]] — rendimiento de lectura vs coste de escritura y almacenamiento.
-- [[01-mapas/MOC - Datos y Persistencia]] — mapa padre del bloque.
+- [[Bases de datos relacionales y no relacionales]]
+- [[Transacciones y consistencia]] 
+- [[Replicación y particionamiento]] 
+- [[Caché]] 
+- [[Atributos de calidad y trade-offs]] 
+- [[01-mapas/MOC - Datos y Persistencia]] 
