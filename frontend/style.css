@@ -695,3 +695,25 @@ button { cursor: pointer; }
 
 /* El atributo hidden debe ganar a display:flex del globo */
 .tip[hidden] { display: none !important; }
+
+
+/* MOC/lector: controles fuera del área del título y encabezados sin colisiones. */
+.reader-bar {
+  position: static;
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+.reader-title {
+  max-width: 100%;
+  margin: 0 0 8px;
+  line-height: 1.24;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  text-wrap: pretty;
+}
+@media (max-width: 899px) {
+  .reader-head { padding-top: 16px; }
+  .reader-title { margin-right: 0; }
+}
