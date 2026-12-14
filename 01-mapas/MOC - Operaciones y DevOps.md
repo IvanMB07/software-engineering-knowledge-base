@@ -17,7 +17,7 @@ Incluye control de versiones, branching, integración y despliegue continuos, co
 - [[Build, integración y despliegue continuos]]
 - [[Entornos y configuración]]
 - [[Contenedores e infraestructura como código]]
-- [[Observabilidad: logs, métricas y trazas]]
+- [[Observabilidad logs, métricas y trazas|Observabilidad: logs, métricas y trazas]]
 - [[Fiabilidad, disponibilidad y recuperación]]
 - [[Gestión de cambios y releases]]
 - [[Incidentes y aprendizaje operativo]]
