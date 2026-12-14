@@ -12,16 +12,16 @@ Aquí se agrupan técnicas para identificar usuarios y stakeholders, analizar re
 
 ## Subtemas
 
-- [[Problema, necesidad y oportunidad]] ✅
-- [[Stakeholders y usuarios]] ✅
-- [[Requisitos funcionales y no funcionales]] ✅
-- [[Atributos de calidad y restricciones]] ✅
+- [[Problema, necesidad y oportunidad]]
+- [[Stakeholders y usuarios]]
+- [[Requisitos funcionales y no funcionales]]
+- [[Atributos de calidad y restricciones]]
 - [[Atributos de calidad y trade-offs]] → desarrollo arquitectónico en [[MOC - Arquitectura]]
-- [[Descubrimiento, análisis y especificación de requisitos]] ✅
-- [[Priorización y trazabilidad]] ✅
-- [[Historias de usuario y casos de uso]] ✅
-- [[Validación de requisitos]] ✅
-- [[Producto, alcance y valor]] ✅
+- [[Descubrimiento, análisis y especificación de requisitos]]
+- [[Priorización y trazabilidad]]
+- [[Historias de usuario y casos de uso]]
+- [[Validación de requisitos]]
+- [[Producto, alcance y valor]]
 
 ## Relaciones con otros bloques
 
