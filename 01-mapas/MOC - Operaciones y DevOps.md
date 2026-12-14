@@ -1,6 +1,6 @@
 ---
 tipo: map
-ambitos: [devops, devops]
+ambitos: [devops]
 estado: draft
 ---
 
@@ -12,15 +12,15 @@ Incluye control de versiones, branching, integración y despliegue continuos, co
 
 ## Subtemas
 
-- [[Control de versiones y colaboración]] ✅
-- [[Estrategias de branching y revisión]] ✅
-- [[Build, integración y despliegue continuos]] ✅
-- [[Entornos y configuración]] ✅
-- [[Contenedores e infraestructura como código]] ✅
-- [[Observabilidad logs, métricas y trazas]] ✅
-- [[Fiabilidad, disponibilidad y recuperación]] ✅
-- [[Gestión de cambios y releases]] ✅
-- [[Incidentes y aprendizaje operativo]] ✅
+- [[Control de versiones y colaboración]]
+- [[Estrategias de branching y revisión]]
+- [[Build, integración y despliegue continuos]]
+- [[Entornos y configuración]]
+- [[Contenedores e infraestructura como código]]
+- [[Observabilidad: logs, métricas y trazas]]
+- [[Fiabilidad, disponibilidad y recuperación]]
+- [[Gestión de cambios y releases]]
+- [[Incidentes y aprendizaje operativo]]
 
 ## Relaciones con otros bloques
 
