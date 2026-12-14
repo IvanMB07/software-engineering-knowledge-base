@@ -6,19 +6,19 @@ estado: draft
 
 # MOC - IA aplicada a la Ingeniería del Software
 
-Este bloque reúne las aplicaciones de la inteligencia artificial en las distintas disciplinas y actividades de la Ingeniería del Software. Su enfoque se centra en cómo puede apoyar las tareas de ingeniería y en las prácticas, herramientas y técnicas necesarias para utilizarla.
+Este bloque organiza los usos de la inteligencia artificial a lo largo del ciclo de vida del software. Cada área conecta las capacidades de IA con las actividades de ingeniería correspondientes, incluyendo sus prácticas, herramientas y criterios de uso.
 
 ## Subtemas
 
-- [[Descubrimiento y análisis de requisitos]] ✅
-- [[Diseño, modelado y arquitectura asistidos por IA]] ✅
-- [[Desarrollo, comprensión y refactorización de código]] ✅
-- [[Testing, verificación y aseguramiento de calidad]] ✅
-- [[Seguridad y análisis de vulnerabilidades]] ✅
-- [[Datos, documentación y gestión del conocimiento técnico]] ✅
-- [[DevOps, observabilidad y operaciones]] ✅
-- [[Gestión de proyectos, planificación y colaboración]] ✅
-- [[Mantenimiento, modernización y evolución del software]] ✅
+- [[Descubrimiento y análisis de requisitos]]
+- [[Diseño, modelado y arquitectura asistidos por IA]]
+- [[Desarrollo, comprensión y refactorización de código]]
+- [[Testing, verificación y aseguramiento de calidad]]
+- [[Seguridad y análisis de vulnerabilidades]]
+- [[Datos, documentación y gestión del conocimiento técnico]]
+- [[DevOps, observabilidad y operaciones]]
+- [[Gestión de proyectos, planificación y colaboración]]
+- [[Mantenimiento, modernización y evolución del software]]
 
 ## Relaciones con otros bloques
 

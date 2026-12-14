@@ -6,20 +6,20 @@ estado: draft
 
 # MOC - Calidad y Testing
 
-Mapa temático para notas enlazadas de Verificación, Pruebas y Calidad.
+Este bloque reúne los fundamentos y técnicas para evaluar si el software cumple sus requisitos y alcanza los niveles de calidad esperados. Conecta verificación, validación, pruebas, revisión y automatización.
 
 ## Subtemas
 
-- [[Verificación y validación]] ✅
-- [[Calidad del software]] ✅
-- [[Niveles y tipos de pruebas]] ✅
-- [[Pruebas unitarias, integración y extremo a extremo]] ✅
-- [[Dobles de prueba]] ✅
-- [[Diseño para la comprobabilidad]] ✅
-- [[Cobertura y límites de las métricas]] ✅
-- [[Pruebas de rendimiento y seguridad]] ✅
-- [[Revisión de código]] ✅
-- [[Integración continua y calidad automatizada]] ✅
+- [[Verificación y validación]]
+- [[Calidad del software]]
+- [[Niveles y tipos de pruebas]]
+- [[Pruebas unitarias, integración y extremo a extremo]]
+- [[Dobles de prueba]]
+- [[Diseño para la comprobabilidad]]
+- [[Cobertura y límites de las métricas]]
+- [[Pruebas de rendimiento y seguridad]]
+- [[Revisión de código]]
+- [[Integración continua y calidad automatizada]]
 
 ## Relaciones con otros bloques
 

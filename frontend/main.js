@@ -25,8 +25,6 @@ const TYPE = {
   'case-study': { label: 'Caso de estudio', color: '#67e8f9' },
   unknown:      { label: 'Sin tipo',      color: '#9ca3af' },
 };
-const STATUS = { inbox: 'Inbox', draft: 'Borrador', validated: 'Validada', deprecated: 'Obsoleta' };
-
 const colorOf = (t) => (TYPE[t] || TYPE.unknown).color;
 const labelOf = (t) => (TYPE[t] || TYPE.unknown).label;
 const norm = (s) => String(s).normalize('NFC').trim().toLowerCase();
@@ -686,9 +684,7 @@ function promoteLabels(md) {
 function renderReader(n) {
   els.rType.textContent = n.typeLabel;
   els.rType.style.setProperty('--c', n.color);
-  els.rTitle.textContent = n.title;
-  els.rStatus.textContent = STATUS[n.estado] || n.estado;
-  els.rPath.textContent = n.path;
+  els.rTitle.textContent = n.isMOC ? n.title.replace(/^MOC\s*[-–—]\s*/i, '') : n.title;
   els.rScopes.innerHTML = n.ambitos.length
     ? n.ambitos.map((a) => `<button class="chip" data-scope="${esc(a)}" title="Filtrar por ámbito">${esc(a)}</button>`).join('')
     : '<span class="muted">Sin ámbito</span>';
@@ -989,8 +985,6 @@ async function init() {
     rClose: document.getElementById('r-close'),
     rType: document.getElementById('r-type'),
     rTitle: document.getElementById('r-title'),
-    rStatus: document.getElementById('r-status'),
-    rPath: document.getElementById('r-path'),
     rScopes: document.getElementById('r-scopes'),
     rBody: document.getElementById('r-body'),
     rOut: document.getElementById('r-out'),

@@ -6,22 +6,22 @@ estado: draft
 
 # MOC - Diseño y Construcción
 
-Mapa temático para notas enlazadas de Diseño y Construcción de Software.
+Este bloque aborda cómo transformar decisiones de diseño en software legible, comprobable y mantenible. Reúne principios, paradigmas, contratos, patrones y prácticas de construcción y evolución del código.
 
 ## Subtemas
 
-- [[Modelado y diseño de software]] ✅
-- [[Diseño orientado a objetos y otros paradigmas]] ✅
-- [[API y contratos]] ✅
-- [[Manejo de errores]] ✅
-- [[Estado y concurrencia]] ✅
-- [[Inmutabilidad]] ✅
-- [[Patrones de diseño]] ✅
-- [[Principios de diseño]] ✅
-- [[Legibilidad y mantenibilidad del código]] ✅
-- [[Refactorización]] ✅
+- [[Modelado y diseño de software]]
+- [[Diseño orientado a objetos y otros paradigmas]]
+- [[API y contratos]]
+- [[Manejo de errores]]
+- [[Estado y concurrencia]]
+- [[Inmutabilidad]]
+- [[Patrones de diseño]]
+- [[Principios de diseño]]
+- [[Legibilidad y mantenibilidad del código]]
+- [[Refactorización]]
 
-## Relaciones con Arquitectura
+## Relaciones con otros bloques
 
 - [[Límites, módulos y dependencias]]
 - [[Arquitecturas en capas, hexagonal y limpia]]

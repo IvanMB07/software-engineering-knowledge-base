@@ -12,14 +12,14 @@ Incluye bases de datos relacionales y no relacionales, transacciones, índices, 
 
 ## Subtemas
 
-- [[Modelado de datos]] ✅
-- [[Bases de datos relacionales y no relacionales]] ✅
-- [[Transacciones y consistencia]] ✅
-- [[Índices y consultas]] ✅
-- [[Migraciones de esquema]] ✅
-- [[Caché]] ✅
-- [[Replicación y particionamiento]] ✅
-- [[Integridad, retención y ciclo de vida de datos]] ✅
+- [[Modelado de datos]]
+- [[Bases de datos relacionales y no relacionales]]
+- [[Transacciones y consistencia]]
+- [[Índices y consultas]]
+- [[Migraciones de esquema]]
+- [[Caché]]
+- [[Replicación y particionamiento]]
+- [[Integridad, retención y ciclo de vida de datos]]
 
 ## Relaciones con otros bloques
 

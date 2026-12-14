@@ -6,21 +6,21 @@ estado: draft
 
 # MOC - Fundamentos
 
-Mapa temático para notas enlazadas de Fundamentos de Ingeniería del Software.
+Este bloque reúne los conceptos que permiten comprender qué es el software, cómo se estructura y cómo evoluciona. Proporciona la base común para estudiar requisitos, diseño, arquitectura, calidad y mantenimiento.
 
 ## Subtemas
 
-- [[Software e Ingeniería del Software]] ✅
-- [[Ciclo de vida y proceso de desarrollo]] ✅
-- [[Sistemas, componentes e interfaces]] ✅
-- [[Abstracción, modularidad y separación de responsabilidades]] ✅
-- [[Cohesión y acoplamiento]] ✅
-- [[Complejidad y gestión de la complejidad]] ✅
-- [[Deuda técnica]] ✅
-- [[Evolución y mantenimiento del software]] ✅
-- [[Qué es arquitectura y qué decisiones incluye]] ✅
+- [[Software e Ingeniería del Software]]
+- [[Ciclo de vida y proceso de desarrollo]]
+- [[Sistemas, componentes e interfaces]]
+- [[Abstracción, modularidad y separación de responsabilidades]]
+- [[Cohesión y acoplamiento]]
+- [[Complejidad y gestión de la complejidad]]
+- [[Deuda técnica]]
+- [[Evolución y mantenimiento del software]]
+- [[Qué es arquitectura y qué decisiones incluye]]
 - [[Límites, módulos y dependencias]] → desarrollo en [[MOC - Arquitectura]]
-- [[Modelado y diseño de software]] ✅
+- [[Modelado y diseño de software]]
 
 ## Relaciones con otros bloques
 
