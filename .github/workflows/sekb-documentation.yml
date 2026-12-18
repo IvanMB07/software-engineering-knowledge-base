@@ -2,10 +2,14 @@ name: SEKB documentation checks
 
 on:
   pull_request:
-    branches: [main, 'audit/**']
+    branches: [main]
   push:
-    branches: [main, 'audit/**']
+    branches: [main]
   workflow_dispatch:
+
+concurrency:
+  group: sekb-documentation-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
